@@ -67,28 +67,31 @@ function house(x,z,a,s,v){
 function construct(){
  // Two bridges cross the same flowing brook. Side rails stop the character.
  for(const b of bridges){
-  const x=b.x,z=river(x),w=b.w;
+  const {x,z,w,level,grade}=b;
+  // Shear the planks and longitudinal beams by the same slope. Posts
+  // remain vertical and reach the river bed even under the higher bridge.
+  const incline=m=>{
+   const p=m.geometry.attributes.position;
+   for(let j=0;j<p.count;j++)p.setY(j,p.getY(j)+grade*p.getZ(j));
+   m.geometry.computeVertexNormals();
+   return m
+  };
   for(let i=-19;i<=19;i++){
-   const tz=z+i*.49;
-   const plank=fieldBox(x,0,tz,2*w+.085,.29,.497,one([0xc67d43,0xcd894c,0xdb9758]),.009);
-   plank.geometry=new T.BoxGeometry(2*w+.085,.29,.497,12,1,3);
-   plank.userData.plank=true;const attr=plank.geometry.attributes.position;
-   for(let j=0;j<attr.count;j++){
-     const px=x+clamp(attr.getX(j),-w+.48,w-.48);
-     attr.setY(j,attr.getY(j)-.145+floorAt(px,tz+attr.getZ(j)))
-   }
+   const tz=z+i*plankDepth;
+   const plank=fieldBox(x,deckAt(b,tz)-.145,tz,2*w+.085,.29,plankDepth,one([0xc67d43,0xcd894c,0xdb9758]),.009);
+   incline(plank).userData.plank=true
   }
   for(const s of [-1,1]){
    const px=x+w*s;
-   fieldBox(px,-.078,z,.36,.8,16.4,0x855031);
+   incline(fieldBox(px,level-.608,z,.36,.8,16.4,0x855031));
    for(let j=-3;j<=3;j++){
-    const tz=z+j*2.56;
-    fieldBox(px,.117,tz,.36,3.18,.34,0x995d30);
-    fieldBox(px,1.72,tz,.409,.094,.395,0xe3ac67);
+    const tz=z+j*2.56,top=deckAt(b,tz)+1.177;
+    fieldBox(px,(top-1.85)*.5,tz,.36,top+1.85,.34,0x995d30);
+    fieldBox(px,top+.013,tz,.409,.094,.395,0xe3ac67);
    }
-   fieldBox(px,1.535,z,.223,.224,15.55,timber);
-   fieldBox(px,.945,z,.15,.15,15.55,timber);
-   barrier(px,z,.31,15.6,0,-2,1.77)
+   incline(fieldBox(px,level+1.005,z,.223,.224,15.55,timber));
+   incline(fieldBox(px,level+.415,z,.15,.15,15.55,timber));
+   barrier(px,z,.41,15.76,0,-3,level+1.24,0,true,grade)
   }
  }
  props.mill(-23,-29,.43,.796);disc(-23,-29,3.02,11.8);

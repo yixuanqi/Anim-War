@@ -127,20 +127,22 @@ function makePatrol31(){
   e.lastX=x;e.lastZ=z;
   e.memory=clamp(4.6+Math.hypot(x-e.x,z-e.z)/2,8,17)
  }
- function investigate(e,x,z,alert){
+ function investigate(e,x,z,alert,sound=false){
   rememberPoint(e,x,z);
   e.mode='search';e.alert=Math.max(e.alert,alert);e.windup=0;
-  e.look=Math.atan2(x-e.x,z-e.z);e.pause=0;e.route=null
+  e.look=Math.atan2(x-e.x,z-e.z);e.pause=0;e.route=null;
+  e.heard=sound ? .9 : 0
  }
  function noise(x,z,radius,shooter){
   for(const e of units){
-   if(!e.hp||e===shooter||e.id===shooter||e.hot&&e.sees)continue;
-   if(Math.hypot(e.x-x,e.z-z)<=radius)investigate(e,x,z,.66)
+   // Do not let a friendly rifle redirect a guard who is already in contact.
+   if(!e.hp||e===shooter||e.id===shooter||e.hot&&(e.sees||shooter!=null))continue;
+   if(Math.hypot(e.x-x,e.z-z)<=radius)investigate(e,x,z,.66,true)
   }
  }
  function alertHit(e){
   if(!e.hp||e.mode==='down')return;
-  investigate(e,player.x,player.z,1);
+  investigate(e,player.x,player.z,1,true);
   e.hot=true;e.cooldown=Math.max(.54,e.cooldown)
  }
  function search(e,dt){
@@ -150,6 +152,11 @@ function makePatrol31(){
    e.mode='patrol';e.route=null;return
   }
   e.alert=Math.min(e.alert,.92,Math.max(.1,e.memory*.17));
+  // Face a fresh sound before pathfinding can steer toward a side street.
+  // Keep the window short so a wall still leads to a search around it.
+  if(e.heard>.4&&Math.abs(vAngle(e.look-e.yaw))>.18){
+   e.speed=0;turn(e,e.look,dt,6.6);return
+  }
   if(Math.hypot(e.lastX-e.x,e.lastZ-e.z)<.68||move(e,e.lastX,e.lastZ,e.hot?2.42:1.96,dt)){
    e.speed=0;e.memory=Math.min(e.memory,4.6);
    turn(e,e.look+1.87*sin(e.memory*1.6),dt,2.4)
@@ -171,18 +178,28 @@ function makePatrol31(){
   const low=motion.low>.55,run=motion.run>.5&&motion.move>.32;
   const hidden=inPlot(player.x,player.z)&&!light;
   const visibility=(low?.58:1)*(hidden?(low?.59:.82):1);
-  const sight=(mix(8.2,15,day)+(run?3.4:0))*visibility+(light?7:0)+(e.hot?5:0);
-  const cone=e.hot?1.9:e.mode==='search'?1.26:.97;
+  // Keep the same focus while switching from investigation to suspicion.
+  const focused=e.mode!=='patrol';
+  const sight=(mix(8.2,15,day)+(run?3.4:0))*visibility+(light?7:0)+(e.hot?5:focused?2:0);
+  // Vision falls off at the sides. A glimpse starts a turn, not a shot.
+  const side=sm(.68,PI/2,angle),edge=e.hot?2.3:focused?2.08:1.9;
+  const reach=sight*(1-.30*side)*(1-sm(PI/2,edge,angle));
+  const steps=motion.move>.32?(low?1.75:run?13:5.6):0;
+  const close=d<(low?1.65:2.4);
   const eye=V(e.x,e.y+1.89,e.z);
-  e.sees=(d<2.05||d<sight&&angle<cone)&&
-   segmentObstruction(eye,V(player.x,player.y+(low?1.05:1.65),player.z))>=1;
+  const visibleAt=h=>segmentObstruction(eye,V(player.x,player.y+h,player.z))>=1;
+  const check=d<reach||close||d<steps;
+  const body=check&&visibleAt(1.35-.39*motion.low);
+  const exposed=body||check&&visibleAt(1.94-.45*motion.low);
+  e.sees=exposed&&(d<reach||close&&angle<edge);
   if(e.sees){
    if(e.mode!=='chase')e.route=null;
-   e.pause=0;
+   e.pause=e.heard=0;
    rememberPoint(e,player.x,player.z);
    if(!e.hot){
     e.mode='suspect';e.speed=0;
-    e.alert=Math.min(1,e.alert+dt*(run?1.55:low?.7:1)/(d<2.3?.45:.85+.075*d));
+    const rate=(run?1.55:low?.7:1)*(1-.55*side)*(body?1:.64);
+    e.alert=Math.min(1,e.alert+dt*rate/(d<2.3?.45:.85+.075*d));
     if(e.alert<1){turn(e,yaw,dt,3.3);return}
     e.hot=true
    }
@@ -203,8 +220,10 @@ function makePatrol31(){
   }
   e.windup=0;
   if(e.mode==='aim'||e.mode==='chase')investigate(e,e.lastX,e.lastZ,.88);
-  if(motion.move>.32&&!low&&!e.heard&&d<(run?10.8:3.4)){
-   e.heard=.77;investigate(e,player.x,player.z,run?.59:.38)
+  // Footsteps are muffled by cover. A close encounter behind the guard
+  // also prompts a turn. Neither event can grant line of sight on its own.
+  if(!e.heard&&(close&&exposed||d<steps*(exposed?1:.4))){
+   investigate(e,player.x,player.z,close?.74:run?.59:.38,true)
   }
   if(e.mode==='patrol'){
    for(const s of camps)if(burnLeft(s)>0&&Math.hypot(e.x-s.fx,e.z-s.fz)<mix(20,11,day)){

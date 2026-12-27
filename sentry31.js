@@ -3,6 +3,7 @@
 const sentryParts31=new Map();
 function makeSentry31(index=0){
  const root=group(scene);
+ const hitMeshes=[];
  root.name='灰狼巡逻兵 '+(index+1);
  const blue=0x445781,navy=0x263752,steel=0x44597a,brass=0xf6be52,
        grey=0x9099aa,cream=0xffebcf,coal=0x2f2123,russet=0xc04632,
@@ -15,7 +16,10 @@ function makeSentry31(index=0){
    for(const m of model.children)m.material=m.material===contourMat?outline:coat;
    sentryParts31.set(key,model)
   }
-  const node=sentryParts31.get(key).clone();parent.add(node);return node
+  const node=sentryParts31.get(key).clone();node.name=key;parent.add(node);
+  // Meshes follow the rendered skeleton. Exclude the gun and ink silhouette.
+  if(key!=='rifle')for(const m of node.children)if(m.material===coat)hitMeshes.push(m);
+  return node
  }
  function ball(p,c,x,y,z,w,h,d,ink=.009){
   const sides=w>.32?24:w>.095?13:9;
@@ -96,7 +100,9 @@ function makeSentry31(index=0){
   makeRifle(p,{group,mesh:env.mesh,box:brick,oval:ball});
   brick(p,navy,0,-.083,.215,.101,.183,.122,.02);
   brick(p,brass,0,.045,.567,.095,.145,.028,.008,.003);
-  // Paws ride with the gun. Both elbow chains end at these points.
+ });
+ // Paws ride with the gun but remain part of the body for hits.
+ part31('paws',rifle,p=>{
   ball(p,sole,-.013,-.058,.005,.111,.119,.12);
   ball(p,sole,.041,-.063,.377,.128,.104,.109)
  });
@@ -174,5 +180,5 @@ function makeSentry31(index=0){
  }
  const muzzle=()=>{rifle.updateWorldMatrix(true,false);return rifle.localToWorld(V(0,.085,.836))};
  step(0,{mode:'patrol'});
- return {root,head,step,muzzle}
+ return {root,head,hitMeshes,step,muzzle}
 }

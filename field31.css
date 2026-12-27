@@ -21,8 +21,9 @@
 .case31{display:flex!important;align-items:center;gap:4px;white-space:nowrap;font-weight:750;font-size:12px;color:#432919;background:#ffe496;padding:2px 7px 3px 4px;border:1.5px solid #512d1d;border-radius:13px}
 .case31[hidden]{display:none!important}
 .case31 .itemArt{width:22px;height:22px}
-#impact31{position:absolute;left:50%;top:40%;transform:translate(-50%,-100%);font-size:18px;padding:4px 13px;font-weight:850;border-radius:19px;background:#462717dd;color:#ffe794;text-shadow:0 1px #48250a}
-#impact31[data-incoming=yes]{color:white;background:#af371def}
+#impact31,#wound31{position:absolute;left:50%;top:40%;transform:translate(-50%,-100%);font-size:18px;padding:4px 13px;font-weight:850;border-radius:19px;background:#462717dd;color:#ffe794;text-shadow:0 1px #48250a}
+#wound31{color:white;background:#af371def}
+#impact31:not([hidden])+#wound31{top:calc(50% + 42px)}
 #encounter31 button{pointer-events:auto;position:absolute;left:50%;bottom:var(--base3);transform:translateX(-50%);border:var(--rim);background:#ffda72;box-shadow:var(--lift);border-radius:25px;padding:10px 15px;color:#51311f;white-space:nowrap}
 #encounter31 #giveup31{left:var(--edge);top:calc(var(--top) + 132px);bottom:auto;transform:none;padding:7px 13px;font-size:13px;background:#fff5d9}
 #paper[data-id=captured31] .row{padding:14px 4px}
@@ -40,7 +41,7 @@
  #encounter31 #giveup31{top:calc(var(--top) + 154px);left:10px}
  #alert31 b{font-size:13px}
  #alert31 small{font-size:10px}
- #impact31{font-size:14px}
+ #impact31,#wound31{font-size:14px}
 }
 @media(orientation:portrait) and (max-width:850px){
  #encounter31 button#pickup31{bottom:calc(var(--base3) + 173px)}
@@ -55,7 +56,7 @@
  #alert31 b{font-size:12px}
  #encounter31 button#pickup31{bottom:20%;left:67%}
  #encounter31 #giveup31{top:calc(var(--top) + 91px);padding:5px 8px;font-size:11px}
- #impact31{top:35%;font-size:13px;padding:2px 8px}
+ #impact31,#wound31{top:35%;font-size:13px;padding:2px 8px}
 }
 @media(max-width:590px) and (orientation:landscape){#alert31{left:44%;top:calc(var(--top) + 42px)}}
 @media(orientation:portrait) and (max-width:570px){

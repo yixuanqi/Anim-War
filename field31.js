@@ -43,35 +43,33 @@ function loadField31(){
  f.engaged=false;f.banner=0;f.flashText='';
  if(data.captive)capturedPanel31()
 }
-// Centre ray and the muzzle ray intersect the same moving head and body.
-// A nearer hit on the landscape always wins.
+// Compare the last presented pose against the same ray used for the landscape.
+// Only test on demand (aim, tap or shot), never on every frame of a patrol.
+const soldierCast31=new T.Raycaster();
 function soldierRay31(o,d,limit){
  if(!front31.ai||combat.range||indoors())return null;
+ const ray=soldierCast31;
+ ray.set(o,d);ray.near=.001;
  let best=null;
  for(const e of front31.ai.units){
-  if(e.hp<=0||gapTo(e)>=80)continue;
-  const dx=e.x-o.x,dz=e.z-o.z;
-  if(o===camera.position||o.distanceToSquared(camera.position)<.001){
-   if((e.x-player.x)*d.x+(e.z-player.z)*d.z<-.05)continue
-  }
-  const head=front31.actors[e.id].actor.head.getWorldPosition(V());
-  function ball(x,y,z,r,top){
-   const l=x*d.x+y*d.y+z*d.z;
-   if(l<=0||l>limit+r)return;
-   const disc=r*r-(x*x+y*y+z*z-l*l);
-   if(disc<0)return;
-   const t=l-sqrt(disc);
-   if(t<.001||t>=limit)return;
-   limit=t;best={d:t,enemy:e,head:top}
-  }
-  ball(head.x-o.x,head.y-o.y,head.z-o.z,.59,true);
-  for(const h of [.4,.86,1.29])ball(dx,e.y+h-o.y,dz,.45,false)
+  const actor=front31.actors[e.id].actor;
+  if(e.hp<=0||!actor.root.visible)continue;
+  // Bounding spheres on each rigid part reject most rays before triangle tests.
+  actor.root.updateWorldMatrix(true,true);
+  ray.far=limit;
+  const hit=ray.intersectObjects(actor.hitMeshes,false)[0];
+  if(!hit||hit.distance>=limit)continue;
+  limit=hit.distance;
+  best={d:limit,enemy:e,head:hit.object.parent===actor.head}
  }
  return best
 }
 function playerShot31(result,damage){
  const f=front31,e=result.enemy;
  f.grace=0;
+ // A new shot supersedes the previous hit even when it misses.
+ f.hit=0;f.flashText='';
+ combat.lastShot.damage=0;combat.lastShot.enemy=null;
  if(e&&e.hp>0){
   const actual=Math.min(e.hp,Math.round(damage*(result.head?1.55:1)));
   e.hp-=actual;
@@ -83,7 +81,9 @@ function playerShot31(result,damage){
   }
   f.hit=1.15;f.flashText=(e.hp<=0?'击倒':result.head?'要害命中':'命中')+'  −'+actual;
   combat.lastShot.enemy=e.id;combat.lastShot.damage=actual
- }else combat.lastShot.enemy=null;
+ }else if(combat.lastShot.blocked){
+  f.hit=.85;f.flashText='子弹被挡住了'
+ }
  f.ai.noise(player.x,player.z,[19,36,45][combat.weapon])
 }
 function playerPoint31(){
@@ -311,7 +311,7 @@ function renderField31(dt){
  const count=f.ai.units.filter(e=>e.hp>0).length;
  if(peak){
   const d=Math.round(gapTo(peak)),bearing=bearing31(peak);
-  const text={patrol:'巡逻兵',suspect:'正在警觉',search:'正在搜索',chase:'发现了你',aim:peak.windup>0?'敌方瞄准':'正在交火'};
+  const text={patrol:'巡逻兵',suspect:'正在警觉',search:peak.heard>0&&!peak.hot?'听到动静':'正在搜索',chase:'发现了你',aim:peak.windup>0?'敌方瞄准':'正在交火'};
   title=bearing+'  '+text[state]+(state==='search'?'':'  ·  '+d+' m');
   sub=({patrol:'蹲伏绕行，或瞄准射击',suspect:'蹲下，退到掩体后',search:'保持安静，离开原地',chase:'拉开距离，切断视线',aim:'横向移动或寻找掩体'})[state];
   amount=state==='aim'?peak.windup:peak.alert
@@ -325,7 +325,8 @@ function renderField31(dt){
  alert.dataset.tone=f.close||danger?'red':state==='search'||state==='suspect'?'amber':'calm';
  put('#state31',title);put('#tip31',sub);
  $('#gauge31').hidden=!amount;$('#level31').style.width=(100*clamp(amount,0,1)).toFixed(1)+'%';
- const hit=$('#impact31');
- hit.hidden=f.hit<=0&&f.flash<=0;hit.dataset.incoming=f.flash>0?'yes':'no';
- if(!hit.hidden)hit.textContent=f.flash>0?'受伤  −'+f.loss:f.flashText
+ const hit=$('#impact31'),wound=$('#wound31');
+ hit.hidden=f.hit<=0;wound.hidden=f.flash<=0;
+ if(!hit.hidden)hit.textContent=f.flashText;
+ if(!wound.hidden)wound.textContent='受伤  −'+f.loss
 }

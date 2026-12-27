@@ -227,6 +227,7 @@ body:not(.training) #aux3{display:none}
 .glass #windBar{top:calc(50% + min(34vh,34vw));height:7px;width:120px}
 #tools #toField.fieldEntry{box-shadow:var(--pill3)}
 .armedPlay:not(.training) #use{display:none!important}
+body:not(.training) :is(#scorePins,#chase3,#roundText){display:none!important}
 #scorePins div{pointer-events:none}
 body:not(.inside):not(.busy) #message{bottom:64%}
 #rangeHead button,#tools button{touch-action:manipulation}

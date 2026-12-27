@@ -17,8 +17,8 @@ const opticPower=()=>mix(1,gunData().mag,combat.zoom);
 const sightHeight=3.57;
 const sightDistance=()=>portrait?7.95:9.05;
 const fieldFov=()=>portrait?64:48;
-// Prevent the ground or the rabbit's ears from crossing the firing line.
-const sightPitch=angle=>clamp(angle,-.32,.50);
+// The range starts at 11 m. A guard can get much closer than that.
+const sightPitch=angle=>clamp(angle,-.32,combat.range?.50:1.05);
 const freshStats=()=>({hits:0,count:0,ten:0,sum:0,targets:0});
 function storeAmmo(){
  if(!combat.range&&combat.rounds.length)life.loadout={rounds:combat.rounds,weapon:combat.weapon,primary:combat.primary};
@@ -81,6 +81,7 @@ function switchWorld(toRange){
  }
  for(const m of c.sleepingRolls)m.visible=!c.range&&!indoors();
  c.course.root.visible=c.range;
+ syncRangeHud();
  document.body.classList.toggle('training',c.range);
  document.body.classList.remove('armedPlay','glass','trial');
  scenePinStamp='force';c.panelStamp='';c.smoothEye=false;nearSite=null;missionStamp='';
@@ -120,7 +121,7 @@ function setAim(on){
  if(!gunReady()||!mouseDrag?.right&&(c.drawU>=0||c.reloadU>=0))return;
  awake();routePlan=null;
  if(!c.aim){
-  const hit=trace3(camera.position,camera.getWorldDirection(V()),88);
+  const hit=sightTrace3(camera.getWorldDirection(V()),88);
   c.focusDepth=clamp(hit.d-c.eyeDistance,3,70)
  }
  c.aim=true;
@@ -137,10 +138,13 @@ function requestShot(){
   return
  }
  // Capture the visible sight line once, before the presentation pose and recoil.
- const dir=camera.getWorldDirection(V()),eye=camera.position.clone();
- const sight=trace3(eye,dir,115);
+ const dir=camera.getWorldDirection(V());
+ const sight=sightTrace3(dir,115);
  c.focusDepth=clamp(sight.d-c.eyeDistance,3,70);
- c.queued={sight,dir,delay:c.zoom>.45||c.raisePose>.4?0:gunData().raise*.47};
+ // Freeze both passes on the displayed frame. Raising the gun, strafing or
+ // the guard's next step must not change which shot has just been taken.
+ const field=c.range?null:fieldShot3(sight,dir);
+ c.queued={sight,field,delay:c.zoom>.45||c.raisePose>.4?0:gunData().raise*.47};
  c.raisePose=1;c.calm=.48;c.pendingAim=false
 }
 function updateGuns(dt){
@@ -224,6 +228,15 @@ function gunCamera(dt,snap){
  c.glass=sc>=.42;
  hero.visible=!c.glass&&distance>1.15;
 }
+// A branch cut away between the chase camera and the avatar cannot stop a
+// shot in front of the avatar. Leave real cover beyond the pivot in place.
+function sightTrace3(dir,limit){
+ const skip=combat.range?0:Math.min(combat.eyeDistance,limit);
+ const eye=camera.position.clone().addScaledVector(dir,skip);
+ const sight=trace3(eye,dir,limit-skip);
+ sight.d+=skip;
+ return sight
+}
 // Resolve the sight first, then trace the barrel to that point to catch near cover.
 const shotRay=new T.Raycaster();
 function trace3(origin,dir,limit,actors=true){
@@ -248,19 +261,38 @@ function trace3(origin,dir,limit,actors=true){
  if(guard){d=guard.d;kind='metal'}
  return {d,tg,norm,kind,enemy:guard?.enemy||null,head:!!guard?.head,p:origin.clone().addScaledVector(dir,d)}
 }
+function fieldShot3(sight,dir){
+ const muzzle=muzzleWorld(),start=hero.position.clone();
+ start.y+=1.13-.26*motion.low;
+ const point=sight.p;
+ // At point-blank range the barrel can protrude beyond the target. Trace
+ // directly from the shoulder in that case, still respecting close cover.
+ const beyond=point.clone().sub(muzzle).dot(dir)<=0;
+ function first(a,b){
+  const v=b.clone().sub(a),len=v.length();
+  if(len<=.001)return null;
+  const hit=trace3(a,v.normalize(),len-.001);
+  return hit.kind==='air'?null:hit
+ }
+ const block=beyond?first(start,point):first(start,muzzle)||first(muzzle,point);
+ // A different guard can intercept a shot. If both rays reach the selected
+ // guard, use the exact part visible under the reticle for damage.
+ const result=block&&(!sight.enemy||block.enemy!==sight.enemy)?block:sight;
+ const dist=muzzle.distanceTo(result.p);
+ const blocked=!result.enemy&&result.kind!=='air'&&(!!sight.enemy||dist<1.6);
+ return {result,dist,blocked}
+}
 function releaseShot(){
  const c=combat,w=gunData(),pending=c.queued;
  c.queued=null;
  if(!pending||!gunReady()||!c.rounds[c.weapon][0]||c.challenge?.done)return;
- const muzzle=muzzleWorld(),shell=ejectWorld(),dir=pending.dir,desired=pending.sight;
- const start=hero.position.clone();start.y+=1.13-.26*motion.low;
- const a=muzzle.clone().sub(start),block=c.range?null:trace3(start,a.clone().normalize(),a.length());
- const f=desired.p.clone().sub(muzzle);
- let result=block&&block.kind!=='air'?block:f.dot(dir)<0?desired:trace3(muzzle,f.clone().normalize(),f.length()+.035,!desired.enemy);
- // Keep the target sampled on trigger-down through the raise animation.
- // The barrel can still hit a wall in front of the player.
- if(desired.enemy&&result.kind==='air')result=desired;
- const dist=muzzle.distanceTo(result.p);
+ const muzzle=muzzleWorld(),shell=ejectWorld();
+ let {result,dist,blocked=false}=pending.field||{};
+ if(c.range){
+  const f=pending.sight.p.clone().sub(muzzle);
+  result=trace3(muzzle,f.clone().normalize(),f.length()+.035,false);
+  dist=muzzle.distanceTo(result.p)
+ }
  c.rounds[c.weapon][0]--;c.wait=w.gap;c.kick=1;c.recoil=w.recoil*(params.crouch?.66:1)*(c.aim?.68:1);
  c.offset=(Math.random()-.5)*c.recoil*.38;c.calm=.55;
  if(c.weapon===2)c.boltDelay=.345;
@@ -275,7 +307,7 @@ function releaseShot(){
  const damage=Math.round(w.power*clamp(1-.6*Math.max(0,dist/w.range-1),.35,1));
  const id=c.course.targets.indexOf(result.tg);
  const correct=!c.challenge||id===c.challenge.order[c.challenge.seq.length];
- c.lastShot={index:id,ring,dist,pt:result.p,damage,correct};c.shotTime=1.32;
+ c.lastShot={index:id,ring,dist,pt:result.p,damage,correct,blocked,head:result.head};c.shotTime=1.32;
  if(c.range)registerRound(id,ring,correct);
  else {playerShot31(result,damage);remember()}
 }
@@ -283,6 +315,7 @@ function prepBarrel(){
  const c=combat;
  c.physical=[];world.traverse(m=>{
    if(!m.isMesh||m.material===contourMat||m.material===outline)return;
+   m.geometry.computeBoundingBox();
    m.userData.impact='wood';c.physical.push(m)
  });
  c.landMesh=scene.children.find(o=>o.isMesh&&o.material.map?.image===linen);

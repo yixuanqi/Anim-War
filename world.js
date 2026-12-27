@@ -6,9 +6,18 @@ const rr=(a,b)=>mix(a,b,rand()), one=a=>a[Math.floor(rand()*a.length)];
 const sq=x=>x*x,sm=(a,b,v)=>{const f=clamp((v-a)/(b-a),0,1);return f*f*(3-2*f)};
 const wave=(x,z,dx,dz,w,d)=>Math.exp(-sq((x-dx)/w)-sq((z-dz)/d));
 const river=x=>-46+2.6*sin((x-7)*.094);
-const bridges=[{x:7,w:3.65},{x:-29,w:2.28}];
+// Each end of a bridge rests on its own bank. The western road is on
+// a hill, several metres higher than the eastern crossing.
+const plankDepth=.49,bridgeHalf=19.5*plankDepth;
+function crossing(x,w){
+ const z=river(x),end=s=>Math.max(.53,naturalLand(x,z+s*bridgeHalf));
+ const north=end(-1),south=end(1);
+ return {x,z,w,level:(north+south)*.5,grade:(south-north)/(2*bridgeHalf)}
+}
+const bridges=[crossing(7,3.65),crossing(-29,2.28)];
+const deckAt=(b,z)=>b.level+(z-b.z)*b.grade;
 const ford=(x)=>bridges.find(b=>Math.abs(x-b.x)<b.w-.47);
-function land(x,z){
+function naturalLand(x,z){
  const bank=Math.abs(z-river(x));
  let h=.12*sin(x*.16+z*.029)+.15*cos(z*.16)+.26*sin(.18*x+z*.106);
  h+=5.25*wave(x,z,-23,-27,16,17)+2.4*wave(x,z,-60,17,16,28)+3.2*wave(x,z,51,21,26,17);
@@ -16,17 +25,24 @@ function land(x,z){
  h+=sm(50,85,Math.abs(x))*6+sm(39,62,z)*5+sm(-91,-119,z)*4;
  return mix(-1.77,h,sm(2.9,7.05,bank));
 }
-function floorAt(x,z){
- const h=land(x,z),b=ford(x);
- if(b){
-  const dy=Math.abs(z-river(b.x));
-  if(dy<9.57){
-   const u=clamp(.5+(x-b.x)/(2*b.w-.96),0,1);
-   const deck=mix(.53,mix(land(b.x-b.w+.48,z),land(b.x+b.w-.48,z),u),sm(6.9,9.58,dy));
-   return mix(deck,h,sm(9.21,9.58,dy))
-  }
+function land(x,z){
+ const h=naturalLand(x,z);
+ for(const b of bridges){
+  const side=Math.abs(x-b.x)-b.w,d=Math.abs(z-b.z);
+  if(side>3.8||d>bridgeHalf+3.6)continue;
+  // Leave clearance under the planks even between terrain mesh vertices.
+  // Bring the road flush at each end and taper it back into the hillside.
+  const bed=deckAt(b,z)-.4*(1-sm(6.5,8.2,d))-.035*(1-sm(8.2,bridgeHalf,d));
+  const ramp=mix(Math.min(h,bed),bed,sm(6.55,8.1,d));
+  return mix(h,ramp,(1-sm(1.05,3.8,side))*(1-sm(bridgeHalf,bridgeHalf+3.6,d)))
  }
  return h
+}
+function floorAt(x,z){
+ for(const b of bridges){
+  if(Math.abs(x-b.x)<=b.w+.0425&&Math.abs(z-b.z)<=bridgeHalf)return deckAt(b,z)
+ }
+ return land(x,z)
 }
 const world=group(scene), moving=[], blocks=[];
 const stage=new T.Group();
@@ -64,8 +80,8 @@ for(const material of [landscapeMat,contourMat]){
  }
 }
 
-function barrier(x,z,w,d,angle,y0,y1,r=0,cam=true){
- blocks.push({x,z,w:w/2,d:d/2,c:cos(angle),s:sin(angle),lo:y0,hi:y1,r,cam});
+function barrier(x,z,w,d,angle,y0,y1,r=0,cam=true,grade=0){
+ blocks.push({x,z,w:w/2,d:d/2,c:cos(angle),s:sin(angle),lo:y0,hi:y1,r,cam,grade});
 }
 function disc(x,z,r,h,cam=true){const y=land(x,z);barrier(x,z,0,0,0,y-1,y+h,r,cam)}
 function solid(x,z,w,d,angle,h,cam=true){const y=land(x,z);barrier(x,z,w,d,angle,y-1.7,y+h,0,cam)}
@@ -77,7 +93,14 @@ function displace(x,z,objs=blocks){
     const [a,c]=local(b,x,z),dx=a-clamp(a,-b.w,b.w),dz=c-clamp(c,-b.d,b.d);
     const dist=Math.sqrt(dx*dx+dz*dz),limit=b.r+.465;
     if(dist>=limit)continue;
-    if(dist<.00001){x+=b.c*limit;z-=b.s*limit;continue}
+    // A centre already in the obstacle has no closest-point normal. Push
+    // back through the nearest face instead of always ejecting to the east.
+    if(dist<.00001){
+     const side=b.w-Math.abs(a),end=b.d-Math.abs(c);
+     const u=side<=end?Math.sign(a||1)*(side+limit):0;
+     const v=side>end?Math.sign(c||1)*(end+limit):0;
+     x+=b.c*u+b.s*v;z+=b.c*v-b.s*u;continue
+    }
     const amount=(limit-dist)/dist;
     x+=amount*(b.c*dx+b.s*dz);z+=amount*(-b.s*dx+b.c*dz);
    }
@@ -93,30 +116,43 @@ function displace(x,z,objs=blocks){
 }
 function segmentObstruction(a,b){
  let limit=1;
+ const minX=Math.min(a.x,b.x)-.25,maxX=Math.max(a.x,b.x)+.25;
+ const minZ=Math.min(a.z,b.z)-.25,maxZ=Math.max(a.z,b.z)+.25;
+ const dx=b.x-a.x,dz=b.z-a.z;
  for(const p of blocks){
    if(!p.cam)continue;
-   if(Math.abs(p.x-a.x)>p.w+p.d+p.r+14||Math.abs(p.z-a.z)>p.w+p.d+p.r+14)continue;
-   if(p.r>0){
-    const dx=b.x-a.x,dz=b.z-a.z,dx0=a.x-p.x,dz0=a.z-p.z;
-    const A=dx*dx+dz*dz,B=dx*dx0+dz*dz0,C=dx0*dx0+dz0*dz0-sq(p.r+.245);
-    const disc=B*B-A*C;
-    if(disc>0&&A>1e-8){
-     const k=(-B-Math.sqrt(disc))/A;
-     if(k>=0&&k<limit&&mix(a.y,b.y,k)<p.hi+.27)limit=k
-    }
-    continue
-   }
-   const [x,z]=local(p,a.x,a.z),[xx,zz]=local(p,b.x,b.z);
+   // The same test serves both the close camera and long guard sightlines.
+   const pad=p.w+p.d+p.r;
+   if(p.x<minX-pad||p.x>maxX+pad||p.z<minZ-pad||p.z>maxZ+pad)continue;
    let u=0,v=limit;
-   const w=p.w+.24,d=p.d+.24;
-   for(const [val,delta,low,high] of [[x,xx-x,-w,w],[z,zz-z,-d,d],[a.y,b.y-a.y,p.lo-.2,p.hi+.2]]){
-     if(Math.abs(delta)<.0001){if(val<low||val>high){u=2;break}}
+   if(p.r>0){
+    const dx0=a.x-p.x,dz0=a.z-p.z;
+    const A=dx*dx+dz*dz,B=dx*dx0+dz*dz0,C=dx0*dx0+dz0*dz0-sq(p.r+.245);
+    if(A<1e-8){
+     if(C>0)continue
+    }else{
+     const disc=B*B-A*C;
+     if(disc<0)continue;
+     const gap=Math.sqrt(disc);
+     u=Math.max(0,(-B-gap)/A);v=Math.min(v,(-B+gap)/A)
+    }
+   }else{
+    const [x,z]=local(p,a.x,a.z),[xx,zz]=local(p,b.x,b.z);
+    for(const [val,delta,r] of [[x,xx-x,p.w+.24],[z,zz-z,p.d+.24]]){
+     if(Math.abs(delta)<1e-8){if(Math.abs(val)>r){u=2;break}}
      else{
-      let l=(low-val)/delta,h=(high-val)/delta;
-      if(l>h){const temp=l;l=h;h=temp}
-      u=Math.max(u,l);v=Math.min(v,h);
-      if(u>v)break;
+      const l=(-r-val)/delta,h=(r-val)/delta;
+      u=Math.max(u,Math.min(l,h));v=Math.min(v,Math.max(l,h))
      }
+    }
+   }
+   if(u>v)continue;
+   const y=a.y-p.grade*(a.z-p.z),dy=b.y-a.y-p.grade*dz;
+   const lo=p.lo-.2,hi=p.hi+(p.r?.27:.2);
+   if(Math.abs(dy)<1e-8){if(y<lo||y>hi)continue}
+   else{
+    const l=(lo-y)/dy,h=(hi-y)/dy;
+    u=Math.max(u,Math.min(l,h));v=Math.min(v,Math.max(l,h))
    }
    if(u<=v&&u>0)limit=Math.min(u,limit)
  }

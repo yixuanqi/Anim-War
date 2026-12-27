@@ -15,7 +15,7 @@ function endTriggerPointer(e){
   else{
    // A tap re-centres the view on the world point, never scores a hit by itself.
    const p=V(2*e.clientX/innerWidth-1,1-2*e.clientY/innerHeight,.5).unproject(camera).sub(camera.position).normalize();
-   const at=trace3(camera.position,p,100).p;
+   const at=sightTrace3(p,100).p;
    const dx=at.x-player.x,dz=at.z-player.z;
    const depth=Math.hypot(dx,dz);
    if(depth>.2){
@@ -119,6 +119,17 @@ function showResult(){
  })
 }
 function rangeDistance(i){const p=combat.course.targets[i].center;return Math.round(Math.hypot(p.x,p.z-16))}
+function syncRangeHud(){
+ const c=combat,pins=$('#scorePins');
+ // Detach the practice labels when leaving, including a paused challenge.
+ pins.hidden=!c.range;
+ pins.replaceChildren(...(c.range?c.pins:[]));
+ $('#chase3').hidden=true;
+ $('#roundText').hidden=!c.range;
+ $('#roundText').textContent='';
+ $('#pulseHit').style.opacity=0;
+ c.shotTime=0
+}
 function rangeInfo(){
  const c=combat,s=c.stats;
  sheet('record3','麦田靶场','clock','十发挑战最佳 '+c.best+' 环',
@@ -129,8 +140,8 @@ function rangeInfo(){
 }
 function howTo3(){
  const m=innerWidth<=850||window.matchMedia?.('(pointer: coarse)').matches;
- sheet('how3','射击手记','bag','敌后乡村　·　P3.1.1',
- '<p class="advice">'+(m?'拖动画面转动镜头，轻点远处调整视线。把准星移到靶心，点右下角红色按钮射击。':'拖动画面调整准星，按住鼠标右键或按 X 瞄准。左键或空格射击，R 换弹，1 / 2 / 3 换枪。')+'</p><p>'+(m?'瞄准时按住「屏息」稳定准星，松开恢复。左手摇杆移动，点「蹲」降低身位。':'WASD 移动，方向键微调准星。C 蹲伏，瞄准时按住 Shift 屏息，F 归位。')+'</p><h3>穿过巡逻线</h3><p>从麦田向北走，穿过风车岭或村道，去双溪桥北岸。灰狼头上的问号代表警觉，红色叹号代表发现了你。蹲进麦田、利用夜色和墙角避开视线。奔跑、枪声和营火都会引来搜查。</p><p>敌人举枪时横移，受伤后在背包里用绷带。生命归零会被俘，脱身后按地图上的金色箱子找回装备。点击步枪按钮收枪，才能搜寻农舍。可随时去靶场练习。</p><h3>三种武器</h3>'+gunBook.map((w,i)=>'<div class="gunrow">'+gunImage(i)+'<div><b>'+w.name+'</b>　'+w.tag+'<small>'+w.mag+'×　·　容量 '+w.cap+' 发　·　换弹 '+w.reload+' 秒</small></div></div>').join('')+
+ sheet('how3','射击手记','bag','敌后乡村　·　P3.1.2',
+ '<p class="advice">'+(m?'拖动画面转动镜头，轻点远处调整视线。把准星移到靶心，点右下角红色按钮射击。':'拖动画面调整准星，按住鼠标右键或按 X 瞄准。左键或空格射击，R 换弹，1 / 2 / 3 换枪。')+'</p><p>'+(m?'瞄准时按住「屏息」稳定准星，松开恢复。左手摇杆移动，点「蹲」降低身位。':'WASD 移动，方向键微调准星。C 蹲伏，瞄准时按住 Shift 屏息，F 归位。')+'</p><h3>穿过巡逻线</h3><p>从麦田向北走，穿过风车岭或村道，去双溪桥北岸。灰狼头上的问号代表警觉，红色叹号代表发现了你。蹲进麦田、利用夜色和墙角避开视线。侧面靠近也可能被看见。脚步和枪声会让哨兵转身搜查，蹲行更安静。</p><p>瞄准时注意枪口前的矮墙和栏杆。敌人举枪时横移，受伤后在背包里用绷带。生命归零会被俘，脱身后按地图上的金色箱子找回装备。点击步枪按钮收枪，才能搜寻农舍。可随时去靶场练习。</p><h3>三种武器</h3>'+gunBook.map((w,i)=>'<div class="gunrow">'+gunImage(i)+'<div><b>'+w.name+'</b>　'+w.tag+'<small>'+w.mag+'×　·　容量 '+w.cap+' 发　·　换弹 '+w.reload+' 秒</small></div></div>').join('')+
  '<h3>十发挑战</h3><p>依次击中带金色标记的目标，越接近靶心分数越高。每发最高 10 环，打错靶计 0 环。点左上靶标切换时间。</p><h3>旅程</h3><p>靶场与旅程物资独立。旅程中点步枪图标或按 V 收放武器，收枪后可搜寻物品。弹药在农舍储物箱和野外木箱，需在背包里拆盒。</p><footer><button class="primary" id="howClose">知道了</button></footer>',()=>$('#howClose').onclick=panelClose)
 }
 function gunImage(i){
@@ -154,8 +165,9 @@ function initCombat(){
  }
  c.course.targets.forEach((t,i)=>{
   const b=document.createElement('div');b.textContent=rangeDistance(i)+' m';
-  $('#scorePins').append(b);c.pins.push(b)
+  c.pins.push(b)
  });
+ syncRangeHud();
  $('#tools').prepend($('#how3'));$('#tools').prepend($('#toField'));
  $('#toField').onclick=()=>switchWorld(!c.range);$('#challenge').onclick=challenge3;$('#how3').onclick=howTo3;
  $('#scorecard').onclick=rangeInfo;
