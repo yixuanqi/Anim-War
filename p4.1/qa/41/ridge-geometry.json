@@ -1,0 +1,242 @@
+{
+  "version": "P4.1",
+  "artifact": "release",
+  "gameSourceSha256": "dcdfc858df6128f8e1eb07d975335479a3a1ebcec3fb76355d6627b540178381",
+  "notes": "World X/Z metres. Static guard post, normal direction, angular limit and weapon range; checks actual 3D eye and estimated ready-muzzle lines against mesh triangles. No turning, weather, peer blocking or time. Gate widths measure available character centres. Not a hit probability.",
+  "errors": [],
+  "gateCut": {
+    "z": -93,
+    "step": 0.025,
+    "stand": [
+      {
+        "x0": -54.525,
+        "x1": -51.475,
+        "width": 3.05
+      },
+      {
+        "x0": 8.475,
+        "x1": 12.525,
+        "width": 4.05
+      }
+    ],
+    "crouch": [
+      {
+        "x0": -54.525,
+        "x1": -51.475,
+        "width": 3.05
+      },
+      {
+        "x0": 8.475,
+        "x1": 12.525,
+        "width": 4.05
+      },
+      {
+        "x0": 57.475,
+        "x1": 60.525,
+        "width": 3.05
+      }
+    ]
+  },
+  "hardWalls": {
+    "count": 33,
+    "stoppedCentre": 33
+  },
+  "lowCases": [
+    {
+      "x": -31,
+      "z": -50,
+      "samples": 153,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": 7,
+      "z": -50,
+      "samples": 133,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": 15.4,
+      "z": -66,
+      "samples": 133,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": 14,
+      "z": -88,
+      "samples": 93,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": -62,
+      "z": -71,
+      "samples": 113,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": -40,
+      "z": -99,
+      "samples": 153,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": 53,
+      "z": -77,
+      "samples": 113,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": 59,
+      "z": -106,
+      "samples": 93,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": 31,
+      "z": -129,
+      "samples": 133,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    },
+    {
+      "x": -7,
+      "z": -30,
+      "samples": 93,
+      "highBlocked": [],
+      "lowLeak": [],
+      "clearAt195": true,
+      "stoppedAt096": true
+    }
+  ],
+  "laneSummary": {
+    "road": {
+      "samples": 904,
+      "blocked": 0,
+      "firstBlocked": null,
+      "metres": 180.023,
+      "withinFireArc": 31.453,
+      "longest": 12.144,
+      "peak": 1,
+      "contact": {
+        "N1": 19.309,
+        "N3": 12.144
+      },
+      "intervals": [
+        {
+          "at": [
+            0,
+            -59.2
+          ],
+          "units": [
+            "N1"
+          ],
+          "len": 12.109
+        },
+        {
+          "at": [
+            10,
+            -78.2
+          ],
+          "units": [
+            "N1"
+          ],
+          "len": 7.2
+        },
+        {
+          "at": [
+            17.547,
+            -102.919
+          ],
+          "units": [
+            "N3"
+          ],
+          "len": 12.144
+        }
+      ]
+    },
+    "west": {
+      "samples": 1050,
+      "blocked": 0,
+      "firstBlocked": null,
+      "metres": 208.949,
+      "withinFireArc": 18.511,
+      "longest": 14.111,
+      "peak": 1,
+      "contact": {
+        "W2": 14.111,
+        "W1": 4.4
+      },
+      "intervals": [
+        {
+          "at": [
+            -61.839,
+            -53.635
+          ],
+          "units": [
+            "W2"
+          ],
+          "len": 14.111
+        },
+        {
+          "at": [
+            -53,
+            -90.4
+          ],
+          "units": [
+            "W1"
+          ],
+          "len": 4.4
+        }
+      ]
+    },
+    "drain": {
+      "samples": 1374,
+      "blocked": 0,
+      "firstBlocked": null,
+      "metres": 273.405,
+      "withinFireArc": 9.359,
+      "longest": 9.359,
+      "peak": 1,
+      "contact": {
+        "E1": 9.359
+      },
+      "intervals": [
+        {
+          "at": [
+            59,
+            -102.6
+          ],
+          "units": [
+            "E1"
+          ],
+          "len": 9.359
+        }
+      ]
+    }
+  }
+}

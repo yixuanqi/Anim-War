@@ -1,0 +1,4259 @@
+{
+  "version": "P4.1",
+  "plan": "direct",
+  "artifact": "index.html",
+  "sha256": "8e9d89d1b196c00ab1c69a40d66c5d61d3e6a7d6db504fa7d7bf7e03560dfdfe",
+  "gameSourceSha256": "dcdfc858df6128f8e1eb07d975335479a3a1ebcec3fb76355d6627b540178381",
+  "setup": {
+    "seed": 123,
+    "origin": [
+      -3,
+      -26
+    ],
+    "target": [
+      -34,
+      -171
+    ],
+    "phasesSeconds": [
+      0
+    ],
+    "initialHp": [
+      34
+    ],
+    "rates": [
+      15,
+      30
+    ],
+    "paths": {
+      "road": [
+        [
+          0,
+          -46,
+          false
+        ],
+        [
+          0,
+          -61,
+          false
+        ],
+        [
+          10,
+          -72,
+          false
+        ],
+        [
+          10,
+          -94,
+          false
+        ],
+        [
+          21,
+          -107,
+          false
+        ],
+        [
+          21,
+          -123,
+          false
+        ],
+        [
+          9,
+          -139,
+          false
+        ],
+        [
+          -10,
+          -146,
+          false
+        ],
+        [
+          -34,
+          -171,
+          false
+        ]
+      ],
+      "west": [
+        [
+          -12,
+          -24,
+          false
+        ],
+        [
+          -31,
+          -27,
+          false
+        ],
+        [
+          -51,
+          -29,
+          false
+        ],
+        [
+          -62,
+          -54,
+          false
+        ],
+        [
+          -53,
+          -82,
+          false
+        ],
+        [
+          -53,
+          -100,
+          false
+        ],
+        [
+          -40,
+          -110,
+          false
+        ],
+        [
+          -36,
+          -124,
+          false
+        ],
+        [
+          -49,
+          -146,
+          false
+        ],
+        [
+          -34,
+          -171,
+          false
+        ]
+      ],
+      "drain": [
+        [
+          10,
+          -27,
+          false
+        ],
+        [
+          25,
+          -26,
+          false
+        ],
+        [
+          44,
+          -34,
+          false
+        ],
+        [
+          59,
+          -59,
+          false
+        ],
+        [
+          59,
+          -81,
+          false
+        ],
+        [
+          59,
+          -97,
+          true
+        ],
+        [
+          59,
+          -103,
+          true
+        ],
+        [
+          73,
+          -111,
+          false
+        ],
+        [
+          72,
+          -133,
+          false
+        ],
+        [
+          48,
+          -146,
+          false
+        ],
+        [
+          26,
+          -149,
+          false
+        ],
+        [
+          -5,
+          -161,
+          false
+        ],
+        [
+          -34,
+          -171,
+          false
+        ]
+      ]
+    },
+    "controls": "No items. Maximum stick, 15 Hz steering, no shots, crouch through culvert. Player position and enemy state never injected. Native X,Z metres.",
+    "environment": "Real game loop and Three.js transforms via p3test. DOM, storage, sound, WebGL and frame scheduling are test doubles."
+  },
+  "summary": {
+    "outcomes": {
+      "won": 14
+    },
+    "lines": [
+      {
+        "mode": "C",
+        "route": "drain",
+        "cases": 14,
+        "outcomes": {
+          "won": 14
+        },
+        "crossed": 14,
+        "clean": 6,
+        "meanShots": 1.71,
+        "meanHitFrames": 0.86,
+        "meanAim": 5.98,
+        "meanClearTime": 93.37
+      }
+    ],
+    "fpsPairs": 7,
+    "divergentOutcomes": []
+  },
+  "results": [
+    {
+      "index": 0,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "pause": 0,
+      "dress": false,
+      "status": "won",
+      "frames": 1221,
+      "seconds": 81.37,
+      "walked": 268.59,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 1.62,
+      "rearWatch": {
+        "t": 48.53,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 16.6,
+      "closest": 1.72,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.8,
+        "id": 9,
+        "p": [
+          59,
+          -99.2
+        ]
+      },
+      "firstAim": {
+        "t": 49,
+        "id": 9,
+        "p": [
+          59.45,
+          -102.69
+        ]
+      },
+      "firstShot": {
+        "t": 50.2,
+        "id": 9,
+        "p": [
+          63.82,
+          -105.56
+        ],
+        "from": [
+          68.23,
+          -106.18
+        ],
+        "distance": 4.46
+      },
+      "firstHit": {
+        "t": 50.2,
+        "p": [
+          63.82,
+          -105.56
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 28.27,
+      "aimSeconds": 9.13,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 50.2,
+          "p": [
+            63.82,
+            -105.56
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 53,
+          "p": [
+            72.61,
+            -113.24
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15.01
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 26.87,
+      "maxWet": 9.67,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "pause": 4,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.37,
+      "walked": 268.58,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 58.33,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 10.73,
+      "closest": 6.96,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 56.07,
+        "id": 9,
+        "p": [
+          71.12,
+          -109.89
+        ]
+      },
+      "firstAim": {
+        "t": 56.33,
+        "id": 9,
+        "p": [
+          72.16,
+          -110.5
+        ]
+      },
+      "firstShot": {
+        "t": 57.6,
+        "id": 9,
+        "p": [
+          72.53,
+          -115.96
+        ],
+        "from": [
+          80.91,
+          -116.2
+        ],
+        "distance": 8.39
+      },
+      "firstHit": null,
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 20.8,
+      "aimSeconds": 6.87,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 30.87,
+      "maxWet": 11.05,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "pause": 8,
+      "dress": false,
+      "status": "won",
+      "frames": 1341,
+      "seconds": 89.37,
+      "walked": 268.58,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 13.44,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 34.87,
+      "maxWet": 12.45,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "pause": 12,
+      "dress": false,
+      "status": "won",
+      "frames": 1401,
+      "seconds": 93.37,
+      "walked": 268.58,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 15.26,
+      "rearWatch": {
+        "t": 72.07,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 9.67,
+      "closest": 10.8,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 69.33,
+        "id": 9,
+        "p": [
+          71.75,
+          -132.78
+        ]
+      },
+      "firstAim": {
+        "t": 82.13,
+        "id": 8,
+        "p": [
+          17.75,
+          -152.28
+        ]
+      },
+      "firstShot": {
+        "t": 83.73,
+        "id": 8,
+        "p": [
+          10.96,
+          -154.89
+        ],
+        "from": [
+          13.45,
+          -142.37
+        ],
+        "distance": 12.76
+      },
+      "firstHit": {
+        "t": 83.73,
+        "p": [
+          10.96,
+          -154.89
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 13.33,
+      "aimSeconds": 4.4,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 83.73,
+          "p": [
+            10.96,
+            -154.89
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 38.87,
+      "maxWet": 13.86,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "pause": 16,
+      "dress": false,
+      "status": "won",
+      "frames": 1461,
+      "seconds": 97.37,
+      "walked": 268.58,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 15.22,
+      "rearWatch": {
+        "t": 72.2,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 11.33,
+      "closest": 1.22,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 69.6,
+        "id": 9,
+        "p": [
+          72.53,
+          -115.96
+        ]
+      },
+      "firstAim": {
+        "t": 70.33,
+        "id": 9,
+        "p": [
+          72.42,
+          -119.3
+        ]
+      },
+      "firstShot": {
+        "t": 87.2,
+        "id": 8,
+        "p": [
+          13.22,
+          -154.02
+        ],
+        "from": [
+          11.62,
+          -153.33
+        ],
+        "distance": 1.75
+      },
+      "firstHit": {
+        "t": 87.2,
+        "p": [
+          13.22,
+          -154.02
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 19.6,
+      "aimSeconds": 5.53,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 87.2,
+          "p": [
+            13.22,
+            -154.02
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 42.87,
+      "maxWet": 15.29,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 54.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            78.61,
+            -114.37
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 55.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            80.14,
+            -115.59
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 56.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            81.68,
+            -116.8
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 57.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            83.22,
+            -118.02
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "pause": 20,
+      "dress": false,
+      "status": "won",
+      "frames": 1521,
+      "seconds": 101.37,
+      "walked": 268.58,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 73.47,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 11.33,
+      "closest": 6.97,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 70.73,
+        "id": 9,
+        "p": [
+          65.9,
+          -106.79
+        ]
+      },
+      "firstAim": {
+        "t": 72.27,
+        "id": 9,
+        "p": [
+          71.9,
+          -110.35
+        ]
+      },
+      "firstShot": {
+        "t": 73.53,
+        "id": 9,
+        "p": [
+          72.53,
+          -115.66
+        ],
+        "from": [
+          83.26,
+          -118.27
+        ],
+        "distance": 11.04
+      },
+      "firstHit": null,
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 22.53,
+      "aimSeconds": 7.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 46.87,
+      "maxWet": 16.73,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 54.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            78.61,
+            -114.37
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 55.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            80.14,
+            -115.59
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 56.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            81.68,
+            -116.8
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 57.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            83.22,
+            -118.02
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 58.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            84.76,
+            -119.23
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 59.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.3,
+            -120.45
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 60.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 61.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "pause": 24,
+      "dress": false,
+      "status": "won",
+      "frames": 1581,
+      "seconds": 105.37,
+      "walked": 268.58,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 1.78,
+      "rearWatch": {
+        "t": 76.27,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 12.67,
+      "closest": 6.34,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 73.53,
+        "id": 9,
+        "p": [
+          61.21,
+          -104.01
+        ]
+      },
+      "firstAim": {
+        "t": 75.07,
+        "id": 9,
+        "p": [
+          67.21,
+          -107.57
+        ]
+      },
+      "firstShot": {
+        "t": 76.33,
+        "id": 9,
+        "p": [
+          72.16,
+          -110.5
+        ],
+        "from": [
+          78.9,
+          -114.94
+        ],
+        "distance": 8.07
+      },
+      "firstHit": {
+        "t": 76.33,
+        "p": [
+          72.16,
+          -110.5
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 24.33,
+      "aimSeconds": 8.8,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 76.33,
+          "p": [
+            72.16,
+            -110.5
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 79.13,
+          "p": [
+            72.31,
+            -122.93
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15.01
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 50.87,
+      "maxWet": 18.19,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 54.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            78.61,
+            -114.37
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 55.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            80.14,
+            -115.59
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 56.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            81.68,
+            -116.8
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 57.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            83.22,
+            -118.02
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 58.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            84.76,
+            -119.23
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 59.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.3,
+            -120.45
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 60.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 61.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 62.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 63.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 64.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 65.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "pause": 0,
+      "dress": false,
+      "status": "won",
+      "frames": 2441,
+      "seconds": 81.37,
+      "walked": 268.61,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 1.62,
+      "rearWatch": {
+        "t": 48.5,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 16.6,
+      "closest": 1.71,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.77,
+        "id": 9,
+        "p": [
+          59,
+          -99.17
+        ]
+      },
+      "firstAim": {
+        "t": 48.97,
+        "id": 9,
+        "p": [
+          59.34,
+          -102.62
+        ]
+      },
+      "firstShot": {
+        "t": 50.2,
+        "id": 9,
+        "p": [
+          63.82,
+          -105.56
+        ],
+        "from": [
+          68.23,
+          -106.18
+        ],
+        "distance": 4.46
+      },
+      "firstHit": {
+        "t": 50.2,
+        "p": [
+          63.82,
+          -105.56
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 28.27,
+      "aimSeconds": 9.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 50.2,
+          "p": [
+            63.82,
+            -105.56
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 53,
+          "p": [
+            72.61,
+            -113.24
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 26.87,
+      "maxWet": 9.68,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "pause": 4,
+      "dress": false,
+      "status": "won",
+      "frames": 2561,
+      "seconds": 85.37,
+      "walked": 268.61,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 58.33,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 10.7,
+      "closest": 6.96,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 56.07,
+        "id": 9,
+        "p": [
+          71.12,
+          -109.89
+        ]
+      },
+      "firstAim": {
+        "t": 56.3,
+        "id": 9,
+        "p": [
+          72.03,
+          -110.43
+        ]
+      },
+      "firstShot": {
+        "t": 57.6,
+        "id": 9,
+        "p": [
+          72.53,
+          -115.96
+        ],
+        "from": [
+          80.91,
+          -116.2
+        ],
+        "distance": 8.39
+      },
+      "firstHit": null,
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 20.77,
+      "aimSeconds": 6.9,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 30.87,
+      "maxWet": 11.06,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "pause": 8,
+      "dress": false,
+      "status": "won",
+      "frames": 2681,
+      "seconds": 89.37,
+      "walked": 268.61,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 13.44,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 34.87,
+      "maxWet": 12.46,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "pause": 12,
+      "dress": false,
+      "status": "won",
+      "frames": 2801,
+      "seconds": 93.37,
+      "walked": 268.61,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 15.26,
+      "rearWatch": {
+        "t": 72.03,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 9.63,
+      "closest": 10.8,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 69.33,
+        "id": 9,
+        "p": [
+          71.75,
+          -132.78
+        ]
+      },
+      "firstAim": {
+        "t": 82.1,
+        "id": 8,
+        "p": [
+          17.9,
+          -152.23
+        ]
+      },
+      "firstShot": {
+        "t": 83.73,
+        "id": 8,
+        "p": [
+          10.96,
+          -154.89
+        ],
+        "from": [
+          13.45,
+          -142.37
+        ],
+        "distance": 12.76
+      },
+      "firstHit": {
+        "t": 83.73,
+        "p": [
+          10.96,
+          -154.89
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 13.27,
+      "aimSeconds": 4.4,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 83.73,
+          "p": [
+            10.96,
+            -154.89
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 38.87,
+      "maxWet": 13.87,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "pause": 16,
+      "dress": false,
+      "status": "won",
+      "frames": 2921,
+      "seconds": 97.37,
+      "walked": 268.61,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 15.22,
+      "rearWatch": {
+        "t": 72.2,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 11.3,
+      "closest": 1.22,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 69.6,
+        "id": 9,
+        "p": [
+          72.53,
+          -115.96
+        ]
+      },
+      "firstAim": {
+        "t": 70.33,
+        "id": 9,
+        "p": [
+          72.42,
+          -119.3
+        ]
+      },
+      "firstShot": {
+        "t": 87.17,
+        "id": 8,
+        "p": [
+          13.37,
+          -153.97
+        ],
+        "from": [
+          11.62,
+          -153.33
+        ],
+        "distance": 1.86
+      },
+      "firstHit": {
+        "t": 87.17,
+        "p": [
+          13.37,
+          -153.97
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 19.53,
+      "aimSeconds": 5.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 87.17,
+          "p": [
+            13.37,
+            -153.97
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 42.87,
+      "maxWet": 15.3,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 54.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            78.61,
+            -114.37
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 55.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            80.14,
+            -115.59
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 56.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            81.68,
+            -116.8
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 57.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            83.22,
+            -118.02
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "pause": 20,
+      "dress": false,
+      "status": "won",
+      "frames": 3041,
+      "seconds": 101.37,
+      "walked": 268.61,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 73.43,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 11.3,
+      "closest": 6.97,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 70.73,
+        "id": 9,
+        "p": [
+          65.9,
+          -106.79
+        ]
+      },
+      "firstAim": {
+        "t": 72.27,
+        "id": 9,
+        "p": [
+          71.9,
+          -110.35
+        ]
+      },
+      "firstShot": {
+        "t": 73.5,
+        "id": 9,
+        "p": [
+          72.54,
+          -115.51
+        ],
+        "from": [
+          83.26,
+          -118.27
+        ],
+        "distance": 11.07
+      },
+      "firstHit": null,
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 22.5,
+      "aimSeconds": 7.23,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 46.87,
+      "maxWet": 16.74,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 54.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            78.61,
+            -114.37
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 55.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            80.14,
+            -115.59
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 56.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            81.68,
+            -116.8
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 57.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            83.22,
+            -118.02
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 58.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            84.76,
+            -119.23
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 59.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.3,
+            -120.45
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 60.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 61.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "pause": 24,
+      "dress": false,
+      "status": "won",
+      "frames": 3161,
+      "seconds": 105.37,
+      "walked": 268.61,
+      "end": [
+        -30.26,
+        -169.71
+      ],
+      "hpLeft": 1.78,
+      "rearWatch": {
+        "t": 76.23,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 12.67,
+      "closest": 6.34,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 73.53,
+        "id": 9,
+        "p": [
+          61.21,
+          -104.01
+        ]
+      },
+      "firstAim": {
+        "t": 75.07,
+        "id": 9,
+        "p": [
+          67.21,
+          -107.57
+        ]
+      },
+      "firstShot": {
+        "t": 76.3,
+        "id": 9,
+        "p": [
+          72.03,
+          -110.43
+        ],
+        "from": [
+          78.9,
+          -114.94
+        ],
+        "distance": 8.22
+      },
+      "firstHit": {
+        "t": 76.3,
+        "p": [
+          72.03,
+          -110.43
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 24.3,
+      "aimSeconds": 8.8,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 76.3,
+          "p": [
+            72.03,
+            -110.43
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 79.1,
+          "p": [
+            72.32,
+            -122.78
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 50.87,
+      "maxWet": 18.19,
+      "shelf": [
+        {
+          "t": 41.27,
+          "p": [
+            59,
+            -96.36
+          ],
+          "guard": [
+            70.39,
+            -107.88
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 42.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.85,
+            -106.67
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 43.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 44.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 45.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 46.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 47.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            68.23,
+            -106.18
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 48.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            69.38,
+            -107.09
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 49.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            70.91,
+            -108.3
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 50.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            72.45,
+            -109.52
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 51.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            73.99,
+            -110.73
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 52.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            75.53,
+            -111.94
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 53.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            77.07,
+            -113.16
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 54.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            78.61,
+            -114.37
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 55.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            80.14,
+            -115.59
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 56.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            81.68,
+            -116.8
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 57.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            83.22,
+            -118.02
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 58.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            84.76,
+            -119.23
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 59.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.3,
+            -120.45
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 60.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 61.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 62.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 63.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 64.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        },
+        {
+          "t": 65.27,
+          "p": [
+            59,
+            -96.41
+          ],
+          "guard": [
+            86.76,
+            -120.81
+          ],
+          "guardMode": "patrol",
+          "guardSees": false,
+          "canSeeGuard": false,
+          "aimToChestClear": false
+        }
+      ]
+    }
+  ]
+}

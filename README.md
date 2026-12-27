@@ -1,5 +1,11 @@
 # Anim-War · 归途
 
+**北坡封锁线 P4.1-C**　[直接试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-p4/?v=4.1-C) · [34 生命负伤开局](https://yixuanqi.github.io/PhotoGallery/anim-war-p4/?v=4.1-C&hp=34) · [白盒工程与测试](p4.1/) · [P3.5.3 旧北坡](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.3&front=1)
+
+这是独立的北坡关卡。菜单可切换 A 地形、B 换岗和 C 火力，抵达蓝白旗后结算。演练不读写战役存档。源码、离线单页、验收报告和复测脚本均放在 `p4.1/`。以下为根目录保留的正式战役。
+
+## P3.5.3 · 回家的路
+
 P3.5.3「回家的路」是一款 Three.js 第三人称生存冒险游戏。你是一名和第三连失散的兔子士兵。最后听到的集合地点是双溪河北岸的白石教堂。找到部队留下的记号，穿过北坡封锁线，亲自走到蓝白旗下向哨兵报到。
 
 **本地试玩 P3.5.3**　在本目录运行 `python3 build3.py` 后，用浏览器打开 `dist/index.html`。

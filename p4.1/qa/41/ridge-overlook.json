@@ -1,0 +1,901 @@
+{
+  "htmlSha256": "8e9d89d1b196c00ab1c69a40d66c5d61d3e6a7d6db504fa7d7bf7e03560dfdfe",
+  "gameSourceSha256": "dcdfc858df6128f8e1eb07d975335479a3a1ebcec3fb76355d6627b540178381",
+  "mode": "C",
+  "method": "Standing on the start side. Flood from spawn on 1m grid, midpoint checked, X +/-85 and Z -82..-23. Sample every 3m plus 1m intervals on two central rows. Only points outside all living guard weapon ranges count. Shoulder +1.13 to estimated raised barrel, eye +2.1 to head/torso, trace3 to displayed guard mesh (80m cull). W/N/E sectors. Examples use barrel-to-mesh distance.",
+  "limits": "Six starting snapshots. Reachability means static collision only. Eye and muzzle proxies do not resolve reticle parallax or animation. Static sweep excludes pursuit, aim error and alert reactions. Unsampled locations can differ. BeyondEyes additionally excludes all nominal visual ranges, not adjusted for modifiers.",
+  "fixturesNote": "Isolated phase 0 shots with real gunCamera, requestShot, releaseShot, gun poses and guard meshes. Positions and aim set directly, AI frozen. First successful examples from at most 20 candidate points each, not hit rates.",
+  "reachableGrid": 9006,
+  "samplesPerPhase": 1056,
+  "results": [
+    {
+      "phase": 0,
+      "posts": [
+        [
+          "W1",
+          -48,
+          -98
+        ],
+        [
+          "N1",
+          14,
+          -90
+        ],
+        [
+          "N3",
+          18,
+          -117
+        ],
+        [
+          "E1",
+          68,
+          -106
+        ],
+        [
+          "N2",
+          -11,
+          -81
+        ],
+        [
+          "W2",
+          -58,
+          -67
+        ]
+      ],
+      "outsideReach": 867,
+      "guardBins": {
+        "0": 489,
+        "1": 320,
+        "2": 58
+      },
+      "sectorBins": {
+        "0": 489,
+        "1": 377,
+        "2": 1
+      },
+      "mostTargets": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "mostSectors": {
+        "x": 84,
+        "z": -81,
+        "y": 6.2,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 68.71,
+            "head": true
+          },
+          {
+            "id": "E1",
+            "m": 27.86,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N",
+          "E"
+        ]
+      },
+      "beyondEyes": 701,
+      "mostBeyondEyes": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "fromStart": {
+        "x": -3,
+        "z": -26,
+        "y": 7.27,
+        "hits": [],
+        "sectors": []
+      },
+      "sideStep": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "rifleBeyond40": {
+        "x": 15,
+        "z": -48,
+        "id": "N1",
+        "m": 40.08,
+        "head": true
+      },
+      "scopeBeyond65": {
+        "x": 24,
+        "z": -24,
+        "id": "N1",
+        "m": 65.13,
+        "head": false
+      }
+    },
+    {
+      "phase": 13,
+      "posts": [
+        [
+          "W1",
+          -48,
+          -98
+        ],
+        [
+          "N1",
+          14,
+          -90
+        ],
+        [
+          "N3",
+          18,
+          -117
+        ],
+        [
+          "E1",
+          87,
+          -121
+        ],
+        [
+          "N2",
+          -11,
+          -81
+        ],
+        [
+          "W2",
+          -58,
+          -67
+        ]
+      ],
+      "outsideReach": 867,
+      "guardBins": {
+        "0": 500,
+        "1": 310,
+        "2": 57
+      },
+      "sectorBins": {
+        "0": 500,
+        "1": 367
+      },
+      "mostTargets": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "mostSectors": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "beyondEyes": 701,
+      "mostBeyondEyes": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "fromStart": {
+        "x": -3,
+        "z": -26,
+        "y": 7.27,
+        "hits": [],
+        "sectors": []
+      },
+      "sideStep": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "rifleBeyond40": {
+        "x": 15,
+        "z": -48,
+        "id": "N1",
+        "m": 40.08,
+        "head": true
+      },
+      "scopeBeyond65": {
+        "x": 54,
+        "z": -63,
+        "id": "E1",
+        "m": 65.02,
+        "head": true
+      }
+    },
+    {
+      "phase": 26,
+      "posts": [
+        [
+          "W1",
+          -33,
+          -109
+        ],
+        [
+          "N1",
+          14,
+          -90
+        ],
+        [
+          "N3",
+          18,
+          -117
+        ],
+        [
+          "E1",
+          87,
+          -121
+        ],
+        [
+          "N2",
+          -11,
+          -81
+        ],
+        [
+          "W2",
+          -53,
+          -87
+        ]
+      ],
+      "outsideReach": 926,
+      "guardBins": {
+        "0": 566,
+        "1": 307,
+        "2": 51,
+        "3": 2
+      },
+      "sectorBins": {
+        "0": 566,
+        "1": 347,
+        "2": 13
+      },
+      "mostTargets": {
+        "x": -18,
+        "z": -75,
+        "y": 4.92,
+        "hits": [
+          {
+            "id": "W1",
+            "m": 35.4,
+            "head": true
+          },
+          {
+            "id": "N1",
+            "m": 33.42,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 7.3,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "W",
+          "N"
+        ]
+      },
+      "mostSectors": {
+        "x": -9,
+        "z": -51,
+        "y": 4.43,
+        "hits": [
+          {
+            "id": "W1",
+            "m": 61.02,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 28.16,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "W",
+          "N"
+        ]
+      },
+      "beyondEyes": 762,
+      "mostBeyondEyes": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "fromStart": {
+        "x": -3,
+        "z": -26,
+        "y": 7.27,
+        "hits": [],
+        "sectors": []
+      },
+      "sideStep": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "rifleBeyond40": {
+        "x": 15,
+        "z": -48,
+        "id": "N1",
+        "m": 40.08,
+        "head": true
+      },
+      "scopeBeyond65": {
+        "x": 54,
+        "z": -63,
+        "id": "E1",
+        "m": 65.02,
+        "head": true
+      }
+    },
+    {
+      "phase": 39,
+      "posts": [
+        [
+          "W1",
+          -33,
+          -109
+        ],
+        [
+          "N1",
+          14,
+          -90
+        ],
+        [
+          "N3",
+          7,
+          -115
+        ],
+        [
+          "E1",
+          68,
+          -106
+        ],
+        [
+          "N2",
+          -11,
+          -81
+        ],
+        [
+          "W2",
+          -53,
+          -87
+        ]
+      ],
+      "outsideReach": 926,
+      "guardBins": {
+        "0": 555,
+        "1": 314,
+        "2": 55,
+        "3": 2
+      },
+      "sectorBins": {
+        "0": 555,
+        "1": 354,
+        "2": 17
+      },
+      "mostTargets": {
+        "x": -18,
+        "z": -75,
+        "y": 4.92,
+        "hits": [
+          {
+            "id": "W1",
+            "m": 35.4,
+            "head": true
+          },
+          {
+            "id": "N1",
+            "m": 33.45,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 7.31,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "W",
+          "N"
+        ]
+      },
+      "mostSectors": {
+        "x": -9,
+        "z": -51,
+        "y": 4.43,
+        "hits": [
+          {
+            "id": "W1",
+            "m": 61.02,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 28.14,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "W",
+          "N"
+        ]
+      },
+      "beyondEyes": 762,
+      "mostBeyondEyes": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.78,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.2,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "fromStart": {
+        "x": -3,
+        "z": -26,
+        "y": 7.27,
+        "hits": [],
+        "sectors": []
+      },
+      "sideStep": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.87,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "rifleBeyond40": {
+        "x": -12,
+        "z": -39,
+        "id": "N2",
+        "m": 40.09,
+        "head": true
+      },
+      "scopeBeyond65": {
+        "x": 24,
+        "z": -24,
+        "id": "N1",
+        "m": 65.13,
+        "head": false
+      }
+    },
+    {
+      "phase": 52,
+      "posts": [
+        [
+          "W1",
+          -48,
+          -98
+        ],
+        [
+          "N1",
+          14,
+          -90
+        ],
+        [
+          "N3",
+          18,
+          -117
+        ],
+        [
+          "E1",
+          87,
+          -121
+        ],
+        [
+          "N2",
+          -11,
+          -81
+        ],
+        [
+          "W2",
+          -58,
+          -67
+        ]
+      ],
+      "outsideReach": 867,
+      "guardBins": {
+        "0": 500,
+        "1": 310,
+        "2": 57
+      },
+      "sectorBins": {
+        "0": 500,
+        "1": 367
+      },
+      "mostTargets": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "mostSectors": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "beyondEyes": 701,
+      "mostBeyondEyes": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "fromStart": {
+        "x": -3,
+        "z": -26,
+        "y": 7.27,
+        "hits": [],
+        "sectors": []
+      },
+      "sideStep": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "rifleBeyond40": {
+        "x": 15,
+        "z": -48,
+        "id": "N1",
+        "m": 40.08,
+        "head": true
+      },
+      "scopeBeyond65": {
+        "x": 54,
+        "z": -63,
+        "id": "E1",
+        "m": 65.02,
+        "head": true
+      }
+    },
+    {
+      "phase": 65,
+      "posts": [
+        [
+          "W1",
+          -48,
+          -98
+        ],
+        [
+          "N1",
+          14,
+          -90
+        ],
+        [
+          "N3",
+          18,
+          -117
+        ],
+        [
+          "E1",
+          87,
+          -121
+        ],
+        [
+          "N2",
+          -11,
+          -81
+        ],
+        [
+          "W2",
+          -58,
+          -67
+        ]
+      ],
+      "outsideReach": 867,
+      "guardBins": {
+        "0": 500,
+        "1": 310,
+        "2": 57
+      },
+      "sectorBins": {
+        "0": 500,
+        "1": 367
+      },
+      "mostTargets": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "mostSectors": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "beyondEyes": 701,
+      "mostBeyondEyes": {
+        "x": -8,
+        "z": -26,
+        "y": 6.93,
+        "hits": [
+          {
+            "id": "N1",
+            "m": 65.8,
+            "head": true
+          },
+          {
+            "id": "N2",
+            "m": 53.21,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "fromStart": {
+        "x": -3,
+        "z": -26,
+        "y": 7.27,
+        "hits": [],
+        "sectors": []
+      },
+      "sideStep": {
+        "x": -2,
+        "z": -26,
+        "y": 7.56,
+        "hits": [
+          {
+            "id": "N2",
+            "m": 53.89,
+            "head": true
+          }
+        ],
+        "sectors": [
+          "N"
+        ]
+      },
+      "rifleBeyond40": {
+        "x": 15,
+        "z": -48,
+        "id": "N1",
+        "m": 40.08,
+        "head": true
+      },
+      "scopeBeyond65": {
+        "x": 54,
+        "z": -63,
+        "id": "E1",
+        "m": 65.02,
+        "head": true
+      }
+    }
+  ],
+  "fixtures": [
+    {
+      "attempt": 4,
+      "shot": {
+        "x": -7,
+        "z": -26,
+        "weapon": "步枪",
+        "target": "N2",
+        "hitTarget": true,
+        "dist": 53.46,
+        "head": true,
+        "damage": 68,
+        "blocked": false,
+        "remaining": 12
+      }
+    },
+    {
+      "attempt": 1,
+      "shot": {
+        "x": -9,
+        "z": -24,
+        "weapon": "狙击步枪",
+        "target": "N1",
+        "hitTarget": true,
+        "dist": 67.81,
+        "head": true,
+        "damage": 80,
+        "blocked": false,
+        "remaining": 0
+      }
+    }
+  ]
+}

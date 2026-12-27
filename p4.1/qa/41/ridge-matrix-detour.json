@@ -1,0 +1,7047 @@
+{
+  "version": "P4.1",
+  "plan": "detour",
+  "artifact": "index.html",
+  "sha256": "8e9d89d1b196c00ab1c69a40d66c5d61d3e6a7d6db504fa7d7bf7e03560dfdfe",
+  "gameSourceSha256": "dcdfc858df6128f8e1eb07d975335479a3a1ebcec3fb76355d6627b540178381",
+  "setup": {
+    "seed": 123,
+    "origin": [
+      -3,
+      -26
+    ],
+    "target": [
+      -34,
+      -171
+    ],
+    "phasesSeconds": [
+      0,
+      13,
+      26,
+      39,
+      52,
+      65
+    ],
+    "initialHp": [
+      72,
+      34
+    ],
+    "rates": [
+      15,
+      30
+    ],
+    "paths": {
+      "road": [
+        [
+          0,
+          -46,
+          false
+        ],
+        [
+          0,
+          -61,
+          false
+        ],
+        [
+          10,
+          -72,
+          false
+        ],
+        [
+          10.3,
+          -93,
+          false
+        ],
+        [
+          10.8,
+          -111,
+          false
+        ],
+        [
+          7,
+          -114,
+          false
+        ],
+        [
+          -14,
+          -120,
+          false
+        ],
+        [
+          -14,
+          -131,
+          false
+        ],
+        [
+          -10,
+          -146,
+          false
+        ],
+        [
+          -34,
+          -171,
+          false
+        ]
+      ],
+      "west": [
+        [
+          -12,
+          -24,
+          false
+        ],
+        [
+          -30,
+          -27,
+          false
+        ],
+        [
+          -31,
+          -41,
+          false
+        ],
+        [
+          -37,
+          -48,
+          false
+        ],
+        [
+          -33,
+          -55,
+          false
+        ],
+        [
+          -33,
+          -77,
+          false
+        ],
+        [
+          -46,
+          -79,
+          false
+        ],
+        [
+          -53,
+          -82,
+          false
+        ],
+        [
+          -53,
+          -100,
+          false
+        ],
+        [
+          -40,
+          -110,
+          false
+        ],
+        [
+          -36,
+          -124,
+          false
+        ],
+        [
+          -49,
+          -146,
+          false
+        ],
+        [
+          -34,
+          -171,
+          false
+        ]
+      ],
+      "drain": [
+        [
+          10,
+          -27,
+          false
+        ],
+        [
+          25,
+          -26,
+          false
+        ],
+        [
+          44,
+          -34,
+          false
+        ],
+        [
+          59,
+          -59,
+          false
+        ],
+        [
+          59,
+          -81,
+          false
+        ],
+        [
+          59,
+          -101,
+          true
+        ],
+        [
+          55,
+          -103,
+          true
+        ],
+        [
+          54,
+          -111,
+          true
+        ],
+        [
+          42,
+          -119,
+          false
+        ],
+        [
+          35,
+          -139,
+          false
+        ],
+        [
+          26,
+          -149,
+          false
+        ],
+        [
+          -5,
+          -161,
+          false
+        ],
+        [
+          -34,
+          -171,
+          false
+        ]
+      ]
+    },
+    "controls": "No items. Maximum stick, 15 Hz steering, no shots, crouch through culvert. Player position and enemy state never injected. Native X,Z metres.",
+    "environment": "Real game loop and Three.js transforms via p3test. DOM, storage, sound, WebGL and frame scheduling are test doubles."
+  },
+  "summary": {
+    "outcomes": {
+      "won": 58,
+      "dead": 14
+    },
+    "lines": [
+      {
+        "mode": "C",
+        "route": "road",
+        "cases": 24,
+        "outcomes": {
+          "won": 16,
+          "dead": 8
+        },
+        "crossed": 24,
+        "clean": 0,
+        "meanShots": 5.17,
+        "meanHitFrames": 2.33,
+        "meanAim": 8.28,
+        "meanClearTime": 37.9
+      },
+      {
+        "mode": "C",
+        "route": "west",
+        "cases": 24,
+        "outcomes": {
+          "won": 22,
+          "dead": 2
+        },
+        "crossed": 24,
+        "clean": 16,
+        "meanShots": 2,
+        "meanHitFrames": 0.67,
+        "meanAim": 6.15,
+        "meanClearTime": 43.87
+      },
+      {
+        "mode": "C",
+        "route": "drain",
+        "cases": 24,
+        "outcomes": {
+          "won": 20,
+          "dead": 4
+        },
+        "crossed": 24,
+        "clean": 16,
+        "meanShots": 1.33,
+        "meanHitFrames": 1.17,
+        "meanAim": 3.88,
+        "meanClearTime": 85.4
+      }
+    ],
+    "fpsPairs": 36,
+    "divergentOutcomes": []
+  },
+  "results": [
+    {
+      "index": 0,
+      "mode": "C",
+      "route": "road",
+      "phase": 0,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.4,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 19,
+      "aimSeconds": 11.07,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.93,
+          "p": [
+            -10.3,
+            -144.83
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 1,
+      "mode": "C",
+      "route": "west",
+      "phase": 0,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20,
+        "id": 6,
+        "p": [
+          -43.71,
+          -78.54
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.7
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 2,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 12.7,
+      "rearWatch": {
+        "t": 48.53,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 20.2,
+      "closest": 7.08,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.8,
+        "id": 9,
+        "p": [
+          59,
+          -99.2
+        ]
+      },
+      "firstAim": {
+        "t": 48.47,
+        "id": 9,
+        "p": [
+          57.52,
+          -101.35
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.18
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 31.93,
+      "aimSeconds": 16.4,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 5,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 4
+      },
+      "hitFrames": 4,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 58.07,
+          "p": [
+            54.56,
+            -107.88
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 12.01
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 3,
+      "mode": "C",
+      "route": "road",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "dead",
+      "frames": 464,
+      "seconds": 30.9,
+      "walked": 140.01,
+      "end": [
+        -10.34,
+        -144.68
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 17.53,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 12,
+      "aimSeconds": 6.27,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8.01
+        },
+        {
+          "t": 30.9,
+          "p": [
+            -10.34,
+            -144.68
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 4,
+      "mode": "C",
+      "route": "west",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20,
+        "id": 6,
+        "p": [
+          -43.71,
+          -78.54
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.7
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 5,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "dead",
+      "frames": 829,
+      "seconds": 55.27,
+      "walked": 126.24,
+      "end": [
+        54.96,
+        -105.67
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 48.53,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 10.53,
+      "closest": 10.91,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.8,
+        "id": 9,
+        "p": [
+          59,
+          -99.2
+        ]
+      },
+      "firstAim": {
+        "t": 48.47,
+        "id": 9,
+        "p": [
+          57.52,
+          -101.35
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.18
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9
+      ],
+      "visibleSeconds": 10.53,
+      "aimSeconds": 6.87,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "9": 3
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15.01
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 3.58
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 33.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 6,
+      "mode": "C",
+      "route": "road",
+      "phase": 13,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.47,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        6,
+        8
+      ],
+      "visibleSeconds": 19.67,
+      "aimSeconds": 11.07,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 7,
+      "mode": "C",
+      "route": "west",
+      "phase": 13,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 42,
+      "rearWatch": {
+        "t": 21.93,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 18.53,
+      "closest": 1.81,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 42,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.67,
+        "id": 11,
+        "p": [
+          -42.22,
+          -78.24
+        ]
+      },
+      "firstAim": {
+        "t": 19.93,
+        "id": 11,
+        "p": [
+          -43.41,
+          -78.48
+        ]
+      },
+      "firstShot": {
+        "t": 21.2,
+        "id": 11,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "from": [
+          -54.31,
+          -81.77
+        ],
+        "distance": 5.65
+      },
+      "firstHit": {
+        "t": 21.2,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6,
+        8
+      ],
+      "visibleSeconds": 21.8,
+      "aimSeconds": 11,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 21.2,
+          "p": [
+            -48.85,
+            -80.29
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 24,
+          "p": [
+            -52.74,
+            -90.58
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 8,
+      "mode": "C",
+      "route": "drain",
+      "phase": 13,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.96,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 9,
+      "mode": "C",
+      "route": "road",
+      "phase": 13,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "dead",
+      "frames": 463,
+      "seconds": 30.87,
+      "walked": 139.86,
+      "end": [
+        -10.37,
+        -144.53
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 17.53,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        6,
+        8
+      ],
+      "visibleSeconds": 12.6,
+      "aimSeconds": 6.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8.01
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 10,
+      "mode": "C",
+      "route": "west",
+      "phase": 13,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 2.27,
+      "rearWatch": {
+        "t": 21.93,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 18.53,
+      "closest": 1.81,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 3.75,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.67,
+        "id": 11,
+        "p": [
+          -42.22,
+          -78.24
+        ]
+      },
+      "firstAim": {
+        "t": 19.93,
+        "id": 11,
+        "p": [
+          -43.41,
+          -78.48
+        ]
+      },
+      "firstShot": {
+        "t": 21.2,
+        "id": 11,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "from": [
+          -54.31,
+          -81.77
+        ],
+        "distance": 5.65
+      },
+      "firstHit": {
+        "t": 21.2,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6,
+        8
+      ],
+      "visibleSeconds": 21.8,
+      "aimSeconds": 11,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 21.2,
+          "p": [
+            -48.85,
+            -80.29
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 24,
+          "p": [
+            -52.74,
+            -90.58
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15.01
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 11,
+      "mode": "C",
+      "route": "drain",
+      "phase": 13,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.96,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 12,
+      "mode": "C",
+      "route": "road",
+      "phase": 26,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 54,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.8,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 28.93,
+        "id": 8,
+        "p": [
+          -12.55,
+          -136.01
+        ]
+      },
+      "firstShot": {
+        "t": 30.53,
+        "id": 8,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "from": [
+          -25.91,
+          -154.73
+        ],
+        "distance": 19.13
+      },
+      "firstHit": {
+        "t": 30.53,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 18.87,
+      "aimSeconds": 6.73,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 2
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 30.53,
+          "p": [
+            -10.75,
+            -143.06
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 13,
+      "mode": "C",
+      "route": "west",
+      "phase": 26,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 39,
+      "rearWatch": {
+        "t": 22.6,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 17.6,
+      "closest": 1.12,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.4,
+        "id": 11,
+        "p": [
+          -45.49,
+          -78.9
+        ]
+      },
+      "firstAim": {
+        "t": 20.6,
+        "id": 11,
+        "p": [
+          -46.33,
+          -79.24
+        ]
+      },
+      "firstShot": {
+        "t": 22,
+        "id": 11,
+        "p": [
+          -52.22,
+          -81.68
+        ],
+        "from": [
+          -53,
+          -87
+        ],
+        "distance": 5.38
+      },
+      "firstHit": {
+        "t": 24.8,
+        "p": [
+          -52.84,
+          -94.22
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6,
+        8
+      ],
+      "visibleSeconds": 20.93,
+      "aimSeconds": 10.2,
+      "multiAimSeconds": 1.73,
+      "maxAim": 2,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 24.8,
+          "p": [
+            -52.84,
+            -94.22
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 26.53,
+          "p": [
+            -50.87,
+            -101.1
+          ],
+          "shooters": [
+            6
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 14,
+      "mode": "C",
+      "route": "drain",
+      "phase": 26,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 13.35,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 15,
+      "mode": "C",
+      "route": "road",
+      "phase": 26,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 15.44,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.8,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 28.93,
+        "id": 8,
+        "p": [
+          -12.55,
+          -136.01
+        ]
+      },
+      "firstShot": {
+        "t": 30.53,
+        "id": 8,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "from": [
+          -25.91,
+          -154.73
+        ],
+        "distance": 19.13
+      },
+      "firstHit": {
+        "t": 30.53,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 18.87,
+      "aimSeconds": 6.73,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 2
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 30.53,
+          "p": [
+            -10.75,
+            -143.06
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 16,
+      "mode": "C",
+      "route": "west",
+      "phase": 26,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "dead",
+      "frames": 569,
+      "seconds": 37.87,
+      "walked": 171.62,
+      "end": [
+        -47.78,
+        -143.88
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 22.6,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 17.6,
+      "closest": 1.12,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.4,
+        "id": 11,
+        "p": [
+          -45.49,
+          -78.9
+        ]
+      },
+      "firstAim": {
+        "t": 20.6,
+        "id": 11,
+        "p": [
+          -46.33,
+          -79.24
+        ]
+      },
+      "firstShot": {
+        "t": 22,
+        "id": 11,
+        "p": [
+          -52.22,
+          -81.68
+        ],
+        "from": [
+          -53,
+          -87
+        ],
+        "distance": 5.38
+      },
+      "firstHit": {
+        "t": 24.8,
+        "p": [
+          -52.84,
+          -94.22
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6
+      ],
+      "visibleSeconds": 17.6,
+      "aimSeconds": 10.2,
+      "multiAimSeconds": 1.73,
+      "maxAim": 2,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 24.8,
+          "p": [
+            -52.84,
+            -94.22
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 26.53,
+          "p": [
+            -50.87,
+            -101.1
+          ],
+          "shooters": [
+            6
+          ],
+          "loss": 18.01
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 17,
+      "mode": "C",
+      "route": "drain",
+      "phase": 26,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 13.35,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 18,
+      "mode": "C",
+      "route": "road",
+      "phase": 39,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 54,
+      "rearWatch": {
+        "t": 14.27,
+        "wing": "road",
+        "sender": 7
+      },
+      "maxSeenSeconds": 12.87,
+      "closest": 1.12,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 7.2,
+        "id": 10,
+        "p": [
+          -0.01,
+          -58.01
+        ]
+      },
+      "firstAim": {
+        "t": 8.13,
+        "id": 7,
+        "p": [
+          1.19,
+          -61.81
+        ]
+      },
+      "firstShot": {
+        "t": 9.93,
+        "id": 7,
+        "p": [
+          6.54,
+          -68
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 23.23
+      },
+      "firstHit": {
+        "t": 25.87,
+        "p": [
+          -13.57,
+          -122.26
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 20.2,
+      "aimSeconds": 8.47,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "7": 2,
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 25.87,
+          "p": [
+            -13.57,
+            -122.26
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 19,
+      "mode": "C",
+      "route": "west",
+      "phase": 39,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.53,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.93,
+      "closest": 4.23,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.2,
+        "id": 6,
+        "p": [
+          -44.6,
+          -78.72
+        ]
+      },
+      "firstAim": {
+        "t": 24.53,
+        "id": 6,
+        "p": [
+          -52.81,
+          -93
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -47.77,
+          -98.17
+        ],
+        "distance": 4.85
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 13.93,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 20,
+      "mode": "C",
+      "route": "drain",
+      "phase": 39,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 12.7,
+      "rearWatch": {
+        "t": 48.53,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 20.2,
+      "closest": 7.12,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.8,
+        "id": 9,
+        "p": [
+          59,
+          -99.2
+        ]
+      },
+      "firstAim": {
+        "t": 48.47,
+        "id": 9,
+        "p": [
+          57.52,
+          -101.35
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.19
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 31.93,
+      "aimSeconds": 16.33,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 5,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 4
+      },
+      "hitFrames": 4,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 58.07,
+          "p": [
+            54.56,
+            -107.88
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 12.01
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 21,
+      "mode": "C",
+      "route": "road",
+      "phase": 39,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 15.08,
+      "rearWatch": {
+        "t": 14.27,
+        "wing": "road",
+        "sender": 7
+      },
+      "maxSeenSeconds": 12.87,
+      "closest": 1.12,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 7.2,
+        "id": 10,
+        "p": [
+          -0.01,
+          -58.01
+        ]
+      },
+      "firstAim": {
+        "t": 8.13,
+        "id": 7,
+        "p": [
+          1.19,
+          -61.81
+        ]
+      },
+      "firstShot": {
+        "t": 9.93,
+        "id": 7,
+        "p": [
+          6.54,
+          -68
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 23.23
+      },
+      "firstHit": {
+        "t": 25.87,
+        "p": [
+          -13.57,
+          -122.26
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 20.2,
+      "aimSeconds": 8.47,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "7": 2,
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 25.87,
+          "p": [
+            -13.57,
+            -122.26
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 22,
+      "mode": "C",
+      "route": "west",
+      "phase": 39,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.53,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.93,
+      "closest": 4.23,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.2,
+        "id": 6,
+        "p": [
+          -44.6,
+          -78.72
+        ]
+      },
+      "firstAim": {
+        "t": 24.53,
+        "id": 6,
+        "p": [
+          -52.81,
+          -93
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -47.77,
+          -98.17
+        ],
+        "distance": 4.85
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 13.93,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 23,
+      "mode": "C",
+      "route": "drain",
+      "phase": 39,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "dead",
+      "frames": 829,
+      "seconds": 55.27,
+      "walked": 126.24,
+      "end": [
+        54.96,
+        -105.67
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 48.53,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 10.53,
+      "closest": 10.91,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.8,
+        "id": 9,
+        "p": [
+          59,
+          -99.2
+        ]
+      },
+      "firstAim": {
+        "t": 48.47,
+        "id": 9,
+        "p": [
+          57.52,
+          -101.35
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.19
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9
+      ],
+      "visibleSeconds": 10.53,
+      "aimSeconds": 6.87,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "9": 3
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15.01
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 3.58
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 33.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 24,
+      "mode": "C",
+      "route": "road",
+      "phase": 52,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.4,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 19,
+      "aimSeconds": 11.07,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.93,
+          "p": [
+            -10.3,
+            -144.83
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 25,
+      "mode": "C",
+      "route": "west",
+      "phase": 52,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20,
+        "id": 6,
+        "p": [
+          -43.71,
+          -78.54
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.7
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.73,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 26,
+      "mode": "C",
+      "route": "drain",
+      "phase": 52,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.91,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 27,
+      "mode": "C",
+      "route": "road",
+      "phase": 52,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "dead",
+      "frames": 464,
+      "seconds": 30.9,
+      "walked": 140.01,
+      "end": [
+        -10.34,
+        -144.68
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 17.53,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 12,
+      "aimSeconds": 6.27,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8.01
+        },
+        {
+          "t": 30.9,
+          "p": [
+            -10.34,
+            -144.68
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 28,
+      "mode": "C",
+      "route": "west",
+      "phase": 52,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20,
+        "id": 6,
+        "p": [
+          -43.71,
+          -78.54
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.7
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.73,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 29,
+      "mode": "C",
+      "route": "drain",
+      "phase": 52,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.91,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 30,
+      "mode": "C",
+      "route": "road",
+      "phase": 65,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 569,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.47,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 19.07,
+      "aimSeconds": 11,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 31,
+      "mode": "C",
+      "route": "west",
+      "phase": 65,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20,
+        "id": 6,
+        "p": [
+          -43.71,
+          -78.54
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.7
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 32,
+      "mode": "C",
+      "route": "drain",
+      "phase": 65,
+      "hp": 72,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 8.33,
+      "closest": 13.37,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": {
+        "t": 64.53,
+        "id": 8,
+        "p": [
+          42.36,
+          -118.74
+        ]
+      },
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [
+        8
+      ],
+      "visibleSeconds": 8.33,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 33,
+      "mode": "C",
+      "route": "road",
+      "phase": 65,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "dead",
+      "frames": 463,
+      "seconds": 30.87,
+      "walked": 139.86,
+      "end": [
+        -10.37,
+        -144.53
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.93,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 15.73,
+        "x": 10.31,
+        "hp": 17.53,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.47,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.22
+        ]
+      },
+      "firstShot": {
+        "t": 9.27,
+        "id": 7,
+        "p": [
+          4.56,
+          -65.71
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.06
+      },
+      "firstHit": {
+        "t": 9.67,
+        "p": [
+          5.75,
+          -67.08
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 12,
+      "aimSeconds": 6.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.67,
+          "p": [
+            5.75,
+            -67.08
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.87,
+          "p": [
+            6.34,
+            -67.77
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8.01
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 34,
+      "mode": "C",
+      "route": "west",
+      "phase": 65,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 658,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20,
+        "id": 6,
+        "p": [
+          -43.71,
+          -78.54
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.7
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 35,
+      "mode": "C",
+      "route": "drain",
+      "phase": 65,
+      "hp": 34,
+      "fps": 15,
+      "dress": false,
+      "status": "won",
+      "frames": 1281,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 8.33,
+      "closest": 13.37,
+      "maxFrameMove": 0.3,
+      "cross": {
+        "t": 37.13,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 64.53,
+        "id": 8,
+        "p": [
+          42.36,
+          -118.74
+        ]
+      },
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [
+        8
+      ],
+      "visibleSeconds": 8.33,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 36,
+      "mode": "C",
+      "route": "road",
+      "phase": 0,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.37,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 18.97,
+      "aimSeconds": 11.03,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.9,
+          "p": [
+            -10.34,
+            -144.68
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 37,
+      "mode": "C",
+      "route": "west",
+      "phase": 0,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.97,
+        "id": 6,
+        "p": [
+          -43.56,
+          -78.51
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.1,
+        "id": 6,
+        "p": [
+          -52.4,
+          -99.85
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.77
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.9,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 38,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 12.7,
+      "rearWatch": {
+        "t": 48.5,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 20.23,
+      "closest": 7.08,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.77,
+        "id": 9,
+        "p": [
+          59,
+          -99.17
+        ]
+      },
+      "firstAim": {
+        "t": 48.43,
+        "id": 9,
+        "p": [
+          57.54,
+          -101.33
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.18
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 31.97,
+      "aimSeconds": 16.47,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 5,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 4
+      },
+      "hitFrames": 4,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 58.07,
+          "p": [
+            54.56,
+            -107.88
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 12
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 39,
+      "mode": "C",
+      "route": "road",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "dead",
+      "frames": 927,
+      "seconds": 30.9,
+      "walked": 140.01,
+      "end": [
+        -10.34,
+        -144.68
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 17.54,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 11.97,
+      "aimSeconds": 6.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.9,
+          "p": [
+            -10.34,
+            -144.68
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 40,
+      "mode": "C",
+      "route": "west",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.97,
+        "id": 6,
+        "p": [
+          -43.56,
+          -78.51
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.1,
+        "id": 6,
+        "p": [
+          -52.4,
+          -99.85
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.77
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.9,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 41,
+      "mode": "C",
+      "route": "drain",
+      "phase": 0,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "dead",
+      "frames": 1658,
+      "seconds": 55.27,
+      "walked": 126.24,
+      "end": [
+        54.96,
+        -105.67
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 48.5,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 10.53,
+      "closest": 10.91,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.77,
+        "id": 9,
+        "p": [
+          59,
+          -99.17
+        ]
+      },
+      "firstAim": {
+        "t": 48.43,
+        "id": 9,
+        "p": [
+          57.54,
+          -101.33
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.18
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9
+      ],
+      "visibleSeconds": 10.53,
+      "aimSeconds": 6.87,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "9": 3
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 3.57
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 33.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 42,
+      "mode": "C",
+      "route": "road",
+      "phase": 13,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.4,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        6,
+        8
+      ],
+      "visibleSeconds": 19.6,
+      "aimSeconds": 11.07,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 43,
+      "mode": "C",
+      "route": "west",
+      "phase": 13,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 42,
+      "rearWatch": {
+        "t": 21.9,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 18.53,
+      "closest": 1.81,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 42,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.67,
+        "id": 11,
+        "p": [
+          -42.22,
+          -78.24
+        ]
+      },
+      "firstAim": {
+        "t": 19.9,
+        "id": 11,
+        "p": [
+          -43.26,
+          -78.45
+        ]
+      },
+      "firstShot": {
+        "t": 21.2,
+        "id": 11,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "from": [
+          -54.31,
+          -81.77
+        ],
+        "distance": 5.65
+      },
+      "firstHit": {
+        "t": 21.2,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6,
+        8
+      ],
+      "visibleSeconds": 21.77,
+      "aimSeconds": 11,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 21.2,
+          "p": [
+            -48.85,
+            -80.29
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 24,
+          "p": [
+            -52.74,
+            -90.58
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 44,
+      "mode": "C",
+      "route": "drain",
+      "phase": 13,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.96,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 45,
+      "mode": "C",
+      "route": "road",
+      "phase": 13,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "dead",
+      "frames": 926,
+      "seconds": 30.87,
+      "walked": 139.86,
+      "end": [
+        -10.37,
+        -144.53
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 17.54,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        6,
+        8
+      ],
+      "visibleSeconds": 12.57,
+      "aimSeconds": 6.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 46,
+      "mode": "C",
+      "route": "west",
+      "phase": 13,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 2.27,
+      "rearWatch": {
+        "t": 21.9,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 18.53,
+      "closest": 1.81,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 3.75,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.67,
+        "id": 11,
+        "p": [
+          -42.22,
+          -78.24
+        ]
+      },
+      "firstAim": {
+        "t": 19.9,
+        "id": 11,
+        "p": [
+          -43.26,
+          -78.45
+        ]
+      },
+      "firstShot": {
+        "t": 21.2,
+        "id": 11,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "from": [
+          -54.31,
+          -81.77
+        ],
+        "distance": 5.65
+      },
+      "firstHit": {
+        "t": 21.2,
+        "p": [
+          -48.85,
+          -80.29
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6,
+        8
+      ],
+      "visibleSeconds": 21.77,
+      "aimSeconds": 11,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 21.2,
+          "p": [
+            -48.85,
+            -80.29
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 24,
+          "p": [
+            -52.74,
+            -90.58
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 47,
+      "mode": "C",
+      "route": "drain",
+      "phase": 13,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.96,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 48,
+      "mode": "C",
+      "route": "road",
+      "phase": 26,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 54,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.73,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 28.9,
+        "id": 8,
+        "p": [
+          -12.59,
+          -135.87
+        ]
+      },
+      "firstShot": {
+        "t": 30.53,
+        "id": 8,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "from": [
+          -25.91,
+          -154.73
+        ],
+        "distance": 19.13
+      },
+      "firstHit": {
+        "t": 30.53,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 18.77,
+      "aimSeconds": 6.7,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 2
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 30.53,
+          "p": [
+            -10.75,
+            -143.06
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 49,
+      "mode": "C",
+      "route": "west",
+      "phase": 26,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 39,
+      "rearWatch": {
+        "t": 22.6,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 17.6,
+      "closest": 1.12,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.37,
+        "id": 11,
+        "p": [
+          -45.34,
+          -78.87
+        ]
+      },
+      "firstAim": {
+        "t": 20.6,
+        "id": 11,
+        "p": [
+          -46.33,
+          -79.24
+        ]
+      },
+      "firstShot": {
+        "t": 22,
+        "id": 11,
+        "p": [
+          -52.22,
+          -81.68
+        ],
+        "from": [
+          -53,
+          -87
+        ],
+        "distance": 5.38
+      },
+      "firstHit": {
+        "t": 24.8,
+        "p": [
+          -52.84,
+          -94.22
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6,
+        8
+      ],
+      "visibleSeconds": 20.9,
+      "aimSeconds": 10.2,
+      "multiAimSeconds": 1.77,
+      "maxAim": 2,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 24.8,
+          "p": [
+            -52.84,
+            -94.22
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 26.53,
+          "p": [
+            -50.87,
+            -101.1
+          ],
+          "shooters": [
+            6
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 50,
+      "mode": "C",
+      "route": "drain",
+      "phase": 26,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 13.34,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 51,
+      "mode": "C",
+      "route": "road",
+      "phase": 26,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 15.44,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.73,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 28.9,
+        "id": 8,
+        "p": [
+          -12.59,
+          -135.87
+        ]
+      },
+      "firstShot": {
+        "t": 30.53,
+        "id": 8,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "from": [
+          -25.91,
+          -154.73
+        ],
+        "distance": 19.13
+      },
+      "firstHit": {
+        "t": 30.53,
+        "p": [
+          -10.75,
+          -143.06
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 18.77,
+      "aimSeconds": 6.7,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 2,
+      "shotsByGuard": {
+        "8": 2
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 30.53,
+          "p": [
+            -10.75,
+            -143.06
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 52,
+      "mode": "C",
+      "route": "west",
+      "phase": 26,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "dead",
+      "frames": 1137,
+      "seconds": 37.87,
+      "walked": 171.63,
+      "end": [
+        -47.78,
+        -143.88
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 22.6,
+        "wing": "west",
+        "sender": 11
+      },
+      "maxSeenSeconds": 17.57,
+      "closest": 1.12,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.37,
+        "id": 11,
+        "p": [
+          -45.34,
+          -78.87
+        ]
+      },
+      "firstAim": {
+        "t": 20.6,
+        "id": 11,
+        "p": [
+          -46.33,
+          -79.24
+        ]
+      },
+      "firstShot": {
+        "t": 22,
+        "id": 11,
+        "p": [
+          -52.22,
+          -81.68
+        ],
+        "from": [
+          -53,
+          -87
+        ],
+        "distance": 5.38
+      },
+      "firstHit": {
+        "t": 24.8,
+        "p": [
+          -52.84,
+          -94.22
+        ],
+        "shooters": [
+          11
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        11,
+        6
+      ],
+      "visibleSeconds": 17.57,
+      "aimSeconds": 10.2,
+      "multiAimSeconds": 1.77,
+      "maxAim": 2,
+      "shots": 4,
+      "shotsByGuard": {
+        "6": 2,
+        "11": 2
+      },
+      "hitFrames": 2,
+      "hits": [
+        {
+          "t": 24.8,
+          "p": [
+            -52.84,
+            -94.22
+          ],
+          "shooters": [
+            11
+          ],
+          "loss": 15
+        },
+        {
+          "t": 26.53,
+          "p": [
+            -50.87,
+            -101.1
+          ],
+          "shooters": [
+            6
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 53,
+      "mode": "C",
+      "route": "drain",
+      "phase": 26,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 13.34,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 54,
+      "mode": "C",
+      "route": "road",
+      "phase": 39,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 54,
+      "rearWatch": {
+        "t": 14.23,
+        "wing": "road",
+        "sender": 7
+      },
+      "maxSeenSeconds": 12.9,
+      "closest": 1.12,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 7.2,
+        "id": 10,
+        "p": [
+          -0.01,
+          -58.01
+        ]
+      },
+      "firstAim": {
+        "t": 8.1,
+        "id": 7,
+        "p": [
+          1.09,
+          -61.69
+        ]
+      },
+      "firstShot": {
+        "t": 9.9,
+        "id": 7,
+        "p": [
+          6.44,
+          -67.89
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 23.37
+      },
+      "firstHit": {
+        "t": 25.83,
+        "p": [
+          -13.56,
+          -122.11
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 20.23,
+      "aimSeconds": 8.43,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "7": 2,
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 25.83,
+          "p": [
+            -13.56,
+            -122.11
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 55,
+      "mode": "C",
+      "route": "west",
+      "phase": 39,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.5,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.93,
+      "closest": 4.23,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.17,
+        "id": 6,
+        "p": [
+          -44.45,
+          -78.69
+        ]
+      },
+      "firstAim": {
+        "t": 24.5,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.85
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -47.77,
+          -98.17
+        ],
+        "distance": 4.85
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 13.9,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 56,
+      "mode": "C",
+      "route": "drain",
+      "phase": 39,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 12.7,
+      "rearWatch": {
+        "t": 48.5,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 20.23,
+      "closest": 7.12,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.77,
+        "id": 9,
+        "p": [
+          59,
+          -99.17
+        ]
+      },
+      "firstAim": {
+        "t": 48.43,
+        "id": 9,
+        "p": [
+          57.54,
+          -101.33
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.19
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9,
+        8
+      ],
+      "visibleSeconds": 31.97,
+      "aimSeconds": 16.43,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 5,
+      "shotsByGuard": {
+        "8": 1,
+        "9": 4
+      },
+      "hitFrames": 4,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 58.07,
+          "p": [
+            54.56,
+            -107.88
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 12
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 57,
+      "mode": "C",
+      "route": "road",
+      "phase": 39,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 15.08,
+      "rearWatch": {
+        "t": 14.23,
+        "wing": "road",
+        "sender": 7
+      },
+      "maxSeenSeconds": 12.9,
+      "closest": 1.12,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 7.2,
+        "id": 10,
+        "p": [
+          -0.01,
+          -58.01
+        ]
+      },
+      "firstAim": {
+        "t": 8.1,
+        "id": 7,
+        "p": [
+          1.09,
+          -61.69
+        ]
+      },
+      "firstShot": {
+        "t": 9.9,
+        "id": 7,
+        "p": [
+          6.44,
+          -67.89
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 23.37
+      },
+      "firstHit": {
+        "t": 25.83,
+        "p": [
+          -13.56,
+          -122.11
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 20.23,
+      "aimSeconds": 8.43,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "7": 2,
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 25.83,
+          "p": [
+            -13.56,
+            -122.11
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 58,
+      "mode": "C",
+      "route": "west",
+      "phase": 39,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.5,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.93,
+      "closest": 4.23,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 20.17,
+        "id": 6,
+        "p": [
+          -44.45,
+          -78.69
+        ]
+      },
+      "firstAim": {
+        "t": 24.5,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.85
+        ]
+      },
+      "firstShot": {
+        "t": 26.13,
+        "id": 6,
+        "p": [
+          -52.28,
+          -99.95
+        ],
+        "from": [
+          -47.77,
+          -98.17
+        ],
+        "distance": 4.85
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 13.9,
+      "aimSeconds": 3.93,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 59,
+      "mode": "C",
+      "route": "drain",
+      "phase": 39,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "dead",
+      "frames": 1658,
+      "seconds": 55.27,
+      "walked": 126.24,
+      "end": [
+        54.96,
+        -105.67
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 48.5,
+        "wing": "drain",
+        "sender": 9
+      },
+      "maxSeenSeconds": 10.53,
+      "closest": 10.91,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 44.77,
+        "id": 9,
+        "p": [
+          59,
+          -99.17
+        ]
+      },
+      "firstAim": {
+        "t": 48.43,
+        "id": 9,
+        "p": [
+          57.54,
+          -101.33
+        ]
+      },
+      "firstShot": {
+        "t": 49.67,
+        "id": 9,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "from": [
+          68.23,
+          -106.19
+        ],
+        "distance": 12.3
+      },
+      "firstHit": {
+        "t": 49.67,
+        "p": [
+          56.72,
+          -101.87
+        ],
+        "shooters": [
+          9
+        ],
+        "loss": 15
+      },
+      "seenBy": [
+        9
+      ],
+      "visibleSeconds": 10.53,
+      "aimSeconds": 6.87,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 3,
+      "shotsByGuard": {
+        "9": 3
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 49.67,
+          "p": [
+            56.72,
+            -101.87
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 52.47,
+          "p": [
+            55.36,
+            -103.46
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 15
+        },
+        {
+          "t": 55.27,
+          "p": [
+            54.96,
+            -105.67
+          ],
+          "shooters": [
+            9
+          ],
+          "loss": 3.57
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 33.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 60,
+      "mode": "C",
+      "route": "road",
+      "phase": 52,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.37,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 18.97,
+      "aimSeconds": 11.03,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.9,
+          "p": [
+            -10.34,
+            -144.68
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 61,
+      "mode": "C",
+      "route": "west",
+      "phase": 52,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.97,
+        "id": 6,
+        "p": [
+          -43.56,
+          -78.51
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.1,
+        "id": 6,
+        "p": [
+          -52.4,
+          -99.85
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.77
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.77,
+      "aimSeconds": 3.9,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 62,
+      "mode": "C",
+      "route": "drain",
+      "phase": 52,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.91,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 63,
+      "mode": "C",
+      "route": "road",
+      "phase": 52,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "dead",
+      "frames": 927,
+      "seconds": 30.9,
+      "walked": 140.01,
+      "end": [
+        -10.34,
+        -144.68
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 17.54,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 11.97,
+      "aimSeconds": 6.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.9,
+          "p": [
+            -10.34,
+            -144.68
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 64,
+      "mode": "C",
+      "route": "west",
+      "phase": 52,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.97,
+        "id": 6,
+        "p": [
+          -43.56,
+          -78.51
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.1,
+        "id": 6,
+        "p": [
+          -52.4,
+          -99.85
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.77
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.77,
+      "aimSeconds": 3.9,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 65,
+      "mode": "C",
+      "route": "drain",
+      "phase": 52,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 0,
+      "closest": 17.91,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": null,
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [],
+      "visibleSeconds": 0,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 66,
+      "mode": "C",
+      "route": "road",
+      "phase": 65,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1137,
+      "seconds": 37.9,
+      "walked": 171.84,
+      "end": [
+        -31.34,
+        -168.15
+      ],
+      "hpLeft": 38,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 9.4,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 56,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 19,
+      "aimSeconds": 11.03,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 7,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 2
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 67,
+      "mode": "C",
+      "route": "west",
+      "phase": 65,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 72,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 72,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.97,
+        "id": 6,
+        "p": [
+          -43.56,
+          -78.51
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.1,
+        "id": 6,
+        "p": [
+          -52.4,
+          -99.85
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.77
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.9,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 68,
+      "mode": "C",
+      "route": "drain",
+      "phase": 65,
+      "hp": 72,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 72,
+      "rearWatch": null,
+      "maxSeenSeconds": 8.3,
+      "closest": 13.36,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 72,
+        "low": true
+      },
+      "firstContact": {
+        "t": 64.53,
+        "id": 8,
+        "p": [
+          42.36,
+          -118.74
+        ]
+      },
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [
+        8
+      ],
+      "visibleSeconds": 8.3,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    },
+    {
+      "index": 69,
+      "mode": "C",
+      "route": "road",
+      "phase": 65,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "dead",
+      "frames": 926,
+      "seconds": 30.87,
+      "walked": 139.86,
+      "end": [
+        -10.37,
+        -144.53
+      ],
+      "hpLeft": 0,
+      "rearWatch": {
+        "t": 7.9,
+        "wing": "road",
+        "sender": 10
+      },
+      "maxSeenSeconds": 5.2,
+      "closest": 3.78,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 15.7,
+        "x": 10.3,
+        "hp": 17.54,
+        "low": false
+      },
+      "firstContact": {
+        "t": 4.93,
+        "id": 10,
+        "p": [
+          -0.05,
+          -47.7
+        ]
+      },
+      "firstAim": {
+        "t": 7.43,
+        "id": 7,
+        "p": [
+          -0.01,
+          -59.07
+        ]
+      },
+      "firstShot": {
+        "t": 9.23,
+        "id": 7,
+        "p": [
+          4.46,
+          -65.59
+        ],
+        "from": [
+          14,
+          -90
+        ],
+        "distance": 26.21
+      },
+      "firstHit": {
+        "t": 9.63,
+        "p": [
+          5.65,
+          -66.97
+        ],
+        "shooters": [
+          7
+        ],
+        "loss": 8
+      },
+      "seenBy": [
+        10,
+        7,
+        8
+      ],
+      "visibleSeconds": 11.97,
+      "aimSeconds": 6.2,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 6,
+      "shotsByGuard": {
+        "7": 5,
+        "8": 1
+      },
+      "hitFrames": 3,
+      "hits": [
+        {
+          "t": 9.63,
+          "p": [
+            5.65,
+            -66.97
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 9.83,
+          "p": [
+            6.24,
+            -67.66
+          ],
+          "shooters": [
+            7
+          ],
+          "loss": 8
+        },
+        {
+          "t": 30.87,
+          "p": [
+            -10.37,
+            -144.53
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 16.38
+        }
+      ],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 70,
+      "mode": "C",
+      "route": "west",
+      "phase": 65,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 1316,
+      "seconds": 43.87,
+      "walked": 198.91,
+      "end": [
+        -35.99,
+        -167.54
+      ],
+      "hpLeft": 34,
+      "rearWatch": {
+        "t": 26.47,
+        "wing": "west",
+        "sender": 6
+      },
+      "maxSeenSeconds": 11.87,
+      "closest": 4.22,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 24.53,
+        "x": -52.81,
+        "hp": 34,
+        "low": false
+      },
+      "firstContact": {
+        "t": 19.97,
+        "id": 6,
+        "p": [
+          -43.56,
+          -78.51
+        ]
+      },
+      "firstAim": {
+        "t": 24.47,
+        "id": 6,
+        "p": [
+          -52.8,
+          -92.7
+        ]
+      },
+      "firstShot": {
+        "t": 26.1,
+        "id": 6,
+        "p": [
+          -52.4,
+          -99.85
+        ],
+        "from": [
+          -48,
+          -98
+        ],
+        "distance": 4.77
+      },
+      "firstHit": null,
+      "seenBy": [
+        6,
+        8
+      ],
+      "visibleSeconds": 14.8,
+      "aimSeconds": 3.9,
+      "multiAimSeconds": 0,
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "6": 1
+      },
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 0,
+      "maxWet": 0
+    },
+    {
+      "index": 71,
+      "mode": "C",
+      "route": "drain",
+      "phase": 65,
+      "hp": 34,
+      "fps": 30,
+      "dress": false,
+      "status": "won",
+      "frames": 2562,
+      "seconds": 85.4,
+      "walked": 240.36,
+      "end": [
+        -30.28,
+        -169.71
+      ],
+      "hpLeft": 34,
+      "rearWatch": null,
+      "maxSeenSeconds": 8.3,
+      "closest": 13.36,
+      "maxFrameMove": 0.15,
+      "cross": {
+        "t": 37.1,
+        "x": 59,
+        "hp": 34,
+        "low": true
+      },
+      "firstContact": {
+        "t": 64.53,
+        "id": 8,
+        "p": [
+          42.36,
+          -118.74
+        ]
+      },
+      "firstAim": null,
+      "firstShot": null,
+      "firstHit": null,
+      "seenBy": [
+        8
+      ],
+      "visibleSeconds": 8.3,
+      "aimSeconds": 0,
+      "multiAimSeconds": 0,
+      "maxAim": 0,
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
+      "otherAbruptLoss": [],
+      "crouchSeconds": 39.33,
+      "maxWet": 10.1
+    }
+  ]
+}

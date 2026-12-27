@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN"><head><!--
+/*LICENSE*/--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#65c4ef"><title>归途 · 北坡封锁线 | P4.1-C</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#98ddfa;color:#543524;font:16px system-ui,'Microsoft YaHei',sans-serif;touch-action:none;--edge:clamp(18px,2.7vw,47px)}
+button{display:flex;align-items:center;justify-content:center;border:none;background:transparent;font:inherit;font-weight:700;color:inherit;cursor:pointer;touch-action:manipulation;transition:transform .15s,background-color .2s}
+button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid #f68a42;outline-offset:3px}
+svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+#field{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#field:active{cursor:grabbing}
+#badge,#tools,#hint,#mobile,#pad,#show,#guidebook,#lower{position:absolute}
+#badge{left:var(--edge);top:max(3.8vh,env(safe-area-inset-top));display:flex;gap:10px;align-items:center;pointer-events:none;color:#fffdf0;filter:drop-shadow(0 2px 2px #45341d96)}
+#badge svg{width:45px;height:49px;stroke-width:2;transform:rotate(-9deg)}
+#area{font-size:26px;line-height:1.3;font-family:'STKaiti','Noto Serif CJK SC',serif;letter-spacing:.085em;font-weight:800;text-shadow:0 1px 6px #392c2066}
+#badge small{font-size:12px;letter-spacing:.22em;font-weight:600;display:block;line-height:1.6}
+#tools{right:var(--edge);top:max(4vh,env(safe-area-inset-top));display:flex;gap:11px}
+#tools button,#show,#lower button,#mobile button{background:#fff7dbf5;color:#553622;border:2px solid #613b23;border-radius:50%;box-shadow:inset 0 -3px #d8ba7f7a,0 3px 0 #4c362153;width:47px;height:47px}
+#tools #fold,#tools #guide{padding:0 16px;gap:7px;width:auto;position:static;border-radius:28px;font-size:15px}
+#tools #fold svg{width:21px}#tools #guide svg{width:23px}
+#tools #sound[aria-pressed=false]{background:#e7ddbe}
+#hint{bottom:max(2.15vh,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:18px;align-items:center;justify-content:center;white-space:nowrap;color:white;padding:10px 20px;background:#48341d9e;border-radius:28px;font-size:14px;font-weight:600;line-height:24px;pointer-events:none;transition:opacity .65s}
+#hint span{display:flex;align-items:center;gap:6px}
+#hint svg{width:17px;height:19px}kbd{color:#553321;background:#fff4d7;border-radius:5px;border-bottom:2px solid #d7bf98;padding:1px 5px;font:700 12px/18px system-ui;letter-spacing:.03em}
+#lower{right:var(--edge);bottom:max(4vh,env(safe-area-inset-bottom));display:flex;gap:11px}
+#lower button,#mobile button{width:44px;height:44px}#mobile{display:none}
+#pad{display:none;left:6.5vw;bottom:max(7.8vh,env(safe-area-inset-bottom));width:120px;height:120px;align-items:center;justify-content:center;border-radius:50%;background:#4c2b1447;border:2px solid #fff6d59e}
+#pad b{width:48%;height:48%;border-radius:50%;background:#fff7e7bf;border:2px solid #67451e88;box-shadow:0 3px 8px #57412136}
+#show{right:20px;top:20px;opacity:.64}
+#guidebook{top:50%;left:50%;transform:translate(-50%,-50%);width:min(89vw,71vh,530px);background:#fff2cf;border-radius:21px;padding:17px 19px 14px;border:2px solid #63452d;box-shadow:0 7px 0 #92724a,0 13px 60px #33281842;z-index:4}
+#guidebook h2{margin:0 0 10px;display:flex;gap:9px;align-items:center;font-size:20px;letter-spacing:.08em}
+#guidebook h2 button{margin-left:auto}
+#map{width:100%;border-radius:12px;display:block;outline:1px solid #bda465}
+#guidebook p{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin:10px 0 0}#guidebook p button{border-radius:22px;padding:7px 14px;background:#69743c;color:white}
+#veil{position:absolute;inset:0;background:#4129053d;z-index:3}
+#loading{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(#e2f9ff,#fffae4);z-index:7;gap:18px}
+#loading strong{font:700 30px/1.3 serif;letter-spacing:.1em}#loading svg{height:72px;width:72px}
+#loading span{font-size:14px;color:#764a25}
+#loading i{height:5px;width:155px;border-radius:9px;background:#f1deae;overflow:hidden}
+#loading i:after{content:'';display:block;width:75px;background:#99a14a;height:100%;animation:wait 1s alternate infinite ease-in-out}
+@keyframes wait{to{transform:translateX(80px)}}
+#wardrobe{z-index:2;box-shadow:0 4px 25px #39250b44!important}
+@media(hover:hover){#tools button:hover,#lower button:hover{background:#fffef1;transform:translateY(-2px)}.piece button:hover{background:#f1e4c8}}
+@media(pointer:coarse),(max-width:850px){
+ #hint{display:none}#pad,#mobile{display:flex}
+ #mobile{right:var(--edge);bottom:6vh;gap:10px}#lower{bottom:calc(6vh + 54px)}
+ #mobile button[aria-pressed=true]{background:#717c36;color:#fffbe1}
+}
+@media(max-width:660px),(max-height:520px){
+ #badge svg{width:32px;height:39px}#badge{gap:4px;top:max(16px,env(safe-area-inset-top))}#badge small{font-size:10px}#area{font-size:19px}
+ #tools{gap:6px;top:max(17px,env(safe-area-inset-top))}#tools span{display:none}
+ #tools button,#tools #guide,#tools #fold,#show{width:37px;height:37px;padding:0;border-width:1.5px}
+ #tools button svg,#tools #fold svg,#tools #guide svg{width:19px;height:19px}
+ #pad{width:103px;height:103px}
+ #guidebook{padding:12px;width:min(94vw,calc(100vh - 140px),490px)}
+ #guidebook p{font-size:13px}
+}
+@media(max-height:500px){#guidebook{width:98vw;height:95vh;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr}#map{height:calc(95vh - 32px);width:auto;grid-column:2;grid-row:1 / 3}#guidebook p{display:block}#guidebook p button{margin-top:20px}#guidebook h2{font-size:16px}}
+@media(max-width:365px){#badge svg{display:none}body{--edge:11px}}
+@media(max-width:1170px),(max-height:729px){
+ #badge svg{width:31px;height:37px}#badge{gap:4px;top:3vh}#badge small{font-size:10px}#area{font-size:19px}
+ #tools{gap:8px}#tools button,#tools #guide,#tools #fold{width:39px;height:39px;padding:0;border-width:1.6px}
+ #tools span{display:none}
+ #hint{font-size:12px;line-height:18px;gap:12px;padding:6px 13px;bottom:2vh}
+}
+@media(min-width:851px) and (max-height:580px){#hint{left:var(--edge);transform:none;font-size:12px}#hint span:nth-child(n+3){display:none}}
+@media(max-width:440px){#tools{gap:6px}#tools button,#tools #guide,#tools #fold{width:34px;height:34px}#badge{top:4vh}}
+/*CLOSET*/
+#wardrobe{top:50%}
+@media(max-height:570px) and (min-width:571px){.pieceName strong{white-space:nowrap;font-size:12px}#wardrobe{width:214px}}
+@media(min-width:960px) and (max-height:400px){#wardrobe{overflow-y:auto;max-height:95vh}}
+@media(max-width:959px){#wardrobe{top:auto}}
+@media(max-height:570px) and (min-width:571px){#wardrobe{top:50%;max-height:94vh;transform:translateY(-50%)}}
+.dressing .play,.reading .play,.clean .hud,body:not(.clean) #show, [hidden]{display:none!important}
+/*SURVIVAL_CSS*//*RANGE_CSS*//*FIELD_CSS*//*ESCAPE_CSS*//*ENDING_CSS*//*SCOPE33*//*ATLAS33*//*CRAFT33*/
+/*CLIMATE34*/
+/*RETURN35*/
+/*STUDIO351*/
+/*RIDGE_CSS*/
+</style></head>
+<body>
+<canvas id="field" aria-label="归途，兔兵的乡间小路"></canvas>
+<div id="badge" class="play hud"><svg viewBox="0 0 46 50"><path d="M9 45Q19 26 31 8M18 33Q9 32 10 20Q20 23 18 33 M23 24Q15 20 19 10Q27 16 23 24 M28 16Q24 6 35 2Q37 13 28 16M26 23Q30 13 42 16Q37 26 26 23M20 33Q25 24 37 27Q32 36 20 33M13 42Q24 40 30 44" fill="#ffe78a" stroke="#fffbdf"/></svg><div><small>归途 · P3.4</small><div id="area">风车麦田</div></div></div>
+<div id="tools" class="play hud"><button id="bagButton" title="背包 · I" aria-label="背包"></button>
+<button title="乡间地图 · M" id="guide" aria-label="乡间地图"><svg viewBox="0 0 24 24"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17m6-14v17" fill="#f7d890"/><path d="M3 14l6-4 6 4 6-4" stroke="#82a45a"/></svg><span>地图</span></button>
+<button id="fold" title="试衣间 · B" aria-label="试衣间"><svg viewBox="0 0 24 24"><path d="M9 6a3 3 0 1 1 3 3v2L2 18v1h20v-1l-10-7" fill="#b4c373"/></svg><span>换装</span></button>
+<button id="sound" title="环境音" aria-label="环境音"><svg viewBox="0 0 24 24"><path d="M10 4 5 9H2v6h3l5 5Z" fill="#e3965d"/><path id="signal" d="M14 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+<button id="hide" title="隐藏界面 · H" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 8V3h6m8 0h6v5M2 16v5h6m8 0h6v-5"/><circle cx="12" cy="12" r="4"/></svg></button>
+</div>
+<div id="pad" class="play hud"><b></b></div>
+<div id="mobile" class="play hud"><button id="duck">蹲</button><button id="dash">跑</button></div>
+<div id="lower" class="play hud">
+<button id="exitDoor" title="走到门口并出门" aria-label="走到门口并出门"></button>
+<button title="收起或拿出步枪 · V" id="equip" aria-label="切换步枪"><svg viewBox="0 0 24 24"><path d="m3 20 3-6 4-4 2 2 4-6 2 2-7 7-4 1-2 5Z" fill="#be7845"/><path d="m17 7 5-5M9 16l2 2 2-2"/></svg></button>
+<button title="镜头回正 · F" aria-label="镜头回正" id="center"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg></button>
+</div>
+<div id="hint" class="play hud" hidden><span><kbd>WASD</kbd>移动</span><span><kbd>Shift</kbd>奔跑</span><span><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></svg>点击接管视角 · 滚轮缩放</span><span><kbd>E</kbd>互动</span></div>
+<button id="show" aria-label="显示界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12 12 27 2 12ZM9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/></svg></button>
+<!--WARDROBE--><!--PANELS-->
+<!--RETURN35-->
+<!--STUDIO351-->
+<audio id="score35" preload="none" ></audio><!--RANGE_HUD--><!--FIELD_HUD--><!--ESCAPE_HUD--><!--ENDING_HUD-->
+<div id="veil" hidden></div>
+<!--ATLAS33--><!--CRAFT33-->
+<!--RIDGE_HUD--><div id="loading"><svg viewBox="0 0 72 78" style="stroke-width:2.6"><g fill="#fff7df"><ellipse cx="23" cy="18" rx="9" ry="18" transform="rotate(-23 23 18)"/><ellipse cx="49" cy="18" rx="9" ry="18" transform="rotate(23 49 18)"/><path fill="#df4934" d="M47 60Q59 59 65 73L50 70 43 76 39 64"/><rect x="17" y="56" width="37" height="12" rx="6" fill="#ed4b32"/><ellipse cx="36" cy="44" rx="26" ry="19"/><path fill="#8e953f" d="M5 43Q10 17 36 17Q62 17 67 43Z"/><path d="M12 37H60" stroke="#c7c95d"/><path d="M23 48v3m26-3v3" stroke-width="4"/><path d="M34 53h4l-2 2z" stroke="#db7253"/><path d="M31 56q3 3 5 0 2 3 5 0" stroke-width="1.6"/></g></svg><strong>归途 · 北坡封锁线</strong><i></i><span>正在铺开北坡的地形…</span></div>
+<script>
+if(new URLSearchParams(location.search).get('studio')==='1'){
+ document.querySelector('#loading strong').textContent='归途 · 动作检验场';
+ document.querySelector('#loading span').textContent='正在准备兔兵与道具…'
+}
+window.onerror=(m)=>{let n=document.querySelector('#loading');n.hidden=false;n.querySelector('span').textContent='加载未完成 · '+m}</script>
+<script>/*THREE*/</script><script>
+'use strict';
+// Keep practice modes isolated from every campaign key.
+(function(localStorage){
+/*GAME*/
+})( (()=>{
+ {
+  const memory=new Map();
+  return {getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k)}
+ }
+
+})() );
+</script></body></html>
