@@ -141,7 +141,7 @@ function game(t){
  if(isDead32()){paused32=true;return}
  tickEscape32(dt);traceTravel32();
  animateCharacter();poseEscape32();followView(dt,t===0);
- cutaway.value.copy(hero.position);cutaway.value.y+=1.6-.21*motion.low;
+ updateCutaway();
  const area=region();if(loc!==area){$('#area').textContent=loc=area}
  if(indoors())room.windows.draw(farmSites[life.room],hourOfDay(),clock,dt);
  else for(let fn of moving)fn(clock,dt);

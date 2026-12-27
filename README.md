@@ -1,12 +1,14 @@
 # Anim-War · 归途
 
-P3.2「囚徒与生死」是一款 Three.js 第三人称游戏。你扮演一名与部队失散的兔子士兵，从风车麦田出发，越过巡逻线，到双溪桥北岸寻找水井和落脚的农舍。沿途可以搜寻物资、生火做饭、换装和休息。
+P3.2.1「囚徒与生死」是一款 Three.js 第三人称游戏。你扮演一名与部队失散的兔子士兵，从风车麦田出发，越过巡逻线，到双溪桥北岸寻找水井和落脚的农舍。沿途可以搜寻物资、生火做饭、换装和休息。
 
-[正式旅程 P3.2](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.2) · [直接演练逃脱](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.2&escape=1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
+[正式旅程 P3.2.1](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.2.1) · [直接演练逃脱](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.2.1&escape=1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
 
 保留 P3.0.1 的居中第三人称跟随镜头，拖动画面转向，瞄准沿画面中心放大。新旅程从乡村开始，兔兵已持步枪。读入旧存档后如果枪还背在身上，按 V 或点步枪图标拔枪。
 
-P3.2 沿用 P3.1.2 存档。兔兵走跑时会交替摆臂，包扎时会托住受伤的前臂。村里的农舍加高了门框和楼层。靠近壁炉两侧的窗户可以观察这座农舍后方的实景和经过的巡逻兵。
+P3.2.1 兼容 P3.2 和 P3.1.2 存档。镜头只淡出挡在玩家与相机之间的近景，西谷仓单独控制墙板。狼兵按碰撞处理后的实际位移和转向迈步，俘虏状态、交互和窗外巡逻不再因为隐藏界面而停止脚步。
+
+兔兵走跑时会交替摆臂，包扎时会托住受伤的前臂。村里的农舍加高了门框和楼层。靠近壁炉两侧的窗户可以观察这座农舍后方的实景和经过的巡逻兵。
 
 双溪桥两侧的坡道、木板与护栏按各自河岸的高度衔接。乡村举枪时只显示旅程信息，练习靶距离仅在靶场出现。
 
@@ -70,6 +72,8 @@ Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.ht
 
 ```sh
 node p3-release.cjs dist/index.html
+node camera-test.cjs --source
+node wolf-step-test.cjs --source
 node posetest.cjs --source
 node mouse-test.cjs --source
 node window-test.cjs --source
@@ -86,7 +90,9 @@ node field31test.cjs --mobile --fps=8 --surrender
 node field31test.cjs --release --file=dist/index.html --fps=15
 ```
 
-第一条命令检查构建产物与已记录的发布版本是否一致。当前应显示 `P3.2 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。
+第一条命令检查构建产物与已记录的发布版本是否一致。当前应显示 `P3.2.1 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。
+
+`camera-test.cjs` 用场景网格和相机射线复查麦田石垒、树冠和谷仓墙板。`wolf-step-test.cjs` 检查巡逻、转向、停步、真暂停以及窗外移动时的靴子轨迹。
 
 `posetest.cjs` 检查手脚相位、关节连接和包扎动作。`mouse-test.cjs` 模拟浏览器的按键顺序、锁定与失焦，检查瞄准、开火和界面状态。`window-test.cjs` 检查 13 座农舍的门窗、室内外切换和窗外巡逻。
 

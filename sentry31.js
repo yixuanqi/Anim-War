@@ -137,14 +137,24 @@ function makeSentry31(index=0){
   node.quaternion.setFromUnitVectors(Y,axis.normalize())
  }
  let phase=index*2.67,time=index*1.73,aim=0,gait=0;
+ let forward=1,lateral=0,pivot=0;
  function step(dt,state){
-  const {mode,speed=0,pitch=0,hurt=0,fire=0,down=0}=state;
+  const {mode,pitch=0,hurt=0,fire=0,down=0,dx=0,dz=(state.speed||0)*dt,yaw=0,turn=0}=state;
+  // Project the actual displacement onto the wolf's axes. Include each
+  // boot's arc around the hips for a short shuffle when turning in place.
+  const arc=.19*turn,distance=Math.hypot(dx,dz),travel=Math.hypot(distance,arc);
+  if(travel>1e-6){
+   forward=(sin(yaw)*dx+cos(yaw)*dz)/travel;
+   lateral=(cos(yaw)*dx-sin(yaw)*dz)/travel;
+   pivot=arc/travel
+  }
   const alert=mode==='suspect'||mode==='search';
-  const watch=mode==='aim',run=clamp((speed-1.9)/2,0,1);
+  const speed=dt>0?distance/dt:0,watch=mode==='aim',run=sm(1.75,3.2,speed);
   const slump=sm(0,1,down),alive=1-slump,side=index%2?1:-1;
   time+=dt*alive;
-  phase+=TAU*dt*speed/(1.45+run*.66);
-  gait=mix(gait,Math.min(1,speed*1.16),1-Math.exp(-dt*15));
+  const length=1.32+run*.65;
+  phase+=TAU*travel/length;
+  if(dt>0)gait=mix(gait,Math.min(1,travel/dt*1.16),1-Math.exp(-dt*15));
   aim=mix(aim,watch?1:mode==='chase'?.46:alert?.24:0,1-Math.exp(-dt*12));
   const a=aim*alive,walk=gait*alive,stride=sin(phase)*walk;
   const bob=.043*walk*cos(phase*2)+.012*sin(2.75*time)*alive;
@@ -166,12 +176,14 @@ function makeSentry31(index=0){
    link(upper,shoulder,elbow,.253);link(fore,elbow,wrist,.218);
    // During stance the planted sole slides back relative to the body by
    // exactly the distance covered. Only the returning foot leaves the ground.
-   const cycle=(phase/TAU+(s>0?0:.5))%1,plant=.404-.061*run;
+   const cycle=(phase/TAU+(s>0?0:.5))%1,plant=.51-.15*run;
    const swing=clamp((cycle-plant)/(1-plant),0,1);
    const lift=sin(PI*swing)*walk;
    const dz=cycle<plant?plant/2-cycle:plant*(sm(0,1,swing)-.5);
-   const z=dz*(1.45+run*.66)*walk+s*.082*a+slump*(.31+.21*s);
-   shoe.position.set(s*(.178+.042*a+.057*slump),(.147+.074*run)*lift+.103*slump,z);
+   const stepZ=dz*length*walk;
+   const z=stepZ*(forward-s*.46*pivot)+s*.082*a+slump*(.31+.21*s);
+   const x=s*(.178+.042*a+.057*slump)+clamp(stepZ*lateral,-.11,.11);
+   shoe.position.set(x,(.147+.074*run)*lift+.103*slump,z);
    shoe.rotation.set(.406*lift*cos(PI*swing)-slump*.761,.14*s,s*.04*lift,'YXZ');
    const knee=V(0,.333,-.028).applyQuaternion(shoe.quaternion).add(shoe.position);
    const jointTop=V(s*.156,.014,0).applyQuaternion(body.quaternion).add(body.position);

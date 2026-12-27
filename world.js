@@ -66,24 +66,54 @@ const base=makeStorybookMat(0xffffff,true);base.vertexColors=true;
 
 const contourMat=new T.MeshBasicMaterial({color:0x50341f,side:T.BackSide});
 const plankMat=new T.MeshLambertMaterial({vertexColors:true});
+// Three r128 does not upload cameraPosition for untextured basic materials.
+// Bind the same final camera transform for the paint and its back-facing ink.
 const cutaway={value:V()},cutawayEnabled={value:true};
-// In tight spots a roof overhang or a low branch can still eclipse the avatar.
-// Only remove geometry in front of the rabbit, feathering a tunnel in world units.
+const chaseEye={value:camera.position},chaseForward={value:V()};
+function updateCutaway(){
+ // The barn removes whole intervening panels. Keep its remaining walls solid.
+ // The farm's window render uses a different camera and never needs this effect.
+ cutawayEnabled.value=!indoors()&&!inBarn32();
+ cutaway.value.copy(hero.position);cutaway.value.y+=1.6-.21*motion.low;
+ camera.getWorldDirection(chaseForward.value)
+}
 for(const material of [landscapeMat,contourMat]){
  material.onBeforeCompile=s=>{
-  s.uniforms.bunnyFocus=cutaway;s.uniforms.cutawayEnabled=cutawayEnabled;
-  s.vertexShader='varying vec3 localPoint;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
-    localPoint=(modelMatrix*vec4(position,1.)).xyz;`);
-  s.fragmentShader='varying vec3 localPoint; uniform vec3 bunnyFocus; uniform bool cutawayEnabled;\n'+s.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
-    vec3 dir=bunnyFocus-cameraPosition;
-    vec3 v=localPoint-cameraPosition;
-    float t=dot(v,dir)/dot(dir,dir);
-    if(cutawayEnabled&&t<.93&&localPoint.y>bunnyFocus.y-1.36){
-     float radius=length(v-t*dir);
-     float edge=smoothstep(.65,1.0,t);
-     float border=mix(1.64,.82,edge);
-     if(radius<border) discard;
-     if(radius<border+.38 && radius-border < .38*fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584)))))discard;
+  Object.assign(s.uniforms,{bunnyFocus:cutaway,cutawayEnabled,chaseEye,chaseForward});
+  s.vertexShader='varying vec3 cutPoint;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
+    cutPoint=(modelMatrix*vec4(position,1.)).xyz;`);
+  s.fragmentShader=`varying vec3 cutPoint;
+   uniform vec3 bunnyFocus,chaseEye,chaseForward;
+   uniform bool cutawayEnabled;
+   `+s.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
+    if(cutawayEnabled){
+     vec3 toBody=bunnyFocus-chaseEye;
+     vec3 offset=cutPoint-chaseEye;
+     float depth=dot(offset,chaseForward);
+     float endDepth=dot(toBody,chaseForward);
+     // Test camera depth as well as proximity to the rabbit. In particular
+     // the far side of a low wall is never eligible when looking downhill.
+     if(depth>0. && depth<endDepth-.15 && dot(offset.xz-toBody.xz,toBody.xz)<=0.){
+      float t=dot(offset,toBody)/max(dot(toBody,toBody),.0001);
+      if(t>=0. && t<.96){
+       // Clear close geometry across the viewport when the eye enters a
+       // crown. Farther away expose only the silhouette of the rabbit.
+       float radius=length(offset-t*toBody);
+       float edge=mix(1.45,.86,smoothstep(.56,.95,t));
+       float margin=radius-edge-2.8*(1.-smoothstep(1.,3.6,depth));
+       // A crown has a thick, back-facing ink shell. Its far side can
+       // remain on screen after the painted front is cut. Clear that
+       // shell farther along the same view rays, then restore fine lines.
+       #ifdef FLIP_SIDED
+        margin-=3.2*(1.-smoothstep(3.2,6.2,depth));
+       #endif
+       if(depth<1.1)discard;
+       if(cutPoint.y>bunnyFocus.y-1.40 && margin<.21){
+        float dither=fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584))));
+        if(margin<.21*dither)discard;
+       }
+      }
+     }
     }`);
  }
 }

@@ -19,7 +19,7 @@ function initField31(){
   label.className='guard31';
   const symbol=document.createElement('b'),bar=document.createElement('i');
   label.append(symbol,bar);$('#markers31').append(label);
-  return {actor,label,symbol,bar,fire:0,hurt:0,down:0,shots:0,lock:null}
+  return {actor,label,symbol,bar,before:{x:0,z:0,yaw:0},fire:0,hurt:0,down:0,shots:0,lock:null}
  });
  f.boxes=Array.from({length:f.actors.length+1},(_,i)=>supplyCase31(i===0));
  $('#pickup31').onclick=recover31;
@@ -177,8 +177,29 @@ function tickField31(dt){
  f.hit=Math.max(0,f.hit-dt);f.flash=Math.max(0,f.flash-dt*1.75);f.banner=Math.max(0,f.banner-dt);
  const data=life.field31;
  if(life.hp>=30){data.refused=false;data.mercy=0}
+ // Measure the resolved move, including sliding along cover and peer
+ // separation. Sampling after resets prevents a teleport becoming a stride.
+ for(const e of f.ai.units){
+  const p=f.actors[e.id].before;
+  p.x=e.x;p.z=e.z;p.yaw=e.yaw
+ }
  f.ai.tick(dt);
  if(isDead32())return;
+ // Advance each visible skeleton on the same clock as the patrol. Neither
+ // the barn HUD nor the throttled farmhouse window pass owns animation time.
+ const home=indoors(),focus=home?farmSites[life.room]:player;
+ for(const e of f.ai.units){
+  const a=f.actors[e.id],p=a.before;
+  if(e.mode==='aim'&&e.windup>.57){if(!a.lock)a.lock=playerPoint31()}
+  else a.lock=null;
+  a.hurt=Math.max(0,a.hurt-dt*3.7);a.fire=Math.max(0,a.fire-dt*6.2);
+  if(e.hp===0)a.down=Math.min(1,a.down+dt*1.35);
+  const d=Math.hypot(e.x-focus.x,e.z-focus.z);
+  if(d>=80||a.down>=1)continue;
+  const pitch=home?0:Math.atan2(player.y-.39*motion.low-e.y,Math.max(1,d));
+  a.actor.step(dt,{mode:e.mode,pitch,fire:a.fire,hurt:a.hurt,down:a.down,
+   dx:e.x-p.x,dz:e.z-p.z,yaw:e.yaw,turn:vAngle(e.yaw-p.yaw)})
+ }
  if(indoors()){
   f.close=0;
   for(const a of f.actors){a.lock=null;a.hurt=a.fire=0}
@@ -200,13 +221,6 @@ function tickField31(dt){
  const cornered=(mercy32()||data.captive&&!data.captive.armed)&&f.ai.units.some(e=>e.hp>0&&e.hot&&e.sees&&gapTo(e)<2.3);
  f.close=cornered?f.close+dt:0;
  if(f.close>=1.8&&!f.grace&&active){capture31(data.captive?'被看守抓回':'负伤后被近身制服');return}
- for(const e of f.ai.units){
-  const a=f.actors[e.id];
-  if(e.mode==='aim'&&e.windup>.57){if(!a.lock)a.lock=playerPoint31()}
-  else a.lock=null;
-  a.hurt=Math.max(0,a.hurt-dt*3.7);a.fire=Math.max(0,a.fire-dt*6.2);
-  if(e.hp===0)a.down=Math.min(1,a.down+dt*1.35)
- }
  if(!data.captive&&!life.field31.bridged&&player.z<river(player.x)-5.2){
   life.field31.bridged=true;remember();say('穿过了巡逻线。北岸有水井和可过夜的农舍。')
  }
@@ -237,7 +251,6 @@ function renderField31(dt){
   o.visible=out&&d<80&&a.down<1;a.label.hidden=true;
   if(!o.visible)continue;
   o.position.set(e.x,e.y,e.z);o.rotation.y=e.yaw;
-  a.actor.step(show?dt:0,{mode:e.mode,speed:e.speed,pitch:Math.atan2(playerEye.y-.75-e.y-1.35,Math.max(1,d)),fire:a.fire,hurt:a.hurt,down:a.down});
   if(e.hp<=0)continue;
   if(!show)continue;
   const projected=screenPoint31(V(e.x,e.y+2.9,e.z));

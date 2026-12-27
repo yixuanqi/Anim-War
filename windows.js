@@ -58,7 +58,6 @@ function makeFarmWindows(parent){
     root.visible=e.hp>0&&sq(e.x-farm.x)+sq(e.z-farm.z)<6400;
     if(!root.visible)continue;
     root.position.set(e.x,e.y,e.z);root.rotation.y=e.yaw;
-    actor.step(locked()?0:Math.min(t-last,.13),{mode:e.mode,speed:e.speed,pitch:0,fire:0,hurt:0,down:0})
    }
    renderer.shadowMap.enabled=false;
    renderer.setRenderTarget(target);
