@@ -1,0 +1,34 @@
+<div id="rangeHead" class="play hud">
+ <button id="scorecard" title="靶场记录" aria-label="靶场记录">
+  <svg viewBox="0 0 56 56" class="medal"><g stroke="#533020" stroke-width="2.8"><path fill="#e15230" d="M13 33 8 53l10-3 5 4 5-20m0 0 6 20 5-5 9 3-6-19"/><circle fill="#ffba3f" cx="28" cy="23" r="21"/><circle cx="28" cy="23" r="16" fill="#fff2cb"/><circle cx="28" cy="23" r="11" fill="#de4b2d"/><circle cx="28" cy="23" r="5" fill="#fff0ba"/></g><path d="M28 23 46 6l6-1-3 6z" fill="#573420"/><path fill="#709970" stroke="#573420" stroke-width="1.5" d="M41 10 49 2l1 6 5 1-7 7-6-1z"/></svg>
+  <div><b id="trainingTitle">麦田靶场</b><span id="trainingScore">自由练习</span></div>
+ </button>
+ <button id="challenge"><svg viewBox="0 0 24 24"><path d="M8 4H3v4q0 4 6 4m7-8h5v4q0 4-6 4M12 15v4m-5 2h10" fill="none"/><path fill="#ffd96a" d="M6 3h12q0 12-6 12T6 3Z"/></svg><span>十发挑战</span></button>
+</div>
+<div id="combatHUD" class="play hud">
+ <div id="glassPane"><div id="lens"><i></i><b></b><em>4×</em></div></div>
+ <div id="scorePins"></div>
+ <div id="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+ <div id="pulseHit">✕</div>
+ <div id="roundText"></div>
+ <div id="notice3" hidden></div>
+ <div id="windBar"><i></i></div>
+ <div id="chase3" hidden><b></b><div></div></div>
+ <div id="loadTimer" hidden><b></b><div><i></i></div></div>
+ <div id="weapons3"></div>
+ <div id="rangeActs">
+   <button id="breath3" aria-label="屏息" title="屏息 · Shift">屏息</button>
+   <button id="reload3" title="换弹 · R" aria-label="换弹"><svg viewBox="0 0 24 24"><path d="M5 7A9 9 0 1 1 3 14M5 2v5h6"/><path fill="#f6b641" d="M10 17V9l2-3 2 3v8Z"/></svg><span>换弹</span></button>
+   <button id="aim3" title="开镜 · 右键" aria-label="瞄准"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 1v9m0 12v9M1 16h9m12 0h9"/><circle cx="16" cy="16" r="2" fill="currentColor"/></svg><span>瞄准</span></button>
+   <button id="fire3" aria-label="射击" title="射击 · 左键或空格"><svg viewBox="0 0 48 48"><path d="m6 35 7 7 6-6-7-7ZM14 26l8 8 13-13-8-8Zm16-16 8 8c5-5 5-12 5-13s-8 0-13 5Z" fill="#fff6d4"/><path d="m4 24 12-12M24 44l10-10" stroke="#ffdf8e"/></svg><span>射击</span></button>
+ </div>
+ <div id="aux3">
+  <button id="reset3" title="回到射击线 · F" aria-label="回到射击线">归位</button>
+  <button id="side3" title="切换肩位 · Q" aria-label="换肩">换肩</button>
+  <button id="supply3" title="领取练习弹" aria-label="补给">补给</button>
+ </div>
+ <div id="instruction3"><span>拖动转向</span><span>右键瞄准</span><span>左键射击</span><span>R 换弹</span></div>
+</div>
+<button id="toField" class="play hud" title="切换靶场和旅程 · G"><svg viewBox="0 0 24 24"><path fill="#f0b950" d="M3 5h12l5 4-5 4H3Zm6 9h4v7H9Z"/><path d="M9 5V2h4v3"/></svg><span>返回旅程</span></button>
+<button id="how3" class="play hud" aria-label="操作说明" title="操作说明">?</button>
+<div id="report" hidden></div>
