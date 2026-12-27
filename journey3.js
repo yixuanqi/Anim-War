@@ -7,6 +7,7 @@ function still(){
  releaseInput();motion.move=motion.run=0;
 }
 function toSite(s){
+ if(survey33)endSurvey33();
  if(life.field31?.captive&&s?.kind!=='escape32')return;
  if(combat.range)return;
  if(locked())return;
@@ -64,6 +65,7 @@ function taskStart(kind,seconds,text,stop,item,done,more={}){
  if((kind==='wait'||kind==='sleep')&&fieldDanger31()){
   panelClose();say('附近有追兵，脱离搜索后才能休息或等待。');return
  }
+ endSurvey33();
  const fromBag=panel==='bag';
  panelClose();routePlan=null;still();awake();params.crouch=false;updateToggles();
  task={kind,seconds,text,stop,item,done,t:0,u:0,fromBag,...more};
@@ -156,7 +158,7 @@ function animateCharacter(){
   }
  }
  const height=indoors()&&a?.stop?.kind==='hearth'?.21:0;
- gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'?null:k,isBag||k==='sleep'?.5:a?.u||0,a?.item,clock,height,indoors()?1.55:1.6)
+ gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'||k==='plot33'?null:k,isBag||k==='sleep'?.5:a?.u||0,a?.item,clock,height,indoors()?1.55:1.6)
 }
 const viewEye=V(),lookAt=V();
 function followView(dt,instant=false){
@@ -182,11 +184,21 @@ function followView(dt,instant=false){
    viewEye.copy(lookAt).add(V(home?-3.85:4.6,4.25,portrait?5.5:2.7));
    camera.fov=portrait?53:40;
   }else if(close){
+   const drawing=a?.kind==='plot33';
    const self=bag||dressing||['eat','drink','bandage'].includes(a?.kind);
-   const theta=home&&self?roomLook():dressing?rig.rot:self?player.heading-.61:player.heading+(home&&x<-.1?-2.04:2.04);
-   const dist=(portrait?6.1:5.18)*(dressing?rig.zoom:1);
+   let theta=drawing?player.heading-1.18:home&&self?roomLook():dressing?rig.rot:self?player.heading-.61:player.heading+(home&&x<-.1?-2.04:2.04);
+   const dist=drawing?(portrait?5.7:4.55):(portrait?6.1:5.18)*(dressing?rig.zoom:1);
+   if(drawing){
+    // Choose the clearest view of the page, avoiding a turn through nearby walls.
+    const anchor=V(x,y+1.2,z);
+    for(const offset of [-1.18,1.18,-.72,.72,1.63,-1.63]){
+     const t=player.heading+offset;
+     if(segmentObstruction(anchor,V(x+sin(t)*dist,y+3.4,z+cos(t)*dist))>=1){theta=t;break}
+    }
+   }
    const ux=self?0:.48*sin(player.heading),uz=self?0:.48*cos(player.heading);
    lookAt.set(x+ux,y+(self?1.42:1.1),z+uz);
+   if(drawing)lookAt.set(x+.18*sin(player.heading),y+1.28,z+.18*cos(player.heading));
    viewEye.copy(lookAt).add(V(sin(theta)*dist,self?(home?1.17:.76):2.22,cos(theta)*dist));
    if(home){
     viewEye.x=clamp(viewEye.x,-7.2,7.15);viewEye.z=Math.max(-4.82,viewEye.z);

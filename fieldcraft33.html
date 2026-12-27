@@ -1,0 +1,28 @@
+<button id="observe33" class="play hud" title="观察 · Q" aria-label="观察">
+ <svg viewBox="0 0 32 26"><path fill="#97a34f" d="M2 16 7 5h7v12m16-1L25 5h-7v12"/><path fill="#f6c374" d="M10 8h12v7H10z"/><g fill="#609794"><circle cx="8" cy="17" r="7"/><circle cx="24" cy="17" r="7"/></g><path stroke="#fff9da" d="M5 16q0-3 3-3m13 3q0-3 3-3"/></svg>
+ <span>观察</span><kbd>Q</kbd>
+</button>
+<div id="navigation33" class="hud play" hidden></div>
+<div id="lens33" hidden>
+ <i id="sight33"></i><div id="fix33" hidden></div><span id="target33" hidden></span>
+ <div id="readout33">
+  <div id="needle33" hidden><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff0bf"/><path fill="#d85736" d="M24 4 18 24h12Z"/><path fill="#678488" d="M24 44 18 24h12Z"/><circle fill="#fff3cb" cx="24" cy="24" r="3"/></svg></div>
+  <div><b id="viewTitle33"></b><small id="viewHint33"></small></div>
+  <button id="nextSite33" hidden title="切换观察对象 · Z" aria-label="切换观察对象">切换 ›</button>
+ </div>
+ <div id="commands33">
+  <button id="plot33"><kbd>E</kbd><span id="plotName33">速写</span></button>
+  <button id="north33"><kbd>R</kbd><span id="northName33">辨北</span></button>
+  <button id="checkNeedle33" hidden>指南针</button>
+  <button id="exitView33" title="退出观察"><kbd>Q</kbd>退出</button>
+ </div>
+</div>
+<div id="master33" class="play hud" hidden><svg viewBox="0 0 32 32"><path d="M2 4h19v24H2zM7 9h9M7 14h4m-4 9h10"/><path d="m13 21 1-6L26 2l5 5-13 13z" fill="#fbb849"/></svg><div><b id="masterName33"></b><small id="masterDesc33"></small></div></div>
+<section id="journal33" role="dialog" aria-label="战地手记" hidden>
+ <header><div><small id="date33"></small><h2>战地手记</h2></div>
+  <button id="notesMap33">展开地图</button><button id="shutNotes33" aria-label="合上手记"><svg viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></svg></button>
+ </header>
+ <nav><button id="sum33">行旅</button><button id="nav33">辨向</button><button id="cart33">绘图</button><button id="sniper33">狙击</button></nav>
+ <div id="folio33"></div>
+ <footer><span id="papers33"></span><button id="toTime33">时间与休整</button><button id="try33">去观察</button></footer>
+</section>

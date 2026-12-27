@@ -58,7 +58,7 @@ function resetLine(refill=true){
 function switchWorld(toRange){
  const c=combat;
  if(isDead32()||toRange===c.range||task||life.field31?.captive)return;
- if(panel)panelClose();if(guideUp)closeGuide();
+ endSurvey33();if(panel)panelClose();if(guideUp)closeGuide();
  still();clearSight();routePlan=null;
  document.body.classList.remove('clean','sniping');
  $('#message').hidden=true;$('#actionBar').hidden=true;
@@ -144,7 +144,7 @@ function requestShot(){
  // Freeze both passes on the displayed frame. Raising the gun, strafing or
  // the guard's next step must not change which shot has just been taken.
  const field=c.range?null:fieldShot3(sight,dir);
- c.queued={sight,field,delay:c.zoom>.45||c.raisePose>.4?0:gunData().raise*.47};
+ c.queued={sight,field,scoped:scopeShot33(field),delay:c.zoom>.45||c.raisePose>.4?0:gunData().raise*.47};
  c.raisePose=1;c.calm=.48;c.pendingAim=false
 }
 function updateGuns(dt){
@@ -154,9 +154,11 @@ function updateGuns(dt){
   c.drawU=c.reloadU=c.boltU=-1;c.reloadNext=false;c.boltDelay=0;
   c.zoom=c.kick=c.raisePose=c.recoil=c.offset=c.calm=0;c.wait=Math.max(0,c.wait-dt);return
  }
+ const level=scopeRank33();
+ const settle=level>=2&&c.aim&&motion.low>.72&&motion.move<.24?1.2:1;
  c.elapsed+=dt;
  c.wait=Math.max(0,c.wait-dt);c.calm=Math.max(0,c.calm-dt);
- c.kick*=Math.exp(-dt*13);c.recoil*=Math.exp(-dt*(c.weapon===2?4.8:8.4));c.offset*=Math.exp(-dt*8);
+ c.kick*=Math.exp(-dt*13);c.recoil*=Math.exp(-dt*(c.weapon===2?4.8*settle:8.4));c.offset*=Math.exp(-dt*8);
  if(c.queued)c.queued.delay-=dt;
  if(c.drawU>=0){
   const prev=c.drawU;c.drawU+=dt/c.drawSeconds;
@@ -180,10 +182,10 @@ function updateGuns(dt){
  if(c.boltU>=0&&(c.boltU+=dt/.76)>=1){c.boltU=-1;if(c.reloadNext)loadGun()}
  const show=c.aim&&c.boltU<0&&c.reloadU<0&&c.drawU<0;
  const steady=show&&!c.winded&&(c.steady||down.has('ShiftLeft')||down.has('ShiftRight'))&&motion.move<.24;
- c.breath=clamp(c.breath+dt*(steady?-1/(2.25+life.energy*.027):.28),0,1);
+ c.breath=clamp(c.breath+dt*(steady?-1/(2.25+life.energy*.027):.28*(level>=3?1.15:1)),0,1);
  if(!c.breath)c.winded=true;else if(c.breath>.53)c.winded=false;
  c.hold=!!steady;
- c.fatigue=mix(c.fatigue,motion.run*motion.move,1-Math.exp(-dt*(motion.run>.35?3:1.26)));
+ c.fatigue=mix(c.fatigue,motion.run*motion.move,1-Math.exp(-dt*(motion.run>.35?3:1.26*settle)));
  c.zoom=clamp(c.zoom+(show?1:-1)*dt/(show?w.raise:.16),0,1);
  c.raisePose= Math.max(0,Math.min(1,c.raisePose+(c.calm>0?dt*16:-dt*5)));
  // Raise the muzzle toward the sight line from the rabbit's hand height.
@@ -309,7 +311,7 @@ function releaseShot(){
  const correct=!c.challenge||id===c.challenge.order[c.challenge.seq.length];
  c.lastShot={index:id,ring,dist,pt:result.p,damage,correct,blocked,head:result.head};c.shotTime=1.32;
  if(c.range)registerRound(id,ring,correct);
- else {playerShot31(result,damage);remember()}
+ else {playerShot31(result,damage);scopeHit33(pending.scoped);remember()}
 }
 function prepBarrel(){
  const c=combat;

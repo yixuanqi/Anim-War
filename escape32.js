@@ -47,6 +47,7 @@ function capture31(reason,migrating=false){
   gains({energy:repeated?-7:-3});data.captures++
  }
  const box=data.cache||{items:{},ammo:[0,0,0]};
+ takeChart33(box);params.carry=false;
  Object.assign(box,yardPoint32(11,-10));
  if(!box.kit){
   box.kit=true;box.weapon=combat.weapon;box.primary=combat.primary;
@@ -70,6 +71,7 @@ function capture31(reason,migrating=false){
 function unpack32(box,got){
  const data=life.field31;
  if(box!==data.cache||!box.kit)return;
+ returnChart33(box,got);
  data.disarmed=false;box.kit=false;
  combat.weapon=box.weapon;combat.primary=box.primary;
  for(const [i,n] of box.loaded.entries()){

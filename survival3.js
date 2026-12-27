@@ -98,7 +98,7 @@ function remember(newRun=false){
  if(life.hp<=0){die32(life.bleeding?'重伤失血':'伤重不治');return}
  storeAmmo();saveField31();
  try{
-  const p={x:player.x,z:player.z,heading:vAngle(player.heading),rot:vAngle(rig.targetRot),pitch:rig.targetPitch,carry:params.carry,sound:params.sound};
+  const p={x:player.x,z:player.z,heading:vAngle(player.heading),rot:vAngle(rig.targetRot),pitch:rig.targetPitch,carry:survey33?.carry??params.carry,sound:params.sound};
   writeRun32({life,p,look:{...wearing},lastJourney:lastJourney32},newRun===true);
  }catch{canSave=false}
 }

@@ -31,6 +31,8 @@ function initArmory(){
   });
   return node
  }
+ // The field notebook and compass share the same two-material batching.
+ kit.rigid=rigid;
  function ring(p,c,y,z,w,r=.01){
   const m=mesh(p,new T.TorusGeometry(w,r,6,18),c,.003);
   m.rotation.y=PI/2;m.position.set(0,y,z);return m

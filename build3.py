@@ -1,4 +1,4 @@
-"""Build P3.2.1 using only checked-in sources and the Python standard library."""
+"""Build P3.3 using only checked-in sources and the Python standard library."""
 import json
 from pathlib import Path
 
@@ -18,6 +18,11 @@ PARTS = {
     '<!--WARDROBE-->': 'ui.html',
     '<!--PANELS-->': 'panels.html',
     '<!--RANGE_HUD-->': 'rangehud.html',
+    '/*SCOPE33*/': 'scope33.css',
+    '/*ATLAS33*/': 'atlas33.css',
+    '/*CRAFT33*/': 'fieldcraft33.css',
+    '<!--ATLAS33-->': 'atlas33.html',
+    '<!--CRAFT33-->': 'fieldcraft33.html',
     '/*THREE*/': 'three.js',
 }
 

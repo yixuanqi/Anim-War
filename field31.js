@@ -153,6 +153,9 @@ function recover31(){
  if(!s)return false;
  const data=life.field31,got=[];
  unpack32(s,got);
+ if(s!==data.cache&&!s.needleTaken&&!skills33().compass){
+  s.needleTaken=true;skills33().compass=true;got.push('黄铜指南针 · 观察时可用')
+ }
  for(const [i,n] of s.ammo.entries())if(n){
   combat.rounds[i][1]+=n;s.ammo[i]=0;got.push(gunBook[i].name+'弹 ×'+n)
  }
@@ -166,7 +169,7 @@ function recover31(){
   else data.drops=data.drops.filter(o=>o!==s)
  }
  if(got.length)remember();
- say(got.includes('武器与行囊')?'已取回装备，按 V 或点步枪拔枪。看守会开火！':got.length?'收回 '+got.join('、'):'背包已满，剩余物资留在原处');return true
+ say(got.includes('武器与行囊')?'已取回地图和装备，按 V 拔枪。看守会开火！':got.length?'收回 '+got.join('、'):'背包已满，剩余物资留在原处');return true
 }
 function tickField31(dt){
  const f=front31;

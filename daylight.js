@@ -1,6 +1,12 @@
 // P2 • A painted sky matched to the village materials. No additional render pass.
 // Keep the P1 geometry and placement stream intact, including its travelling clouds.
 let updateVillageLight;
+// X is east and -Z north. The disk and cast shadows share one solar azimuth.
+function daylightVector33(hour){
+ const t=clamp((hour-5)/14,0,1)*PI;
+ return V(cos(t),.15+.76*sin(t),.54*sin(t)).normalize()
+}
+const polaris33=V(0,.345,-1).normalize();
 function initDaylight(){
  const C=h=>new T.Color(h);
  const sunsets=[
@@ -66,6 +72,14 @@ function initDaylight(){
     col+=day*halo*(exp(-d*6.)+.36*exp(-d*23.));
     col=mix(col,mix(vec3(1.,.945,.639),vec3(1.,.975,.817),dDusk),
       day*(1.-smoothstep(.042+.009*dDusk,.044+.009*dDusk,d)));
+    // A four-point North Star over the northern skyline.
+    vec3 ns=normalize(vec3(0.,.345,-1.));
+    vec2 starPos=abs(q.xy-ns.xy);
+    float star=length(q-ns);
+    if(star<.043){
+     float rays=exp(-480.*min(starPos.x,starPos.y)-64.*star);
+     col+=vec3(1.,.93,.67)*dNight*(rays+1.5*exp(-star*136.));
+    }
     float r=length(q-dMoon);
     col+=dNight*vec3(.30,.42,.54)*(.62*exp(-r*7.5)+.5*exp(-r*28.));
     vec2 p=(q-dMoon).xy*27.;
@@ -175,8 +189,10 @@ function initDaylight(){
    }
    const night=sm(18.65,20.59,mirror);
    const gold=sm(15.9,18.1,mirror)*(1-sm(18.8,20.4,mirror));
-   const dayArc=clamp((h-5)/14,0,1),nightArc=clamp(((h<12?h+24:h)-19)/10,0,1);
-   U.dSun.value.set(.299*cos(PI*dayArc)+.06*sin(PI*dayArc),.17+.13*sin(dayArc*PI)-.34*sm(18.33,19.64,mirror),-1).normalize();
+   const nightArc=clamp(((h<12?h+24:h)-19)/10,0,1);
+   amber.copy(daylightVector33(h));
+   U.dSun.value.copy(amber);
+   U.dSun.value.y-=.45*sm(18.8,19.8,mirror);U.dSun.value.normalize();
    U.dMoon.value.set(.261+.079*cos(PI*nightArc),.168+.116*sin(nightArc*PI),-1).normalize();
    U.dTime.value=t;U.dNight.value=night;U.dDusk.value=gold;
    U.dSkyPx.value=clamp((typeof renderer==='undefined'?840:renderer.domElement.height)/840,.6,2);
@@ -189,8 +205,7 @@ function initDaylight(){
    if(floor)floor.emissive.copy(palette[15]);
    // Preserve the original midday legibility. Lengthen and turn the cast shadows
    // before dusk, then let moonlight take over after the sun reaches the hills.
-   const dx=cos(dayArc*PI);
-   amber.set(44*dx+9,49-26*sm(14,18.8,mirror),11+20*sq(sin(dayArc*PI))).normalize();
+   amber.y=Math.max(.38,amber.y);amber.normalize();
    moonLight.set(28,38,-22).normalize();
    lightAim.copy(amber).lerp(moonLight,night).normalize();
    U.dKey.value.copy(lightAim);

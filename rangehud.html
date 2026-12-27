@@ -6,7 +6,23 @@
  <button id="challenge"><svg viewBox="0 0 24 24"><path d="M8 4H3v4q0 4 6 4m7-8h5v4q0 4-6 4M12 15v4m-5 2h10" fill="none"/><path fill="#ffd96a" d="M6 3h12q0 12-6 12T6 3Z"/></svg><span>十发挑战</span></button>
 </div>
 <div id="combatHUD" class="play hud">
- <div id="glassPane"><div id="lens"><i></i><b></b><em>4×</em></div></div>
+ <div id="glassPane">
+  <div id="lens">
+   <i></i><b></b><em>4×</em>
+   <div id="scopeData33" hidden>
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+     <path d="M48 200h27l11 1H48ZM352 200h-27l-11 1h38ZM200 352v-27l1-11v38Z"/>
+     <path d="M81 345a188 188 0 0 0 238 0M81 55a188 188 0 0 1 238 0" stroke-width=".8"/>
+     <path d="M200 12v9m-49-2 2 6m96-6-2 6M106 37l4 6m184-6-4 6M200 388v-9m-49 2 2-6m96 6-2-6" stroke-width="1.3"/>
+     <g id="scopeRuler33" stroke-width="1">
+      <path d="M96 192v16m26-11v6m26-8v10m26-8v6M304 192v16m-26-11v6m-26-8v10m-26-8v6M196 226h8m-11 26h14m-11 26h8m-14 26h20"/>
+     </g>
+    </svg>
+    <span id="scopeEstimate33" hidden></span>
+    <div id="scopeState33"><span id="scopeHint33"></span><div><span></span></div></div>
+   </div>
+  </div>
+ </div>
  <div id="scorePins" hidden></div>
  <div id="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
  <div id="pulseHit">✕</div>

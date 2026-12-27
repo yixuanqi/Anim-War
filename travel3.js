@@ -1,61 +1,11 @@
-// A folded, north-up trail map. Roads and plots come straight from the landscape.
 let guideUp=false;
 function closeGuide(){
- $('#guidebook').hidden=$('#veil').hidden=true;guideUp=false;document.body.classList.remove('reading')
-}
-function drawMap(){
- const m=$('#map').getContext('2d');
- m.setTransform(5.5,0,0,5.5,546,670);
- m.fillStyle='#ecdfad';m.fillRect(-100,-122,175,179);
- m.fillStyle='#bcc780';m.fillRect(-62,-103,124,146);
- for(const [x,z,x1,z1] of plots){m.fillStyle='#eac464';m.fillRect(x,z,x1-x,z1-z)}
- for(let i=0;i<80;i++){
-  let x=sin(i*12)*57,z=cos(i*3.382)*71-30;
-  if(pathDist(x,z)<5||inPlot(x,z))continue;
-  m.fillStyle=i%2?'#7b9b56':'#88a44e';m.beginPath();m.arc(x,z,2.1,0,TAU);m.fill()
- }
- m.strokeStyle='#52abbe';m.lineWidth=7;m.beginPath();for(let i=-100;i<=80;i++)m.lineTo(i,river(i));m.stroke();
- for(const {pts,width} of paths){
-  m.beginPath();for(let p of pts)m.lineTo(p.x,p.z);m.strokeStyle='#fff4c5';m.lineWidth=width*.56;m.stroke()
- }
- for(const {x,w} of bridges){
-  m.fillStyle='#ad6337';m.fillRect(x-w,river(x)-5,w*2,10)
- }
- for(const b of blocks)if(b.hi-b.lo>7&&b.w>2){
-  m.save();m.translate(b.x,b.z);m.rotate(-Math.acos(b.c)*Math.sign(b.s));m.fillStyle='#c16a3d';m.fillRect(-b.w,-b.d,2*b.w,2*b.d);m.restore()
- }
- m.fillStyle='#ccb879';m.fillRect(YARD32.x-17.5,YARD32.z-22.5,35,45);
- m.strokeStyle='#845031';m.lineWidth=.8;m.strokeRect(YARD32.x-17.5,YARD32.z-22.5,35,45);
- m.fillStyle='#ad5132';m.fillRect(YARD32.x-14,YARD32.z+3,12,12);
- m.fillStyle='#fff6d8';for(const z of [-18,9.5])m.fillRect(YARD32.x+16.5,YARD32.z+z-2,2,4);
- m.setTransform(1,0,0,1,0,0);
- const mx=x=>546+5.5*x,mz=z=>670+5.5*z;
- m.lineJoin='round';m.textAlign='center';m.font='bold 28px system-ui';m.lineWidth=9;
- function title(t,x,z){m.strokeStyle='#fff3cb';m.strokeText(t,mx(x),mz(z));m.fillStyle='#53391f';m.fillText(t,mx(x),mz(z))}
- for(let a of [['北 ↑',68,-96],['白石教堂',9,-96],['村口老井',13,-59],['苹果园',35,-20],['红瓦农舍',17,4],['风车岭',-23,-34],['麦田小径',-18,16],['双溪桥',-10,-46],['松林',-48,-80]])title(...a);
- m.beginPath();m.arc(mx(-23),mz(-29),15,0,TAU);m.fillStyle='#905834';m.fill();
- for(const s of outsideStops)if(s.kind==='camp'){
-   m.fillStyle='#704326';m.fillRect(mx(s.x)-15,mz(s.z)-16,31,25);
-   m.fillStyle='#ffac50';m.beginPath();m.moveTo(mx(s.x)-10,mz(s.z)+6);m.lineTo(mx(s.x),mz(s.z)-15);m.lineTo(mx(s.x)+10,mz(s.z)+6);m.fill()
- }
- title('西谷仓',-69,-39);
- const stash=life.field31?.cache;
- if(stash){
-  const x=mx(stash.x),z=mz(stash.z);
-  m.fillStyle='#ffcb52';m.strokeStyle='#704326';m.lineWidth=4;
-  m.fillRect(x-15,z-11,30,22);m.strokeRect(x-15,z-11,30,22);
-  title('遗失装备',stash.x,stash.z-4)
- }
- const me=indoors()?life.home:player;
- m.save();m.translate(mx(me.x),mz(me.z));m.rotate(-me.heading);
- m.beginPath();m.moveTo(0,24);m.lineTo(-16,-17);m.lineTo(0,-10);m.lineTo(16,-17);m.closePath();m.strokeStyle='white';m.stroke();m.fillStyle='#d83724';m.fill();m.restore()
+ $('#guidebook').hidden=$('#journal33').hidden=$('#veil').hidden=true;
+ guideUp=book33=false;resetAtlas33();document.body.classList.remove('reading')
 }
 $('#shut').onclick=$('#veil').onclick=closeGuide;
-$('#guide').onclick=()=>{
- if(guideUp){closeGuide();return}
- routePlan=null;still();document.body.classList.add('reading');guideUp=true;drawMap();$('#guidebook').hidden=$('#veil').hidden=false;
-};
-$('#restart').onclick=()=>{if(life.field31?.captive||isDead32())return;if(fieldDanger31()){closeGuide();say('先甩开追兵才能返回营地');return}life.room=-1;refreshScene();reset();closeGuide();remember()};
+$('#guide').onclick=()=>guideUp&&!book33?closeGuide():openChart33();
+$('#restart').onclick=()=>{if(life.field31?.captive||isDead32())return;if(fieldDanger31()){closeGuide();say('先甩开追兵才能返回营地');return}breakRoute33();life.room=-1;refreshScene();reset();closeGuide();remember()};
 $('#hide').onclick=()=>document.body.classList.add('clean');
 $('#show').onclick=()=>document.body.classList.remove('clean');
 $('#center').onclick=homeView;
@@ -130,17 +80,24 @@ function game(t){
  }
  let dt=last?clamp(gap/1000,0,.126):0;last=t;clock+=dt;
  if(document.hidden)dt=0;
- if(!locked()&&!combat.range&&active&&dt>0)tickLife(dt*rate/36,motion.run>.4?'run':motion.move>.3?'walk':'idle');
+ if((!locked()||task?.kind==='plot33')&&!combat.range&&active&&dt>0)tickLife(dt*rate/36,motion.run>.4?'run':motion.move>.3?'walk':'idle');
  if(isDead32()){paused32=true;return}
- stepTask(dt);
+ if(task?.kind==='plot33'&&(life.hp<task.hp||Math.hypot(input.mx,input.mz)>.15))cancelSketch33();
+ if(task?.kind!=='plot33')stepTask(dt);
  if(isDead32()){paused32=true;return}
  updateGuns(dt);
  const samples=Math.max(1,Math.ceil(dt*36));
  for(let i=0;i<samples;i++)playerFrame(dt/samples);
  tickField31(dt);
  if(isDead32()){paused32=true;return}
+ if(task?.kind==='plot33'){
+  if(life.hp<task.hp)cancelSketch33('挨了一枪，速写中断。');
+  else stepTask(dt)
+ }
  tickEscape32(dt);traceTravel32();
- animateCharacter();poseEscape32();followView(dt,t===0);
+ animateCharacter();poseEscape32();
+ const poseKind=task?.kind==='plot33'?'plot':guideUp&&skills33().map?'map':survey33?(survey33.needle?'compass':'observe'):null;
+ frameFieldPose33(dt,poseKind,task?.u||0);followView(dt,t===0);
  updateCutaway();
  const area=region();if(loc!==area){$('#area').textContent=loc=area}
  if(indoors())room.windows.draw(farmSites[life.room],hourOfDay(),clock,dt);
@@ -148,7 +105,7 @@ function game(t){
  if(++counter%6===0)ambience();
  daylight(hourOfDay(),clock,indoors());cottageFrame(hourOfDay(),clock);
  survivalFrame(dt);
- renderSight(dt);renderField31(dt);renderEscape32();
+ renderSight(dt);renderField31(dt);tickScope33(dt);renderEscape32();journalFrame33(dt);
  if((saveTicker+=dt)>4&&!task){saveTicker=0;remember()}
  renderer.shadowMap.autoUpdate=quality<2||indoors();
  if(quality===2)renderer.shadowMap.needsUpdate=counter%2===0;
@@ -179,7 +136,7 @@ async function runP1(){
  await stageFrame('正在描绘山坡与树影…');
  batch(stage,world);stage.clear();wheat();initDaylight();
  await stageFrame('正在布置农舍和营火…');
- prepareCountry();if(!restore()){params.carry=true;updateToggles()}setupRooms();bootUI();initShotFx();initCombat();initField31();initEnding32();initEscape32();readied=true;
+ prepareCountry();if(!restore()){params.carry=true;updateToggles()}setupRooms();bootUI();initShotFx();initCombat();initField31();initEnding32();initEscape32();initCraft33();readied=true;
  if(drill32&&!isDead32())startDrill32()
  game(0);
  $('#loading').hidden=true

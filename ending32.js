@@ -45,6 +45,7 @@ function die32(reason){
  showEnding32()
 }
 function showEnding32(){
+ endSurvey33();stamp33=0;$('#master33').hidden=true;
  const end=ending32;
  still();task=routePlan=nearSite=null;panel='ending32';
  if(dressing)$('#close').click();
@@ -58,7 +59,7 @@ function showEnding32(){
  $('#endTitle32').textContent=end.stale?'旅程已在另一页更新':drill32?'演练结束':'旅程结束';
  $('#endNote32').textContent=end.stale?'本页已停止存档，请读取最新进度。':
   drill32?'本次演练已结束，正式旅程的存档不受影响。':
-  canSave?'本次旅程的装备、物资和探索进度已清空。重新出发将从第一天开始。':'浏览器未能保存此次死亡记录。本页的旅程已结束。';
+  canSave?'本次旅程的装备、物资、技能与手绘地图已清空。重新出发将从第一天开始。':'浏览器未能保存此次死亡记录。本页的旅程已结束。';
  $('#endTitle32').focus();
  if(end.stale)return;
  life={...freshLife(),hp:0,bag:{},field31:freshField31()};
@@ -78,6 +79,7 @@ function newRun32(){
  if(ending32){
   const {trail,...summary}=ending32;lastJourney32=summary
  }
+ endSurvey33();stamp33=0;$('#master33').hidden=true;
  ending32=null;
  panelClose();routePlan=task=nearSite=missionNow=null;chosen='';
  rate=1;active=false;hintAge=saveTicker=toastTime=0;scenePinStamp=missionStamp=loc='';

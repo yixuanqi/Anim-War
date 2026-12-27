@@ -110,7 +110,7 @@ function playerFrame(dt){
  if(path&&!indoors()&&gapTo(routePlan.stop)>1.6&&moves.size===0){
   rig.targetRot+=vAngle(target-PI-rig.targetRot)*(1-Math.exp(-dt*3.7));rig.targetPitch=.19
  }
- const faceGoal=engage?rig.rot+PI:target;
+ const faceGoal=engage||survey33&&!walking?rig.rot+PI:target;
  const turn=clamp(vAngle(faceGoal-player.heading),-1,1);
  player.heading+=vAngle(faceGoal-player.heading)*(1-Math.exp(-dt*(engage?28:15)));
  hero.rotation.y=player.heading;
@@ -252,7 +252,11 @@ stick.onpointerup=stick.onpointercancel=stick.onlostpointercapture=releasePad;
 window.onkeydown=e=>{
  if(!readied||isDead32()||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
  const k=e.code;
+ if(task?.kind==='plot33'&&/^(Arrow|Key[ASDW]|Escape)/.test(k)){
+  cancelSketch33();if(k==='Escape')return
+ }
  if(task)return;
+ if(fieldKey33(k)){e.preventDefault();return}
  if(k==='Escape'&&mouseDrag){e.preventDefault();clearSight();return}
  if(k==='Tab')e.preventDefault();
  if(!locked()&&playKey(k)){e.preventDefault();return}
@@ -280,8 +284,13 @@ window.onkeydown=e=>{
  if(/^(Arrow|Key[ASDW])/.test(k)){e.preventDefault();awake()}
  down.add(k)
 };
-window.onkeyup=e=>{down.delete(e.code);if(['ShiftLeft','ShiftRight'].includes(e.code))combat.steady=false};
+window.onkeyup=e=>{
+ if(e.code==='KeyQ'){
+  if(holdQ33&&clock>holdQ33&&survey33&&!survey33.quiz)endSurvey33();
+  holdQ33=0
+ }
+ down.delete(e.code);if(['ShiftLeft','ShiftRight'].includes(e.code))combat.steady=false};
 function releaseInput(){clearSight();down.clear();releasePad();moves.clear();prevDistance=0}
-window.onblur=releaseInput;
+window.onblur=()=>{endSurvey33();releaseInput()};
 window.addEventListener('pagehide',releaseInput);
 window.addEventListener('resize',fit);
