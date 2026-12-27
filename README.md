@@ -1,10 +1,35 @@
 # Anim-War · 归途
 
-P3.5「回家的路」是一款 Three.js 第三人称生存冒险游戏。你是一名和第三连失散的兔子士兵。最后听到的集合地点是双溪河北岸的白石教堂。找到部队留下的记号，穿过北坡封锁线，亲自走到蓝白旗下向哨兵报到。
+P3.5.1「回家的路」是一款 Three.js 第三人称生存冒险游戏。你是一名和第三连失散的兔子士兵。最后听到的集合地点是双溪河北岸的白石教堂。找到部队留下的记号，穿过北坡封锁线，亲自走到蓝白旗下向哨兵报到。
 
-[正式旅程 P3.5](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5) · [北坡演练 · 自选路线](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5&front=1)
+[正式旅程 P3.5.1](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1) · [动作检验场](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&studio=1) · [北坡演练 · 自选路线](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&front=1)
 
-[天气体验](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5&weather=1) · [直接演练逃脱](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5&escape=1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
+[天气体验](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&weather=1) · [直接演练逃脱](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&escape=1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
+
+## P3.5.1 镜头、操作与动作检验
+
+### 用鼠标控制兔兵
+
+**点一次场景接管视角，第一次点击不会开枪。** 浏览器锁定鼠标后，移动鼠标就能转镜，不用按住左键。准星留在画面中心。想看身后，持续向同一方向移动鼠标即可。
+
+- **交火。** 持枪时按下左键射击，按住右键瞄准，松开右键恢复普通视野。滚轮平时调跟随距离，瞄准时调倍率。狙击镜可调至 1.5–4 倍。收枪、观察、进屋和抵达己方营地时不会误射。
+- **操作界面。** 按住 Alt 调出光标，松开后尝试恢复转镜。按 Esc 暂停并释放鼠标，点「继续游戏」返回。打开地图、背包或试衣间也会释放鼠标。关闭界面、切回标签页或看到「点击接管视角」时，点一次场景继续。
+- **浏览器拒绝锁定。** 看到提示后，按住右键拖动转镜，左键仍只射击。按住右键把光标拖到边缘，镜头会持续转动。向内移动一点或松开右键即可停止，方向键也能微调。浏览器支持锁定时，可从 Esc 菜单选择「重试鼠标锁定」。
+- **触屏和试衣间。** 触屏保留摇杆、拖动转镜和独立射击按钮。试衣间可以直接拖动旋转预览。
+
+### 复查动作
+
+[动作检验场](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&studio=1) 独立加载角色，不读取或写入正式存档。动作库分探索、移动、战斗和生存四类，共 27 个动作。换装预览可切换野战夹克、海蓝大衣、卷袖衬衫和金黄风衣四套搭配。
+
+1. 选「探索」里的「观察」，切到「背面」复查举手动作。点「骨骼」查看肩、肘和手的位置，再切到「侧面」看手和头盔的距离。也可以拖动旋转，滚轮缩放。
+2. 用空格暂停或播放，按 ← / → 逐帧看，或拖动时间条定位。播放速度可调至 0.1×、0.25×、0.5×、1× 或 1.5×。
+3. 点「检查全部动作」，按每秒 30 帧检查**当前套装**的 2,048 个采样帧。检查项包括关节与臂长、肢体穿插、支撑与步态、手部接触和帧间连续性。若有异常，点报告条目跳到该动作的首个异常帧，查看骨骼。换装后重新检查。
+
+检查通过表示采样帧未触发已有规则。动作是否自然、从游戏实际镜头看会不会遮挡，以及动作之间的过渡，还要在正式旅程中复看。
+
+### 农舍门口
+
+门口和墙外补上了台阶、庭院与远景，转动镜头时可以看见屋外布景。壁炉旁的窗户继续显示所在农舍外的实时村庄与巡逻兵。
 
 ## P3.5 回家的路
 
@@ -46,9 +71,9 @@ P3.5「回家的路」是一款 Three.js 第三人称生存冒险游戏。你是
 
 ### 旧版存档与操作
 
-保留 P3.0.1 的居中第三人称跟随镜头，拖动画面转向，瞄准沿画面中心放大。新旅程从乡村开始，兔兵已持步枪。读入旧存档后如果枪还背在身上，按 V 或点步枪图标拔枪。
+保留 P3.0.1 的居中第三人称跟随镜头，瞄准沿画面中心放大。新旅程从乡村开始，兔兵已持步枪。读入旧存档后如果枪还背在身上，按 V 或点步枪图标拔枪。
 
-P3.5 可接续 P3.4、P3.3、P3.2.1、P3.2 和 P3.1.2 存档。原有衣着、行囊、地图和技能进度随旅程保留。首次载入没有天气数据的旧档时，衣物干燥，体温为 36.8℃。P3.3 之前的存档从新兵开始学习三门技能。
+P3.5.1 可接续 P3.5、P3.4、P3.3、P3.2.1、P3.2 和 P3.1.2 存档。原有衣着、行囊、地图和技能进度随旅程保留。首次载入没有天气数据的旧档时，衣物干燥，体温为 36.8℃。P3.3 之前的存档从新兵开始学习三门技能。
 
 镜头只淡出挡在玩家与相机之间的近景，西谷仓单独控制墙板。狼兵按碰撞处理后的实际位移和转向迈步，俘虏状态、交互和窗外巡逻不再因为隐藏界面而停止脚步。
 
@@ -148,7 +173,7 @@ P3.5 可接续 P3.4、P3.3、P3.2.1、P3.2 和 P3.1.2 存档。原有衣着、�
 python3 build3.py
 ```
 
-Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.html`。如果要使用固定的本地地址，可以运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory dist`，再访问 [本地游戏](http://127.0.0.1:8000/)。
+Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.html`。如果要使用固定的本地地址，可以运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory dist`，再访问[本地游戏](http://127.0.0.1:8000/)或[本地动作检验场](http://127.0.0.1:8000/?studio=1)。两个入口共用同一份构建产物。
 
 构建会生成 `dist/index.html` 和供测试使用的 `testp3.cjs`。归队配乐 `reunion.mp3` 随构建嵌入 HTML，分发时只需要前者。根目录的 P3.0 单文件用来对照原版，构建过程不会读取或修改它。开发时编辑源文件，重新构建后刷新浏览器。
 
@@ -160,9 +185,13 @@ Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.ht
 
 | 按键 | 操作 |
 | --- | --- |
-| WASD / 鼠标拖动 | 移动 / 旋转镜头 |
+| WASD / 移动鼠标 | 移动 / 接管后转镜 |
+| 滚轮 | 调整跟随距离，瞄准时调整倍率 |
+| 按住 Alt / Esc | 暂时使用光标 / 暂停或关闭当前面板 |
 | 1 / 2 / 3 | 手枪 / 步枪 / 狙击步枪 |
-| 鼠标右键或 X / 左键或空格 | 瞄准 / 射击 |
+| 按住右键 / X | 按住瞄准 / 切换瞄准 |
+| 左键 / 空格 | 射击 |
+| 方向键 | 持枪时微调准星 |
 | R / C | 换弹 / 蹲伏 |
 | Shift | 跑步，瞄准时按住可屏息 |
 | F / G | 靶场归位 / 切换靶场与旅程 |
@@ -174,16 +203,20 @@ Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.ht
 | 观察时 R / E | 辨北或确认 / 速写或返回 |
 | M / N / T | 行军地图 / 战地手记 / 时间、天气与旅程 |
 
-持枪时在画面上按住鼠标右键瞄准，移动鼠标转向，点左键射击。松开右键或按 Esc 退出瞄准。浏览器不允许锁定指针时会切换为窗口内拖动，遇到屏幕边缘可松开再按。也可以按 X 切换瞄准。
+持枪时，鼠标和空格都向当时屏幕中央的准星射击。开火前要留意枪口附近的掩体。
 
-触屏上用左侧摇杆移动，拖动画面转动视角，点右侧按钮瞄准、射击或换弹。点时间查看预报，点背包查看冷热与潮湿详情，点衣架试穿。点击画面可激活浏览器音频，扬声器按钮控制声音，归队场景还可单独点「音乐」。
+触屏上用左侧摇杆移动，拖动画面转动视角，点右侧按钮瞄准、射击或换弹。点时间查看预报，点背包查看冷热与潮湿详情，点衣架试穿。点击画面可激活浏览器音频，扬声器按钮控制声音，归队场景还可点「静音」或「开启声音」。
 
 ## 校验与回归
 
-测试使用 Node.js 内置模块。完成构建后可依次运行以下命令。
+运行 `python3 regression.py` 可独立构建并运行全套回归。脚本使用 Python 标准库与 Node.js，默认并行运行 3 个测试。低内存环境可用 `python3 regression.py --jobs 1`。发布包必须已经登记在 `p3-release.cjs` 中。开发期间可用 `python3 regression.py --source` 单独检查工作区。
+
+需要定位某个问题时，完成构建后也可单独运行以下命令。
 
 ```sh
 node p3-release.cjs dist/index.html
+node animation-test.cjs --source
+node view-test.cjs --source
 node intel-test.cjs --source
 node north-test.cjs --source
 node crossing-test.cjs --source
@@ -215,7 +248,15 @@ node field31test.cjs --mobile --fps=8 --surrender
 node field31test.cjs --release --file=dist/index.html --fps=15
 ```
 
-第一条命令检查构建产物与已记录的发布版本是否一致。当前应显示 `P3.5 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。
+第一条命令检查构建产物与已记录的发布版本是否一致。当前发布包应显示 `P3.5.1 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。该命令检查已登记版本的完整性。开发过程中如果改过源码，可先用 `--source` 验证逻辑。
+
+`animation-test.cjs` 检查角色动作。`view-test.cjs` 用投影和场景射线复查农舍门口、角落、交互近景、桥面、树冠、北坡哨卡与西谷仓。复查已构建的发布包可运行下面三条命令。
+
+```sh
+node animation-test.cjs --release --file=dist/index.html
+node view-test.cjs --release --file=dist/index.html
+node mouse-test.cjs --release --file=dist/index.html
+```
 
 `intel-test.cjs` 检查手记定位、地图翻页、实地侦察、过时目击、被俘与读档。`north-test.cjs` 检查封锁线的实际开口、地形、镜头、探照灯和涵洞双向蹲行。`crossing-test.cjs` 从演练入口依次选择三条路，用摇杆输入走过封锁线，并验证整点换防时哨兵确实离岗和返回。
 
@@ -227,7 +268,7 @@ node field31test.cjs --release --file=dist/index.html --fps=15
 
 `camera-test.cjs` 用场景网格和相机射线复查麦田石垒、树冠和谷仓墙板。`wolf-step-test.cjs` 检查巡逻、转向、停步、真暂停以及窗外移动时的靴子轨迹。
 
-`posetest.cjs` 检查手脚相位、关节连接和包扎动作。`mouse-test.cjs` 模拟浏览器的按键顺序、锁定与失焦，检查瞄准、开火和界面状态。`window-test.cjs` 检查 13 座农舍的门窗、室内外切换和窗外巡逻。
+`posetest.cjs` 检查手脚相位、关节连接和包扎动作。`mouse-test.cjs` 模拟首次接管、光标到达边缘后的连续转动、左右键组合、滚轮、Alt、Esc、切走页面和浏览器拒绝锁定。真实浏览器的授权提示与切换手感仍需手动验证。`window-test.cjs` 检查 13 座农舍的门窗、室内外切换和窗外巡逻。
 
 `bridge-test.cjs` 对照两座桥的可见网格和碰撞面，并检查双向通行与栏杆。`impact-test.cjs` 检查靶场标记、移动模型、近距射击、挡弹和交火反馈。`perception-test.cjs` 检查侧视、背后声响、受击转身、夜色和掩体。将 `--source` 换成 `--release --file=dist/index.html` 可以复测打包后的游戏。
 
@@ -246,6 +287,9 @@ node field31test.cjs --release --file=dist/index.html --fps=15
 | 模块 | 主要文件 |
 | --- | --- |
 | 游戏启动与帧循环 | `travel3.js`、`controls3.js` |
+| 鼠标接管、暂停与滚轮 | `pointer351.js`、`rangehud.html`、`rangehud.css` |
+| 动作采样、检查与预览 | `animation351.js`、`studio351.js`、`studio351.html`、`studio351.css` |
+| 农舍庭院与镜头 | `camera351.js`、`room.js`、`journey3.js` |
 | 回家主线、线索与手记 | `campaign35.js`、`intel35.js`、`journal33.js` |
 | 北部地形、封锁线与岗哨 | `north35.js`、`world.js`、`patrol31.js` |
 | 己方阵地、归队与纪念册 | `home35.js`、`return35.js`、`return35.html`、`return35.css`、`reunion.mp3` |

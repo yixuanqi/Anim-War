@@ -207,34 +207,32 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   o.visible=size>.004;o.position.copy(point);o.scale.setScalar(Math.max(.001,size));o.rotation.set(ax,ay,az,'YXZ');return o
  };
  const cargo=typeof item==='string'&&h[item]&&h.props.includes(h[item])?h[item]:h.apple;
- let L=world(V(-.355,.29,.38)),R=world(V(.355,.29,.38)),brace;
+ let L=world(V(-.355,.29,.38)),R=world(V(.355,.29,.38)),brace,stirBowl;
  if(search||pick){
   const take=fade(pick?.35:.51,pick?.63:.76),grab=fade(pick?.285:.45,pick?.38:.53);
-  const home=V(-.329,.996,.504);
-  const near=pick?V(-.26,.196,.6):V(-.334+.127*swirl,.634+.072*rock,.781+.109*swirl);
+  // The prop travels from the ground or drawer to the jacket pocket.
+  // Parenting the return to the chest keeps fruit clear of the muzzle.
+  const home=world(V(-.366,.355,.471));
+  const near=pick?V(-.295,.196,.609):world(V(-.322+.094*swirl,.228+.058*rock,.445+.053*swirl));
   if(pick)near.y+=.217*(1-reach)*(1-take);
   L=near.lerp(home,take);
-  R=pick?V(.411,.496,.377):V(.353,.724-.07*rock,.704-.059*swirl);
-  const found=L.clone().add(V(-.008,.092,.069));
-  show(cargo,found,.86*grab*(1-fade(.776,.88)),.036,.065, item==='wood'?1.17:.23);
+  R=world(pick?V(.413,.255,.284):V(.346,.246-.048*rock,.462-.043*swirl));
+  show(cargo,L,.86*grab*(1-fade(.776,.88)),.036,.065,item==='wood'?1.17:.23);
  }else if(kind==='pry32'){
   const stroke=sin(time*5);
   L=world(V(-.246,.6+.057*stroke,.486+.022*stroke));
   R=world(V(.249,.585-.05*stroke,.507));
   if(item==='boards')show(h.iron32,L.clone().add(V(0,.01,.15)),w,-.12*stroke,.02,.16)
  }else if(kind==='toss32'){
-  const f=fade(.18,.49);
-  L=world(V(-.5,.81+.135*sin(PI*f),-.24+.687*f));
-  R=world(V(.448,.41,.2-.25*f));
+  // A sidearm arc outside the round head, then follow through to the hip.
+  const f=fade(.18,.49),out=fade(.5,.815);
+  L=world(V(-.577-.116*sin(PI*f)+.122*f,.445+.123*f-.302*out,-.254+.732*f-.138*out));
+  R=world(V(.498,.315,.241-.25*f));
   if(f<1)show(h.stone32,L,w)
  }else if(cook){
-  L=V(-.263+.083*swirl,1.053+.046*rock+.53*fireHeight,.755+.05*rock);
-  R=V(.292,.685,.613);
-  const bowl=V(.12*swirl,.89+.022*rock+fireHeight,fireDistance-.021+.124*rock);
-  const spoon=show(h.spoon,bowl,fade(.125,.274)*(1-fade(.762,.87)));
-  const axis=L.clone().sub(bowl);
-  spoon.position.lerp(L,1-spoon.scale.y);
-  spoon.scale.y*=axis.length()+.125;spoon.quaternion.setFromUnitVectors(Y,axis.normalize());
+  L=world(V(-.305+.075*swirl,.377+.032*rock+.20*fireHeight,.497+.034*rock));
+  R=world(V(.384,.237,.326));
+  stirBowl=V(.12*swirl,.89+.022*rock+fireHeight,fireDistance-.021+.124*rock)
  }else if(light){
   const strike=sin(phase*5)*.06*(1-fade(.46,.51));
   L=V(-.201+strike,.476-.119*reach+fireHeight,.635+.142*reach+.47*(fireDistance-1.42));
@@ -291,6 +289,23 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
  for(const [i,arm] of arms.entries()){
   const s=arm.side,fromBag=!bag&&u<.198&&h.bagPose?.[i];
   const shoulder=arm.shoulder.clone(),target=local(s<0?L:R);
+  if(search||pick||cook||kind==='toss32'){
+   reachArm351(arm,target,w);
+   if(s<0){
+    const grip=world(arm.paw.position.clone());
+    if(search||pick)cargo.position.copy(grip).add(V(-.008,.082,.077));
+    else if(cook){
+     // The spoon tip traces a circle in the pot while its handle goes
+     // through the animated paw even during the lift and put-down.
+     const size=fade(.125,.274)*(1-fade(.762,.87));
+     const spoon=show(h.spoon,stirBowl,size);
+     const axis=grip.clone().sub(stirBowl);
+     spoon.position.lerp(grip,1-size);
+     spoon.scale.y*=axis.length()+.125;spoon.quaternion.setFromUnitVectors(Y,axis.normalize())
+    }else h.stone32.position.copy(grip)
+   }
+   continue
+  }
   if(wrap&&s<0)shoulder.addScaledVector(V(.054,-.029,.094),w);
   const pole=wrap?V(-1,-.36,.53):V(s*.89,-.86,-.51);
   const elbow=wrap&&s>0?brace:bend(shoulder,target,pole,.273);

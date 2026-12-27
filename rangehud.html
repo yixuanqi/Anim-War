@@ -42,8 +42,12 @@
   <button id="reset3" title="回到射击线 · F" aria-label="回到射击线">归位</button>
   <button id="supply3" title="领取练习弹" aria-label="补给">补给</button>
  </div>
- <div id="instruction3"><span>拖动转向</span><span>右键瞄准</span><span>左键射击</span><span>R 换弹</span><span class="journeyKey31">V 收枪</span></div>
+ <div id="instruction3"><span id="turn351">点击接管视角</span><span>右键瞄准</span><span>左键射击</span><span>R 换弹</span><span class="journeyKey31">V 收枪</span></div>
 </div>
 <button id="toField" class="play hud" title="切换靶场和旅程 · G"><svg viewBox="0 0 24 24"><path fill="#f0b950" d="M3 5h12l5 4-5 4H3Zm6 9h4v7H9Z"/><path d="M9 5V2h4v3"/></svg><span>返回旅程</span></button>
 <button id="how3" class="play hud" aria-label="操作说明" title="操作说明">?</button>
 <div id="report" hidden></div>
+<span class="play hud" id="mouseHint351" hidden></span>
+<section id="pause351" hidden role="dialog" aria-label="暂停游戏" aria-modal="true">
+ <div><h2>旅程暂停</h2><p id="pausedTip351"></p><button id="continue351">继续游戏</button><button id="retry351" hidden>重试鼠标锁定</button></div>
+</section>

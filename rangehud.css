@@ -250,3 +250,11 @@ body:not(.inside):not(.busy) #message{bottom:64%}
  #weapons3 small{font-size:9px}
  .armedPlay #pad{bottom:calc(var(--base3) + 68px)}
 }
+#mouseHint351{position:absolute;bottom:7vh;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:650;background:#3c291ac7;border-radius:20px;color:#fff6d4;pointer-events:none;padding:6px 12px}
+#pause351{position:fixed;inset:0;display:grid;place-items:center;z-index:79;background:#172b2e75}
+#pause351>div{background:#ffedc8;color:#513727;border:3px solid #785333;border-radius:24px;padding:28px;text-align:center;box-shadow:0 7px 25px #21160b5e}
+#pause351 h2{font-size:26px;letter-spacing:.12em;margin:0}
+#pause351 p{margin:16px 0 22px;font-size:14px}
+#continue351{background:#335f4f;border:2px solid #204e41;border-radius:22px;color:#fff9da;padding:10px 35px;margin:auto;font-size:16px}
+#retry351{margin:12px auto 0;font-size:13px;text-decoration:underline}
+#pause351[hidden],#mouseHint351[hidden]{display:none!important}

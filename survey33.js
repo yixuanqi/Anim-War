@@ -20,7 +20,8 @@ function toggleSurvey33(){
  if(!readied||combat.range||isDead32()||locked()||indoors()||life.field31?.captive)return;
  awake();still();routePlan=null;
  survey33={life,carry:params.carry,zoom:rig.wanted,id:'',elapsed:0,quiz:null,needle:false,target:null,hold:0};
- params.carry=false;rig.wanted=.83;rig.targetPitch=clamp(rig.targetPitch,-.15,.26);
+ // Keep the ear tips below the observation bracket at the standard pitch.
+ params.carry=false;rig.wanted=.918;rig.targetPitch=clamp(rig.targetPitch,-.15,.26);
  document.body.classList.remove('clean');document.body.classList.add('survey33');updateToggles();
  $('#observe33').setAttribute('aria-pressed','true');
  $('#lens33').hidden=false;$('#message').hidden=true;
@@ -195,7 +196,7 @@ function view33(dt){
   title=p?p.label+(p.seen?' · 已记录':'')+(s.nav>=3?'  '+Math.round(p.d)+' 米':''):'环顾四周';
   if(p&&!p.seen&&known35(scoutKey35(p)))title+=' · 已确认';
   hint=p?.report&&known35(p.report)?intelText35(p.report):!s.map?'进农舍按 M 补领绘图纸。':p&&!p.can?'再靠近些，熟练后可在远处测绘。':
-    p?.post?'只记下目击位置，狼兵还会移动。':clue.ready===false?clue.clue:clue.method==='星光'?'寻找有十字光芒的北极星。':'拖动观察，借'+clue.method+'辨认北方。'
+    p?.post?'只记下目击位置，狼兵还会移动。':clue.ready===false?clue.clue:clue.method==='星光'?'寻找有十字光芒的北极星。':(pointer351.desktop?(pointer351.state==='fallback'?'右键拖动观察':'移动鼠标观察'):'拖动观察')+'，借'+clue.method+'辨认北方。'
  }
  put('#viewTitle33',title);put('#viewHint33',hint);
  $('#north33').hidden=$('#plot33').hidden=v.needle;

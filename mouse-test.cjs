@@ -28,85 +28,135 @@ async function exercise(){
  document.exitPointerLock=()=>{document.pointerLockElement=null;document.emit('pointerlockchange')};
  const event=(button,buttons,overrides={})=>({button,buttons,pointerId:1,pointerType:'mouse',
   target:canvas,clientX:420,clientY:315,preventDefault(){},...overrides});
- const begin=(button=2)=>{
-  const e=event(button,button===0?1:2);
-  canvas.onpointerdown(e);window.emit('mousedown',e)
+ const press=(button=0,x=innerWidth-5,buttons=button===2?2:1)=>{
+  const e=event(button,buttons,{clientX:x});
+  if(buttons!==3)canvas.onpointerdown(e);
+  window.emit('mousedown',e)
  };
- const lift=(button=2)=>{
-  const e=event(button,0,{type:'pointerup'});
-  canvas.onpointerup(e);window.emit('mouseup',e)
+ const up=(button=0,buttons=0)=>{
+  const e=event(button,buttons,{type:'pointerup',clientX:innerWidth-5});
+  if(!buttons)canvas.onpointerup(e);
+  window.emit('mouseup',e)
  };
- const lose=()=>{
-  capture=null;canvas.onlostpointercapture(event(-1,2,{type:'lostpointercapture'}))
- };
- const lock=()=>{
-  document.pointerLockElement=canvas;
-  lose();document.emit('pointerlockchange')
- };
- const key=code=>window.emit('keydown',{code,preventDefault(){}});
+ const key=code=>window.emit('keydown',{code,altKey:code.startsWith('Alt'),preventDefault(){}});
+ const lift=code=>window.emit('keyup',{code});
+ const advance=(n=16)=>{for(let i=0;i<n;i++)queue.shift()(t+=65)};
+ const lock=()=>{document.pointerLockElement=canvas;document.emit('pointerlockchange')};
  const owns=()=>document.body.classList.contains('mouseLook');
  const clean=()=>{
-  assert(!owns()&&!combat.aim&&!combat.steady,'gesture outlived its release');
-  assert(!document.pointerLockElement&&capture===null,'capture outlived its release');
-  assert(!moves.size&&!combat.taps.size,'mouse leaked to touch tracking')
+  assert(!owns()&&!combat.aim&&!combat.steady&&!mouseDrag);
+  assert(!document.pointerLockElement&&capture===null);
+  assert(!moves.size&&!combat.taps.size)
  };
- const advance=()=>{for(let i=0;i<20;i++)queue.shift()(t+=65)};
+ const engage=()=>{press();up();assert.equal(pointer351.state,'pending');lock();assert(ownsMouse351()&&owns())};
+ const move=(dx,dy=0,buttons=0,x=innerWidth-1)=>{
+  const e=event(-1,buttons,{clientX:x,movementX:dx,movementY:dy});
+  canvas.onpointermove(e);
+  window.emit('mousemove',e)
+ };
+ const wheel=deltaY=>wheel351({deltaY,preventDefault(){}});
  advance();
- // The ordinary capture path also handles embeds without pointer-lock support.
- begin(0);canvas.onpointermove(event(-1,1,{clientX:600}));lift(0);clean();
- assert(!combat.queued,'drag fired a shot');
- begin(0);lift(0);clean();advance();assert.equal(combat.stats.count,1);
- begin(0);window.emit('mousedown',event(2,3));
- assert(owns()&&combat.aim);
- window.emit('mouseup',event(2,1));lift(0);clean();
- assert(!combat.queued,'left-first chord accidentally fired');
- console.log('PASS click, drag and left-first chord');
-
- for(const denied of [()=>Promise.reject(Error('denied')),()=>{throw Error('blocked')}]){
-  canvas.requestPointerLock=denied;
-  begin();await Promise.resolve();
-  const rot=rig.targetRot;
-  canvas.onpointermove(event(-1,2,{clientX:4}));assert.notEqual(rig.targetRot,rot);
-  assert(owns()&&combat.aim);
-  canvas.onpointermove(event(-1,0));clean();
-  begin();lose();clean();
-  begin();canvas.onpointercancel(event(-1,0,{type:'pointercancel'}));clean()
- }
- console.log('PASS denied lock, lost buttons, lost capture and cancellation');
-
  canvas.requestPointerLock=()=>Promise.resolve();
- begin();lock();
- assert(owns()&&combat.aim);
+ press();move(1,0,1);lock();up();
+ assert(!combat.queued&&owns()&&ownsMouse351(),'first click leaked into fire');
  const yaw=rig.targetRot;
- canvas.onpointermove(event(-1,2,{clientX:5}));assert.equal(rig.targetRot,yaw);
- window.emit('mousemove',event(-1,2,{movementX:125,movementY:0}));
- assert(rig.targetRot<yaw,'locked mouse cannot turn at fixed client coordinates');
- window.emit('mousedown',event(0,3));window.emit('mouseup',event(0,2));
- assert(combat.aim&&owns()&&combat.queued,'left release ended right aim');
- lift();clean();advance();assert.equal(combat.stats.count,2);
- begin();lock();window.emit('mousedown',event(0,3));
- window.emit('mouseup',event(2,1));clean();lift(0);advance();
- assert.equal(combat.stats.count,3,'right-first release duplicated or lost the shot');
- begin();lift();lock();clean();
- begin();lock();window.emit('mousemove',event(-1,1,{movementX:4,movementY:1}));clean();
- begin();lock();document.exitPointerLock();clean();
- begin();lock();window.emit('mouseup',event(2,0,{target:$('#tools')}));clean();
- console.log('PASS relative rotation, right-first chords, delayed lock and external unlock');
-
- begin();lock();key('KeyR');assert(combat.reloadU>=0);
- lift();clean();begin();lock();assert(combat.aim);
- key('Escape');clean();resetLine();
- begin();lock();key('KeyX');clean();
- key('KeyX');assert(combat.aim&&!owns(),'keyboard toggle stole the mouse');
- key('Escape');clean();
- begin();lock();key('KeyW');window.emit('blur');clean();assert(!down.size);
- begin();lock();document.hidden=true;document.emit('visibilitychange');document.hidden=false;clean();
- begin();lock();key('KeyG');clean();assert(!combat.range);
- begin();lock();key('KeyM');clean();assert(guideUp);closeGuide();
- begin();lock();key('KeyI');clean();assert.equal(panel,'bag');panelClose();
- begin();lock();key('KeyB');clean();assert(dressing);key('KeyB');
- begin();lock();key('KeyV');clean();assert(!params.carry);
- console.log('PASS reload, X, Escape, focus loss, hidden page, range, map, bag, outfit and holster')
+ for(let i=0;i<30;i++)move(125);
+ assert(Math.abs(rig.targetRot-yaw+3750*1.47/Math.max(400,Math.min(920,innerHeight)))<1e-6,'edge turn lost or doubled');
+ assert(!combat.queued);
+ press();assert(combat.queued,'shot must be taken on press');
+ move(70,0,1);up();advance();assert.equal(combat.stats.count,1);
+ assert(owns());
+ press(2);move(-5,3,2);assert(combat.aim&&owns());
+ press(0,19,3);assert(combat.queued);up(0,2);assert(combat.aim);
+ up(2);advance();assert.equal(combat.stats.count,2);assert(owns()&&!combat.aim);
+ press(2);press(0,7,3);up(2,1);up();advance();assert.equal(combat.stats.count,3);
+ assert(owns()&&!combat.aim);
+ press(2);key('KeyR');assert(combat.reloadU>=0);up(2);assert(owns()&&!combat.aim);
+ advance(40);
+ console.log('PASS first click, continuous edge motion, one press one shot, button chords and reload');
+ const initialZoom=rig.wanted;
+ wheel(-100);assert(rig.wanted<initialZoom);advance();
+ const distance=rig.wanted;
+ press(2);advance();const fov=camera.fov;wheel(100);advance(2);
+ assert(camera.fov>fov&&rig.wanted===distance);
+ wheel(-100);up(2);key('Digit3');advance();
+ assert.equal(combat.weapon,2);
+ press(2);advance();wheel(80);advance(2);
+ assert.equal(opticPower(),3.75);assert.equal($('#lens em').textContent,'3.75×');
+ for(let i=0;i<20;i++)wheel(80);
+ assert.equal(opticPower(),1.5);up(2);assert(owns());
+ console.log('PASS independent wheel distance, rifle and scope magnification');
+ press(2);key('AltLeft');clean();
+ const frozen=rig.targetRot;
+ move(80);press();up();assert(!combat.queued&&rig.targetRot===frozen);
+ lift('AltLeft');lock();assert(owns());
+ press(2);key('Escape');clean();assert.equal(panel,'pause351');
+ $('#continue351').click();lock();assert(owns()&&!panel&&!combat.queued);
+ document.exitPointerLock();clean();assert.equal(panel,'pause351');
+ key('Enter');lock();assert(owns()&&!panel);
+ key('KeyW');press(2);window.emit('blur');clean();assert(!down.size&&!panel);
+ engage();press(2);document.hidden=true;document.emit('visibilitychange');clean();document.hidden=false;
+ press();up();window.emit('blur');lock();clean();
+ engage();key('KeyG');clean();assert(!combat.range);
+ engage();key('KeyM');clean();assert(guideUp);closeGuide();
+ engage();key('KeyI');clean();assert.equal(panel,'bag');panelClose();
+ engage();key('KeyB');clean();assert(dressing);key('KeyB');
+ engage();key('KeyV');assert(!params.carry&&owns());press();up();assert(!combat.queued);
+ const unarmed=rig.targetRot;move(85);assert.notEqual(rig.targetRot,unarmed);
+ key('KeyQ');assert(survey33&&owns());press();up();assert(!combat.queued);key('KeyQ');
+ key('KeyV');assert(gunReady());
+ // Browsers can consume Escape before the DOM sees a keydown.
+ for(const exit of [()=>document.exitPointerLock(),()=>key('Escape')]){
+  key('KeyQ');assert(survey33&&owns()&&!params.carry);
+  exit();clean();assert(!survey33&&params.carry&&!panel);
+  engage();key('KeyQ');startSketch33('速写',()=>assert.fail('cancelled sketch completed'));
+  assert(owns()&&task?.kind==='plot33');
+  exit();clean();assert(!task&&!panel&&params.carry);
+  engage()
+ }
+ life.room=0;press();up();assert(!combat.queued);life.room=-1;
+ const oldZ=player.z;player.z=-182;press();up();assert(!combat.queued);player.z=oldZ;
+ releasePointer351();clean();
+ console.log('PASS Alt, pause, delayed lock, blur, map, inventory, outfit, holster, survey, cottage and allies');
+ switchWorld(true);advance();
+ for(const deny of [undefined,()=>Promise.reject(Error('denied')),()=>{throw Error('blocked')},()=>{}]){
+  pointer351.denied=false;
+  canvas.requestPointerLock=deny;
+  press();up();await Promise.resolve();
+  if(pointer351.state==='pending')document.emit('pointerlockerror');
+  assert.equal(pointer351.state,'fallback');assert(!combat.queued);
+  const before=rig.targetRot;move(160);assert.equal(before,rig.targetRot);
+  press(2,80);move(60,0,2,140);assert.notEqual(rig.targetRot,before);
+  assert(owns()&&combat.aim);
+  up(2);clean();
+  for(const dir of [-1,1]){
+   const edge=dir===1?innerWidth-1:0;
+   press(2,edge);
+   const still=rig.targetRot;
+   pointerFrame351(.35);assert.equal(rig.targetRot,still,'press at edge must stay still');
+   move(-dir*40,0,2,edge-dir*40);move(dir*40,0,2,edge);
+   const pan=rig.targetRot;
+   for(let j=0;j<5;j++)pointerFrame351(.08);
+   assert((pan-rig.targetRot)*dir>.01,'fallback cannot turn past the display edge');
+   move(-dir,0,2,edge-dir);
+   const stop=rig.targetRot;
+   pointerFrame351(.4);assert.equal(rig.targetRot,stop,'edge turn continued after reversal');
+   up(2);clean()
+  }
+  press(2);move(1,0,0);clean();
+  press(2);capture=null;canvas.onlostpointercapture(event(-1,2,{type:'lostpointercapture'}));clean();
+  press(2);canvas.onpointercancel(event(-1,0,{type:'pointercancel'}));clean();
+  press();assert(combat.queued,'fallback left click should fire');up();advance();releasePointer351()
+ }
+ assert.equal(combat.stats.count,4);
+ press();up();key('Escape');assert.equal(panel,'pause351');
+ canvas.requestPointerLock=()=>Promise.resolve();
+ $('#retry351').click();lock();assert(owns()&&!panel&&!combat.queued);
+ key('AltRight');clean();canvas.requestPointerLock=()=>Promise.reject(Error('activation'));
+ lift('AltRight');await Promise.resolve();clean();assert.equal(pointer351.state,'free');
+ canvas.requestPointerLock=()=>Promise.resolve();
+ engage();assert(!combat.queued);releasePointer351()
+ console.log('PASS unsupported, rejected, thrown and asynchronous failures, fallback drag, edge rotation and cancellation')
 }
 Function(...Object.keys(api),code+'\nreturn ('+exercise.toString()+')()')(...Object.values(api))
  .catch(error=>{console.error(error);process.exitCode=1});

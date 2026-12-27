@@ -21,6 +21,37 @@ function dressArm(arm,shoulder,elbow,hand){
   cuff.position.copy(wrist);cuff.quaternion.copy(fore.quaternion);
   paw.position.copy(hand);paw.quaternion.copy(fore.quaternion);
 }
+// The soft uniform can roll with the shoulder, but an action should never
+// resize the two arm segments. Solve on the moving target, not on a lerp
+// between two elbow positions. The lengths match swingArm in pose3.js.
+function reachArm351(a,goal,w,high=false){
+ const s=a.side,arc=sin(PI*w);
+ const point=a.paw.position.clone().lerp(goal,w);
+ point.x+=s*(high?.126:.076)*arc;
+ point.z+=(high?.078:.035)*arc;
+ const base=a.shoulder.clone(),line=point.clone().sub(base),distance=line.length();
+ const upper=.255,lower=.266;
+ if(distance<1e-6)line.set(0,-1,0);else line.normalize();
+ const roll=clamp(distance-.492,0,high?.094:.114);
+ const origin=base.clone().addScaledVector(line,roll);
+ const span=clamp(distance-roll,.145,upper+lower-.006);
+ point.copy(origin).addScaledVector(line,span);
+ const axis=(upper*upper-lower*lower+span*span)/(2*span);
+ const h=sqrt(Math.max(0,upper*upper-axis*axis));
+ const guide=a.elbow.clone().sub(base).normalize();
+ const pole=high?V(-.74,-.49,.18):V(s*.87,-.83,-.13);
+ // Send the elbow back on a throwing wind-up; otherwise the arm can
+ // switch sides as the grip passes through the plane of the shoulder.
+ if(!high&&s<0)pole.lerp(V(-.78,-.66,-1.3),sm(.15,-.135,point.z));
+ guide.lerp(pole,sm(0,.67,w));
+ guide.addScaledVector(line,-guide.dot(line));
+ if(guide.lengthSq()<1e-9)guide.crossVectors(line,Math.abs(line.y)<.95?Y:V(0,0,1));
+ guide.normalize();
+ const elbow=origin.clone().addScaledVector(line,axis).addScaledVector(guide,h);
+ dressArm(a,origin,elbow,point);
+ if(high)a.paw.rotation.z+=1.04*w
+}
+
 // Free arms swing from the shoulder. Driving the paw directly made the elbow
 // flip on the backswing and stretched the sleeves on every running stride.
 function swingArm(arm,shoulder,phase,move,run,low,breath){

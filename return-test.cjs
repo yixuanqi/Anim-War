@@ -13,7 +13,10 @@ async function check(){
  const walk=(x,z)=>{still();Object.assign(player,{x,z,y:indoors()?0:floorAt(x,z)});hero.position.set(x,player.y,z)};
  const go=s=>{const pos=walkable(s.x,s.z);walk(...pos);assert(gapTo(s)<s.reach||gapTo(s)<.5,'out of reach '+s.id)};
  const read=s=>{
-  go(s);assert.equal(contact35(),s);handleAction();assert.equal(task?.kind,'read35');pump(2.2);
+  go(s);assert.equal(contact35(),s);handleAction();assert.equal(task?.kind,'read35');pump(.75);
+  assert.equal(fieldPose33.kind,'letter');
+  assert(fieldPose33.letter.visible&&fieldPose33.root.visible&&!gun.visible&&!handScenes.active);
+  pump(1.45);assert(!fieldPose33.root.visible);
   assert.equal(panel,'mail35');assert(known35(s.id));$('#pack35').click();assert(!locked())
  };
  remember();const old=data();

@@ -165,10 +165,12 @@ function animateWork32(){
  const {s,t}=work32,u=t/s.seconds;
  if(s.id==='lure'){
   gesture('toss32',u,null,clock);
-  if(u>=.49){
+  if(u<.49)work32.release=arms[0].paw.getWorldPosition(work32.release||V());
+  else{
    const v=(u-.49)/.51;
+   const start=work32.release??=arms[0].paw.getWorldPosition(V());
    pebble32.visible=true;
-   pebble32.position.set(mix(player.x,s.fx,v),player.y+1.4*(1-v)+24*v*(1-v),mix(player.z,s.fz,v))
+   pebble32.position.set(mix(start.x,s.fx,v),mix(start.y,player.y,v)+24*v*(1-v),mix(start.z,s.fz,v))
   }
  }else if(s.seconds<=1)gesture('pick',u,s.id==='ration'?'bread':'iron32',clock);
  else{

@@ -87,6 +87,7 @@ function game(t){
  if(task?.kind==='plot33'&&(life.hp<task.hp||Math.hypot(input.mx,input.mz)>.15))cancelSketch33();
  if(task?.kind!=='plot33')stepTask(dt);
  if(isDead32()){if(ending32.won)return film35(t);paused32=true;return}
+ pointerFrame351(dt);
  updateGuns(dt);
  const samples=Math.max(1,Math.ceil(dt*36));
  for(let i=0;i<samples;i++)playerFrame(dt/samples);
@@ -98,7 +99,7 @@ function game(t){
  }
  tickEscape32(dt);traceTravel32();journeyFrame35(dt);
  animateCharacter();poseEscape32();
- const poseKind=task?.kind==='read35'?'map':task?.kind==='plot33'?'plot':guideUp&&skills33().map?'map':survey33?(survey33.needle?'compass':'observe'):null;
+ const poseKind=task?.kind==='read35'?'letter':task?.kind==='plot33'?'plot':guideUp&&skills33().map?'map':survey33?(survey33.needle?'compass':'observe'):null;
  frameFieldPose33(dt,poseKind,task?.u||0);
  const climate=weather34(),core=body34();
  core.shelter=protected34();core.heat=nearbyHeat34();
@@ -126,6 +127,7 @@ function game(t){
  renderer.render(scene,camera);requestAnimationFrame(game)
 }
 async function runP1(){
+ if(studioMode351)return bootStudio351();
  const stageFrame=label=>new Promise(resolve=>{
   $('#loading span').textContent=label;
   requestAnimationFrame(()=>setTimeout(resolve,0))
@@ -146,6 +148,7 @@ async function runP1(){
  batch(stage,world);stage.clear();wheat();initDaylight();
  await stageFrame('正在布置农舍和营火…');
  prepareCountry();if(!restore()){params.carry=true;updateToggles()}setupRooms();bootUI();initShotFx();initCombat();initField31();initReturn35();initEnding32();initEscape32();initCraft33();readied=true;
+ bootPointer351();
  if(!isDead32()){kit34();if(trial34)startWeather34();else if(frontTrial35)startFront35()}
  if(drill32&&!isDead32())startDrill32()
  game(0);

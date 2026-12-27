@@ -1,3 +1,4 @@
+const studioMode351=typeof location!=='undefined'&&new URLSearchParams(location.search).get('studio')==='1';
 // Homebound • P1  /  metres in the rabbit's local scale, north = -Z.
 const $=s=>document.querySelector(s);
 let seed=123487;

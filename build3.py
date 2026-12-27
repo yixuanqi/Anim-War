@@ -1,4 +1,4 @@
-"""Build P3.5 using only checked-in sources and the Python standard library."""
+"""Build P3.5.1 using only checked-in sources and the Python standard library."""
 import base64
 import json
 from pathlib import Path
@@ -28,6 +28,8 @@ PARTS = {
     '/*RETURN35*/': 'return35.css',
     '<!--RETURN35-->': 'return35.html',
     '/*SCORE35*/': 'reunion.mp3',
+    '/*STUDIO351*/': 'studio351.css',
+    '<!--STUDIO351-->': 'studio351.html',
     '/*THREE*/': 'three.js',
 }
 

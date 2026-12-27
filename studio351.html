@@ -1,0 +1,55 @@
+<main id="studio351" hidden aria-label="角色动作检验场">
+ <header>
+  <div class="emblem351"><svg viewBox="0 0 52 50"><path d="M26 47Q4 39 4 11L26 3 48 11Q48 39 26 47Z" fill="#245748" stroke-width="2"/><path d="M21 25C8 5 22 3 25 21Q27 21 28 21C31 2 44 7 32 25C45 42 8 42 21 25Z" stroke="none" fill="#fff2cf"/><path d="M18 30H35" stroke-width="6" stroke-dasharray="2,13" stroke-linecap="round"/></svg></div>
+  <h1>归途 <i></i><span>动作检验场</span></h1><span class="build351">P3.5.1</span>
+  <a href="?v=3.5.1" id="back351"><svg viewBox="0 0 24 24"><path d="M10 5 3 12 10 19M3 12H21"/></svg>返回游戏</a>
+ </header>
+ <aside id="nav351">
+  <h2>动作库 <small id="total351"></small></h2>
+  <nav id="categories351" aria-label="动作分类"></nav>
+  <div id="clipList351" aria-label="选择动作"></div>
+  <div class="wear351"><label for="look351">换装预览</label>
+   <select id="look351"><option>橄榄钢盔 · 野战夹克</option><option>栗红贝雷 · 海蓝大衣</option><option>轻装 · 卷袖衬衫</option><option>灰雨天 · 金黄风衣</option></select>
+  </div>
+ </aside>
+ <section id="bay351" aria-label="三维预览">
+  <svg id="hills351" viewBox="0 0 900 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+   <defs>
+    <g id="pine351"><path fill="currentColor" d="M0 0L-28 62H-18L-34 90H-19L-43 128H43L19 90H34L18 62H28Z"/><path d="M0 126V151" stroke="currentColor" stroke-width="13"/></g>
+    <g id="cloud351"><path d="M9 49Q-8 33 15 26Q33 9 51 18Q80 -6 107 20Q146 11 151 34Q179 38 161 50Q75 56 9 49Z" fill="#fffef1"/></g>
+   </defs>
+   <g opacity=".88"><use href="#cloud351" transform="translate(106 143) scale(.94)"/><use href="#cloud351" transform="translate(655 98) scale(1.36)"/><use href="#cloud351" transform="translate(13 269) scale(.59)"/></g>
+   <g stroke="#739b92" stroke-width="3"><path d="M278 119Q290 118 294 125Q298 114 312 112M251 140Q259 140 264 145Q269 138 277 138M665 229Q676 227 682 235Q687 224 701 224"/></g>
+   <path fill="#b2d6bf" d="M0 363 118 274 191 308 300 234 420 313 506 285 570 333 736 254 900 324V720H0Z"/>
+   <path fill="#9fc7ae" d="M0 324Q113 298 234 360T532 346T900 310V720H0Z"/>
+   <path fill="#c0d387" d="M0 337Q122 340 281 400Q530 447 900 317V720H0Z"/>
+   <g color="#7fae83"><use href="#pine351" transform="translate(148 310) scale(.62)"/><use href="#pine351" transform="translate(187 319) scale(.82)"/><use href="#pine351" transform="translate(698 324) scale(.45)"/><use href="#pine351" transform="translate(728 312) scale(.57)"/></g>
+   <path fill="#aabd70" d="M0 375Q220 382 399 453Q702 382 900 381V720H0Z"/>
+   <g color="#668d67"><use href="#pine351" transform="translate(78 247) scale(1.36)"/><use href="#pine351" transform="translate(118 334) scale(.77)"/><use href="#pine351" transform="translate(780 300) scale(1.03)"/><use href="#pine351" transform="translate(829 249) scale(1.44)"/></g>
+   <path fill="#c5d77d" d="M0 448Q271 394 534 485Q759 410 900 430V720H0Z"/>
+   <path fill="#ded78c" d="M900 472Q470 417 0 528V720H900Z"/>
+   <path fill="#b6c771" d="M0 503Q170 524 272 552T900 518V720H0Z"/>
+  </svg>
+  <div id="lens351"><span id="clipName351"></span><span id="clipNo351"></span></div>
+  <button id="bones351" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2.5"/><path d="M12 7V14M3 7 12 10 21 7M6 22 12 14 18 22"/></svg>骨骼</button>
+  <div id="canvasHost351"></div>
+  <div id="views351" aria-label="观察方向"></div>
+ </section>
+ <aside id="audit351">
+  <h2>动作检查 <span id="live351">实时</span></h2>
+  <div id="signal351" role="status"></div>
+  <div id="metrics351"></div>
+  <section id="report351" aria-live="polite"></section>
+  <button id="scan351">检查全部动作</button>
+ </aside>
+ <footer>
+  <div class="deck351">
+   <button id="prior351" aria-label="上一帧" title="上一帧 · ←"><svg viewBox="0 0 24 24"><path d="M5 5V19M19 5 9 12 19 19Z"/></svg></button>
+   <button id="play351" title="播放或暂停 · 空格" aria-label="暂停"></button>
+   <button id="next351" aria-label="下一帧" title="下一帧 · →"><svg viewBox="0 0 24 24"><path d="M19 5V19M5 5 15 12 5 19Z"/></svg></button>
+  </div>
+  <div id="ruler351"><input id="frame351" type="range" aria-label="当前帧" min="0" max="89" value="0"><div id="ticks351"></div></div>
+  <output id="counter351"></output>
+  <select id="speed351" aria-label="播放速度"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select>
+ </footer>
+</main>

@@ -45,6 +45,7 @@ function die32(reason){
  showEnding32()
 }
 function showEnding32(){
+ releasePointer351();
  if(ending32?.won){restoreAlbum35();return}
  stopHome35();
  endSurvey33();stamp33=0;$('#master33').hidden=true;

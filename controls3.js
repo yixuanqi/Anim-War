@@ -1,4 +1,4 @@
-const canvas=$('#field'), renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'high-performance'});
+const canvas=$('#field'), renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:studioMode351,powerPreference:'high-performance'});
 
 let quality=0,slowFrames=0,fastFrames=0;
 const down=new Set(),input={mx:0,mz:0},params={sound:true,run:false,carry:true,crouch:false};
@@ -142,80 +142,17 @@ function playerFrame(dt){
  hero.position.set(player.x,player.y,player.z);
 }
 const moves=new Map();let prevDistance=0;
-// Pointer events only announce the first press and final release of a mouse
-// chord. Keep one owner until its button is released. Touch has its own taps.
-let mouseDrag=null;
-function endMouseDrag(){
- const drag=mouseDrag;
- if(!drag)return;
- mouseDrag=null;
- document.body.classList.remove('mouseLook');
- if(drag.right){combat.aim=false;combat.steady=false}
- if(canvas.hasPointerCapture?.(drag.id))canvas.releasePointerCapture(drag.id);
- if(document.pointerLockElement===canvas)document.exitPointerLock()
-}
-function holdMouseAim(){
- const drag=mouseDrag;
- drag.right=true;
- setAim(true);
- // Keep ordinary capture as the fallback for browsers and embeds that deny lock.
- // Pointer lock can finish asynchronously, even after a quick right click.
- if(document.pointerLockElement===canvas)drag.locked=true;
- else if(canvas.requestPointerLock){
-  try{canvas.requestPointerLock()?.catch(()=>{})}catch{}
- }
-}
-document.addEventListener('pointerlockchange',()=>{
- if(document.pointerLockElement===canvas){
-  if(mouseDrag?.right)mouseDrag.locked=true;
-  else document.exitPointerLock()
- }else if(mouseDrag?.locked)endMouseDrag()
-});
-window.addEventListener('mousedown',e=>{
- if(!mouseDrag)return;
- if(e.button===2&&!mouseDrag.right)holdMouseAim();
- else if(e.button===0&&mouseDrag.right&&(e.buttons&2))requestShot();
- e.preventDefault()
-},true);
-window.addEventListener('mouseup',e=>{
- if(mouseDrag&&e.button===(mouseDrag.right?2:0))endMouseDrag()
-},true);
-// Locked client coordinates are frozen. Ignore the corresponding pointermove
-// so browsers emitting both event streams never apply a displacement twice.
-window.addEventListener('mousemove',e=>{
- if(mouseDrag?.right&&document.pointerLockElement===canvas){
-  if(!(e.buttons&2)){endMouseDrag();return}
-  panSight(e,e.movementX,e.movementY)
- }
-},true);
-window.addEventListener('contextmenu',e=>{
- if(mouseDrag||e.target===canvas||readied&&gunReady())e.preventDefault()
-});
+// Touch and the wardrobe turntable use captured pointer coordinates.
+// Gameplay mouse buttons are handled separately, including button chords.
 canvas.onpointerdown=e=>{
  if(guideUp){closeGuide();return}if(task||panel||!readied)return;
- if(gunReady()&&e.pointerType==='mouse'){
-  if(mouseDrag||e.button!==0&&e.button!==2)return;
-  mouseDrag={id:e.pointerId,right:false,x:e.clientX,y:e.clientY,travel:0,locked:false};
-  document.body.classList.add('mouseLook');
-  // A rapid second press may precede completion of exitPointerLock().
-  if(document.pointerLockElement!==canvas)canvas.setPointerCapture(e.pointerId);
-  if(e.button===2)holdMouseAim();
-  awake();return
- }
+ if(e.pointerType==='mouse'&&!dressing){pointer351.id=e.pointerId;return}
+ if(e.pointerType!=='mouse')e.preventDefault();
  if(gunReady())rangePointerStart(e);
  canvas.setPointerCapture(e.pointerId);moves.set(e.pointerId,[e.clientX,e.clientY]);prevDistance=0;awake();
 };
 function zoomBy(f){if(indoors()&&!dressing){rig.wanted=clamp(rig.wanted*f,.72,1.4);return}rig.wanted=clamp(rig.wanted*f,dressing?.62:.74,dressing?1.26:1.95)}
 canvas.onpointermove=e=>{
- const drag=mouseDrag;
- if(drag&&e.pointerId===drag.id){
-  if(document.pointerLockElement===canvas)return;
-  if(!(e.buttons&(drag.right?2:1))){endMouseDrag();return}
-  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
-  drag.travel+=Math.hypot(dx,dy);
-  drag.x=e.clientX;drag.y=e.clientY;
-  panSight(e,dx,dy);return
- }
  const p=moves.get(e.pointerId);if(!p)return;
  const n=[e.clientX,e.clientY];moves.set(e.pointerId,n);
  if(gunReady()&&moves.size===1){panSight(e,n[0]-p[0],n[1]-p[1]);return}
@@ -227,18 +164,10 @@ canvas.onpointermove=e=>{
  }
 };
 canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>{
- const drag=mouseDrag;
- if(drag&&e.pointerId===drag.id){
-  // Acquiring pointer lock releases ordinary pointer capture.
-  if(e.type==='lostpointercapture'&&document.pointerLockElement===canvas)return;
-  endMouseDrag();
-  if(e.type==='pointerup'&&e.button===0&&!drag.right&&drag.travel<6&&
-     Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<6)requestShot();
-  return
- }
+ if(mouseDrag?.id===e.pointerId&&(e.type==='pointercancel'||e.type==='lostpointercapture'))endMouseDrag();
  endTriggerPointer(e);moves.delete(e.pointerId);prevDistance=0
 };
-canvas.addEventListener('wheel',e=>{e.preventDefault();if(gunReady())return;zoomBy(Math.exp(e.deltaY*.00088))},{passive:false});
+canvas.addEventListener('wheel',wheel351,{passive:false});
 const stick=$('#pad');let padID=null;
 function joystick(e){
  if(e.pointerId!==padID)return;
@@ -251,14 +180,15 @@ stick.onpointerdown=e=>{padID=e.pointerId;stick.setPointerCapture(padID);joystic
 stick.onpointermove=joystick;
 stick.onpointerup=stick.onpointercancel=stick.onlostpointercapture=releasePad;
 window.onkeydown=e=>{
- if(!readied||isDead32()||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+ if(!readied||isDead32()||e.metaKey||e.ctrlKey||e.repeat)return;
+ if(e.altKey&&e.code!=='AltLeft'&&e.code!=='AltRight')return;
  const k=e.code;
+ if(pointerKey351(e))return;
  if(task?.kind==='plot33'&&/^(Arrow|Key[ASDW]|Escape)/.test(k)){
   cancelSketch33();if(k==='Escape')return
  }
  if(task)return;
  if(fieldKey33(k)){e.preventDefault();return}
- if(k==='Escape'&&mouseDrag){e.preventDefault();clearSight();return}
  if(k==='Tab')e.preventDefault();
  if(!locked()&&playKey(k)){e.preventDefault();return}
  if(panel){
@@ -286,12 +216,13 @@ window.onkeydown=e=>{
  down.add(k)
 };
 window.onkeyup=e=>{
+ if(e.code==='AltLeft'||e.code==='AltRight')return restoreAlt351();
  if(e.code==='KeyQ'){
   if(holdQ33&&clock>holdQ33&&survey33&&!survey33.quiz)endSurvey33();
   holdQ33=0
  }
  down.delete(e.code);if(['ShiftLeft','ShiftRight'].includes(e.code))combat.steady=false};
 function releaseInput(){clearSight();down.clear();releasePad();moves.clear();prevDistance=0}
-window.onblur=()=>{endSurvey33();releaseInput()};
+window.onblur=()=>{endSurvey33();releasePointer351();releaseInput()};
 window.addEventListener('pagehide',releaseInput);
 window.addEventListener('resize',fit);

@@ -66,6 +66,7 @@ function makeFarmRoom(interior){
   owner=interior;batches=original
  }
  const flat=(x,z,w,d,c,y=.008,mat=board,a=0)=>B(x,y,z,w,.006,d,c,0,[0,a,0],mat);
+ const yardLight=cottageYard351(B,O);
  // Plaster and mouldings, warm skirting and wide random-length floorboards.
  B(0,-.31,0,16.66,.46,12.55,dark,.035);
  B(0,-.085,0,16.4,.10,12.35,0x754125,0,null,board);
@@ -339,16 +340,26 @@ function makeFarmRoom(interior){
   [2.589,3.994,-5.781,-4.369],[4.316,7.257,-5.821,-1.31],[-7.266,-5.497,.702,3.61],
   [-7.581,-6.37,4.204,5.438],[4.687,7.41,1.16,3.452],[5.32,6.35,3.649,4.69]
  ];
+ // Leave headroom for the ears beside pans and framed pictures. The
+ // previous nearest-face iteration oscillated between overlapping pads
+ // (e.g. the chair and desk), allowing a camera to end up inside the desk.
+ const walls=bounds.map(([l,r,a,b])=>[l-.493,r+.493,a-.493,b+.493]);
+ const legal=(x,z)=>!walls.some(([l,r,a,b])=>x>l&&x<r&&z>a&&z<b);
+ const xs=walls.flatMap(w=>w.slice(0,2)).filter(x=>Math.abs(x)<=6.65);
+ const zs=walls.flatMap(w=>w.slice(2)).filter(z=>z>=-3.65&&z<=5.61);
  function collide(x,z){
-  x=Math.max(-7.08,Math.min(7.08,x));z=Math.max(-5.214,Math.min(5.61,z));
-  for(let i=0;i<3;i++)for(const [l,r,a,b] of bounds){
-   const L=l-.493,R=r+.493,A=a-.493,D=b+.493;
-   if(x<=L||x>=R||z<=A||z>=D)continue;
-   const dl=L< -7.08?1e3:x-L,dr=R>7.08?1e3:R-x,da=A< -5.21?1e3:z-A,db=D>5.61?1e3:D-z;
-   const m=Math.min(dl,dr,da,db);
-   if(m===dl)x=L;else if(m===dr)x=R;else if(m===da)z=A;else z=D
-  }
-  return [x,z]
+  x=clamp(x,-6.65,6.65);z=clamp(z,-3.65,5.61);
+  if(legal(x,z))return [x,z];
+  // Closest valid point is a projection to one edge or an intersection.
+  let gap=Infinity,px=x,pz=z;
+  const test=(u,v)=>{
+   const d=sq(x-u)+sq(z-v);
+   if(d<gap&&legal(u,v)){px=u;pz=v;gap=d}
+  };
+  for(const u of xs)test(u,z);
+  for(const v of zs)test(x,v);
+  for(const u of xs)if(sq(x-u)<gap)for(const v of zs)test(u,v);
+  return [px,pz]
  }
  function searched(kind,amount){
   const o=movable[kind];if(!o)return;
@@ -362,6 +373,7 @@ function makeFarmRoom(interior){
   const daylit=Math.sin((hour-6)*PI/12);
   const daylight=Math.max(0,Math.min(1,(daylit+.155)*2.22));
   const sunset=Math.max(0,1-Math.abs(daylit)*3.2);
+  yardLight(daylight,sunset);
   reflection.opacity=.225*daylight*(.54+.46*Math.sin(hour*.41-1.535));
   halos.opacity=(.21+.035*Math.sin(t*4.906))*(1-daylight*.81);
   shafts.opacity=.076*daylight+.011*sunset;

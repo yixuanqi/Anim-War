@@ -11,7 +11,8 @@ const combat={range:false,sleepingRolls:[],primary:1,weapon:1,rounds:[],aim:fals
  calm:0,cool:0,fatigue:0,marks:[],challenge:null,lastShot:null,best:0,bestSaved:true,elapsed:0,folded:false};
 const practiceKey='homebound.range.3',gunData=()=>gunBook[combat.weapon];
 const gunReady=()=>canArm32()&&!indoors()&&!locked()&&params.carry;
-const opticPower=()=>mix(1,gunData().mag,combat.zoom);
+const lens351=gunBook.map(w=>w.mag);
+const opticPower=()=>mix(1,lens351[combat.weapon],combat.zoom);
 // The camera orbits a point just above the ears. Moving along this same axis
 // for zoom keeps the point under the reticle fixed at every target distance.
 const sightHeight=3.57;
@@ -58,7 +59,7 @@ function resetLine(refill=true){
 function switchWorld(toRange){
  const c=combat;
  if(isDead32()||toRange===c.range||task||life.field31?.captive)return;
- endSurvey33();if(panel)panelClose();if(guideUp)closeGuide();
+ releasePointer351();endSurvey33();if(panel)panelClose();if(guideUp)closeGuide();
  still();clearSight();routePlan=null;
  document.body.classList.remove('clean','sniping');
  $('#message').hidden=true;$('#actionBar').hidden=true;
@@ -150,7 +151,7 @@ function requestShot(){
 function updateGuns(dt){
  const c=combat,w=gunData();
  if(!gunReady()||routePlan){
-  if(c.aim||c.steady||c.queued||mouseDrag)clearSight();
+  if(c.aim||c.steady||c.queued||mouseDrag?.right)clearSight();
   c.drawU=c.reloadU=c.boltU=-1;c.reloadNext=false;c.boltDelay=0;
   c.zoom=c.kick=c.raisePose=c.recoil=c.offset=c.calm=0;c.wait=Math.max(0,c.wait-dt);return
  }
@@ -201,10 +202,11 @@ function gunCamera(dt,snap){
  rig.pitch=sightPitch(mix(rig.pitch,rig.targetPitch,s));
  const a=sm(0,1,c.zoom),sc=c.weapon===2?sm(.57,1,c.zoom):0;
  const anchor=V(player.x,player.y+sightHeight,player.z);
- const power=mix(1,gunData().mag,a);
+ const power=mix(1,lens351[combat.weapon],a);
  const axis=V(sin(rig.rot)*cos(rig.pitch),sin(rig.pitch),cos(rig.rot)*cos(rig.pitch));
  camera.fov=360/PI*Math.atan(Math.tan(fieldFov()*PI/360)/power);
- const span=sightDistance()-.24*a-.04*c.kick;
+ if(pointer351.desktop)rig.zoom=mix(rig.zoom,rig.wanted,snap?1:1-Math.exp(-dt*11));
+ const span=sightDistance()*(pointer351.desktop?clamp(rig.zoom,.74,1.33):1)-.24*a-.04*c.kick;
  let distance=span;
  if(!c.range){
   const end=anchor.clone().addScaledVector(axis,span);

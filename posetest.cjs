@@ -57,7 +57,34 @@ async function check(){
   }
  }
  assert(!handScenes.root.visible,'bandage props remain after use');
- console.log('PASS bag to bandage transition, paw clearance and sleeve attachment')
+ console.log('PASS bag to bandage transition, paw clearance and sleeve attachment');
+ for(const [id,item] of [['pick','apple'],['search','wood'],['cook',null],['toss32',null]]){
+  const h=handScenes;let previous,contacts=0;
+  for(let i=0;i<=200;i++){
+   sample(0,{move:0});gesture(id,i/200,item,1.25*i/200,0,1.6);
+   hero.updateWorldMatrix(true,true);
+   const main=arms[0],tip=main.paw.getWorldPosition(V());
+   if(previous)assert(previous.distanceTo(main.elbow)<.05,id+' elbow flipped during reach');
+   previous=main.elbow.clone();
+   for(const a of arms){
+    assert(Math.abs(a.shoulder.distanceTo(a.elbow)-.255)<.001,id+' upper length');
+    assert(Math.abs(a.elbow.distanceTo(a.paw.position)-.266)<.001,id+' fore length');
+    const faceLocal=head.worldToLocal(a.paw.getWorldPosition(V()));
+    assert(Math.hypot(faceLocal.x/.528,faceLocal.y/.413,faceLocal.z/.476)>1.22,id+' inside cheek')
+   }
+   if(!h.root.visible)continue;
+   if(item&&h[item].visible){
+    assert(h[item].getWorldPosition(V()).distanceTo(tip)<.14,id+' item lost');contacts++
+   }else if(id==='cook'&&h.spoon.visible){
+    const grip=h.spoon.worldToLocal(tip);
+    assert(Math.hypot(grip.x,grip.z)<.005&&grip.y>.78&&grip.y<.98,'lost wooden spoon');contacts++
+   }else if(id==='toss32'&&h.stone32.visible){
+    assert(h.stone32.getWorldPosition(V()).distanceTo(tip)<.001,'lost stone before release');contacts++
+   }
+  }
+  assert(contacts>48,id+' missing carried prop')
+ }
+ console.log('PASS two-link reach, elbow continuity, clearance and item grips for forage, search, cooking and throw')
 }
 const api=context();
 Function(...Object.keys(api),code+'\nreturn ('+check.toString()+')()')(...Object.values(api))

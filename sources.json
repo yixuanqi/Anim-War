@@ -22,6 +22,7 @@
   "gestures.js",
   "daylight.js",
   "windows.js",
+  "camera351.js",
   "room.js",
   "camps3.js",
   "journey3.js",
@@ -51,5 +52,8 @@
   "sound34.js",
   "campaign35.js",
   "return35.js",
+  "pointer351.js",
+  "animation351.js",
+  "studio351.js",
   "travel3.js"
 ]

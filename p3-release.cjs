@@ -58,16 +58,22 @@ const climate = {
   sha256: 'a707d28265575643c3b14db02bd5bb9fa9c7b34fb0053293c07e100e64e81918'
 };
 
-const current = {
+const homebound = {
   version: 'P3.5',
   size: 1990670,
   sha256: '592a675a51bf15871bbb88becd4296128d188c18874bc10a662a34fccb0d7572'
 };
 
+const current = {
+  version: 'P3.5.1',
+  size: 2042168,
+  sha256: 'e51d93f641f25c923f209230a90d7337d3d4318b6347bc613a74e343f05df2ff'
+};
+
 function inspect(file = path.join(__dirname, release.name)) {
   const bytes = fs.readFileSync(file);
   const digest = createHash('sha256').update(bytes).digest('hex');
-  const match = [release, centered, countryside, cottages, bridges, prisoners, wayfarers, journals, climate, current].find(r => bytes.length === r.size && digest === r.sha256);
+  const match = [release, centered, countryside, cottages, bridges, prisoners, wayfarers, journals, climate, homebound, current].find(r => bytes.length === r.size && digest === r.sha256);
   if (!match || (path.basename(file) === release.name && match !== release)) {
     throw new Error('Unrecognized P3 build with ' + bytes.length +
       ' bytes, SHA-256 ' + digest + '. No output was written.');

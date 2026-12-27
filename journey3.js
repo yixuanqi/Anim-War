@@ -171,7 +171,7 @@ function animateCharacter(){
   }
  }
  const height=indoors()&&a?.stop?.kind==='hearth'?.21:0;
- gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'||k==='plot33'||k?.endsWith('34')?null:k,isBag||k==='sleep'?.5:a?.u||0,a?.item,clock,height,indoors()?1.55:1.6)
+ gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'||k==='plot33'||k==='read35'||k?.endsWith('34')?null:k,isBag||k==='sleep'?.5:a?.u||0,a?.item,clock,height,indoors()?1.55:1.6)
 }
 const viewEye=V(),lookAt=V();
 function followView(dt,instant=false){
@@ -197,11 +197,11 @@ function followView(dt,instant=false){
    viewEye.copy(lookAt).add(V(home?-3.85:4.6,4.25,portrait?5.5:2.7));
    camera.fov=portrait?53:40;
   }else if(close){
-   const drawing=a?.kind==='plot33';
+   const drawing=a?.kind==='plot33'||a?.kind==='read35';
    const self=bag||dressing||['eat','drink','bandage','change34','wrap34'].includes(a?.kind);
    let theta=drawing?player.heading-1.18:home&&self?roomLook():dressing?rig.rot:self?player.heading-.61:player.heading+(home&&x<-.1?-2.04:2.04);
    const dist=drawing?(portrait?5.7:4.55):(portrait?6.1:5.18)*(dressing?rig.zoom:1);
-   if(drawing){
+   if(drawing&&!home){
     // Choose the clearest view of the page, avoiding a turn through nearby walls.
     const anchor=V(x,y+1.2,z);
     for(const offset of [-1.18,1.18,-.72,.72,1.63,-1.63]){
@@ -213,16 +213,10 @@ function followView(dt,instant=false){
    lookAt.set(x+ux,y+(self?1.42:1.1),z+uz);
    if(drawing)lookAt.set(x+.18*sin(player.heading),y+1.28,z+.18*cos(player.heading));
    viewEye.copy(lookAt).add(V(sin(theta)*dist,self?(home?1.17:.76):2.22,cos(theta)*dist));
-   if(home){
-    viewEye.x=clamp(viewEye.x,-7.2,7.15);viewEye.z=Math.max(-4.82,viewEye.z);
-    if(viewEye.distanceTo(lookAt)<3.8)viewEye.set(clamp(x+signEdge(x)*2.75,-6,6),3.57,z+4.2);
-   }
+   if(home)roomDetail351(viewEye,lookAt,dist,drawing?-.92:theta,self);
    camera.fov=portrait?54:43;
   }else{
-   const pitch=clamp(rig.pitch,.26,.91),dist=(portrait?9.15:9.43)*rig.zoom;
-   lookAt.set(x*.84,1.29,z-.75);
-   viewEye.copy(lookAt).add(V(sin(rig.rot)*dist*cos(pitch),dist*sin(pitch),cos(rig.rot)*dist*cos(pitch)));
-   viewEye.x=clamp(viewEye.x,-7.3,7.3);camera.fov=portrait?62:52
+   frameRoom351(viewEye,lookAt,x,z)
   }
   camera.position.copy(viewEye);camera.lookAt(lookAt);
   if(!home)cameo=true
@@ -239,4 +233,3 @@ function followView(dt,instant=false){
  camera.updateMatrixWorld()
 }
 let cameo=false;
-function signEdge(x){return x>0?-1:1}

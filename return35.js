@@ -48,6 +48,7 @@ function meet35(){
  replay35=true;startFilm35()
 }
 function startFilm35(){
+ releasePointer351();
  if(!ending32?.won||!replay35)return;
  if(!atHome35){
   life.time=ending32.time;

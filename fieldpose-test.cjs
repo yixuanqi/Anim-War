@@ -20,8 +20,12 @@ async function check(){
   if(p.root)p.root.traverse(o=>assert(o.matrixWorld.elements.every(Number.isFinite),'invalid prop transform'));
   assert.equal(gun.visible,carry,'field pose stole or drew a weapon');
   for(const a of arms){
-   assert(a.shoulder.distanceTo(a.elbow)<.382,'upper sleeve overextended');
-   assert(a.elbow.distanceTo(a.paw.position)<.382,'forearm overextended')
+   if(carry||gestureKind)continue;
+   assert(Math.abs(a.shoulder.distanceTo(a.elbow)-.255)<.001,'upper arm changed length');
+   assert(Math.abs(a.elbow.distanceTo(a.paw.position)-.266)<.001,'forearm changed length');
+   const anchor=V(a.side*.309*1.086,.658*.817,.006);
+   assert(a.shoulder.distanceTo(anchor)<.115,'shoulder pulled out of socket');
+   assert(a.elbow.x*a.side>.20,'elbow inside torso')
   }
   assert(writer.paw.position.distanceTo(support.paw.position)>.27,'paws overlap')
  }
@@ -42,7 +46,20 @@ async function check(){
    rig.pitch=.24*sin(i*TAU/fps);frame('observe');
    const brim=writer.paw.getWorldPosition(V());
    head.worldToLocal(brim);
-   assert(brim.x<-.56&&brim.z>.23&&Math.abs(brim.y)<.04,'paw missed brim');
+   // Check actual surface contact. A head-local rectangular target allowed
+   // long rubber arms and made a temple salute look like a distant wave.
+   const skinGap=Math.hypot(brim.x/.528,brim.y/.413,brim.z/.476);
+   assert(skinGap>1.17&&skinGap<1.32&&brim.z>.17&&brim.x<-.50,'paw clipped or missed temple');
+   if(!outfit){
+    const verts=helmet.geometry.attributes.position,point=writer.paw.getWorldPosition(V());
+    let gap=Infinity;
+    for(let j=0;j<verts.count;j++){
+     const vertex=V().fromBufferAttribute(verts,j);
+     if(vertex.y<.08)gap=Math.min(gap,helmet.localToWorld(vertex).distanceTo(point))
+    }
+    assert(gap>.106&&gap<.165,'brim to paw clearance '+gap)
+   }
+   assert(writer.elbow.y<writer.paw.position.y-.14,'raised elbow obscures hand');
    assert(!p.root?.visible)
   }
   show('compass');
@@ -57,7 +74,13 @@ async function check(){
   assert(p.root.visible&&p.book.visible&&!p.pen.visible&&!p.dial.visible);
   for(const a of arms){
    const grip=p.book.worldToLocal(a.paw.getWorldPosition(V()));
-   assert(grip.x*a.side>.22&&grip.y<-.1&&Math.abs(grip.z)<.1,'palm missed the notebook')
+   assert(grip.distanceTo(V(.261*a.side,-.14,-.123))<.015,'palm missed the notebook')
+  }
+  settle();
+  show('letter');assert(p.root.visible&&p.letter.visible&&!p.book.visible);
+  for(const a of arms){
+   const grip=p.letter.worldToLocal(a.paw.getWorldPosition(V()));
+   assert(grip.distanceTo(V(.311*a.side,-.081,-.085))<.012,'letter slipped out of hand')
   }
   settle()
  }
@@ -101,6 +124,32 @@ async function check(){
  const tick=seconds=>{for(let i=0;i<seconds*fps;i++)game(last+1000*dt)};
  params.carry=true;awake();tick(.35);
  toggleSurvey33();tick(.56);assert(p.kind==='observe'&&!gun.visible);
+ // A pose can be valid in local space yet read as a floating sleeve
+ // from behind. Sample the actual mesh in the gameplay camera.
+ const pawMesh=writer.paw.geometry.attributes.position;
+ for(const pitch of [-.14,.08,.25]){
+  rig.pitch=rig.targetPitch=pitch;tick(.42);
+  hero.updateWorldMatrix(true,true);
+  let visible=0,total=0,earY=1;
+  for(const ear of ears)ear.traverse(m=>{
+   if(!m.isMesh)return;
+   const pos=m.geometry.attributes.position;
+   for(let i=0;i<pos.count;i++){
+    const y=m.localToWorld(V().fromBufferAttribute(pos,i)).project(camera).y;
+    earY=Math.min(earY,(1-y)/2)
+   }
+  });
+  assert(earY*innerHeight>innerHeight/2+20,'ears entering observation reticle '+earY);
+  for(let i=0;i<pawMesh.count;i+=3){
+   const at=writer.paw.localToWorld(V().fromBufferAttribute(pawMesh,i));
+   ray.set(camera.position,at.clone().sub(camera.position).normalize());
+   ray.far=at.distanceTo(camera.position);
+   if(!ray.intersectObjects([face,...steelCap.children],false).length)visible++;
+   total++
+  }
+  assert(visible/total>.22,'head obscured the paw ('+visible+'/'+total+')')
+ }
+ console.log('PASS gameplay camera keeps the raised paw legible and ears below the observation bracket');
  skills33().compass=true;survey33.needle=true;tick(.8);
  assert(p.root.visible&&p.dial.visible&&!gun.visible);
  let done=false;

@@ -30,10 +30,25 @@ function fieldProps33(p){
  for(const a of [-.78,.78])mark(book,0xcf4d34,.155,.034,-.027,.096,.018,a);
  for(let i=0;i<3;i++)mark(book,0xaa704d,.121-i*.009,.033,-.105-i*.025,.14-i*.018,.009);
  rigid(book);
+ // A single folded sheet. The outward face carries the wax seal and the
+ // opposite face carries the handwriting. It remains readable in a side shot.
+ const letter=p.letter=group(root);
+ letter.name='三连信笺';
+ box(letter,0xffedbd,0,0,0,.497,.014,.435,.005,.005);
+ for(const side of [-1,1]){
+  mark(letter,0xbe8a53,side*.114,-.009,.086,.282,.008,-side*.63);
+  mark(letter,0xbe8a53,side*.12,-.009,-.084,.302,.008,side*.63)
+ }
+ mark(letter,0x9b7952,0,.009,0,.483,.006);
+ mark(letter,0x337088,-.104,.009,.168,.182,.019);
+ for(let i=0;i<5;i++)mark(letter,0x80502d,-.026*(i%3),.009,.094-.057*i,.37-.052*(i%3),.01);
+ disc(letter,0xbf4434,0,-.017,.006,.068,.015,.003);
+ disc(letter,0xec6941,0,-.026,.006,.045,.005);
+ rigid(letter);
  // Tip and ink follow the same arc-length parameter, so even a slow frame
  // reveals the complete stroke without adding new geometry to the scene.
  p.curve=new T.CatmullRomCurve3([[-.082,-.131],[-.174,-.102],[-.15,-.046],
-  [-.229,-.026],[-.169,.033],[-.09,.076],[-.118,.123],[-.053,.161]].map(([x,z])=>V(x,.039,z)));
+  [-.229,-.026],[-.169,.033],[-.09,.076],[-.118,.123],[-.053,.161]].map(([x,z])=>V(x,.039,z*.52)));
  p.stroke=mesh(book,new T.TubeGeometry(p.curve,48,.009,5),0x694934,0);
  const pen=p.pen=group(root);
  const piece=(c,y,h,base,tip=base,ink=.002)=>{
@@ -98,7 +113,8 @@ function frameFieldPose33(dt,kind,u=0){
  // Gear is already stowed by the action controller. Never steal the hands
  // from a gun, a survival interaction, dressing, or an escape animation.
  if(gun.visible||isDead32()||work32||combat.range||combat.aim||dressing||handScenes.active||
-    life.field31?.captive||panel||(task&&task.kind!=='plot33')||(indoors()&&kind!=='map')){
+    life.field31?.captive||panel||(task&&task.kind!=='plot33'&&task.kind!=='read35')||
+    (indoors()&&kind!=='map'&&kind!=='letter')){
   p.kind=null;p.rise=0;return
  }
  if(p.kind!==kind){
@@ -108,24 +124,27 @@ function frameFieldPose33(dt,kind,u=0){
  if(!p.kind)return;
  if(p.kind===kind){p.rise=Math.min(1,p.rise+dt/.31);p.progress=clamp(u,0,1)}
  p.age+=dt;
- const shade=p.kind==='observe',reading=p.kind==='map',draw=p.kind==='plot';
+ const shade=p.kind==='observe',reading=p.kind==='map',draw=p.kind==='plot',letter=p.kind==='letter';
  const t=p.age,f=p.progress;
- const w=sm(0,1,p.rise)*(draw?sm(0,.177,f)*(1-sm(.817,1,f)):1);
+ const w=sm(0,1,p.rise)*(draw?sm(0,.177,f)*(1-sm(.817,1,f)):letter?sm(0,.23,f)*(1-sm(.74,.99,f)):1);
  if(!w)return;
  if(!p.root&&!shade)fieldProps33(p);
- if(p.root){p.root.visible=!shade;p.dial.visible=p.book.visible=p.pen.visible=false}
+ if(p.root){p.root.visible=!shade;p.dial.visible=p.book.visible=p.letter.visible=p.pen.visible=false}
  const breath=sin(2.65*t),sweep=sin(2.1*t),write=sm(.218,.765,f);
  const glance=draw?sm(.44,.535,f)*(1-sm(.535,.62,f)):0;
  const low=motion.low;
  const lean=draw?.144+.021*breath-.072*glance:shade?.049+.18*low:.069+.13*low;
- const twist=draw?-.16+.05*sweep:shade?-.346+.045*sweep:reading?.011*sweep:-.54+.043*sweep;
- const yaw=shade?.095*sweep+.224:draw?-.111+.03*sweep:reading?.101*sweep:-.207+.045*sweep;
- const tilt=shade?clamp(rig.pitch*.54-.093,-.182,.116):draw?.302-.31*glance:.287+.029*breath;
+ const twist=draw?-.16+.05*sweep:shade?-.154+.022*sweep:letter?-.085+.039*sweep:reading?.011*sweep:-.208+.043*sweep;
+ const yaw=shade?.064*sweep+.128:draw?-.111+.03*sweep:letter?.089*sweep:reading?.101*sweep:-.118+.045*sweep;
+ const tilt=shade?clamp(rig.pitch*.32+.109,.057,.193):draw?.302-.31*glance:.287+.029*breath;
  if(draw)torso.position.lerp(V(-.026,.371+.005*breath,.017),w);
  torso.quaternion.slerp(new T.Quaternion().setFromEuler(new T.Euler(lean,twist,draw?.052:.014*sweep,'YXZ')),w);
  if(draw)kneel33(w);
  head.rotation.x=mix(head.rotation.x,tilt,w);head.rotation.y=mix(head.rotation.y,yaw,w);
- head.rotation.z=mix(head.rotation.z,shade?.027:draw?-.055:.022*breath,w);
+ head.rotation.z=mix(head.rotation.z,shade?.139:draw?-.055:.022*breath,w);
+ // Incline the head toward the hand instead of shifting the shoulder up
+ // against the cheek. The elbow stays below the palm even on a low scan.
+ if(shade)head.position.y-=.052*w;
  for(let i=0;i<2;i++){
   ears[i].rotation.x+=w*((shade?-.1:.121)+.052*sin(t*4.6+i)-glance*.16);
   ribbons[i].rotation.x+=w*(lean*.22+.058*sin(4*t+i))
@@ -135,22 +154,30 @@ function frameFieldPose33(dt,kind,u=0){
  let right,left;
  if(shade){
   // Pin the edge of the raised paw to the brim even as the head scans.
-  right=V(-.617,steelCap.visible?.001:-.022,.285).multiply(head.scale)
+  right=V(-.586,steelCap.visible?-.077:-.096,.211).multiply(head.scale)
    .applyQuaternion(head.quaternion).add(head.position);
-  left=V(.307,.34+.015*breath,.324)
+  left=V(.427,.262+.015*breath,.279)
+ }else if(letter){
+  const page=p.letter;
+  page.visible=ready>.001;page.scale.setScalar(ready);
+  page.position.set(.008*sweep,.416+.012*breath-raise,.548);
+  page.rotation.set(-.805+.046*breath,.06*sweep,.021*sweep,'YXZ');
+  page.updateMatrix();
+  left=V(.311,-.081,-.085).applyMatrix4(page.matrix);
+  right=V(-.311,-.081,-.085).applyMatrix4(page.matrix)
  }else if(draw||reading){
   const b=p.book;
   b.visible=ready>.001;b.scale.setScalar(ready);
-  b.position.set(draw?.048:.013,.317+.007*breath-raise,draw?.606:.578);
-  b.rotation.set((draw?-.31:-.495)+.03*sweep,.073+.054*sweep,.024*breath,'YXZ');
+  b.position.set(draw?.002:.008,.363+.007*breath-raise,draw?.556:.547);
+  b.rotation.set((draw?-.286:-.494)+.025*sweep,.015+.036*sweep,.024*breath,'YXZ');
   b.updateMatrix();
-  left=V(.244,-.126,-.045).applyMatrix4(b.matrix);
-  right=V(-.244,-.126,-.045).applyMatrix4(b.matrix);
+  left=V(.261,-.14,-.123).applyMatrix4(b.matrix);
+  right=V(-.261,-.14,-.123).applyMatrix4(b.matrix);
   p.stroke.geometry.setDrawRange(0,Math.round((draw?write:1)*48)*30);
   if(draw){
    const lift=.073*(1-sm(.173,.216,f)+sm(.765,.811,f));
    const tip=p.curve.getPointAt(write).add(V(0,lift,0)).applyMatrix4(b.matrix);
-   const axis=V(-.59+.098*sin(f*35),.95,.031+.105*cos(f*39)).normalize().applyQuaternion(b.quaternion);
+   const axis=V(-.744+.089*sin(f*35),.89,-.036+.053*cos(f*39)).normalize().applyQuaternion(b.quaternion);
    right=tip.clone().addScaledVector(axis,.183);
    const size=sm(.73,.99,w);
    p.pen.visible=size>.001;p.pen.scale.setScalar(size);
@@ -159,7 +186,7 @@ function frameFieldPose33(dt,kind,u=0){
  }else{
   const d=p.dial;
   d.visible=ready>.001;d.scale.setScalar(Math.max(.001,ready));
-  d.position.set(-.213,.347+.012*breath-raise,.542);
+  d.position.set(-.095,.377+.012*breath-raise,.516);
   d.rotation.set(-.19+.052*breath,.06*sweep,.041*breath,'YXZ');
   p.cap.rotation.x=2.24*sm(.55,1,w);
   // Project geographic north into the inclined dial plane, including the
@@ -168,20 +195,8 @@ function frameFieldPose33(dt,kind,u=0){
   const ax=V(1,0,0).applyQuaternion(q),az=V(0,0,1).applyQuaternion(q);
   p.needle.rotation.y=Math.atan2(az.x,-ax.x)+.26*sin(15*t)*Math.exp(-8*t);
   d.updateMatrix();
-  right=V(-.149,-.126,-.033).applyMatrix4(d.matrix);
-  left=V(.228,.063,-.071).applyMatrix4(d.matrix)
+  right=V(-.169,-.133,-.064).applyMatrix4(d.matrix);
+  left=V(.309,.013,-.059).applyMatrix4(d.matrix)
  }
- for(const a of arms){
-  const s=a.side,salute=shade&&s<0;
-  const shoulder=V(s*(salute?.433:.34),salute?.672:.539,salute?.129:shade?.027:draw||reading?.091:.132);
-  const goal=s<0?right:left;
-  const guide=salute?V(-1.4,-.71,.225):V(s*.99,-.95,-.34);
-  const jointAt=bend(shoulder,goal,guide,salute?.353:.299);
-  const point=a.paw.position.clone().lerp(goal,w),elbow=a.elbow.clone().lerp(jointAt,w);
-  const arc=sin(PI*w);
-  point.x+=s*(salute?.144:.083)*arc;point.z+=.043*arc;
-  elbow.x+=s*.064*arc;
-  dressArm(a,a.shoulder.clone().lerp(shoulder,w),elbow,point);
-  if(salute)a.paw.rotation.z+=1.16*w
- }
+ for(const a of arms)reachArm351(a,a.side<0?right:left,w,shade&&a.side<0)
 }
