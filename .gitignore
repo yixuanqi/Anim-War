@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/testp3.cjs
+*.log
+.DS_Store
+Thumbs.db
