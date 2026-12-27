@@ -276,6 +276,11 @@ function buildStockade32(){
   crate(x,0,z,1.42,1.1,1.4,x<6?0xb37a42:0x8e8b4c);
   crate(x,1.16,z,1.42,1.06,1.4,z<5?0x8e8b4c:0xb37a42)
  }
+ // Timber packing boards close the narrow sight tunnels between crates
+ // and support the top tier. They stay inside the original walk footprint.
+ box(yard,6,1.11,5,.10,2.22,2.99,beam,.006);
+ box(yard,6,1.11,5,2.99,2.22,.12,beam,.006);
+ box(yard,6,1.13,5,2.94,.066,2.94,oak,.005);
  block(6,5,3,3,2.25);contact(X+6,Z+5,2.1,2.1);
  // Requisitioned farm shelter and striped checkpoint.
  const canopy=roof(11,-10.5,8.74,9.78,4.18,1.28,true);

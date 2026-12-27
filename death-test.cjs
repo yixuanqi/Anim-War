@@ -62,7 +62,7 @@ async function fixture(){
    assert(!life.field31.cache&&!life.field31.captive&&!life.field31.drops.length);
    assert.equal(life.field31.captures,0);
    assert(front31.ai.units.every(e=>e.hp===80&&e.mode==='patrol'));
-   assert.equal(rig.rot,0);assert.equal(player.x,0);assert.equal(player.z,16);
+   assert.equal(rig.rot,0);assert.equal(player.x,0);assert.equal(player.z,27);
    assert.equal(save().lastJourney.reason,'重伤失血');assert(!save().lastJourney.trail);
    assert(!save().ending);queue.shift()(3000);assert.equal(queue.length,1)
   },

@@ -256,14 +256,15 @@ function trace3(origin,dir,limit,actors=true){
   }
  }
  shotRay.set(origin,dir);shotRay.near=.022;shotRay.far=d;
- const hit=shotRay.intersectObjects(c.range?c.scenery:c.physical,false)[0];
+ const hit=c.range?shotRay.intersectObjects(c.scenery,false)[0]:c.cast353(origin,dir,d);
  if(hit&&hit.distance<d-.001){
   d=hit.distance;tg=null;kind=hit.object.userData.impact||'wood';
   if(hit.object===c.landMesh)kind='dirt';
  }
  const guard=actors&&!c.range&&soldierRay31(origin,dir,d);
  if(guard){d=guard.d;kind='metal'}
- return {d,tg,norm,kind,enemy:guard?.enemy||null,head:!!guard?.head,p:origin.clone().addScaledVector(dir,d)}
+ return {d,tg,norm,kind,enemy:guard?.enemy||null,head:!!guard?.head,p:origin.clone().addScaledVector(dir,d),
+  source:!guard&&kind!=='air'?hit?.source:null}
 }
 function fieldShot3(sight,dir){
  const muzzle=muzzleWorld(),start=hero.position.clone();
@@ -278,13 +279,21 @@ function fieldShot3(sight,dir){
   const hit=trace3(a,v.normalize(),len-.001);
   return hit.kind==='air'?null:hit
  }
- const block=beyond?first(start,point):first(start,muzzle)||first(muzzle,point);
+ const shoulder=!beyond&&first(start,muzzle);
+ const block=beyond?first(start,point):shoulder||first(muzzle,point);
  // A different guard can intercept a shot. If both rays reach the selected
  // guard, use the exact part visible under the reticle for damage.
  const result=block&&(!sight.enemy||block.enemy!==sight.enemy)?block:sight;
  const dist=muzzle.distanceTo(result.p);
- const blocked=!result.enemy&&result.kind!=='air'&&(!!sight.enemy||dist<1.6);
- return {result,dist,blocked}
+ // A deliberate near-wall hit is not obstruction. A nearer surface can
+ // intercept a shot at scenery as well as at an actor. This tiny tolerance
+ // applies to the hint only; damage always uses the actual first contact.
+ const sameSurface=block&&block.source!=null&&block.source===sight.source&&result.p.distanceToSquared(point)<=.02*.02;
+ const blocked=!!block&&!result.enemy&&!sameSurface;
+ const segment=beyond?'direct':shoulder?'shoulder':'barrel';
+ const reason=blocked?(shoulder||beyond||dist<1.6?'muzzle':'cover'):
+  result.enemy&&result.enemy!==sight.enemy?'intercept':result.kind==='air'?'miss':'direct';
+ return {result,dist,blocked,segment,reason}
 }
 function releaseShot(){
  const c=combat,w=gunData(),pending=c.queued;
@@ -311,7 +320,8 @@ function releaseShot(){
  const damage=Math.round(w.power*clamp(1-.6*Math.max(0,dist/w.range-1),.35,1));
  const id=c.course.targets.indexOf(result.tg);
  const correct=!c.challenge||id===c.challenge.order[c.challenge.seq.length];
- c.lastShot={index:id,ring,dist,pt:result.p,damage,correct,blocked,head:result.head};c.shotTime=1.32;
+ c.lastShot={index:id,ring,dist,pt:result.p,damage,correct,blocked,head:result.head,
+  reason:pending.field?.reason,segment:pending.field?.segment};c.shotTime=1.32;
  if(c.range)registerRound(id,ring,correct);
  else {playerShot31(result,damage);scopeHit33(pending.scoped);remember()}
 }
@@ -324,6 +334,7 @@ function prepBarrel(){
  });
  c.landMesh=scene.children.find(o=>o.isMesh&&o.material.map?.image===linen);
  if(c.landMesh)c.physical.push(c.landMesh);
+ c.cast353=makeCover353();
  c.scenery=c.physical.slice();
  c.course.root.traverse(m=>{
   if(!m.isMesh||m.material===contourMat||c.course.targets.some(t=>t.face===m.parent))return;

@@ -31,10 +31,13 @@
   "rangeprops.js",
   "shotfx.js",
   "marksman.js",
+  "cover353.js",
   "combat3.js",
   "sentry31.js",
+  "awareness353.js",
   "patrol31.js",
   "field31.js",
+  "fire353.js",
   "escape32.js",
   "ending32.js",
   "skills33.js",
@@ -60,5 +63,6 @@
   "animation351.js",
   "stage352.js",
   "studio351.js",
+  "diagnostics353.js",
   "travel3.js"
 ]

@@ -38,6 +38,13 @@ body.mouseLook>:not(#field),body.mouseLook>:not(#field) *{pointer-events:none!im
 #reticle i:nth-child(3),#reticle i:nth-child(4){height:9px;width:3px;left:-1.5px}
 #reticle i:nth-child(3){top:auto;bottom:var(--gap)}#reticle i:nth-child(4){top:var(--gap)}
 #reticle b{width:4px;height:4px;top:-2px;left:-2px;border-radius:50%;background:#fff7ae}
+#cover353,#contact353{position:absolute;pointer-events:none;z-index:2}
+#cover353{top:calc(50% - 52px);left:50%;transform:translateX(-50%);background:#342517df;color:#ffda82;border-radius:12px;padding:2px 9px;font-size:clamp(11px,1.56vmin,14px);font-weight:700;white-space:nowrap;text-shadow:0 1px #37220c}
+#cover353:after{content:"";position:absolute;left:calc(50% - 9px);bottom:-5px;background:#ffbf47;width:18px;height:3px;border-radius:3px;box-shadow:0 1px 2px #31220b}
+#cover353.compact353{top:calc(50% - 28px);background:transparent;padding:0}
+#contact353{width:0;height:0;filter:drop-shadow(0 1px 1px #1b140b)}
+#contact353:before,#contact353:after{content:"";position:absolute;left:-7px;top:-1.5px;width:14px;height:3px;background:#ffbf47;border-radius:2px;transform:rotate(45deg)}
+#contact353:after{transform:rotate(-45deg)}
 #pulseHit{top:50%;transform:translate(-50%,-50%);opacity:0;color:#ffeb8a;text-shadow:0 0 3px #311;font-weight:900;font-size:32px}
 #roundText{top:calc(50% - 85px);font-weight:850;color:#fffcec;text-shadow:0 2px 2px #412817,0 -1px 3px #412817;white-space:nowrap;font-size:18px;opacity:0}
 #roundText.bull{color:#ffeb82;font-size:20px}

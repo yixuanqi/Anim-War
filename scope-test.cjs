@@ -33,7 +33,8 @@ async function check(){
   assert.equal(c.lastShot?.enemy,g.id);
   assert.equal(c.lastShot.damage,80);assert.equal(g.hp,0)
  }
- awake();selectGun(2);pump(1);assert.equal(c.weapon,2);
+ // A 15 m observation must never pass the 20 m threshold.
+ place(player,0,16);awake();selectGun(2);pump(1);assert.equal(c.weapon,2);
  setAim(true);
  place(e,0,1);pointAt(e);pump(2.3);
  assert.equal(book.sniper,0,'too close');
@@ -41,7 +42,8 @@ async function check(){
  place(player,farm.x,farm.z+13);place(e,farm.x,farm.z-13);
  pointAt(e);pump(2.3);
  assert.equal(book.sniper,0,'tracked through farmhouse');
- place(player,0,16);place(e,0,-9);pointAt(e);pump(.72);
+ // Begin outside the new long-range observation band so the sentry keeps moving.
+ place(player,0,22);place(e,0,-9);pointAt(e);pump(.72);
  assert(reticle33.seconds>.25&&reticle33.seconds<1.5);
  setAim(false);pump(.55);assert.equal(reticle33.seconds,0);
  setAim(true);pointAt(e);

@@ -3,7 +3,7 @@ const canvas=$('#field'), renderer=new T.WebGLRenderer({canvas,antialias:true,al
 let quality=0,slowFrames=0,fastFrames=0;
 const down=new Set(),input={mx:0,mz:0},params={sound:true,run:false,carry:true,crouch:false};
 const vAngle=x=>Math.atan2(sin(x),cos(x));
-const start={x:0,z:16};
+const start=Object.freeze({x:0,z:27});
 const player={x:start.x,z:start.z,heading:PI,y:land(start.x,start.z)};
 const rig={rot:0,targetRot:0,pitch:.082,targetPitch:.082,zoom:1,wanted:1,t:0,dist:6.3,dress:0,zoomW:1,angleW:0,drag:false};
 let portrait=false,active=false,dressing=false,prior=null,clock=0;
@@ -24,8 +24,8 @@ function homeView(){
  rig.targetRot=indoors()?0:player.heading-PI;rig.targetPitch=indoors()?.49:.082;rig.wanted=1;
 }
 function reset(){
- Object.assign(player,{x:0,z:16,y:land(0,16),heading:PI});
- hero.position.set(0,player.y,16);hero.rotation.y=PI;
+ Object.assign(player,{...start,y:land(start.x,start.z),heading:PI});
+ hero.position.set(start.x,player.y,start.z);hero.rotation.y=PI;
  motion.move=motion.run=motion.p=0;params.crouch=false;params.run=false;
  rig.rot=rig.targetRot=0;rig.pitch=rig.targetPitch=.082;rig.zoom=rig.wanted=1;rig.dist=sightDistance();rig.rise=0;
  updateToggles();motion.x=motion.z=0;

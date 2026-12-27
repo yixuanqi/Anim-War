@@ -174,7 +174,8 @@ async function exercise(saved){
  console.log('PASS daytime detection, night, camp light, crouch, pursuit, search, return and alert save');
  Object.assign(player,origin);place(origin.x,origin.z);life.time=startTime;
  const earsOnly=makePatrol31();
- earsOnly.noise(player.x,player.z,35);
+ // Keep a known sound inside the 35 m radius regardless of spawn.
+ earsOnly.noise(0,16,35);
  simulate(earsOnly,.2);
  assert.equal(earsOnly.units[0].mode,'search','gunfire produced no investigation');
  assert(!earsOnly.units[0].sees,'noise granted instant sight');
@@ -207,7 +208,8 @@ async function exercise(saved){
  // Walk the player down the opening road rather than forcing an alert.
  selectGun(1);pump(.8);
  key('KeyW');
- until(()=>player.z<6,10,'could not walk toward the patrol');
+ // Stop at rifle distance. The guard now starts approaching earlier.
+ until(()=>gapTo(guard)<9,17,'could not walk toward the patrol');
  lift('KeyW');
  until(()=>guard.mode==='aim'&&guard.windup>0,14,'no visible wind-up before firing');
  const previous=life.hp;
@@ -224,7 +226,7 @@ async function exercise(saved){
  const hp=guard.hp,ammo=totals();
  requestShot();pump(.35);
  assert.equal(combat.lastShot?.enemy,guard.id,'ray hit a different target');
- assert(guard.hp<hp&&guard.hp>0,'rifle body shot failed to injure the guard');
+ assert(!combat.lastShot.head&&guard.hp===hp-55&&guard.hp>0,'rifle body shot failed to injure the guard');
  assert.equal(totals()[1],ammo[1]-1,'incorrect ammunition cost');
  setAim(false);
  const rounds=totals(),bag={...life.bag};

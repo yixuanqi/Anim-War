@@ -19,7 +19,7 @@ async function check(){
   if(padID===null)stick.onpointerdown(pointer);
   else stick.onpointermove(pointer)
  };
- assert.equal(player.z,16);assert.equal(player.x,0);
+ assert.equal(player.z,27);assert.equal(player.x,0);
  const points=[[1,6],[-4,-10],[-17,-13],[-24,-17],[-28,-33],[-29,-40],[-29,-51],[-31,-62],[-20,-70],[-20,-81],[-16,-91],[-14,-103],[-15,-108],[-32,-117],[-42,-131],[-38,-140],[-38,-150],[-43,-159],[-39,-169],[-16,-177],[-9,-181],[0,-185],[0,-189]];
  for(let [x,z,duck=false] of points){
   if(params.crouch!==duck)$('#duck').click();

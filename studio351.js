@@ -1,7 +1,7 @@
 // A separate boot path. No village generation, player input, clocks or save handling.
 function bootStudio351(){
  document.body.classList.add('studioMode351');
- document.title='归途 · 角色动作检验场 P3.5.2';
+ document.title='归途 · 角色动作检验场 P3.5.3';
  const studio=$('#studio351'),host=$('#canvasHost351');
  studio.hidden=false;host.append(canvas);
  window.removeEventListener?.('resize',fit);

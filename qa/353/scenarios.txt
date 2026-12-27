@@ -1,0 +1,110 @@
+baseline awareness
+lane false {
+  near: 16.763090738617073,
+  begin: 1.4666666666666666,
+  seen: Infinity,
+  hot: Infinity
+}
+lane true {
+  near: 16.763090738617073,
+  begin: 1.4666666666666666,
+  seen: Infinity,
+  hot: Infinity
+}
+stone while in sight search true false
+PASS P3.5.2 reproduction: lane / lure / abandoned search
+release awareness 30
+lane false {
+  near: 23.91029170540854,
+  begin: 1.4666666666666666,
+  seen: 1.5,
+  hot: 6.8999999999999995
+}
+lane true {
+  near: 23.91029170540854,
+  begin: 1.4666666666666666,
+  seen: 1.5,
+  hot: 5.833333333333333
+}
+stone while in sight chase false true
+PASS V1-V3 30 {
+  '2': 0.4666666666666667,
+  '8': 1.3666666666666667,
+  '14': 1.7666666666666666,
+  '18': 2.533333333333333,
+  '22': 4.666666666666667
+} aim 2.0666666666666664 side 1.4333333333333333
+PASS rear, 30s cover, night, low profile, weather and brief exposures
+PASS new start, saved sound uncertainty, 10 paired searches, local help 0.5666666666666667
+release awareness 60
+lane false {
+  near: 23.953625038741922,
+  begin: 1.4666666666666666,
+  seen: 1.4833333333333334,
+  hot: 6.8999999999999995
+}
+lane true {
+  near: 23.953625038741922,
+  begin: 1.4666666666666666,
+  seen: 1.4833333333333334,
+  hot: 5.816666666666666
+}
+stone while in sight chase false true
+PASS V1-V3 60 {
+  '2': 0.45,
+  '8': 1.35,
+  '14': 1.75,
+  '18': 2.5166666666666666,
+  '22': 4.65
+} aim 2.0666666666666664 side 1.4
+PASS rear, 30s cover, night, low profile, weather and brief exposures
+PASS new start, saved sound uncertainty, 10 paired searches, local help 0.55
+baseline cover
+direct wall first contact z -125.70 separation 0.000 blocked true
+intermediate bags first contact z -125.69 separation 23.275 blocked false
+PASS P3.5.2 near false positive, distant false negative and sandbag eye-line mismatch reproduced
+release cover 30
+direct wall first contact z -125.70 separation 0.000 blocked false
+intermediate bags first contact z -125.69 separation 23.275 blocked true
+second row first contact z -139.03 separation 9.774 blocked true
+clear post first contact z -148.62 separation 0.000 blocked false
+chest first contact z -125.75 separation 6.007 blocked true
+head first contact z -131.42 separation 0.000 blocked false
+PASS W2 accurate silhouette samples 62
+PASS stacked crate coverage and 96 independent mesh comparisons
+PASS W3 preview and trigger 336 blocked 160 moving 112
+release cover 60
+direct wall first contact z -125.70 separation 0.000 blocked false
+intermediate bags first contact z -125.69 separation 23.275 blocked true
+second row first contact z -139.03 separation 9.774 blocked true
+clear post first contact z -148.62 separation 0.000 blocked false
+chest first contact z -125.75 separation 6.007 blocked true
+head first contact z -131.42 separation 0.000 blocked false
+PASS W2 accurate silhouette samples 62
+PASS stacked crate coverage and 96 independent mesh comparisons
+PASS W3 preview and trigger 336 blocked 161 moving 112
+baseline fire
+F1 guard 0 shots 5 into cover 5 response null hp 72
+F1 guard 8 shots 5 into cover 5 response null hp 72
+F3 aligned shooter, ally and player 1 shots, player hp 51 ally hp 80
+PASS baseline detected repeated wall shots and firing through a teammate
+release fire 30
+F1 guard 0 shots 0 into cover 0 response 0 hp 72
+F1 guard 8 shots 4 into cover 0 response 0 hp 41
+F3 aligned shooter, ally and player 0 shots, player hp 72 ally hp 80
+PASS F2/F3 100 blocked releases and 100 ally intercepts, recovery, windup and sidestep, volley gap 0.39999999999999997
+release fire 60
+F1 guard 0 shots 0 into cover 0 response 0 hp 72
+F1 guard 8 shots 4 into cover 0 response 0 hp 41
+F3 aligned shooter, ally and player 0 shots, player hp 72 ally hp 80
+PASS F2/F3 100 blocked releases and 100 ally intercepts, recovery, windup and sidestep, volley gap 0.39999999999999997
+release journey 30
+PASS V6 start, return, fresh journey, before/after controls
+PASS R3 no first-frame shot on load, no active clock in inventory
+PASS V4 clear/storm/mist seconds [ 1.3666666666666667, 1.5333333333333332, 1.6 ] wheat and impact-only clue
+PASS S2 40 searches, max idle 0.03333333333333333 max step 0.06533333333334612
+release journey 60
+PASS V6 start, return, fresh journey, before/after controls
+PASS R3 no first-frame shot on load, no active clock in inventory
+PASS V4 clear/storm/mist seconds [ 1.35, 1.5333333333333332, 1.5833333333333333 ] wheat and impact-only clue
+PASS S2 40 searches, max idle 0.016666666666666666 max step 0.03266666666668079

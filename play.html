@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><!--
-/*LICENSE*/--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#65c4ef"><title>归途 · 回家的路 P3.5.2</title>
+/*LICENSE*/--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#65c4ef"><title>归途 · 回家的路 P3.5.3</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#98ddfa;color:#543524;font:16px system-ui,'Microsoft YaHei',sans-serif;touch-action:none;--edge:clamp(18px,2.7vw,47px)}
@@ -113,7 +113,7 @@ window.onerror=(m)=>{let n=document.querySelector('#loading');n.hidden=false;n.q
 (function(localStorage){
 /*GAME*/
 })( (()=>{
- if(['escape','weather','front','studio'].some(key=>new URLSearchParams(location.search).get(key)==='1')){
+ if(['escape','weather','front','studio','debug353'].some(key=>new URLSearchParams(location.search).get(key)==='1')){
   const memory=new Map();
   return {getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k)}
  }

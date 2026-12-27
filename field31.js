@@ -37,7 +37,7 @@ function loadField31(){
  const f=front31,data=life.field31??=freshField31();
  f.ai.restore(data.guards);
  f.actors.forEach((a,i)=>{
-  a.fire=a.hurt=a.shots=0;a.lock=null;a.down=f.ai.units[i].hp>0?0:1
+  a.fire=a.hurt=a.shots=a.volley353=0;a.lock=null;a.down=f.ai.units[i].hp>0?0:1
  });
  f.grace=data.guards?2.8:0;f.flash=f.hit=f.close=0;f.outsideTime=life.time;f.near=null;
  f.engaged=false;f.banner=0;f.flashText='';
@@ -61,7 +61,11 @@ function soldierRay31(o,d,limit){
  for(const e of front31.ai.units){
   const actor=front31.actors[e.id].actor;
   if(e.hp<=0||!actor.root.visible)continue;
-  // Bounding spheres on each rigid part reject most rays before triangle tests.
+  // Broad phase around the last displayed root, including ears and pack.
+  // Skip all joint transforms when even the full figure misses the ray.
+  const p=actor.root.position,dx=p.x-o.x,dy=p.y+1.35-o.y,dz=p.z-o.z;
+  const t=clamp(dx*d.x+dy*d.y+dz*d.z,0,limit);
+  if(sq(dx-t*d.x)+sq(dy-t*d.y)+sq(dz-t*d.z)>sq(2.2))continue;
   actor.root.updateWorldMatrix(true,true);
   ray.far=limit;
   const hit=ray.intersectObjects(actor.hitMeshes,false)[0];
@@ -90,36 +94,51 @@ function playerShot31(result,damage){
   f.hit=1.15;f.flashText=(e.hp<=0?'击倒':result.head?'要害命中':'命中')+'  −'+actual;
   combat.lastShot.enemy=e.id;combat.lastShot.damage=actual
  }else if(combat.lastShot.blocked){
-  f.hit=.85;f.flashText='子弹被挡住了'
+  f.hit=.85;f.flashText=combat.lastShot.reason==='muzzle'?'枪口被挡':'子弹击中掩体'
  }
- f.ai.noise(player.x,player.z,[19,36,45][combat.weapon])
+ f.ai.noise(player.x,player.z,[19,36,45][combat.weapon],null,result.kind==='air'?null:result.p)
 }
 function playerPoint31(){
  return V(player.x,player.y+1.35-.39*motion.low,player.z)
 }
-function enemyFire31(e){
+function enemyFire31(e,committed){
  const f=front31;
- if(e.hp<=0||f.grace>0||combat.range||indoors()||inBarn32()||life.field31.captive&&!life.field31.captive.armed||mercy32()||isDead32()||!active)return;
- const a=f.actors[e.id],start=V(e.x,e.y+1.38,e.z),to=playerPoint31();
+ // A separate patrol simulation must never fire the live actor's gun.
+ if(f.ai?.units[e.id]!==e)return;
+ const a=f.actors[e.id],lockedPoint=committed||a.lock;
+ if(f.collect353){f.collect353.push([e,lockedPoint]);return}
+ const cancel=()=>{e.cooldown=e.windup=0;a.lock=null};
+ if(e.hp<=0||!e.sees||!e.hot||e.mode!=='aim'||f.grace>0||combat.range||indoors()||
+  friendly35()||inBarn32()||life.field31.captive&&!life.field31.captive.armed||mercy32()||
+  isDead32()||!active)return cancel();
+ const start=V(e.x,e.y+1.38,e.z),to=playerPoint31();
  const from=a.actor.muzzle();
  const dist=start.distanceTo(to);
- // The enemy commits just before the shot. Sidestepping afterwards works.
- const aim=(a.lock||to).clone();a.lock=null;
- const attempt=++a.shots;
- const miss=attempt===1&&dist>7||attempt%5===0;
- const spread=(miss?1.28:.065+.009*dist)*(1+.36*motion.run);
- const dx=to.x-start.x,dz=to.z-start.z;
+ const aim=(lockedPoint||to).clone(),distance=start.distanceTo(aim);
+ // Confirm against the freshly posed muzzle, including somebody walking
+ // into the lane *after* the shooter decided to fire.
+ const units=f.ai.units;
+ if(!segmentClear353(start,from)||!segmentClear353(from,aim)||
+   !segmentClear353(from,to)||allyInLane353(e,units,start,from,true)||
+   allyInLane353(e,units,from,aim,true))return cancel();
+ if(units.some(other=>other!==e&&squad353(other)===squad353(e)&&f.actors[other.id].volley353>0)){
+  // Keep the original lock and allow the other rifle's cue to finish.
+  a.lock=aim;e.windup=.96;e.cooldown=0;return
+ }
+ const attempt=a.shots+1;
+ const miss=attempt===1&&distance>7||attempt%5===0;
+ const spread=(miss?1.28:.065+.009*distance)*(1+.36*motion.run);
+ const dx=aim.x-start.x,dz=aim.z-start.z;
  const sign=attempt%2?1:-1;
- aim.x+=sign*spread*dz/Math.max(1,dist);aim.z-=sign*spread*dx/Math.max(1,dist);
+ aim.x+=sign*spread*dz/Math.max(1,distance);aim.z-=sign*spread*dx/Math.max(1,distance);
  if(!miss)aim.y+=.09*sin(attempt*5);
  const dir=aim.clone().sub(from).normalize();
- const obstruction=from.clone().sub(start),len=obstruction.length();
- const near=trace3(start,obstruction.normalize(),len,false);
  const t=Math.max(.01,to.clone().sub(from).dot(dir)),closest=from.clone().addScaledVector(dir,t);
  const hits=closest.distanceTo(to)<.55;
- const result=near.kind!=='air'?near:trace3(from,dir,hits?t:Math.min(t+19,54),false);
+ const result=trace3(from,dir,hits?t:Math.min(t+19,54),false);
+ if(allyInLane353(e,units,from,result.p,true))return cancel();
  const struck=hits&&result.kind==='air';
- a.fire=1;
+ a.shots=attempt;a.lock=null;a.fire=1;a.volley353=.35;
  playShotFx(1,from,start,result.p,struck?'air':result.kind);
  f.ai.noise(e.x,e.z,18,e);
  if(!struck)return;
@@ -188,7 +207,12 @@ function tickField31(dt){
   const p=f.actors[e.id].before;
   p.x=e.x;p.z=e.z;p.yaw=e.yaw
  }
+ // Decisions precede separation and animation. Resolve all pending rounds
+ // together after posing the entire squad, retaining the original lock.
+ const volley=[];
+ f.collect353=volley;
  f.ai.tick(dt);
+ f.collect353=null;
  if(isDead32())return;
  // Advance each visible skeleton on the same clock as the patrol. Neither
  // the barn HUD nor the throttled farmhouse window pass owns animation time.
@@ -198,12 +222,18 @@ function tickField31(dt){
   if(e.mode==='aim'&&e.windup>.57){if(!a.lock)a.lock=playerPoint31()}
   else a.lock=null;
   a.hurt=Math.max(0,a.hurt-dt*3.7);a.fire=Math.max(0,a.fire-dt*6.2);
+  a.volley353=Math.max(0,(a.volley353||0)-dt);
   if(e.hp===0)a.down=Math.min(1,a.down+dt*1.35);
   const d=Math.hypot(e.x-focus.x,e.z-focus.z);
   if(d>=80||a.down>=1)continue;
   const pitch=home?0:Math.atan2(player.y-.39*motion.low-e.y,Math.max(1,d));
-  a.actor.step(dt,{mode:e.mode,pitch,fire:a.fire,hurt:a.hurt,down:a.down,
+  a.actor.root.position.set(e.x,e.y,e.z);a.actor.root.rotation.y=e.yaw;
+  a.actor.step(dt,{mode:e.mode,pitch,gaze:e.gaze,fire:a.fire,hurt:a.hurt,down:a.down,
    dx:e.x-p.x,dz:e.z-p.z,yaw:e.yaw,turn:vAngle(e.yaw-p.yaw)})
+ }
+ for(const [shooter,lock] of volley){
+  enemyFire31(shooter,lock);
+  if(isDead32())return
  }
  if(indoors()){
   f.close=0;
@@ -259,7 +289,7 @@ function renderField31(dt){
   if(e.hp<=0)continue;
   if(!show)continue;
   const projected=screenPoint31(V(e.x,e.y+2.9,e.z));
-  const seen=projected&&d<42*watchDistance34()&&segmentObstruction(playerEye,V(e.x,e.y+1.94,e.z))>=1;
+  const seen=projected&&d<42*watchDistance34()&&vision353(playerEye,V(e.x,e.y+1.94,e.z));
   if(seen){
    if(Math.hypot(projected.x-innerWidth/2,projected.y-innerHeight/2)>16){
     placeTag31(a.label,projected);
@@ -298,9 +328,14 @@ function renderField31(dt){
  const count=f.ai.units.filter(e=>e.hp>0&&(north?e.id>=6:e.id<4||isWarden35(e)&&atStockade32(player.x,player.z,7))).length;
  if(peak){
   const d=Math.round(gapTo(peak)),bearing=bearing31(peak);
-  const text={patrol:'巡逻兵',suspect:'正在警觉',search:peak.heard>0&&!peak.hot?'听到动静':'正在搜索',chase:'发现了你',aim:peak.windup>0?'敌方瞄准':'正在交火'};
+  const search=peak.source==='report'?'同伴支援':peak.heard>0&&!peak.hot?'听见动静':
+    peak.subtask==='observe'?'远处观察':'正在搜索';
+  const chase=peak.subtask==='angle'?'敌人换位':peak.subtask==='hold'?'敌人守角':'发现了你';
+  const text={patrol:'巡逻兵',suspect:'正在辨认',search,chase,aim:peak.windup>0?'敌方瞄准':'正在交火'};
   title=bearing+'  '+text[state]+(state==='search'?'':'  ·  '+d+' m');
   sub=({patrol:'蹲伏绕行，或瞄准射击',suspect:'蹲下，退到掩体后',search:'保持安静，离开原地',chase:'拉开距离，切断视线',aim:'横向移动或寻找掩体'})[state];
+  if(state==='search'&&peak.subtask==='flank')sub='留意侧路，安静转移';
+  if(state==='chase'&&peak.cover353)sub='蹲下藏好，留意侧方';
   amount=state==='aim'?peak.windup:peak.alert
  }
  if(state==='patrol'&&!params.carry)sub=innerWidth<851?'点步枪拔枪，或蹲伏绕行':'V 拔枪，或按 C 蹲伏绕行';

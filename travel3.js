@@ -125,6 +125,7 @@ function game(t){
   const center=o.geometry.boundingSphere.center;
   o.visible=sq(center.x-focus.x)+sq(center.z-focus.z)<sq(quality===2?39:68);
  }
+ debugFrame353?.(dt);
  renderer.render(scene,camera);requestAnimationFrame(game)
 }
 async function runP1(){

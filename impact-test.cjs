@@ -26,6 +26,8 @@ async function check(){
   Object.assign(v,{x,z,y:floorAt(x,z),yaw});
   if(v===player){hero.position.set(x,v.y,z);hero.rotation.y=player.heading=yaw}
  }
+ // Same sight geometry as the archived silhouette samples.
+ place(player,0,16,PI);gunCamera(.03,true);
  const point=(x,y)=>V(e.x+x,e.y+y,e.z);
  const sight=p=>sightTrace3(p.clone().sub(camera.position).normalize(),115);
  // Compare a real face, helmet brim, sleeve and the gap between the boots.

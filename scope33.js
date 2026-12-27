@@ -77,6 +77,7 @@ function resetWatch33(){
  Object.assign(reticle33,{watch:null,observed:false,seconds:0,distance:0,probe:0})
 }
 function tickScope33(dt){
+ drawCover353(dt);
  const c=combat,r=reticle33;
  if(r.run!==run32){
   resetWatch33();Object.assign(r,{run:run32,quiet:0,relax:0,exhale:0})
@@ -136,10 +137,11 @@ function tickScope33(dt){
 function paintScope33(hud,rank,tracked,still){
  const r=reticle33,c=combat;
  const low=c.winded||life.energy<14||life.water<24||life.health<35;
- const hint=c.winded?'松开屏息，等待换气':!still?'停稳脚步':
-  tracked&&!r.observed?'跟住目标　'+Math.min(1.5,r.seconds).toFixed(1)+' / 1.5 秒':
+ const hint=c.winded?'松开屏息，等待换气':c.boltDelay>0||c.boltU>=0?'正在拉栓':c.reloadU>=0?'正在换弹':
+  motion.move>=.24?'停稳脚步':!still?'调整瞄准':
+  tracked&&!r.observed?'侦察标记　'+Math.min(1.5,r.seconds).toFixed(1)+' / 1.5 秒':
   tracked&&r.observed&&r.seconds<2.65&&skills33().map?'已在地图记下位置':
-  !rank?r.watch?'距离不足 20 米':'跟住 20 米外的狼兵':
+  !rank?r.watch?'距离不足 20 米':'侦察条件 · 距离 ≥20 米':
   strain34().cold>.28?'手冷 · 靠近火源取暖':strain34().hot>.32?'过热 · 屏息缩短':life.water<24?'口渴 · 喝水有助稳定':life.energy<14?'疲惫 · 屏息缩短':
   life.health<35?'虚弱 · 热食有助恢复':c.hold?'屏息　'+(c.breath*holdSeconds34()).toFixed(1)+' 秒':
   c.fatigue>.18?'奔跑后 · 等呼吸平复':rank>=2&&motion.low>.72?'蹲伏 · 稳定':'呼吸';

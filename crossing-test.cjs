@@ -36,6 +36,17 @@ async function check(){
   let wet=0,arch=false;
   for(const [x,z,duck=false] of waypoints){
    if(params.crouch!==duck)$('#duck').click();
+   if(path==='drain'&&z===-154.5){
+    stick.onpointerup();
+    // Watch for the east sentry to pass towards the pines. By the time
+    // we emerge from the arch he will be walking the other way.
+    const east=front31.ai.units[9],limit=framesRun+fps*36;
+    while(!(east.x>34.8&&east.x<35.5&&sin(east.yaw)>.85)){
+     assert(framesRun<limit,'missed the eastern patrol cycle');
+     tick()
+    }
+    assert(vision353(V(player.x,player.y+1.58,player.z),V(east.x,east.y+1.89,east.z)),'waited for an invisible guard');
+   }
    const prior=framesRun;
    while(Math.hypot(player.x-x,player.z-z)>.72){
     assert(framesRun-prior<fps*38,'stalled '+path+' '+[player.x,player.z]+' -> '+[x,z]);
@@ -69,7 +80,8 @@ async function check(){
  cross('drain',[[37,-143],[37,-154.5,true],[43,-159,true],[46,-164,true],[45,-169,true],[36,-175],[29,-181]]);
  newRun32();
  choose('road');
- // Don't approach them: watch the checkpoint while waiting at the fork.
+ // Stay low while watching the shift from the fork, away from the road patrol.
+ if(!params.crouch)$('#duck').click();
  window.onkeydown({code:'KeyW',preventDefault(){}});
  window.onkeyup({code:'KeyW'});
  const sentry=front31.ai.units[7];

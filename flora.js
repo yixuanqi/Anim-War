@@ -29,6 +29,7 @@ function createFlora(env) {
     }
     g.scale(rx,ry,rz);
     const leaf=env.mesh(parent,g,color,ink);
+    leaf.userData.softSight353=true;
     leaf.position.set(x,y,z);
     return leaf;
   }
@@ -110,9 +111,11 @@ function createFlora(env) {
     trunk(parent,.34,3.76,.04);
     for(let i=0;i<3;i++){
       const y=2.04+i*1.91,r=2.32-i*.5,b=jitter(.10);
-      profile(parent,[[y,.64*r],[y+.12,.91*r],[y+.29,r],[y+.67,.887*r,b],
+      const skirt=profile(parent,[[y,.64*r],[y+.12,.91*r],[y+.29,r],[y+.67,.887*r,b],
         [y+1.16,.672*r,b*.65],[y+2,.468*r,b],[y+2.91,.17*r,b*.7],[y+3.16,.048,b]],
-        12,[0x336745,0x468646,0x77a23e][i],.049,1).rotation.y=i*.39;
+        12,[0x336745,0x468646,0x77a23e][i],.049,1);
+      skirt.userData.softSight353=true;
+      skirt.rotation.y=i*.39;
     }
   }
   function tree(x,z,scale=1,type='oak') {

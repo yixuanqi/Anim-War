@@ -52,13 +52,14 @@ async function check(){
  const listener=copy.units[0];
  place(0,31);
  runFor(copy,.4);
- assert(listener.lastZ===-22&&!listener.sees&&!listener.hot,'sound tracked player after they moved');
+ assert(listener.lastZ===snapshot[0].lastZ&&listener.lastX===snapshot[0].lastX&&Math.hypot(listener.lastX,listener.lastZ+22)<=2&&!listener.sees&&!listener.hot,'sound tracked player after they moved');
  assert(Math.abs(listener.yaw)>1.6,'listener failed to face last sound');
  const struck=laneGuard(-8);
  struck.ai.alertHit(struck.e);
+ const hitEstimate=[struck.e.lastX,struck.e.lastZ];
  struck.ai.noise(player.x,player.z,19);
  struck.ai.noise(1,0,18,struck.ai.units[1]);
- assert(struck.e.hot&&struck.e.mode==='search'&&!struck.e.sees&&struck.e.lastZ===-17,'allied shot displaced the threat');
+ assert(struck.e.hot&&struck.e.mode==='search'&&!struck.e.sees&&struck.e.lastX===hitEstimate[0]&&struck.e.lastZ===hitEstimate[1]&&Math.hypot(struck.e.lastX,struck.e.lastZ+17)<=2,'allied shot displaced the threat');
  runFor(struck.ai,.85);
  assert(struck.e.mode==='aim'&&struck.e.windup<1&&struck.e.sees,'hit guard failed to reacquire attacker');
  console.log('PASS audible shot, saved sound location, damage response and allied gunfire');
@@ -82,7 +83,7 @@ async function check(){
  assert(!e.sees&&!e.hot&&e.mode==='search'&&!e.windup,'gunshot acquired player through house');
  wall.alertHit(e);runFor(wall,.45);
  assert(!e.sees&&e.mode==='search'&&!e.windup,'damage acquired player through house');
- const fresh=makePatrol31();place(0,16);motion.move=motion.run=0;
+ const fresh=makePatrol31();place(start.x,start.z);motion.move=motion.run=0;
  for(let i=0;i<35*fps;i++){
   fresh.tick(dt);
   assert(fresh.units.every(g=>!g.hot&&g.mode==='patrol'),'guard aggro at idle spawn')

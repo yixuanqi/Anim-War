@@ -158,7 +158,7 @@ function makeSentry31(index=0){
   aim=mix(aim,watch?1:mode==='chase'?.46:alert?.24:0,1-Math.exp(-dt*12));
   const a=aim*alive,walk=gait*alive,stride=sin(phase)*walk;
   const bob=.043*walk*cos(phase*2)+.012*sin(2.75*time)*alive;
-  const tilt=clamp(pitch,-.53,.53),scan=sin(time*(alert?3.21:1.34))*(alert?.571:.162)*(1-a)*alive;
+  const tilt=clamp(pitch,-.53,.53),scan=(state.gaze??(sin(time*1.34)*.11))*(1-a)*alive;
   const hip=.694+bob-.066*run-.036*a-.09*hurt-.299*slump;
   body.position.set(-side*.3*slump,hip,-.094*hurt-.25*slump);
   body.rotation.set(.032+.115*run-.164*hurt-.085*fire-.26*slump,

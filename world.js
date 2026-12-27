@@ -300,6 +300,12 @@ function batch(root,parent,dynamic=false){
        }else temp.addScaledVector(normal,ink);temp.toArray(a.e,a.ei);a.ei+=3}
     }
     const indices=g.index?.array, count=indices?indices.length:pos.count;
+    // Keep the source primitive behind each solid triangle without adding
+    // draw calls. Tree crowns and shrubs bend in wind; trunks stay opaque.
+    if(parent===world&&!dynamic){
+     const leaves=!!o.userData.softSight353;
+     (a.parts353??=[]).push({start:a.ii,count,source:o.id,leaves})
+    }
     for(let i=0;i<count;i++){const ix=indices?indices[i]:i;a.i[a.ii++]=ix+start;if(ink>0)a.f[a.fi++]=ix+k}
    }
    o.children.forEach(visit)
@@ -315,6 +321,7 @@ function batch(root,parent,dynamic=false){
    if(isInk||!dynamic&&!a.plank)g.setAttribute('flex34',new T.BufferAttribute(isInk?a.rim:a.flex,1,true));
    const m=new T.Mesh(g,isInk?contourMat:a.plank?plankMat:dynamic?base:landscapeMat);m.castShadow=!isInk&&!a.plank;m.receiveShadow=!!a.plank&&!isInk; if(isInk&&!dynamic){m.userData.ink=true}
    if(a.leafy&&m.castShadow)m.customDepthMaterial=canopyDepth34;
+   if(!isInk&&a.parts353)m.userData.parts353=a.parts353;
    parent.add(m)
   }
   put(a.p,a.i,false);if(a.f.length)put(a.e,a.f,true)
