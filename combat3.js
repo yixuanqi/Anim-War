@@ -146,7 +146,7 @@ function howTo3(){
 }
 function gunImage(i){
  return '<svg class="gun3" viewBox="0 0 99 37" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round"><g stroke="#472e23" stroke-width="2.3">'+(i===0?
- '<path d="M26 7h48v9H56l-4 5H40l-4 13H22l6-19z" fill="#5c5c57"/><path d="M31 17h10l-6 15H24Z" fill="#b56a38"/><path d="M28 10h43" stroke="#b1b4a1"/><path d="M34 6v4m4-4v4M41 16v6h10l2-6"/>':
+ '<path d="M26 7h48v9H56l-4 5H40l-4 13H22l6-19z" fill="#5c5c57"/><path d="M31 17h10l-6 15H24Z" fill="#b56a38"/><path d="M28 10h43" stroke="#b1b4a1"/><path d="M34 6v4m4-4v4m32-7v4M41 16v6h10l2-6"/>':
  '<path d="M30 13h63v5H41l-4 9h-5v-7H19Z" fill="#6b6861"/><path d="M5 19 26 15h9l4 2h31l-5 5-23 1H25L7 31Z" fill="'+(i===2?'#9c5c30':'#c37a41')+'"/><path d="M36 13h20v7H36zm10 8 1 7h7l-1-7M85 13v-3" fill="#797668"/><path d="M10 22l13-3" stroke="#ffd189"/>'+(i===2?'<path d="M39 3h8v2h14V3h8v8h-8V9H47v2h-8Z" fill="#494a42"/><path d="M49 9v5m8-5v5"/><path d="M66 5v4" stroke="#66c9c4"/>':''))
  +'</g></svg>'
 }

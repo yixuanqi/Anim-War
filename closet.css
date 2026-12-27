@@ -1,0 +1,42 @@
+#wardrobe{position:absolute;left:var(--edge);color:#5c3b21;border:1.5px solid #ceb78f;box-shadow:0 3px 0 #85684024,0 7px 22px #77501e0b;background:#fff9eaf5}
+#offold{top:calc(4vh + 90px);font-size:15px;gap:8px;padding:9px 17px;border-radius:26px}
+#wardrobe{top:44%;transform:translateY(-50%);width:clamp(236px,19vw,286px);border-radius:21px;padding:15px 14px 6px}
+body:not(.dressing) #wardrobe,.dressing #offold{display:none}
+.closetTitle{display:flex;align-items:center;font-size:18px;font-weight:800;gap:8px;margin:0 0 14px 6px}
+.closetTitle>svg{color:#a24c28;width:24px;height:24px}
+#close,#reset{border-radius:10px;padding:4px}#close svg{height:19px;width:19px}
+#reset{font-size:13px;color:#876542;margin-left:auto}
+#sizes{display:flex;border-radius:12px;gap:2px;background:#eee3ca;padding:4px}
+#sizes button{border-radius:9px;font-size:14px;height:35px;flex:1;padding:0}
+#sizes button[aria-pressed=true]{background:#5a6837;color:#fffbee;box-shadow:0 2px 2px #44331e27}
+#slots{margin-top:6px}
+.piece{display:flex;align-items:center;gap:2px;height:clamp(60px,7.6vh,80px)}
+.piece+.piece{border-top:1px dashed #ddcea4}
+.pieceName{display:flex;align-items:center;gap:9px;justify-content:flex-start;flex:1;cursor:pointer}
+.pieceName span{display:flex}
+.pieceName svg{width:37px;height:37px}
+.pieceName strong,.pieceName small{display:block;line-height:1.5}
+.pieceName small{font-size:12px;color:#92724e;letter-spacing:1px}
+.pieceName strong{font-size:15px}
+.piece button{width:30px;height:40px;color:#967547;border-radius:13px}
+.piece button svg{width:17px}
+@media(pointer:coarse) and (min-width:960px){.dressing #joy{bottom:4vh}}
+@media(max-width:959px){
+ #offold{top:100px;padding:7px 13px;font-size:14px}
+ .dressing #panel,.dressing #joy{display:none}
+ #wardrobe{width:min(96vw,490px);left:50%;transform:translateX(-50%);top:auto;bottom:max(12px,env(safe-area-inset-bottom));padding:10px 9px 3px;border-radius:17px}
+ #slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4px}
+ .piece{height:56px}.piece:nth-child(2){border:none}
+ .piece button{width:26px;height:44px;padding:2px}.pieceName{gap:4px}.pieceName svg{width:29px;height:29px}
+ .pieceName strong{font-size:13px;white-space:nowrap}.pieceName small{font-size:12px}
+ #sizes button{height:30px}.closetTitle{font-size:16px;margin:0 0 6px 4px}
+}
+@media(max-width:780px){#offold{top:78px}}
+@media(max-width:365px){.pieceName svg{display:none}}
+@media(max-height:570px) and (min-width:571px){
+ #wardrobe{width:202px;left:8px;top:71px;transform:none;bottom:auto;max-height:calc(100vh - 80px);overflow:auto}
+ #slots{grid-template-columns:1fr}
+ .piece{height:44px}.piece:nth-child(2){border-top:1px dashed #ddcea4}
+ .pieceName small{display:none}
+ #sizes button{height:26px}
+}

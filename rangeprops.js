@@ -73,7 +73,8 @@ function createRangeProps(){
   piece.rotation.z=Math.atan2(floorAt(x+.147,line)-floorAt(x-.147,line),.294)
  }
  function ammo(x,z,side){
-  const g=group(fixed,x,land(x,z)-.038,z);g.rotation.y=side*.21;
+  const g=group(fixed,x,land(x,z)-.038,z);
+  g.rotation.y=side*.21;
   const olive=0x77753b,khaki=0xb9aa5e,iron=0x504136;
   timber(g,0,.414,0,1.44,.8,.905,olive);
   timber(g,0,.839,0,1.49,.127,.949,khaki);
@@ -82,7 +83,7 @@ function createRangeProps(){
    timber(g,.49*s,.48,0,.092,.864,.958,iron,.006);
    timber(g,.49*s,.712,.487,.125,.202,.064,0x998163,.007);
    timber(g,.49*s,.717,.53,.073,.072,.032,0xe8bf6c,.004);
-   timber(g,s*.74,.514,0,.093,.124,.342,iron,.006);
+   timber(g,s*.74,.514,0,.107,.078,.37,iron,.01);
   }
   // A stripe with three vertical cartridge stencils.
   for(let i=-1;i<=1;i++){

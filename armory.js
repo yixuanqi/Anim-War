@@ -1,4 +1,4 @@
-// All props share a right-paw anchor at the origin and point along +Z.
+// All props share a right-paw anchor at the origin and point down local +Z.
 let fieldKit;
 function initArmory(){
  if(fieldKit)return;
@@ -18,7 +18,7 @@ function initArmory(){
     v.fromBufferAttribute(p,j).applyMatrix4(m);a.p.push(v.x,v.y,v.z);
     if(!black){v.fromBufferAttribute(n,j).applyMatrix3(norm).normalize();a.n.push(v.x,v.y,v.z);if(g.attributes.color){const rgb=g.attributes.color;a.c.push(rgb.getX(j)*c.r,rgb.getY(j)*c.g,rgb.getZ(j)*c.b)}else a.c.push(c.r,c.g,c.b)}
    }
-   if(g.index)for(let j=0;j<g.index.count;j++)a.i.push(g.index.getX(j)+start);
+   if(g.index)for(let j of g.index.array)a.i.push(j+start);
    else for(let j=0;j<p.count;j++)a.i.push(j+start)
   });
   node.clear();
@@ -36,8 +36,8 @@ function initArmory(){
   m.rotation.y=PI/2;m.position.set(0,y,z);return m
  }
  function pipe(p,c,y,z0,z1,r1,r2=r1,ink=.005){
-  const m=mesh(p,new T.CylinderGeometry(r2,r1,z1-z0,14),c,ink);
-  m.rotation.x=PI/2;m.position.set(0,y,(z1+z0)*.5);return m
+  const m=mesh(p,new T.CylinderGeometry(r2,r1,Math.abs(z1-z0),14),c,ink);
+  m.position.set(0,y,(z1+z0)*.5);m.rotation.x=PI/2;return m
  }
  const source=gun.children.slice(),rifle=group(gun);
  source.forEach(c=>rifle.add(c));
@@ -55,7 +55,7 @@ function initArmory(){
  }
  pipe(carbine,blue,.234,-.14,.38,.059);
  pipe(carbine,dark,.234,-.205,-.095,.078);
- pipe(carbine,dark,.234,.342,.433,.062,.098);
+ pipe(carbine,0x3a3337,.234,.342,.433,.062,.098);
  pipe(carbine,dark,.234,.426,.521,.100);
  pipe(carbine,brass,.234,.478,.49,.102,.102,.001);
  pipe(carbine,0x4facc7,.234,.522,.526,.082,.082,0);

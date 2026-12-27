@@ -18,7 +18,7 @@ if(args.includes('--release')){
  code=parsed.game;
 }else{
  THREE=require('./three.js');
- const sources=read('build3.py').match(/files='([^']+)'/)[1].split(' ').map(f=>f+'.js');
+ const sources=JSON.parse(read('sources.json'));
  if(args.includes('--source'))code=sources.map(read).join('\n');
  else {
   code=read('testp3.cjs');
