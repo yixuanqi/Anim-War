@@ -182,7 +182,7 @@ function updateGuns(dt){
  if(c.boltU>=0&&(c.boltU+=dt/.76)>=1){c.boltU=-1;if(c.reloadNext)loadGun()}
  const show=c.aim&&c.boltU<0&&c.reloadU<0&&c.drawU<0;
  const steady=show&&!c.winded&&(c.steady||down.has('ShiftLeft')||down.has('ShiftRight'))&&motion.move<.24;
- c.breath=clamp(c.breath+dt*(steady?-1/(2.25+life.energy*.027):.28*(level>=3?1.15:1)),0,1);
+ c.breath=clamp(c.breath+dt*(steady?-1/holdSeconds34():.28*(level>=3?1.15:1)),0,1);
  if(!c.breath)c.winded=true;else if(c.breath>.53)c.winded=false;
  c.hold=!!steady;
  c.fatigue=mix(c.fatigue,motion.run*motion.move,1-Math.exp(-dt*(motion.run>.35?3:1.26*settle)));
@@ -219,7 +219,7 @@ function gunCamera(dt,snap){
  camera.position.y=Math.max(camera.position.y,floorAt(camera.position.x,camera.position.z)+.46);
  c.smoothEye=true;
  const deficit=(100-life.health)*.009+Math.max(0,36-life.energy)*.016+Math.max(0,24-life.water)*.018;
- const breath=(1+.58*deficit+c.fatigue*3.3+motion.move*2.9)*(1-.54*motion.low)*(c.hold?.125:1);
+ const breath=(1+strain34().cold*1.45+.58*deficit+c.fatigue*3.3+motion.move*2.9)*(1-.54*motion.low)*(c.hold?.125:1);
  const wide=[.0023,.00155,.00235][c.weapon];
  const sway=(wide+.00065*(1-a))*breath;
  c.wobble=sway;

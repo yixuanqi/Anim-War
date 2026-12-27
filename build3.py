@@ -1,4 +1,4 @@
-"""Build P3.3 using only checked-in sources and the Python standard library."""
+"""Build P3.4 using only checked-in sources and the Python standard library."""
 import json
 from pathlib import Path
 
@@ -20,6 +20,7 @@ PARTS = {
     '<!--RANGE_HUD-->': 'rangehud.html',
     '/*SCOPE33*/': 'scope33.css',
     '/*ATLAS33*/': 'atlas33.css',
+    '/*CLIMATE34*/': 'climate34.css',
     '/*CRAFT33*/': 'fieldcraft33.css',
     '<!--ATLAS33-->': 'atlas33.html',
     '<!--CRAFT33-->': 'fieldcraft33.html',

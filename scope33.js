@@ -140,8 +140,8 @@ function paintScope33(hud,rank,tracked,still){
   tracked&&!r.observed?'跟住目标　'+Math.min(1.5,r.seconds).toFixed(1)+' / 1.5 秒':
   tracked&&r.observed&&r.seconds<2.65&&skills33().map?'已在地图记下位置':
   !rank?r.watch?'距离不足 20 米':'跟住 20 米外的狼兵':
-  life.water<24?'口渴 · 喝水有助稳定':life.energy<14?'疲惫 · 屏息缩短':
-  life.health<35?'虚弱 · 热食有助恢复':c.hold?'屏息　'+(c.breath*(2.25+life.energy*.027)).toFixed(1)+' 秒':
+  strain34().cold>.28?'手冷 · 靠近火源取暖':strain34().hot>.32?'过热 · 屏息缩短':life.water<24?'口渴 · 喝水有助稳定':life.energy<14?'疲惫 · 屏息缩短':
+  life.health<35?'虚弱 · 热食有助恢复':c.hold?'屏息　'+(c.breath*holdSeconds34()).toFixed(1)+' 秒':
   c.fatigue>.18?'奔跑后 · 等呼吸平复':rank>=2&&motion.low>.72?'蹲伏 · 稳定':'呼吸';
  hud.dataset.tone=low?'low':tracked&&!r.observed?'track':c.hold?'calm':'normal';
  hud.dataset.rank=rank;

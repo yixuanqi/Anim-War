@@ -66,7 +66,7 @@ function targets33(){
   if(p.model&&!p.model.visible)continue;
   const d=gapTo(p),offset=Math.abs(vAngle(azimuth33(p)+rig.rot)),post=p.kind==='post';
   const landmark=['mill','church','barn'].includes(p.kind),place=landmark||p.kind==='house';
-  const dist=night?(landmark?32:post?22:18):landmark?90:post?48:place?45:35;
+  const dist=(night?(landmark?32:post?22:18):landmark?90:post?48:place?45:35)*watchDistance34();
   if(d>dist||offset>(d<3.8?PI:d<8?.78:.33))continue;
   const pos=V(p.x,p.y,p.z).project(camera);
   if(d>=4&&(pos.z>1||pos.z< -1||Math.abs(pos.y)>.96||Math.abs(pos.x)>.98))continue;
@@ -83,7 +83,13 @@ function nextSite33(){
  const i=v.list.findIndex(p=>p.id===v.id);
  v.choice=v.list[(i+1)%v.list.length].id;view33(0)
 }
+function blockedSky34(){const w=weather34();return w.cloud>.67||w.mist>.38}
 function calibration33(v){
+ if(blockedSky34()){
+  const p=v.list?.find(p=>p.landmark||p.kind==='bridge'||p.kind==='house'&&life.visits[+p.id.slice(4)]);
+  return p?{method:'地标',clue:p.label+'在你'+compassWord33(azimuth33(p))+'方，记住它的位置。'}:
+    {method:'地标',ready:false,clue:'天光被遮住了，寻找桥、风车、教堂或去过的农舍。'}
+ }
  if(atNight33()){
   const face=v.skyVisible&&Math.abs(vAngle(rig.rot))<.32;
   return {method:'星光',clue:'北极星在北方，是天边有四道光芒的亮星。',ready:face}
@@ -99,7 +105,7 @@ function faceNorth33(){
  const v=survey33;if(!v||v.needle)return;
  if(!v.quiz){
   const q=calibration33(v);
-  if(q.ready===false)return say('转动镜头，先找到北方那颗带十字光芒的星。',2);
+  if(q.ready===false)return say(q.clue,2.7);
   v.quiz={...q,start:clock,from:rig.rot};v.hold=0;view33(0);return
  }
  const q=v.quiz,s=skills33();
@@ -160,7 +166,7 @@ function view33(dt){
  const ready=v.elapsed>=studyTime33();
  const sky=atNight33()?polaris33:daylightVector33(hourOfDay());
  const skyPos=camera.position.clone().addScaledVector(sky,100).project(camera);
- const onSky=v.skyVisible=skyPos.z>0&&skyPos.z<1&&Math.abs(skyPos.x)<.95&&Math.abs(skyPos.y)<.93;
+ const onSky=v.skyVisible=!blockedSky34()&&skyPos.z>0&&skyPos.z<1&&Math.abs(skyPos.x)<.95&&Math.abs(skyPos.y)<.93;
  const h=$('#target33'),dir=$('#fix33');
  h.hidden=true;
  function mark(pos,label){
@@ -187,7 +193,7 @@ function view33(dt){
   else if(onSky)mark(skyPos,atNight33()?'北极星':'太阳');
   title=p?p.label+(p.seen?' · 已记录':'')+(s.nav>=3?'  '+Math.round(p.d)+' 米':''):'环顾四周';
   hint=!s.map?'进农舍按 M 补领绘图纸。':p&&!p.can?'再靠近些，熟练后可在远处测绘。':
-    p?.post?'只记下目击位置，狼兵还会移动。':clue.method==='星光'?'寻找有十字光芒的北极星。':'拖动观察，借'+clue.method+'辨认北方。'
+    p?.post?'只记下目击位置，狼兵还会移动。':clue.ready===false?clue.clue:clue.method==='星光'?'寻找有十字光芒的北极星。':'拖动观察，借'+clue.method+'辨认北方。'
  }
  put('#viewTitle33',title);put('#viewHint33',hint);
  $('#north33').hidden=$('#plot33').hidden=v.needle;

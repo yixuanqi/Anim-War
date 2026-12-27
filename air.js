@@ -38,7 +38,13 @@ function heavens(){
    m.scale.set(rr(4,6),j===0?6.5:rr(2.01,4.39),4.9);m.position.set(4.2*j,m.scale.y*.67,rr(-1.2,1.2))
   }
   if(cloud.position.z<-65&&cloud.position.x>14&&cloud.position.x<61)cloud.position.x+=34;
-  const ref=cloud.position.x;moving.push(t=>cloud.position.x=ref+sin(t*.018)*8)
+  const ref=cloud.position.x,alt=cloud.position.y;
+  moving.push(t=>{
+   const b=skyFX34.dCover.value;
+   cloud.position.x=ref+sin(t*.018+skyFX34.drift34.value*.047)*(8+13*b);
+   cloud.position.y=alt-b*6;
+   cloud.scale.set(1+1.43*b,1+.53*b,1+.81*b)
+  })
  }
  // A tiny flock circles the steeple.
  for(let i=0;i<9;i++){
@@ -58,7 +64,8 @@ function heavens(){
  for(let i=0;i<10;i++){
   const m=new T.Mesh(new T.SphereGeometry(1,10,7),new T.MeshBasicMaterial({color:0xc5c8bf,transparent:true,opacity:.4,depthWrite:false}));scene.add(m);
   moving.push(t=>{const q=(i*.1+t*.063)%1;
-    m.position.set(19.2+q*q*11+sin(8*q),9.2+16*q,-66);m.scale.setScalar(.59+q*2.6);m.material.opacity=.68*(1-q)
+    const draft=skyFX34.breeze34.value;
+    m.position.set(19.2+q*q*(9+12*draft)+sin(8*q),9.2+(16-5*draft)*q,-66+q*3*draft);m.scale.setScalar(.59+q*2.6);m.material.opacity=.68*(1-q)
   })
  }
 }
@@ -87,8 +94,12 @@ function wheat(){
  moving.push(t=>{clock.value=t;if(indoors())foot.value.set(500,0,500);else foot.value.copy(hero.position)});
  mat.onBeforeCompile=s=>{
   s.uniforms.uT=clock;s.uniforms.uPos=foot;
-  s.vertexShader='uniform float uT;uniform vec3 uPos;\n'+s.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=vec3(position);
-   transformed.x+=uv.y*uv.y*(.115*sin(position.x*.8+position.z*.31+uT*1.94)+.086*sin(position.x*2.1+uT*3.1));
+  Object.assign(s.uniforms,skyFX34);
+  s.vertexShader=scalarFX34+'uniform float uT;uniform vec3 uPos;\n'+s.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=vec3(position);
+   float gust34=position.x*.8+position.z*.31-uT*1.94-drift34*1.63;
+   float roll34=(.09+.095*breeze34)*sin(gust34)+.086*sin(position.x*2.1-uT*3.1);
+   float bend34=uv.y*uv.y*(roll34+.36*breeze34);
+   transformed.xz+=vec2(1.,.23)*bend34;transformed.y-=.29*bend34*bend34;
    transformed.y-=uv.y*(1.-smoothstep(.3,1.75,distance(position.xz,uPos.xz)))*.68;`)
  };
  for(const [l,t,r,bottom] of plots){

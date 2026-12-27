@@ -1,5 +1,6 @@
 // One persistent journey. All durations are in game hours throughout.
-const SAVE='homebound.p3.1', capacity=26,departure32=15.25;
+const SAVE='homebound.p3.1',departure32=15.25;
+let capacity=26;
 const supplies={
  pistolBox:['手枪弹盒','拆开后装入腰间弹袋，补充 8 发。'],
  rifleBox:['步枪弹盒','拆开后装入腰间弹袋，补充 10 发。'],
@@ -29,16 +30,16 @@ const two=n=>String(n).padStart(2,'0'), timeStr=t=>two(Math.floor((t*60+1e-5)/60
 const dayPart=h=>h<5?'深夜':h<7?'破晓':h<11?'清晨':h<15?'正午':h<17?'午后':h<19.5?'黄昏':h<22?'夜晚':'深夜';
 const until=h=>(h-hourOfDay()+24)%24||24;
 function units(id){return id==='wood'?2:1}
-function loadOf(obj=life.bag){return Object.entries(obj).reduce((a,[k,n])=>a+units(k)*n,0)}
+function loadOf(obj=life.bag){return (obj===life.bag?spareLoad34():0)+Object.entries(obj).reduce((a,[k,n])=>a+units(k)*n,0)}
 function getQty(id){return life.bag[id]||0}
-function changeQty(id,n){const q=getQty(id)+n;if(q>0)life.bag[id]=q;else delete life.bag[id]}
+function changeQty(id,n){mealChange34(id,n);const q=getQty(id)+n;if(q>0)life.bag[id]=q;else delete life.bag[id]}
 function gains(delta){
  for(const k of ['food','water','energy','health','hp'])life[k]=clamp(life[k]+(delta[k]||0),0,k==='hp'?hpMax():100);
 }
 function eatOne(id){
  const v=supplies[id]?.[2];
  if(!v||!getQty(id))return false;
- changeQty(id,-1);gains(v);
+ swallow34(id);changeQty(id,-1);gains(v);
  if(id==='bandage')life.bleeding=false;
  if(id in cookbook){life.flags.meal=true;life.meals++}
  return true
@@ -48,17 +49,27 @@ function tickLife(hours,mode='idle'){
  if(life.hp<=0){die32(life.bleeding?'重伤失血':'伤重不治');return false}
  const sleep=mode==='sleep',run=mode==='run',walking=mode==='walk';
  while(hours>1e-7){
-  const dh=Math.min(hours,.2),extra=run?1.55:walking?1.16:1;
+  const dh=Math.min(hours,.05),climate=thermalStep34(dh,mode),extra=run?1.55:walking?1.16:1;
   const hungry=life.food<17,thirst=life.water<17,tired=life.energy<14&&!sleep;
-  const harm=(hungry?1.5:0)+(thirst?2:0)+(tired?1.35:0);
+  const harm=climate.health+(hungry?1.5:0)+(thirst?2:0)+(tired?1.35:0);
   const exhausted=life.energy<1&&!sleep;
-  const severe=(life.food<1?2.4:0)+(life.water<1?3.2:0)+(life.health<10?3:0)+(exhausted?1.8:0)+(life.bleeding?5.5:0);
-  const cause=life.bleeding?'重伤失血':life.water<1?'脱水':life.food<1?'饥饿':exhausted?'体力耗尽':'身体衰竭';
+  const severe=climate.hp+(life.food<1?2.4:0)+(life.water<1?3.2:0)+(life.health<10?3:0)+(exhausted?1.8:0)+(life.bleeding?5.5:0);
+  const cause=climate.hp?climate.cause:life.bleeding?'重伤失血':life.water<1?'脱水':life.food<1?'饥饿':exhausted?'体力耗尽':'身体衰竭';
   const safe=life.food>25&&life.water>25;
-  gains({food:-dh*(sleep?1.35:3.45*extra),water:-dh*(sleep?1.55:3.95*extra),energy:dh*(sleep?12:run?-8:walking?-5:-3.55),
+  gains({food:-dh*(sleep?1.35:3.45*extra),water:-dh*((sleep?1.55:3.95*extra)+climate.water),energy:dh*((sleep?12:run?-8:walking?-5:-3.55)-climate.energy),
     health:dh*(harm?-harm:sleep&&safe?1.33:0),hp:dh*(severe?-severe:sleep&&safe?3.5:0)});
   life.time+=dh;hours-=dh;
   if(life.hp<=0){die32(cause);return false}
+  if(rate>1&&!task&&(body34().temp<35||body34().temp>=38.5)){
+   rate=1;say(comfort34(body34().temp)+' · 已恢复正常时间。'+advice34(),4)
+  }
+  if(task?.kind==='wait'||task?.kind==='sleep'){
+   const b=body34(),cold=b.temp<34.65,hot=b.temp>39;
+   if(cold||hot||sleep&&task.stop?.kind==='camp'&&!burnLeft(task.stop)){
+    task.interrupt=cold?'太冷了，先找火源取暖。':hot?'太热了，先换件薄衣服。':'营火熄灭，兔兵醒来了。';
+    return false
+   }
+  }
  }
  return true
 }
@@ -66,7 +77,7 @@ function burnLeft(s){const h=s?(life.burn[s.id]||0)-life.time:0;return h>1e-7?h:
 function stoke(s){
  const left=burnLeft(s),n=left?1:2;
  if(getQty('wood')<n||left>=12)return false;
- changeQty('wood',-n);life.burn[s.id]=life.time+Math.min(12,left+(left?3:6));life.flags.fire=true;return true
+ changeQty('wood',-n);body34().fuel[s.id]=0;(body34().ignited??={})[s.id]=life.time;life.burn[s.id]=life.time+Math.min(12,left+(left?3:6));life.flags.fire=true;return true
 }
 function possible(s,id){
  const [cost,h]=cookbook[id];return burnLeft(s)>=h&&Object.entries(cost).every(([k,n])=>getQty(k)>=n)
@@ -74,7 +85,12 @@ function possible(s,id){
 function prepareMeal(s,id){
  if(!possible(s,id))return false;
  const [cost,h]=cookbook[id];for(const [k,n] of Object.entries(cost))changeQty(k,-n);
- changeQty(id,1);life.flags.cooked=true;return tickLife(h)
+ if(!tickLife(h))return false;
+ if(!burnLeft(s)&&s.kind==='camp'&&!(s.id in life.burn)){
+  for(const [k,n] of Object.entries(cost))changeQty(k,n);
+  say('火被雨浇灭了，食材已收回。');return false
+ }
+ changeQty(id,1);heatMeal34(id);life.flags.cooked=true;return true
 }
 function contents(s){
  const old=life.stores[s.id],daily=s.daily?dayNumber():0;
@@ -99,7 +115,7 @@ function remember(newRun=false){
  storeAmmo();saveField31();
  try{
   const p={x:player.x,z:player.z,heading:vAngle(player.heading),rot:vAngle(rig.targetRot),pitch:rig.targetPitch,carry:survey33?.carry??params.carry,sound:params.sound};
-  writeRun32({life,p,look:{...wearing},lastJourney:lastJourney32},newRun===true);
+  writeRun32({life,p,look:confirmedLook34(),lastJourney:lastJourney32},newRun===true);
  }catch{canSave=false}
 }
 function restore(){

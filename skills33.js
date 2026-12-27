@@ -73,6 +73,9 @@ function mergeCharts33(a,b){
    a.points[i]={...latest,reached:old.reached||p.reached}
   }
  }
+ for(const [i,t] of Object.entries(b.shelters||{})){
+  a.shelters??={};a.shelters[i]=Math.max(a.shelters[i]||0,t)
+ }
  a.pins=a.pins.concat(b.pins).slice(-32);
  a.routes=a.routes.concat(b.routes).slice(-16);
  a.recording=b.recording;a.goal=b.goal;

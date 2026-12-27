@@ -93,7 +93,7 @@ function newRun32(){
  Object.assign(motion,{t:0,low:0,aim:0,armed:0});rig.dress=0;
  refreshScene();reset();loadField31();traceTravel32();
  remember(true);last=0;
- if(drill32)startDrill32();
+ if(drill32)startDrill32();else if(trial34)startWeather34();
  if(paused32){paused32=false;requestAnimationFrame(game)}
 }
 function initEnding32(){
@@ -105,7 +105,7 @@ function initEnding32(){
   if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.code!=='Tab'&&
     !(e.target===$('#newRun32')&&!e.repeat&&['Enter','Space'].includes(e.code)))e.preventDefault()
  },true);
- if(!drill32){
+ if(!drill32&&!trial34){
   window.addEventListener('storage',e=>{
    if((e.key===SAVE||e.key===null)&&!ending32?.stale)ownsRun32()
   })

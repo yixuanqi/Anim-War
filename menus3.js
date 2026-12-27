@@ -31,8 +31,8 @@ function bagMenu(pick){
  const id=chosen,v=supplies[id],ammoKind=boxIds.indexOf(id);
  const stats=['hp','health','food','water','energy'].map(k=>'<div><small>'+statNames[k]+'</small><strong>'+roundStat(k)+(k==='hp'?'<small> / '+hpMax()+'</small>':'')+'</strong><i><b style="width:'+(k==='hp'?100*life.hp/hpMax():life[k])+'%;background:'+({hp:'#d95840',health:'#73a351',water:'#4ba0c0',energy:'#d49336',food:'#c67b42'})[k]+'"></b></i></div>').join('');
  const list=keys.map(k=>'<button class="itemTile '+(k===id?'picked':'')+'" data-key="'+k+'" aria-label="'+labelOf(k)+'">'+itemIcon(k)+'<b>'+getQty(k)+'</b><span>'+labelOf(k)+'</span></button>').join('');
- const slot=v?'<div id="desc">'+itemIcon(id)+'<div><h3>'+labelOf(id)+'</h3><p>'+v[1]+'</p><b>'+(yields(id)||'每件占 '+units(id)+' 格')+'</b></div></div><footer><button id="drop">丢弃一件</button>'+(ammoKind>=0?'<button class="primary" id="unbox">装入弹袋</button>':v[2]?'<button class="primary" id="consume">'+({eat:'吃掉',drink:'喝下',bandage:'包扎'})[v[3]]+'</button>':'')+'</footer>':'<p class="empty">行囊空空，去农舍找点吃的吧。</p>';
- sheet('bag','行军背包','bag','已用 '+loadOf()+' / '+capacity+' 格　·　时间暂停','<div id="stats">'+stats+'</div><p class="advice">健康决定生命上限。吃饱、喝足再睡，恢复得更好。</p><div id="pockets">'+list+'</div>'+slot,()=>{
+ const slot=v?'<div id="desc">'+itemIcon(id)+'<div><h3>'+labelOf(id)+(cookbook[id]?hotFood34(id)?' · 热食':' · 已凉':'')+'</h3><p>'+v[1]+'</p><b>'+(yields(id)||'每件占 '+units(id)+' 格')+'</b></div></div><footer><button id="drop">丢弃一件</button>'+(ammoKind>=0?'<button class="primary" id="unbox">装入弹袋</button>':v[2]?'<button class="primary" id="consume">'+({eat:'吃掉',drink:'喝下',bandage:'包扎'})[v[3]]+'</button>':'')+'</footer>':'<p class="empty">行囊空空，去农舍找点吃的吧。</p>';
+ sheet('bag','行军背包','bag','已用 '+loadOf()+' / '+capacity+' 格　·　时间暂停','<div id="stats">'+stats+'</div>'+comfortPanel34()+'<div id="pockets">'+list+'</div>'+slot,()=>{
   document.querySelectorAll('.itemTile').forEach(b=>b.onclick=()=>bagMenu(b.dataset.key));
   if(!v)return;
   $('#drop').onclick=()=>{const b=$('#drop');b.textContent='确认丢弃';b.onclick=()=>{changeQty(id,-1);remember();bagMenu()}};
@@ -40,7 +40,7 @@ function bagMenu(pick){
    changeQty(id,-1);combat.rounds[ammoKind][1]+=gunBook[ammoKind].cap;remember();bagMenu();say(gunBook[ammoKind].name+'备弹 +'+gunBook[ammoKind].cap)
   };
   if(v[2])$('#consume').onclick=()=>{
-   if(!Object.keys(v[2]).some(k=>life[k]<(k==='hp'?hpMax():100)-.05)){say('现在不需要用这件物品');return}
+   if(!(hotFood34(id)&&body34().temp<36.9||id==='water'&&body34().temp>37.5)&&!Object.keys(v[2]).some(k=>life[k]<(k==='hp'?hpMax():100)-.05)){say('现在不需要用这件物品');return}
    taskStart(v[3],v[3]==='bandage'?2.25:2.65,({eat:'吃',drink:'喝',bandage:'使用'})[v[3]]+v[0],null,id,()=>{
     eatOne(id);say(v[0]+'  ·  '+yields(id))
    })
@@ -70,7 +70,8 @@ function cookMenu(s){
   return '<button class="row recipe" data-meal="'+id+'" '+(!possible(s,id)?'disabled':'')+'>'+itemIcon(id)+'<div><strong>'+labelOf(id)+' <small>'+Math.round(h*60)+' 分钟</small></strong><small>'+ingredient+'</small></div><b>'+(!left?'未点火':left<h?'火候不足':possible(s,id)?'烹饪':'缺料')+'</b></button>'
  }).join('');
  const info=wood<need?'在屋内的柴堆或路边收集干柴。':left>=12?'火已烧得很旺了。':left?'每捆增加 3 小时，最多能烧 12 小时。':'两捆柴可燃烧 6 小时。';
- sheet('fire',s.label,'fire',status,'<div id="fuel">'+itemIcon('wood')+'<div><strong>干柴 ×'+wood+'</strong><small>'+info+'</small></div><button class="primary" id="kindle" '+(wood<need||left>=12?'disabled':'')+'>'+(left?'添柴':'生火')+'</button></div><h3>锅边食谱</h3>'+recipes+(s.kind==='camp'?'<footer><button id="campSleep">铺开睡袋</button></footer>':''),()=>{
+ sheet('fire',s.label,'fire',status,'<div id="fuel">'+itemIcon('wood')+'<div><strong>干柴 ×'+wood+'</strong><small>'+info+'</small></div><button class="primary" id="kindle" '+(wood<need||left>=12?'disabled':'')+'>'+(left?'添柴':'生火')+'</button></div>'+warmOptions34(s)+'<h3>锅边食谱</h3>'+recipes+(s.kind==='camp'?'<footer><button id="campSleep">铺开睡袋</button></footer>':''),()=>{
+  bindWarm34(s);
   $('#kindle').onclick=()=>taskStart('light',2.65,left?'添入干柴':'点燃干柴',s,'wood',()=>{stoke(s);cookMenu(s)});
   for(const b of document.querySelectorAll('[data-meal]'))b.onclick=()=>{
    const id=b.dataset.meal;if(!possible(s,id))return;
@@ -91,7 +92,7 @@ function bedMenu(s){
  if(dawn<=16&&dawn>.25)choices.push([dawn,'睡到清晨']);
  const opts=choices.map(([h,label],i)=>'<button class="row" data-rest="'+i+'" '+(camp&&h>burnLeft(s)+.0001?'disabled':'')+'>'+itemIcon('bed')+'<div><strong>'+label+'</strong><small>'+h.toFixed(1)+' 小时 · 预计恢复 '+Math.round(Math.min(100-life.energy,h*12))+' 精力</small></div><b>'+(now+h>=24?'次日 ':'')+timeStr(life.time+h)+'</b></button>').join('');
  const tip=camp?'露宿时，营火须能烧到醒来。还剩 '+burnLeft(s).toFixed(1)+' 小时。':'睡眠会消耗饱腹和水分，充足时还能恢复生命与健康。';
- sheet('sleep',camp?'营地睡袋':'木床','bed','现在是 '+timeStr(life.time)+'　·　精力 '+roundStat('energy'),'<p class="advice">'+tip+'</p>'+opts+(camp?'<footer><button id="toFire">回到营火</button></footer>':''),()=>{
+ sheet('sleep',camp?'营地睡袋':'木床','bed','现在是 '+timeStr(life.time)+'　·　精力 '+roundStat('energy'),restInfo34(s)+'<p class="advice">'+tip+'</p>'+opts+(camp?'<footer><button id="toFire">回到营火</button></footer>':''),()=>{
   if(camp)$('#toFire').onclick=()=>cookMenu(s);
   for(const b of document.querySelectorAll('[data-rest]'))b.onclick=()=>{
    const h=choices[+b.dataset.rest][0];
@@ -106,14 +107,15 @@ function clockMenu(){
  const moments=[[6.25,'晨曦'],[12,'正午'],[18.25,'晚霞'],[21.5,'星夜']].map(([h,t])=>[until(h),h,t]).sort((a,b)=>a[0]-b[0]);
  const opts=moments.map(([d,h,t],i)=>'<button data-pass="'+i+'"><b>'+t+'</b><small>'+(h<=hourOfDay()?'明日 ':'')+timeStr(h)+'</small></button>').join('');
  sheet('clock','旅途手记','clock','第 '+dayNumber()+' 天　·　'+timeStr(life.time)+'　'+dayPart(hourOfDay()),
- '<button class="openNotes33" id="notesTime33">战地手记　·　辨向　绘图　狙击　›</button><p class="advice">走访了 '+Object.keys(life.visits).length+' 间农舍，享用过 '+life.meals+' 份热食。'+(dayNumber()>=4?'你已经在这里度过三天。':'')+'</p><p>击倒 '+(front31.ai?.units.filter(e=>!e.hp).length||0)+' 名巡逻兵　·　被俘 '+(life.field31?.captures||0)+' 次　·　逃脱 '+(life.field31?.escapes||0)+' 次　·　'+(life.field31?.bridged?'已抵达北岸':'沿村道向北穿过双溪桥')+'</p><h3>原地等到</h3><div class="periods">'+opts+'</div><p class="tip">等待会消耗饱腹、水分和精力。想恢复精力，可以去农舍睡觉。</p><h3>时间流速</h3><div class="periods speeds">'+[1,4,12].map(n=>'<button data-rate="'+n+'" class="'+(rate===n?'primary':'')+'">'+n+' 倍</button>').join('')+'</div><p class="tip">V 收放武器 · G 靶场 · WASD 移动 · Shift 跑 · 拖动环视 · E 互动 · I 背包 · M 地图 · B 换装 · C 蹲伏 · H 隐藏界面</p><footer><button id="newgame">重新开始</button><span>'+(canSave?'本机自动保存':'浏览器未允许本机存档')+'</span></footer>',()=>{
+ forecast34()+'<button class="openNotes33" id="notesTime33">战地手记　·　辨向　绘图　狙击　›</button><p class="advice">走访了 '+Object.keys(life.visits).length+' 间农舍，享用过 '+life.meals+' 份熟食。'+(dayNumber()>=4?'你已经在这里度过三天。':'')+'</p><p>'+(trial34?'天气体验 · 暂停巡逻':'击倒 '+(front31.ai?.units.filter(e=>!e.hp).length||0)+' 名巡逻兵　·　被俘 '+(life.field31?.captures||0)+' 次　·　逃脱 '+(life.field31?.escapes||0)+' 次')+'　·　'+(life.field31?.bridged?'已抵达北岸':'沿村道向北穿过双溪桥')+'</p><h3>原地等到</h3><div class="periods">'+opts+'</div><p class="tip">等待会消耗饱腹、水分和精力。想恢复精力，可以去农舍睡觉。</p><h3>时间流速</h3><div class="periods speeds">'+[1,4,12].map(n=>'<button data-rate="'+n+'" class="'+(rate===n?'primary':'')+'">'+n+' 倍</button>').join('')+'</div><p class="tip">V 收放武器 · G 靶场 · WASD 移动 · Shift 跑 · 拖动环视 · E 互动 · I 背包 · M 地图 · B 换装 · C 蹲伏 · H 隐藏界面</p><footer><button id="newgame">重新开始</button><span>'+(trial34||drill32?'体验进度不保存':canSave?'本机自动保存':'浏览器未允许本机存档')+'</span></footer>',()=>{
   $('#notesTime33').onclick=()=>{panelClose();notebook33()};
+  bindForecast34();
   for(const b of document.querySelectorAll('[data-rate]'))b.onclick=()=>{rate=+b.dataset.rate;panelClose();say('时间流速 ×'+rate)};
   for(const b of document.querySelectorAll('[data-pass]'))b.onclick=()=>{
     const h=moments[+b.dataset.pass][0];
     taskStart('wait',3.95,'等候',null,null,()=>{rate=1;say('第 '+dayNumber()+' 天　·　'+dayPart(hourOfDay()))},{hours:h})
   };
-  $('#newgame').onclick=()=>sheet('reset','重新出发','bag','本机的旅程进度将重置','<p>当前物资、时间和探索记录会清空，装扮也会重置。</p><footer><button id="cancelReset">取消</button><button id="yesReset" class="primary">确认重开</button></footer>',()=>{
+  $('#newgame').onclick=()=>sheet('reset','重新出发','bag',trial34||drill32?'只重置此次体验':'本机的旅程进度将重置','<p>当前物资、时间和探索记录会清空，装扮也会重置。</p><footer><button id="cancelReset">取消</button><button id="yesReset" class="primary">确认重开</button></footer>',()=>{
     $('#cancelReset').onclick=clockMenu;
     $('#yesReset').onclick=()=>newRun32()
   })
@@ -154,7 +156,7 @@ function bootUI(){
  $('#exitDoor').onclick=()=>toSite(insideStops.find(s=>s.kind==='exit'));
  $('#bagButton').innerHTML=itemIcon('bag')+'<span>背包</span>';$('#bagButton').onclick=()=>bagMenu();
  $('#hpPic').innerHTML=itemIcon('heart');$('#healthPic').innerHTML=itemIcon('health');$('#dayPic').innerHTML=itemIcon('clock');
- $('#timeButton').onclick=clockMenu;$('#vitals').onclick=()=>bagMenu();$('#use').onclick=handleAction;
+ $('#feeling34').onclick=()=>bagMenu();$('#timeButton').onclick=clockMenu;$('#vitals').onclick=()=>bagMenu();$('#use').onclick=handleAction;
  $('#mission').onclick=()=>{
    if(routePlan){routePlan=null;still();return}
    const o=objective();if(o.open)o.open();else if(o.s)toSite(o.s)
@@ -208,7 +210,7 @@ function survivalFrame(dt){
  $('#actionBar').hidden=!task;
  if(locked()||combat.range)return;
  put('#date','第 '+dayNumber()+' 天　'+timeStr(life.time)+(rate!==1?' ×'+rate:''));
- put('#place',region()+' · '+dayPart(hourOfDay()));
+ weatherHUD34();
  put('#hpvalue','生命 '+roundStat('hp')+' / '+hpMax());put('#healthvalue','健康 '+roundStat('health'));
  $('#hpbar').style.width=Math.min(100,life.hp/hpMax()*100).toFixed(1)+'%';$('#healthbar').style.width=roundStat('health')+'%';
  if(life.field31?.captive){nearSite=null;return}

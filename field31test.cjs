@@ -109,7 +109,8 @@ async function exercise(saved){
   recover31();
   assert.deepEqual(totals(),remainder,'stash recovered remotely');
   place(cache.x,cache.z);
-  const filler=capacity-loadOf();
+  // This boundary is the space available *after* recovering the confiscated pack.
+  const filler=capacity34({bag:cache.worn34?.bag??2})-loadOf();
   changeQty('apple',filler);
   recover31();
   assert.deepEqual(totals(),saved.rounds,'full bag blocked ammunition recovery');

@@ -5,7 +5,7 @@ function closeGuide(){
 }
 $('#shut').onclick=$('#veil').onclick=closeGuide;
 $('#guide').onclick=()=>guideUp&&!book33?closeGuide():openChart33();
-$('#restart').onclick=()=>{if(life.field31?.captive||isDead32())return;if(fieldDanger31()){closeGuide();say('先甩开追兵才能返回营地');return}breakRoute33();life.room=-1;refreshScene();reset();closeGuide();remember()};
+$('#restart').onclick=()=>{if(life.field31?.captive||isDead32())return;if(fieldDanger31()){closeGuide();say('先甩开追兵才能返回营地');return}breakRoute33();body34().rack=null;life.room=-1;refreshScene();reset();closeGuide();remember()};
 $('#hide').onclick=()=>document.body.classList.add('clean');
 $('#show').onclick=()=>document.body.classList.remove('clean');
 $('#center').onclick=homeView;
@@ -36,18 +36,18 @@ function audioOn(){
 }
 function footfall(x,z){
  if(!params.sound||!noise)return;
+ splash34();
  const a=audioCtx,n=a.createBufferSource(),v=a.createGain(),f=a.createBiquadFilter(),now=a.currentTime;
  n.buffer=noise;f.type='lowpass';f.frequency.value=inPlot(x,z)?1830:760;
  n.connect(f).connect(v).connect(bus);v.gain.setValueAtTime(.0001,now);
  v.gain.exponentialRampToValueAtTime(.37,now+.009);v.gain.exponentialRampToValueAtTime(.001,now+.155);n.start(now,Math.random());n.stop(now+.17)
 }
-function ambience(){
- if(!audioCtx||!params.sound||!wind||!stream)return;
+function ambience(w){
+ if(!audioCtx||audioCtx.state!=='running'||!params.sound||!wind||!stream)return;
  const a=audioCtx,t=a.currentTime;
- wind.gain.setTargetAtTime(indoors()?.007:.045+.024*sin(clock*.55),t,.18);
+ wind.gain.setTargetAtTime(indoors()||inBarn32()?.007:(.038+.019*sin(clock*.55))*(1-.68*w.mist),t,.18);
  stream.gain.setTargetAtTime(indoors()?0:.084*(1-sm(3,18,Math.abs(player.z-river(player.x)))),t,.17);
- if(emberLamp?.intensity>0&&Math.random()<.25)fireCrackle();
- if(!indoors()&&hourOfDay()>5&&hourOfDay()<20&&clock>nextBird){
+ if(!indoors()&&!inBarn32()&&w.rain<.15&&hourOfDay()>5&&hourOfDay()<20&&clock>nextBird){
   nextBird=clock+3+6*Math.random();
   for(let i=0;i<2;i++){
    const v=a.createGain(),n=a.createOscillator(),st=t+.165*i;
@@ -80,7 +80,7 @@ function game(t){
  }
  let dt=last?clamp(gap/1000,0,.126):0;last=t;clock+=dt;
  if(document.hidden)dt=0;
- if((!locked()||task?.kind==='plot33')&&!combat.range&&active&&dt>0)tickLife(dt*rate/36,motion.run>.4?'run':motion.move>.3?'walk':'idle');
+ if((!locked()||task?.kind==='plot33'||task?.kind==='change34'||task?.kind==='dry34'||task?.kind==='wrap34')&&!combat.range&&active&&dt>0)tickLife(dt*rate/36,motion.run>.4?'run':motion.move>.3?'walk':'idle');
  if(isDead32()){paused32=true;return}
  if(task?.kind==='plot33'&&(life.hp<task.hp||Math.hypot(input.mx,input.mz)>.15))cancelSketch33();
  if(task?.kind!=='plot33')stepTask(dt);
@@ -97,13 +97,19 @@ function game(t){
  tickEscape32(dt);traceTravel32();
  animateCharacter();poseEscape32();
  const poseKind=task?.kind==='plot33'?'plot':guideUp&&skills33().map?'map':survey33?(survey33.needle?'compass':'observe'):null;
- frameFieldPose33(dt,poseKind,task?.u||0);followView(dt,t===0);
+ frameFieldPose33(dt,poseKind,task?.u||0);
+ const climate=weather34(),core=body34();
+ core.shelter=protected34();core.heat=nearbyHeat34();
+ frameBody34(climate,core,dt);
+ followView(dt,t===0);
  updateCutaway();
  const area=region();if(loc!==area){$('#area').textContent=loc=area}
  if(indoors())room.windows.draw(farmSites[life.room],hourOfDay(),clock,dt);
  else for(let fn of moving)fn(clock,dt);
- if(++counter%6===0)ambience();
+ weatherSound34(climate,core);
+ if(++counter%6===0)ambience(climate);
  daylight(hourOfDay(),clock,indoors());cottageFrame(hourOfDay(),clock);
+ weatherFX34(climate,dt);dryingFrame34();
  survivalFrame(dt);
  renderSight(dt);renderField31(dt);tickScope33(dt);renderEscape32();journalFrame33(dt);
  if((saveTicker+=dt)>4&&!task){saveTicker=0;remember()}
@@ -137,6 +143,7 @@ async function runP1(){
  batch(stage,world);stage.clear();wheat();initDaylight();
  await stageFrame('正在布置农舍和营火…');
  prepareCountry();if(!restore()){params.carry=true;updateToggles()}setupRooms();bootUI();initShotFx();initCombat();initField31();initEnding32();initEscape32();initCraft33();readied=true;
+ if(!isDead32()){kit34();if(trial34)startWeather34()}
  if(drill32&&!isDead32())startDrill32()
  game(0);
  $('#loading').hidden=true

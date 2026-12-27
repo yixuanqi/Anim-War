@@ -43,11 +43,13 @@ function capture31(reason,migrating=false){
  // The escort staunches blood loss but does not replenish life, energy or hunger.
  life.bleeding=false;
  if(!migrating){
-  if(!tickLife(repeated?1.5:.5))return;
+  if(!tickLife(repeated?1.5:.5,'escort'))return;
   gains({energy:repeated?-7:-3});data.captures++
  }
  const box=data.cache||{items:{},ammo:[0,0,0]};
  takeChart33(box);params.carry=false;
+ body34().rack=null;body34().cooking={};
+ captureKit34(box);
  Object.assign(box,yardPoint32(11,-10));
  if(!box.kit){
   box.kit=true;box.weapon=combat.weapon;box.primary=combat.primary;
@@ -70,7 +72,10 @@ function capture31(reason,migrating=false){
 }
 function unpack32(box,got){
  const data=life.field31;
- if(box!==data.cache||!box.kit)return;
+ if(box!==data.cache)return;
+ recoverKit34(box,got);
+ if(!box.kit)return;
+ body34().blanket=false;
  returnChart33(box,got);
  data.disarmed=false;box.kit=false;
  combat.weapon=box.weapon;combat.primary=box.primary;
@@ -152,7 +157,7 @@ function tickEscape32(dt){
 function poseEscape32(){
  pebble32.visible=false;
  if(work32&&!locked())animateWork32();
- if(!canArm32())gear.pack.visible=gear.straps.visible=steelCap.visible=beret.visible=false
+ if(!canArm32()&&life.field31?.captive)gear.pack.visible=gear.straps.visible=steelCap.visible=beret.visible=false
 }
 function animateWork32(){
  const {s,t}=work32,u=t/s.seconds;
@@ -194,6 +199,12 @@ function initEscape32(){
   }
  }
  $('#act32').onclick=()=>act32();
+ $('#wrap34').onclick=()=>{
+  if(!inBarn32()||work32||locked())return;
+  taskStart('wrap34',1.8,'裹紧旧毯',null,null,()=>{
+   body34().blanket=true;say('披上了旧毯，取回行军背包时会放下。')
+  })
+ };
  $('#injury32').onclick=()=>bagMenu('bandage')
 }
 function renderEscape32(){
@@ -204,6 +215,7 @@ function renderEscape32(){
  const hud=$('#escape32');hud.hidden=hide||!c;
  if(hud.hidden)return;
  const barn=inBarn32(),near=near32(),wait=work32||routePlan;
+ $('#wrap34').hidden=!barn||!!wait||body34().blanket;
  const safe=c.free>0;
  const exit=gapTo(spots32[5])<gapTo(spots32[6])?spots32[5]:spots32[6];
  const line=s=>bearing31(s)+' '+s.label+' '+Math.ceil(gapTo(s))+' m';

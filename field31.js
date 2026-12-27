@@ -123,7 +123,8 @@ function enemyFire31(e){
  playShotFx(1,from,start,result.p,struck?'air':result.kind);
  f.ai.noise(e.x,e.z,18,e);
  if(!struck)return;
- const loss=dist<8?21:dist<16?17:14;
+ const helmet=wearing.hat===0&&closest.y>player.y+1.4-.39*motion.low&&canArm32();
+ const loss=Math.round((dist<8?21:dist<16?17:14)*(helmet?.8:1));
  const taken=Math.min(Math.ceil(life.hp),loss);
  gains({hp:-loss,health:-2,energy:-3});
  f.flash=1;f.loss=taken;rate=1;
@@ -160,11 +161,11 @@ function recover31(){
   combat.rounds[i][1]+=n;s.ammo[i]=0;got.push(gunBook[i].name+'弹 ×'+n)
  }
  for(const [k,n] of Object.entries(s.items)){
-  const take=Math.min(n,Math.floor((capacity-loadOf())/units(k)));
+  const take=Math.min(n,Math.max(0,Math.floor((capacity-loadOf())/units(k))));
   if(take){changeQty(k,take);s.items[k]-=take;got.push(labelOf(k)+' ×'+take)}
   if(!s.items[k])delete s.items[k]
  }
- if(!loadOf(s.items)){
+ if(!loadOf(s.items)&&!s.clothes?.length){
   if(s===data.cache)data.cache=null;
   else data.drops=data.drops.filter(o=>o!==s)
  }
@@ -257,7 +258,7 @@ function renderField31(dt){
   if(e.hp<=0)continue;
   if(!show)continue;
   const projected=screenPoint31(V(e.x,e.y+2.9,e.z));
-  const seen=projected&&d<42&&segmentObstruction(playerEye,V(e.x,e.y+1.94,e.z))>=1;
+  const seen=projected&&d<42*watchDistance34()&&segmentObstruction(playerEye,V(e.x,e.y+1.94,e.z))>=1;
   if(seen){
    if(Math.hypot(projected.x-innerWidth/2,projected.y-innerHeight/2)>16){
     placeTag31(a.label,projected);
@@ -307,7 +308,7 @@ function renderField31(dt){
  if(!danger&&f.banner>0){title='已脱离交火';sub='可以整理背包和包扎伤口'}
  if(!count){title='巡逻线已清除';sub='沿村道向北穿过双溪桥'}
  if(!life.field31.captive&&!danger&&(state==='quiet'||state==='patrol')&&life.field31.cache){title=bearing31(life.field31.cache)+'  遗失装备  ·  '+Math.ceil(gapTo(life.field31.cache))+' m';sub='沿金色箱子标记找回物资'}
- const alert=$('#alert31');alert.hidden=!title||life.field31.captive&&!danger&&state!=='search'&&state!=='suspect'||(!count&&life.field31.bridged&&!life.field31.cache);
+ const alert=$('#alert31');alert.hidden=trial34||!title||life.field31.captive&&!danger&&state!=='search'&&state!=='suspect'||(!count&&life.field31.bridged&&!life.field31.cache);
  alert.dataset.tone=f.close||danger?'red':state==='search'||state==='suspect'?'amber':'calm';
  put('#state31',title);put('#tip31',sub);
  $('#gauge31').hidden=!amount;$('#level31').style.width=(100*clamp(amount,0,1)).toFixed(1)+'%';

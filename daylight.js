@@ -33,7 +33,8 @@ function initDaylight(){
  ].map(row=>row.map((v,i)=>i===0||i===11||i===12?v:C(v)));
  const palette=sunsets[0].map(v=>typeof v==='number'?v:v.clone());
  const haze=new T.FogExp2(0xfff5d8,.0079);
- const U={};
+ const U={...skyFX34};
+ rainCurtain34();
  for(const [key,i] of Object.entries({dLow:1,dMiddle:2,dTop:3,dCloudA:4,dCloudB:5,dTint:13,dSilver:14})){
    U[key]={value:palette[i]};
  }
@@ -59,8 +60,8 @@ function initDaylight(){
   globe.renderOrder=4;
   const m=globe.material;
   Object.assign(m.uniforms,U);
-  m.fragmentShader=skyUniforms+`
-   varying vec3 v;uniform vec3 dLow,dMiddle,dTop;
+  m.fragmentShader=scalarFX34+noiseFX34+skyUniforms+`
+   varying vec3 v;uniform vec3 dLow,dMiddle,dTop,dCloudA,dCloudB;
    void main(){
     vec3 q=normalize(v);
     float y=q.y;
@@ -87,25 +88,42 @@ function initDaylight(){
               .045*(1.-smoothstep(.11,.155,length(p-vec2(.27,-.46))))+
               .035*(1.-smoothstep(.08,.14,length(p-vec2(-.57,-.18))));
     col=mix(col,vec3(1.,.99,.866)-sea*dNight,dNight*(1.-smoothstep(.036,.038,r)));
+    // Broad, staggered banks of cloud break apart above the travelling puffs.
+    if(dCover>.065||dMist>.01){
+     vec2 u=q.xz/(max(0.,q.y)+.26)*2.1-vec2(1.,.23)*(.011*dTime+.044*drift34);
+     float n=.63*field34(u)+.28*field34(2.36*u)+.09*field34(5.5*u);
+     float soft=smoothstep(.3,.73,n);
+     float bank=smoothstep(.55,.86,n+dCover*.51);
+     vec3 folds=mix(dCloudA,dCloudB,.14+.71*soft);
+     float opacity=max(.91*smoothstep(.49,.84,dCover),bank*smoothstep(.0,.48,dCover));
+     col=mix(col,folds,opacity);
+     col=mix(col,dHorizon,(1.-smoothstep(.02,.54,y))*min(.87,.52*dCover+.77*dMist));
+    }
     gl_FragColor=vec4(col,1.);
    }`;
  }
  if(clouds){
   Object.assign(clouds.uniforms,U);
-  clouds.fragmentShader=`varying vec3 N;uniform vec3 dCloudA,dCloudB;uniform float dDusk;
+  clouds.fragmentShader=scalarFX34+`varying vec3 N;uniform vec3 dCloudA,dCloudB;uniform float dDusk;
    void main(){vec3 n=normalize(N);
     vec3 col=mix(dCloudA,dCloudB,smoothstep(-.85,.31,n.y));
     col+=dDusk*vec3(.14,.061,.006)*smoothstep(.5,.92,n.y);
+    col=mix(col,dHorizon,min(.95,.24*dCover+.69*dMist));
     gl_FragColor=vec4(col,1.);}`;
  }
  if(creek){
   Object.assign(creek.uniforms,U);
-  creek.fragmentShader='uniform vec3 dMiddle;uniform float dDusk,dNight;\n'+creek.fragmentShader.replace(
+  creek.fragmentShader=scalarFX34+rippleFX34+'uniform vec3 dMiddle;uniform float dDusk,dNight;\n'+creek.fragmentShader.replace(
    'gl_FragColor=vec4(base,1.);',`
    float glint=smoothstep(.84,1.14,ripple);
    vec3 reflection=mix(vec3(.69,.45,.51),dMiddle,.32);
    base=mix(base,mix(reflection,vec3(1.,.829,.56),glint),dDusk*.69);
    base=mix(base,vec3(.071,.191,.368)+.29*dMiddle+vec3(.39,.52,.64)*glint+.037*ripple,dNight);
+   base=mix(base,dMiddle,.21*dCover);
+   if(dRain>.01)base+=vec3(.67,.83,.92)*ring34(v.xz*1.58)*(.57-.31*dNight);
+   float distance34=gl_FragCoord.z/gl_FragCoord.w;
+   float density34=.014*dRain+.037*dMist;
+   base=mix(base,dHorizon,1.-exp(-density34*density34*distance34*distance34));
    gl_FragColor=vec4(base,1.);`);
  }
  // Both the wheat's wind deformation and the house cutaway are needed in every season.
@@ -114,17 +132,26 @@ function initDaylight(){
    m.customProgramCacheKey=()=>oldKey+'-sky-'+isLand;
    m.onBeforeCompile=(s,r)=>{
      previous.call(m,s,r);Object.assign(s.uniforms,U);
-     if(isLand){
-       s.vertexShader='uniform vec3 dKey;uniform float dDusk; varying float dLight;\n'+s.vertexShader.replace('#include <project_vertex>',`
-         dLight=1.+dDusk*(.365*max(0.,dot(normal,dKey))-.091);
-         #include <project_vertex>`);
-     }
-     s.fragmentShader='uniform vec3 dTint,dSilver;\n'+(isLand?'varying float dLight;\n':'')+
+     s.vertexShader=s.vertexShader.replace(scalarFX34,scalarFX34+shadowFX34+'uniform vec3 dKey;uniform float dDusk; varying float dLight;\n').replace('#include <project_vertex>',`
+       dLight=passing34(position.xz);
+       ${isLand?'dLight*=1.+dDusk*(.365*max(0.,dot(normal,dKey))-.091);':''}
+       #include <project_vertex>`);
+     s.fragmentShader='uniform vec3 dTint,dSilver;varying float dLight;\n'+
       s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
        float glow=dot(diffuseColor.rgb,vec3(.32,.55,.13));
-       diffuseColor.rgb=diffuseColor.rgb*dTint${isLand?'*dLight':''}+glow*dSilver;`);
+       diffuseColor.rgb=diffuseColor.rgb*dTint*dLight+glow*dSilver;`);
    };
  }
+ // Fade the distant painted hills into the rain instead of leaving a dark
+ // silhouette behind trees that have already disappeared in valley fog.
+ for(const m of crests)m.onBeforeCompile=s=>{
+  Object.assign(s.uniforms,U);
+  s.fragmentShader=scalarFX34+s.fragmentShader.replace('#include <color_fragment>',`
+   #include <color_fragment>
+   diffuseColor.rgb=mix(diffuseColor.rgb,dHorizon,clamp(.32*dCover+.47*dRain+.77*dMist,0.,.98));`)
+ };
+ wetSurface34(floor,U);
+ wetSurface34(plankMat,U,true);
  tintMaterial(landscapeMat,true);
  for(const m of grain)tintMaterial(m,false);
  // Two point batches. They have a private generator independent of the map seed.
@@ -147,7 +174,7 @@ function initDaylight(){
    g.setAttribute('phase',new T.Float32BufferAttribute(phases,2));
    const mat=new T.ShaderMaterial({
     uniforms:U,transparent:true,depthWrite:false,blending:T.AdditiveBlending,
-    vertexShader:`attribute vec2 phase;uniform float dSkyPx,dTime,dNight;
+    vertexShader:scalarFX34+`attribute vec2 phase;uniform float dSkyPx,dTime,dNight;
      uniform vec3 dMoon;varying float shine;
      void main(){
       vec3 p=position;
@@ -163,6 +190,7 @@ function initDaylight(){
        gl_PointSize=clamp(146.*dSkyPx/max(z,1.),3.,29.);
        shine=dNight*pulse*pulse*smoothstep(1.3,3.,z)*(1.-smoothstep(15.,33.,z));
       `}
+      shine*=1.-smoothstep(.28,.76,max(dCover,dMist));
      }`,
     fragmentShader:`varying float shine;
      void main(){
@@ -177,8 +205,16 @@ function initDaylight(){
  }
  const stars=sparks(true),flies=sparks(false);
  const moonLight=V(),amber=V(),lightAim=V();
+ const cloudGrade={
+   1:0xe6f0e5,2:0xa8c8dc,3:0x7098bb,4:0x8caaca,5:0xe8f2ee,6:0xd5e1de,
+   7:0xbacddd,8:0xd3ecff,9:0xe6f3ff,10:0xfbd8b9,13:0xe2eaf9,14:0x03101b,16:0x414049
+ };
+ for(const i in cloudGrade)cloudGrade[i]=C(cloudGrade[i]);
+ const dawn34=C(0xfff1d8),cool34=C(0x9fb7ce),night34=C(0x37507a);
  updateVillageLight=(hour,t,inside)=>{
    if(inside){stars.visible=flies.visible=false;return}
+   const w=outdoor34();
+   updateAir34(w,t);
    scene.fog=haze;
    const h=((hour%24)+24)%24,mirror=h<12?24-h:h;
    let k=1;while(k<sunsets.length-1&&mirror>sunsets[k][0])k++;
@@ -188,7 +224,15 @@ function initDaylight(){
      else palette[j].copy(a[j]).lerp(b[j],f)
    }
    const night=sm(18.65,20.59,mirror);
-   const gold=sm(15.9,18.1,mirror)*(1-sm(18.8,20.4,mirror));
+   const gold=sm(15.9,18.1,mirror)*(1-sm(18.8,20.4,mirror))*(1-.8*w.cloud);
+   const shade=clamp(.91*w.cloud+.09*w.rain,0,1);
+   // Retain the honey-coloured horizon and warm bounce from the wheat.
+   for(const i in cloudGrade)palette[i].lerp(cloudGrade[i],shade*(1-night));
+   palette[6].lerp(cool34,(1-night)*w.rain*.69).lerp(night34,night*shade*.67);
+   palette[6].lerp(dawn34,w.mist*(1-night)*.73);
+   U.dHorizon.value.copy(palette[6]);
+   palette[11]*=1-(.69-.43*night)*shade;
+   palette[12]+=(.224-.144*night)*shade+.041*w.mist;
    const nightArc=clamp(((h<12?h+24:h)-19)/10,0,1);
    amber.copy(daylightVector33(h));
    U.dSun.value.copy(amber);
@@ -197,9 +241,12 @@ function initDaylight(){
    U.dTime.value=t;U.dNight.value=night;U.dDusk.value=gold;
    U.dSkyPx.value=clamp((typeof renderer==='undefined'?840:renderer.domElement.height)/840,.6,2);
    stars.visible=flies.visible=night>.015;
-   haze.color.copy(palette[6]);haze.density=.0079+.0016*night+.0014*gold;
+   const here=indoors()&&life.home?life.home:player;
+   const valley=1-sm(3,28,Math.abs(here.z-river(here.x)));
+   haze.color.copy(palette[6]);haze.density=.0079+.0016*night+.0014*gold+
+     .003*w.cloud+.014*w.rain+w.mist*(.031+.009*valley);
    for(const m of crests)m.color.copy(palette[7]);
-   for(const o of birds){o.visible=night<.6;o.material.color.setHex(0x43586c).lerp(palette[16],gold+night*(1-gold))}
+   for(const o of birds){o.visible=night<.6&&w.rain<.14;o.material.color.setHex(0x43586c).lerp(palette[16],gold+night*(1-gold))}
    for(const m of puffs)m.color.setHex(0xc5c8bf).multiply(palette[7]);
    contourMat.color.copy(palette[16]);
    if(floor)floor.emissive.copy(palette[15]);

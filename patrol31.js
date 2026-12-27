@@ -219,7 +219,7 @@ function makePatrol31(){
   const yaw=Math.atan2(dx,dz),angle=Math.abs(vAngle(yaw-e.yaw));
   const low=motion.low>.55,run=motion.run>.5&&motion.move>.32;
   const hidden=inPlot(player.x,player.z)&&!light;
-  const visibility=(low?.58:1)*(hidden?(low?.59:.82):1);
+  const visibility=watchDistance34()*(wearing.coat===2&&day>.35&&!hidden?1.08:1)*(low?.58:1)*(hidden?(low?.59:.82):1);
   // Keep the same focus while switching from investigation to suspicion.
   const focused=e.mode!=='patrol';
   const baseSight=warden?mix(6.5,11.5,day):mix(8.2,15,day);
@@ -227,7 +227,7 @@ function makePatrol31(){
   // Vision falls off at the sides. A glimpse starts a turn, not a shot.
   const side=sm(.68,PI/2,angle),edge=e.hot?2.3:focused?2.08:1.9;
   const reach=sight*(1-.30*side)*(1-sm(PI/2,edge,angle));
-  const steps=motion.move>.32?(low?1.75:e.lure?3.5:run?13:5.6):0;
+  const steps=motion.move>.32?(low?1.75:e.lure?3.5:run?13:5.6)*(1-.46*weather34().rain):0;
   const close=d<(low?1.65:2.4);
   const eye=V(e.x,e.y+1.89,e.z);
   const visibleAt=h=>segmentObstruction(eye,V(player.x,player.y+h,player.z))>=1;
@@ -277,7 +277,7 @@ function makePatrol31(){
   }
   if(e.mode==='patrol'){
    for(const s of camps)if(burnLeft(s)>0&&Math.hypot(e.x-s.fx,e.z-s.fz)<mix(20,11,day)){
-    const fire=s.id+'-'+life.burn[s.id];
+    const fire=s.id+'-'+(body34().ignited?.[s.id]??s.id);
     if(e.fireSeen!==fire&&segmentObstruction(eye,V(s.fx,s.y+.97,s.fz))>=1){
      e.fireSeen=fire;investigate(e,s.x,s.z,.45);break
     }

@@ -315,7 +315,15 @@ const atlas33=(()=>{
   const blocked=(a,b,w,h)=>a<w+25||b<h+25||a>N-w-25||b>N-h-25||
    boxes.some(([x,y,u,v])=>Math.abs(a-x)<u+w&&Math.abs(b-y)<v+h);
   const signs=landmarks().filter(p=>!m.points.some(q=>q.kind===p.kind&&Math.abs(q.x-p.x)<10));
-  const all=signs.concat(m.points),fixed=p=>['church','mill','bridge'].includes(p.kind);
+  // A shelter visited on foot goes on the current sheet. It does not
+  // count as a measured drawing or grant any cartography progress.
+  const homes=[];
+  for(const [i,time] of Object.entries(m.shelters||{})){
+   if(!farmSites[i]||m.points.some(p=>p.id==='home'+i))continue;
+   const {x,z}=farmSites[i];
+   homes.push({id:'home'+i,kind:'house',x,z,time,label:houseNames[i],shelter:true})
+  }
+  const all=signs.concat(m.points,homes),fixed=p=>['church','mill','bridge'].includes(p.kind);
   all.sort((p,q)=>Number(fixed(q))-Number(fixed(p)));
   for(const p of all){
    const x=X(p.x),y=Y(p.z),large=fixed(p),bridge=p.kind==='bridge';
@@ -338,7 +346,7 @@ const atlas33=(()=>{
    if(p===selected)ring(a,b,large?45:31,'#9a4d1e','#ffd358ba');
    g.globalAlpha=rough?.84:1;
    local(a,b+h,large?1:.81,0,()=>pointIcon(p));g.globalAlpha=1;
-   if(!large&&m.points.length>4&&p!==selected)continue;
+   if(!large&&m.points.length+homes.length>4&&p!==selected)continue;
    const size=large?25:22,w=p.label.length*size/2+4;
    const side=p.x<0?-1:1;
    for(const [tx,ty] of [[a+(bridge?side*(w+25):0),b+(bridge?0:h+22)],[a+side*(w+26),b],[a-side*(w+26),b],[a,b-(large?69:40)]]){
@@ -507,9 +515,10 @@ const atlas33=(()=>{
    if(s.cart>=3)note+='。'+distanceNote(metres)
   }else if(p){
    title=(selection==='mark'?'手绘 · ':'')+p.label;
-   note=selection==='landmark'?'出发前得到的草图。到附近观察后可以实地测绘。':markerTime(p)+' 记录';
+   note=selection==='landmark'?'出发前得到的草图。到附近观察后可以实地测绘。':markerTime(p)+(p.shelter?' 到访':' 记录');
    if(p.kind==='post')note+=s.cart>=3?'。红圈估计巡逻范围，敌人可能已离开。':'。敌人可能已离开。';
    else if(s.cart>=2)note+=' · 直线约 '+Math.round(Math.hypot(p.x-me().x,p.z-me().z))+' 米';
+   note+=homeNote34(p);
    prompt.hidden=false;prompt.textContent=same(p,goal)?'取消目的地':'设为目的地'
   }else if(goal){
    title='目的地 · '+goal.label;

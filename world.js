@@ -77,11 +77,26 @@ function updateCutaway(){
  cutaway.value.copy(hero.position);cutaway.value.y+=1.6-.21*motion.low;
  camera.getWorldDirection(chaseForward.value)
 }
+// One normalised byte per foliage vertex, shared by the lit surface, the
+// silhouette and the shadow. The rest of a merged cell stays rigid.
+function breezeShader34(s){
+ Object.assign(s.uniforms,skyFX34);
+ s.vertexShader=scalarFX34+'attribute float flex34;\n'+s.vertexShader.replace('#include <begin_vertex>',`
+   #include <begin_vertex>
+   if(flex34>0.){
+    float wave34=phase34*1.74+.71*drift34-.39*position.x-.21*position.z;
+    float sweep34=.48+.42*sin(wave34)+.22*sin(2.31*wave34+position.y*.39);
+    transformed.xz+=vec2(1.,.23)*sweep34*flex34*(.04+.39*breeze34);
+   }`)
+}
+const canopyDepth34=new T.MeshDepthMaterial({depthPacking:T.RGBADepthPacking});
+canopyDepth34.onBeforeCompile=breezeShader34;
 for(const material of [landscapeMat,contourMat]){
  material.onBeforeCompile=s=>{
   Object.assign(s.uniforms,{bunnyFocus:cutaway,cutawayEnabled,chaseEye,chaseForward});
   s.vertexShader='varying vec3 cutPoint;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
-    cutPoint=(modelMatrix*vec4(position,1.)).xyz;`);
+    cutPoint=(modelMatrix*vec4(transformed,1.)).xyz;`);
+  breezeShader34(s);
   s.fragmentShader=`varying vec3 cutPoint;
    uniform vec3 bunnyFocus,chaseEye,chaseForward;
    uniform bool cutawayEnabled;
@@ -232,6 +247,7 @@ function batch(root,parent,dynamic=false){
     a.p=alloc(a.pN);a.n=alloc(a.pN);a.c=alloc(a.pN);a.e=alloc(a.eN);
     a.i=a.pN>65535?new Uint32Array(a.iN):new Uint16Array(a.iN);
     a.f=a.eN>65535?new Uint32Array(a.fN):new Uint16Array(a.fN);
+    a.flex=new Uint8Array(a.pN);a.rim=new Uint8Array(a.eN);
     a.pi=a.ii=a.ei=a.fi=0;
  }
  function visit(o){
@@ -247,9 +263,15 @@ function batch(root,parent,dynamic=false){
     const a=chunks.get(cell(o));
     const g=o.geometry, ink=o.userData.w||0, c=new T.Color(o.userData.c),pos=g.attributes.position;
     if(!g.attributes.normal)g.computeVertexNormals();
-    nmat.getNormalMatrix(mat);const start=a.pi/3,k=a.ei/3;
+    nmat.getNormalMatrix(mat);const start=a.pi/3,k=a.ei/3,tree=o.userData.tree34;
+    if(tree)a.leafy=true;
     for(let j=0;j<pos.count;j++){
       temp.fromBufferAttribute(pos,j).applyMatrix4(mat);
+      if(tree){
+       const q=clamp((temp.y-tree.y)/tree.h,0,1);
+       a.flex[start+j]=Math.round(255*q*q*tree.k);
+       if(ink>0)a.rim[k+j]=a.flex[start+j]
+      }
       normal.fromBufferAttribute(g.attributes.normal,j).applyMatrix3(nmat).normalize();
       temp.toArray(a.p,a.pi);normal.toArray(a.n,a.pi);const l=normal.dot(skyAxis),v=normal.y*.064;
       const tone=dynamic?1:a.plank?.975:(l<-.5?.68:l<0?.827:l<.46?.95:1.01)+v;
@@ -273,7 +295,10 @@ function batch(root,parent,dynamic=false){
     g.setAttribute('normal',new T.BufferAttribute(a.n,3));g.setAttribute('color',new T.BufferAttribute(a.c,3));
    }
    g.computeBoundingSphere();
-   const m=new T.Mesh(g,isInk?contourMat:a.plank?plankMat:dynamic?base:landscapeMat);m.castShadow=!isInk&&!a.plank;m.receiveShadow=!!a.plank&&!isInk; if(isInk&&!dynamic){m.userData.ink=true}parent.add(m)
+   if(isInk||!dynamic&&!a.plank)g.setAttribute('flex34',new T.BufferAttribute(isInk?a.rim:a.flex,1,true));
+   const m=new T.Mesh(g,isInk?contourMat:a.plank?plankMat:dynamic?base:landscapeMat);m.castShadow=!isInk&&!a.plank;m.receiveShadow=!!a.plank&&!isInk; if(isInk&&!dynamic){m.userData.ink=true}
+   if(a.leafy&&m.castShadow)m.customDepthMaterial=canopyDepth34;
+   parent.add(m)
   }
   put(a.p,a.i,false);if(a.f.length)put(a.e,a.f,true)
  }

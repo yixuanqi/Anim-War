@@ -6,6 +6,26 @@ function makeFarmWindows(parent){
  const target=new T.WebGLRenderTarget(1,1,{depthBuffer:true,stencilBuffer:false});
  target.texture.generateMipmaps=false;
  const material=new T.MeshBasicMaterial({map:target.texture,fog:false});
+ // Rain clings to the glass independently of the view through it. Keep the
+ // projection intact, bending only tiny patches of the exterior texture.
+ material.onBeforeCompile=s=>{
+  Object.assign(s.uniforms,skyFX34);
+  s.fragmentShader=scalarFX34+noiseFX34+s.fragmentShader.replace('#include <map_fragment>',`
+   #include <map_fragment>
+   if(dRain>.01){
+    vec2 glass34=vUv*vec2(33.,7.);
+    float column34=seed34(vec2(floor(glass34.x),13.));
+    glass34.y+=column34*4.+phase34*.46*smoothstep(.47,.99,column34);
+    float n34=seed34(floor(glass34));
+    vec2 r34=fract(glass34)-vec2(.29+.42*n34,.5);
+    r34.y*=.73;
+    float bead34=1.-smoothstep(.046,.097,length(r34));
+    float glint34=1.-smoothstep(.013,.041,length(r34-vec2(-.025,.035)));
+    vec3 refract34=texture2D(map,vUv+r34*vec2(.048,.191)).rgb;
+    vec3 drop34=refract34*.77+vec3(.084,.147,.16)+glint34*.54;
+    diffuseColor.rgb=mix(diffuseColor.rgb,drop34,bead34*smoothstep(.0,.19,dRain*.91-n34*.7));
+   }`)
+ };
  const panes=centres.map(x=>{
   const g=new T.PlaneGeometry(w,h),uv=g.attributes.uv;
   for(let i=0;i<uv.count;i++)uv.setX(i,(x-centres[0]+uv.getX(i)*w)/span);

@@ -83,8 +83,11 @@ function changeRoom(s){
    life.room=s.index;life.visits[life.room]=1;life.flags.inside=true;
    Object.assign(player,{x:0,z:3.06,heading:PI,y:0});
    rig.rot=rig.targetRot=0;rig.pitch=rig.targetPitch=.49;
+   noteHome34();
   }else{
+   noteHome34();
    const h=life.home;
+   body34().rack=null;
    life.room=-1;Object.assign(player,{x:h.x,z:h.z,heading:h.heading,y:floorAt(h.x,h.z)});
    rig.rot=rig.targetRot=h.heading-PI;rig.pitch=rig.targetPitch=.135;rig.rise=0;
   }
@@ -102,7 +105,14 @@ function stepTask(dt){
  if(a.hours){
   a.startHour??=life.time;
   const q=sm(.14,.87,a.u),prev=a.moved||0;
-  if(!tickLife(a.hours*(q-prev),a.kind==='sleep'?'sleep':'idle'))return;
+  if(!tickLife(a.hours*(q-prev),a.kind==='sleep'?'sleep':'idle')){
+   if(a.interrupt&&!isDead32()){
+    task=null;rate=1;document.body.classList.remove('busy');
+    $('#fade').style.opacity=0;$('#actionBar').hidden=true;
+    say(a.interrupt,4);remember()
+   }
+   return
+  }
   if(q===1)life.time=Math.round((a.startHour+a.hours)*1e9)/1e9;
   a.moved=q;$('#doing').textContent=a.text+'  ·  '+timeStr(life.time)
  }
@@ -158,7 +168,7 @@ function animateCharacter(){
   }
  }
  const height=indoors()&&a?.stop?.kind==='hearth'?.21:0;
- gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'||k==='plot33'?null:k,isBag||k==='sleep'?.5:a?.u||0,a?.item,clock,height,indoors()?1.55:1.6)
+ gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'||k==='plot33'||k?.endsWith('34')?null:k,isBag||k==='sleep'?.5:a?.u||0,a?.item,clock,height,indoors()?1.55:1.6)
 }
 const viewEye=V(),lookAt=V();
 function followView(dt,instant=false){
@@ -185,7 +195,7 @@ function followView(dt,instant=false){
    camera.fov=portrait?53:40;
   }else if(close){
    const drawing=a?.kind==='plot33';
-   const self=bag||dressing||['eat','drink','bandage'].includes(a?.kind);
+   const self=bag||dressing||['eat','drink','bandage','change34','wrap34'].includes(a?.kind);
    let theta=drawing?player.heading-1.18:home&&self?roomLook():dressing?rig.rot:self?player.heading-.61:player.heading+(home&&x<-.1?-2.04:2.04);
    const dist=drawing?(portrait?5.7:4.55):(portrait?6.1:5.18)*(dressing?rig.zoom:1);
    if(drawing){

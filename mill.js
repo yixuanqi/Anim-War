@@ -105,7 +105,7 @@ function createMillProps(env) {
     for(const [c,Z,r,d] of [[bark,.125,.77,.465],[amber,.408,.547,.172],[0x784125,.534,.202,.093]]){
       drum(blades,c,0,0,Z,r,r,d,.045,12).rotation.x=pi/2;
     }
-    env.animate(t=>{blades.rotation.z=pi/4-.19*t-.038*Math.sin(.79*t)});
+    env.animate(t=>{blades.rotation.z=pi/4-.129*t-.412*skyFX34.drift34.value-.038*Math.sin(.79*t)});
     return p;
   }
   function cart(x,z,yaw=0,scale=1){

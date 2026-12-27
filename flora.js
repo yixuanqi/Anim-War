@@ -120,6 +120,8 @@ function createFlora(env) {
     if(type==='poplar')poplar(p);
     else if(type==='pine')pine(p);
     else orchardTree(p,type==='apple');
+    const tree34={y:p.position.y,h:scale*({poplar:11,pine:8,oak:9,apple:5.7}[type]||9),k:type==='apple'?.6:1};
+    p.traverse(m=>{if(m.isMesh)m.userData.tree34=tree34});
     return p;
   }
   function bush(x,z,scale=1){
@@ -128,6 +130,8 @@ function createFlora(env) {
     for(const s of [-1,1]){
       crown(p,s*.773,.256,s*.14,.586,.59+jitter(.123),.592,pair(0x708d26,0x639531),.031,8,4);
     }
+    const tree34={y:p.position.y,h:scale*1.34,k:.22};
+    p.traverse(m=>{if(m.isMesh)m.userData.tree34=tree34});
     return p;
   }
   const flowerClumps=new Map();
