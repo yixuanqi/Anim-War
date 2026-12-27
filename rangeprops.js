@@ -140,7 +140,7 @@ function createRangeProps(){
    for(const d of [-1,1])timber(b,d*.378,.004,0,.046,.71,.895,bark,.005)
   }
  }
- bales(3.47,4.73,1);bales(-2.72,-1.17,-1);
+ bales(5.85,4.73,1);bales(-4.02,-1.17,-1);
  // One draw for all static fittings and another for their cocoa outlines.
  const shell=group(root);batch(fixed,shell,true);fixed.clear();
  let time=0;

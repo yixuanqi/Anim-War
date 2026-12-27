@@ -6,11 +6,13 @@ const args=process.argv.slice(2),mobile=args.includes('--mobile'),legacy=args.in
 const width=mobile?390:1366,height=mobile?844:768,fps=+(args.find(s=>s.startsWith('--fps='))?.slice(6)||15);
 assert(Number.isFinite(fps)&&fps>=8&&fps<=240,'Choose 8 to 240 simulated frames per second');
 const read=p=>fs.readFileSync(path.join(__dirname,p),'utf8');
-let code,THREE;
+let code,THREE,original=false;
 if(args.includes('--release')){
- const {verify,extract}=require('./p3-release.cjs');
+ const {verify,extract,release}=require('./p3-release.cjs');
  const file=args.find(s=>s.startsWith('--file='))?.slice(7);
- const parsed=extract(verify(file).toString('utf8'));
+ const bytes=verify(file);
+ original=require('node:crypto').createHash('sha256').update(bytes).digest('hex')===release.sha256;
+ const parsed=extract(bytes.toString('utf8'));
  const lib={exports:{}};
  Function('module','exports',parsed.three)(lib,lib.exports);
  THREE=lib.exports;
@@ -68,7 +70,7 @@ function context(){
  }
  const localStorage={getItem:k=>data[k]??null,setItem:(k,v)=>data[k]=String(v),removeItem:k=>delete data[k]};
  return {THREE:{...THREE,WebGLRenderer:Renderer},assert,innerWidth:width,innerHeight:height,devicePixelRatio:mobile?2:1,document,localStorage,window,
-  requestAnimationFrame:f=>queue.push(f),queue,navigator:{maxTouchPoints:mobile?5:0},matchMedia:window.matchMedia,fps,legacy,expected,frames}
+  requestAnimationFrame:f=>queue.push(f),queue,navigator:{maxTouchPoints:mobile?5:0},matchMedia:window.matchMedia,fps,legacy,original,expected,frames}
 }
 async function run(){
  const c=combat;
@@ -82,7 +84,7 @@ async function run(){
  function step(){
   assert(queue.length,'RAF loop stopped');
   queue.shift()(time+=1000/fps);n++;
-  for(const val of [c.breath,c.recoil,c.side,c.elevation,c.kick,c.wait,c.zoom,c.drawU,c.reloadU,c.boltU,life.hp,life.health,life.time,player.x,player.z,player.y,player.heading,rig.pitch,rig.rot])assert(Number.isFinite(val),'Non-finite game state');
+  for(const val of [c.breath,c.recoil,c.elevation,c.kick,c.wait,c.zoom,c.drawU,c.reloadU,c.boltU,life.hp,life.health,life.time,player.x,player.z,player.y,player.heading,rig.pitch,rig.rot])assert(Number.isFinite(val),'Non-finite game state');
   c.rounds.forEach(([a,b],i)=>assert(Number.isInteger(a)&&Number.isInteger(b)&&a>=0&&b>=0&&a<=gunBook[i].cap,'Invalid rounds '+[i,a,b]));
  }
  const pump=s=>{for(let i=0;i<Math.ceil(s*fps);i++)step()};
@@ -108,6 +110,32 @@ async function run(){
    rig.targetPitch-=Math.atan(p.y*tan);
    pump(.25)
   }
+ }
+ // Use the actual projection, independent of the game's shot calculation.
+ function sightPoint(i){
+  const caster=new T.Raycaster();
+  caster.setFromCamera({x:0,y:0},camera);
+  const ray=caster.ray;
+  return ray.at((c.course.targets[i].center.z-ray.origin.z)/ray.direction.z,V())
+ }
+ function checkFraming(label){
+  if(original||c.glass)return;
+  assert(hero.visible,label+' hidden character');
+  const shift=Math.abs(hero.position.clone().project(camera).x)*innerWidth/2;
+  assert(shift<innerWidth*.012,label+' character off centre by '+shift+' px');
+  if(!gunReady())return;
+  // Project the moving ears and helmet as well as the head, including outlines.
+  const p=V();
+  let top=Infinity;
+  head.traverseVisible(o=>{
+   if(!o.isMesh)return;
+   const pos=o.geometry.attributes.position;
+   for(let i=0;i<pos.count;i++){
+    p.fromBufferAttribute(pos,i).applyMatrix4(o.matrixWorld).project(camera);
+    top=Math.min(top,-p.y*innerHeight/2)
+   }
+  });
+  assert(top>12&&top<innerHeight*.42,label+' gap from reticle to ears '+top+' px')
  }
  const save=()=>JSON.parse(localStorage.getItem(SAVE));
  const checkSave=state=>{
@@ -137,8 +165,15 @@ async function run(){
  assert.equal(c.course.root.visible,true);
  const key=code=>window.onkeydown({code,preventDefault(){}});
  const lift=code=>window.onkeyup({code});
- key('KeyQ');pump(.63);assert(c.side<-.98,'Q did not switch shoulders');
- key('KeyC');pump(.7);assert(motion.low>.98,'C did not crouch');key('KeyC');
+ const lineStart=player.x;
+ if(!original){
+  checkFraming('initial');
+  assert.equal(playKey('KeyQ'),false,'Q still controls the camera');
+  const goal=c.course.targets[2].center;
+  assert.equal(rangeDistance(2),24);
+  assert(sightPoint(2).distanceTo(goal)<.10,'initial sight misses the 24 m bullseye');
+ }
+ key('KeyC');pump(.7);assert(motion.low>.98,'C did not crouch');checkFraming('crouch');key('KeyC');
  for(const k of ['KeyW','KeyD','KeyS','KeyA']){
    key(k);pump(4.2);lift(k);pump(.36);
    assert(player.x>=-2&&player.x<=2&&player.z>=14.6&&player.z<=18.5,'movement outside line');
@@ -147,10 +182,27 @@ async function run(){
    if(k==='KeyS')assert(player.z>18.2,'backpedal failed');
    if(k==='KeyA')assert(player.x<-1.8,'left failed')
  }
- key('KeyF');pump(.65);assert.equal(player.x,lineX());assert.equal(player.z,16);
+ key('KeyF');pump(.65);assert.equal(player.x,lineStart);assert.equal(player.z,16);
  const tap={pointerType:'touch',pointerId:7,button:0,clientX:innerWidth/2,clientY:innerHeight/2,preventDefault(){}};
  canvas.onpointerdown(tap);canvas.onpointermove({...tap,clientX:tap.clientX-36});canvas.onpointerup({...tap,type:'pointerup',clientX:tap.clientX-36});
  pump(.42);assert.equal(c.stats.count,0,'camera drag triggered a shot');
+ checkFraming('drag');
+ if(!original){
+  // A full-height flick in a single event, followed by continued keyboard input.
+  for(const [edge,arrow,limit] of [[2,'ArrowDown',.50],[innerHeight-2,'ArrowUp',-.32]]){
+   const end={...tap,clientY:innerHeight-edge};
+   canvas.onpointerdown({...tap,clientY:edge});
+   canvas.onpointermove(end);
+   canvas.onpointerup({...end,type:'pointerup'});
+   assert(Math.abs(rig.targetPitch-limit)<.001,'vertical flick missed pitch limit');
+   key(arrow);pump(.5);lift(arrow);
+   assert(Math.abs(rig.pitch-limit)<.001,'keyboard escaped pitch limit');
+   checkFraming(arrow);
+   setAim(true);pump(.5);checkFraming(arrow+' aimed');setAim(false);pump(.25)
+  }
+  assert.equal(c.stats.count,0,'vertical flick triggered a shot');
+  console.log('PASS centred framing, vertical flicks and pitch limits')
+ }
  key('KeyF');pump(.55);canvas.onpointerdown(tap);canvas.onpointerup({...tap,type:'pointerup'});pump(.45);
  assert.equal(c.stats.count,1,'reticle tap did not fire');
  console.log('PASS keyboard, movement bounds, drag without firing, reticle tap');
@@ -165,7 +217,7 @@ async function run(){
   assert(spread<9, 'touch offset '+spread+' px, target '+idx);
  }
  assert.equal(c.stats.count,0,'non-center tap fired a shot');
- console.log('PASS touch target centering from shoulder');
+ console.log('PASS touch target centering');
  resetLine(true);pump(.42);
  const before=localStorage.getItem(SAVE);
  const startTime=life.time;
@@ -174,22 +226,35 @@ async function run(){
  resetLine(true);pump(.4);
  for(const [i,target] of [[0,0],[1,2],[2,4]]){
   selectGun(i);pump(1.05);assert.equal(c.weapon,i,'selectGun failed');assert(c.drawU<0);
-  for(const low of [false,true])for(const side of [1,-1]){
-   setAim(true);params.crouch=low;c.shoulder=side;pump(.65);
-   assert(c.aim&&c.zoom>.99&&Math.abs(c.side-side)<.03,'Aim/shoulder');
+  for(const low of [false,true]){
+   params.crouch=low;pump(.6);
+   center(target);
+   checkFraming('before zoom '+[i,low]);
+   const prior=sightPoint(target);
+   setAim(true);pump(.65);
+   assert(c.aim&&c.zoom>.99,'Aim');
    assert(Math.abs(motion.low-Number(low))<.05,'stance');
    assert.equal(c.glass,i===2,'scope');
+   checkFraming('aim '+[i,low]);
+   if(!original){
+    // Allow natural breathing, but no lateral or vertical jump on zoom.
+    const p=prior.project(camera);
+    const drift=Math.hypot(p.x*camera.aspect,p.y)*Math.tan(camera.fov*PI/360);
+    assert(drift<.006,'zoom drift '+drift+' for '+[i,low])
+   }
    const oldSway=c.wobble;
    c.steady=true;center(target);
    assert(c.hold&&c.wobble<oldSway*.3,'breath hold did not stabilize sight');
    const mag=c.rounds[i][0],stats={...c.stats};
+   const impact=sightPoint(target);
    requestShot();requestShot();pump(.19);
    assert.equal(c.rounds[i][0],mag-1,'round deducted more than once');
    assert.equal(c.stats.count,stats.count+1,'scored more than one shot');
-   if(c.lastShot.index!==target)console.log('MISMATCH',i,low,side,c.lastShot, c.course.targets[target].center, camera.position);
+   if(c.lastShot.index!==target)console.log('MISMATCH',i,low,c.lastShot, c.course.targets[target].center, camera.position);
    assert.equal(c.lastShot.index,target,'hit a different target');
+   assert(c.lastShot.pt.distanceTo(impact)<.001,'impact diverged from centre ray');
    assert(c.marks.some(m=>m.visible&&m.parent===c.course.targets[target].face),'no decal');
-   assert.equal(c.stats.hits,stats.hits+1,'expected bullseye '+[i,target,low,side]);
+   assert.equal(c.stats.hits,stats.hits+1,'expected bullseye '+[i,target,low]);
    const pts=c.stats.sum-stats.sum;
    assert(pts>=9&&pts<=10,'center scored '+pts);
    setAim(false);c.steady=false;pump(gunBook[i].gap+.35)
@@ -197,7 +262,7 @@ async function run(){
   const total=c.rounds[i][0]+c.rounds[i][1];
   loadGun();assert(c.reloadU>=0);pump(gunBook[i].reload+.26);
   assert.deepEqual(c.rounds[i],[gunBook[i].cap,total-gunBook[i].cap]);
-  console.log('PASS',gunBook[i].name,'stand/crouch × left/right, score, partial reload',c.stats.sum)
+  console.log('PASS',gunBook[i].name,'stand/crouch, centre ray, score, partial reload',c.stats.sum)
  }
  assert.equal(life.time,startTime,'range advanced survival clock');
  resetLine(true);assert(!c.marks.some(m=>m.visible));assert.equal(c.stats.count,0);
@@ -228,6 +293,7 @@ async function run(){
  assert(!c.range&&!indoors()&&!c.course.root.visible);
  if(legacy){assert.equal(getQty('bread'),2);assert.equal(life.health,73);assert.equal(loadOf(life.stores['room1-chest'].items),0)}
  selectGun(0);pump(.9);
+ checkFraming('travel armed');
  const travelMag=c.rounds[0][0];requestShot();pump(.45);
  assert.equal(c.rounds[0][0],travelMag-1,'travel shot');
  loadGun();pump(.4);selectGun(1);pump(.9);
@@ -235,6 +301,7 @@ async function run(){
  assert.equal(c.weapon,1,'switching out of reload');
  if(params.carry)$('#equip').click();
  pump(.6);
+ checkFraming('travel');
  const snapshot=()=>({x:player.x,z:player.z,room:life.room,time:life.time,best:c.best,bag:{...life.bag},rounds:c.rounds.map(r=>[...r]),weapon:c.weapon,primary:c.primary});
  const outside=snapshot();switchWorld(true);pump(.3);requestShot();pump(.6);
  switchWorld(false);checkSave(outside);

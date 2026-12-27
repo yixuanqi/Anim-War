@@ -6,19 +6,19 @@ const gunBook=[
 ];
 const boxIds=['pistolBox','rifleBox','scopeBox'];
 const combat={range:false,sleepingRolls:[],primary:1,weapon:1,rounds:[],aim:false,steady:false,breath:1,winded:false,
- shoulderPose:0,shoulder:1,side:1,zoom:0,elevation:0,kick:0,recoil:0,offset:0,
- reloadU:-1,drawU:-1,boltU:-1,boltDelay:0,wait:0,opening:0,queued:null,smoothEye:false,
+ raisePose:0,zoom:0,elevation:0,kick:0,recoil:0,offset:0,
+ reloadU:-1,drawU:-1,boltU:-1,boltDelay:0,wait:0,opening:0,queued:null,smoothEye:false,eyeDistance:0,
  calm:0,cool:0,fatigue:0,marks:[],challenge:null,lastShot:null,best:0,bestSaved:true,elapsed:0,folded:false};
 const practiceKey='homebound.range.3',gunData=()=>gunBook[combat.weapon];
 const gunReady=()=>!indoors()&&!locked()&&params.carry;
 const opticPower=()=>mix(1,gunData().mag,combat.zoom);
-function thirdOffset(){
- // Keep room for a wide helmet in the landscape shot.
- const aspect=innerWidth/innerHeight;
- return portrait?Math.min(1.6,aspect*3.03):clamp(1.68*aspect,1.49,2.32)
-}
-function standHeight(){return portrait?3.96:2.27}
-function lineX(){return .95-thirdOffset()}
+// The camera orbits a point just above the ears. Moving along this same axis
+// for zoom keeps the point under the reticle fixed at every target distance.
+const sightHeight=3.57;
+const sightDistance=()=>portrait?7.95:9.05;
+const fieldFov=()=>portrait?64:48;
+// Prevent the ground or the rabbit's ears from crossing the firing line.
+const sightPitch=angle=>clamp(angle,-.32,.50);
 const freshStats=()=>({hits:0,count:0,ten:0,sum:0,targets:0});
 function storeAmmo(){
  if(!combat.range&&combat.rounds.length)life.loadout={rounds:combat.rounds,weapon:combat.weapon,primary:combat.primary};
@@ -33,7 +33,7 @@ function restoreAmmo(){
  });
 }
 function resetGunTimers(){
- Object.assign(combat,{kick:0,recoil:0,offset:0,wait:0,calm:0,boltDelay:0,zoom:0,shoulderPose:0,breath:1,winded:false,aim:false,steady:false,queued:null,drawU:-1,reloadU:-1,boltU:-1,opening:0,smoothEye:false,elapsed:0,fatigue:0});
+ Object.assign(combat,{kick:0,recoil:0,offset:0,wait:0,calm:0,boltDelay:0,zoom:0,raisePose:0,breath:1,winded:false,aim:false,steady:false,queued:null,drawU:-1,reloadU:-1,boltU:-1,opening:0,smoothEye:false,focusDepth:24,elapsed:0,fatigue:0});
 }
 function rangeAmmo(){combat.rounds=gunBook.map(w=>[w.cap,w.cap*4])}
 function leaveHoles(){
@@ -45,11 +45,10 @@ function resetLine(refill=true){
  if(refill){rangeAmmo();leaveHoles();combat.stats=freshStats()}
  const c=combat;
  params.carry=true;params.run=false;params.crouch=false;
- c.shoulder=c.side=1;
- Object.assign(player,{x:lineX(),z:16,y:floorAt(lineX(),16),heading:PI});
- hero.position.set(player.x,player.y,player.z);hero.rotation.y=PI;
  const goal=c.course.targets[2].center;
- const slope=(player.y+standHeight()-goal.y)/(player.z-goal.z);
+ Object.assign(player,{x:goal.x,z:16,y:floorAt(goal.x,16),heading:PI});
+ hero.position.set(player.x,player.y,player.z);hero.rotation.y=PI;
+ const slope=(player.y+sightHeight-goal.y)/(player.z-goal.z);
  rig.rot=rig.targetRot=0;rig.pitch=rig.targetPitch=Math.atan(slope);
  rig.zoom=rig.wanted=1;rig.rise=0;
  motion.move=motion.run=motion.p=motion.low=motion.aim=0;motion.armed=.93;
@@ -94,7 +93,7 @@ function selectGun(i){
  const c=combat;
  if(indoors()||locked()||i<0||i>2||c.drawU>=0)return;
  routePlan=null;
- if(!params.carry){params.carry=true;updateToggles();rig.targetPitch=clamp(rig.targetPitch,-.6,.55)}
+ if(!params.carry){params.carry=true;updateToggles();rig.targetPitch=sightPitch(rig.targetPitch)}
  else if(i===c.weapon)return;
  awake();clearSight();c.reloadU=-1;c.boltU=-1;c.boltDelay=0;
  c.drawU=0;c.dest=i;c.drawSeconds=gunBook[i].draw;
@@ -107,7 +106,7 @@ function loadGun(){
  if(mag>=gunData().cap){note3('弹匣已满');return}
  if(n<1){note3(c.range?'点补给领取练习弹':'备弹不足，去背包拆开弹盒');return}
  if(c.boltU>=0||c.boltDelay>0){c.reloadNext=true;return}
- c.queued=null;c.reloadNext=false;c.aim=false;c.steady=false;c.reloadU=0;c.shoulderPose=0;
+ c.queued=null;c.reloadNext=false;c.aim=false;c.steady=false;c.reloadU=0;c.raisePose=0;
 }
 function clearSight(){
  const c=combat;c.aim=false;c.steady=false;c.queued=null;c.pendingAim=false;c.taps?.clear();
@@ -119,7 +118,7 @@ function setAim(on){
  awake();routePlan=null;
  if(on&&!c.aim){
   const hit=trace3(camera.position,camera.getWorldDirection(V()),88);
-  c.focusDepth=clamp(hit.d-(portrait?6.6:5.53),6,60)
+  c.focusDepth=clamp(hit.d-c.eyeDistance,3,70)
  }
  c.aim=on;if(!on)c.steady=false;
 }
@@ -135,16 +134,18 @@ function requestShot(){
   return
  }
  // Capture the visible sight line once, before the presentation pose and recoil.
- const dir=camera.getWorldDirection(V());
- c.queued={eye:camera.position.clone(),dir,delay:c.zoom>.45||c.shoulderPose>.4?0:gunData().raise*.47};
- c.shoulderPose=1;c.calm=.48;c.pendingAim=false
+ const dir=camera.getWorldDirection(V()),eye=camera.position.clone();
+ const sight=trace3(eye,dir,115);
+ c.focusDepth=clamp(sight.d-c.eyeDistance,3,70);
+ c.queued={sight,dir,delay:c.zoom>.45||c.raisePose>.4?0:gunData().raise*.47};
+ c.raisePose=1;c.calm=.48;c.pendingAim=false
 }
 function updateGuns(dt){
  const c=combat,w=gunData();
  if(!gunReady()||routePlan){
   if(c.aim||c.steady||c.queued)clearSight();
   c.drawU=c.reloadU=c.boltU=-1;c.reloadNext=false;c.boltDelay=0;
-  c.zoom=c.kick=c.shoulderPose=c.recoil=c.offset=c.calm=0;c.wait=Math.max(0,c.wait-dt);return
+  c.zoom=c.kick=c.raisePose=c.recoil=c.offset=c.calm=0;c.wait=Math.max(0,c.wait-dt);return
  }
  c.elapsed+=dt;
  c.wait=Math.max(0,c.wait-dt);c.calm=Math.max(0,c.calm-dt);
@@ -177,39 +178,35 @@ function updateGuns(dt){
  c.fatigue=mix(c.fatigue,motion.run*motion.move,1-Math.exp(-dt*(motion.run>.35?3:1.26)));
  const show=c.aim&&c.boltU<0&&c.reloadU<0&&c.drawU<0;
  c.zoom=clamp(c.zoom+(show?1:-1)*dt/(show?w.raise:.16),0,1);
- c.shoulderPose= Math.max(0,Math.min(1,c.shoulderPose+(c.calm>0?dt*16:-dt*5)));
- c.side=mix(c.side,c.shoulder,1-Math.exp(-dt*13));
- c.elevation=-rig.pitch+c.recoil+.027
+ c.raisePose= Math.max(0,Math.min(1,c.raisePose+(c.calm>0?dt*16:-dt*5)));
+ // Raise the muzzle toward the sight line from the rabbit's hand height.
+ const lift=sightHeight-(1.16-.28*motion.low);
+ const depth=c.focusDepth||24;
+ c.elevation=Math.atan2(lift-depth*sin(rig.pitch),depth*cos(rig.pitch))+c.recoil
 }
 function gunCamera(dt,snap){
  const c=combat;
  const s=snap||!c.smoothEye?1:1-Math.exp(-dt*25);
  rig.rot+=vAngle(rig.targetRot-rig.rot)*s;
- rig.pitch=mix(rig.pitch,rig.targetPitch,s);
+ rig.targetPitch=sightPitch(rig.targetPitch);
+ rig.pitch=sightPitch(mix(rig.pitch,rig.targetPitch,s));
  const a=sm(0,1,c.zoom),sc=c.weapon===2?sm(.57,1,c.zoom):0;
- const fromY=c.range?standHeight():2.34;
- const viewHeight=mix(fromY,1.87,a)-.32*motion.low;
- const fromSide=c.range?thirdOffset():(portrait?.92:1.49);
- const toSide=portrait?.96:clamp(.95*camera.aspect,1.23,1.57);
- const correction=c.focusDepth||24;
- const viewYaw=rig.rot+Math.atan2((toSide-fromSide)*a*c.side,correction);
- const viewPitch=rig.pitch+Math.atan2(viewHeight-fromY+.32*motion.low,correction);
- const anchor=V(player.x,player.y+viewHeight,player.z);
+ const anchor=V(player.x,player.y+sightHeight,player.z);
  const power=mix(1,gunData().mag,a);
- const axis=V(sin(viewYaw)*cos(viewPitch),sin(viewPitch),cos(viewYaw)*cos(viewPitch));
- const lateral=mix(fromSide,toSide,a);
- c.sightFrame={side:lateral*c.side,yaw:viewYaw-rig.rot,tilt:viewPitch-rig.pitch,y:anchor.y};
- const offset=V(cos(rig.rot),0,-sin(rig.rot)).multiplyScalar(lateral*c.side);
- const baseFov=portrait?70:47;
- camera.fov=360/PI*Math.atan(Math.tan(baseFov*PI/360)/power);
- const span=mix(portrait?6.6:5.53,portrait?4.68:4.46,a)-.04*c.kick;
- const desired=anchor.clone().add(offset).addScaledVector(axis,span);
+ const axis=V(sin(rig.rot)*cos(rig.pitch),sin(rig.pitch),cos(rig.rot)*cos(rig.pitch));
+ camera.fov=360/PI*Math.atan(Math.tan(fieldFov()*PI/360)/power);
+ const span=sightDistance()-.24*a-.04*c.kick;
+ let distance=span;
  if(!c.range){
-  const free=segmentObstruction(anchor,desired);
-  if(free<1)desired.lerpVectors(anchor,desired,Math.max(0,free-.024))
+  const end=anchor.clone().addScaledVector(axis,span);
+  const free=segmentObstruction(anchor,end);
+  if(free<1)distance=Math.max(.05,span*free-.12);
+  // Pull in immediately at a wall. Smooth only the retreat, never the yaw.
+  if(c.smoothEye&&!snap&&distance>c.eyeDistance)
+   distance=mix(c.eyeDistance,distance,1-Math.exp(-dt*9));
  }
- const k=c.range||snap||!c.smoothEye?1:1-Math.exp(-dt*24);
- camera.position.lerp(desired,k);
+ c.eyeDistance=rig.dist=distance;
+ camera.position.copy(anchor).addScaledVector(axis,distance);
  camera.position.y=Math.max(camera.position.y,floorAt(camera.position.x,camera.position.z)+.46);
  c.smoothEye=true;
  const deficit=(100-life.health)*.009+Math.max(0,36-life.energy)*.016+Math.max(0,24-life.water)*.018;
@@ -217,12 +214,12 @@ function gunCamera(dt,snap){
  const wide=[.0023,.00155,.00235][c.weapon];
  const sway=(wide+.00065*(1-a))*breath;
  c.wobble=sway;
- const pitch=viewPitch+sin(clock*2.72)*sway+.0015*motion.move*sin(motion.p*TAU*2)-c.recoil;
- const yaw=viewYaw+sin(clock*1.68+.4)*sway*.76+c.offset;
+ const pitch=rig.pitch+sin(clock*2.72)*sway+.0015*motion.move*sin(motion.p*TAU*2)-c.recoil;
+ const yaw=rig.rot+sin(clock*1.68+.4)*sway*.76+c.offset;
  camera.rotation.set(-pitch,yaw,0,'YXZ');
  camera.updateProjectionMatrix();camera.updateMatrixWorld();
- hero.visible=sc<.42&&camera.position.distanceTo(anchor)>1.15;
- c.glass=sc>.42;
+ c.glass=sc>=.42;
+ hero.visible=!c.glass&&distance>1.15;
 }
 // Resolve the sight first, then trace the barrel to that point to catch near cover.
 const shotRay=new T.Raycaster();
@@ -250,8 +247,7 @@ function releaseShot(){
  const c=combat,w=gunData(),pending=c.queued;
  c.queued=null;
  if(!pending||!gunReady()||!c.rounds[c.weapon][0]||c.challenge?.done)return;
- const muzzle=muzzleWorld(),shell=ejectWorld(),eye=pending.eye,dir=pending.dir;
- const desired=trace3(eye,dir,115);
+ const muzzle=muzzleWorld(),shell=ejectWorld(),dir=pending.dir,desired=pending.sight;
  const start=hero.position.clone();start.y+=1.13-.26*motion.low;
  const a=muzzle.clone().sub(start),block=c.range?null:trace3(start,a.clone().normalize(),a.length());
  const f=desired.p.clone().sub(muzzle);

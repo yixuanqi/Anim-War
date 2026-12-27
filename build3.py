@@ -1,4 +1,4 @@
-"""Build P3.0 using only checked-in sources and the Python standard library."""
+"""Build P3.0.1 using only checked-in sources and the Python standard library."""
 import json
 from pathlib import Path
 

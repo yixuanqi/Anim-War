@@ -23,16 +23,14 @@ function endTriggerPointer(e){
    const p=V(2*e.clientX/innerWidth-1,1-2*e.clientY/innerHeight,.5).unproject(camera).sub(camera.position).normalize();
    const at=trace3(camera.position,p,100).p;
    const dx=at.x-player.x,dz=at.z-player.z;
-   const radius=Math.hypot(dx,dz),view=c.sightFrame;
-   if(view&&radius>Math.abs(view.side)+.2){
-    // Solve the orbit around the character, including the offset of the active shoulder.
-    const yaw=Math.atan2(-dx,-dz)+Math.asin(view.side*Math.cos(view.yaw)/radius);
-    const depth=-dx*Math.sin(yaw)-dz*Math.cos(yaw)+view.side*Math.sin(view.yaw);
-    rig.targetRot=yaw-view.yaw;
-    rig.targetPitch=clamp(Math.atan2(view.y-at.y,depth)-view.tilt,-.74,.94)
+   const depth=Math.hypot(dx,dz);
+   if(depth>.2){
+    rig.targetRot=Math.atan2(-dx,-dz);
+    rig.targetPitch=sightPitch(Math.atan2(player.y+sightHeight-at.y,depth));
+    c.focusDepth=clamp(Math.hypot(depth,player.y+sightHeight-at.y),3,70)
    }else{
     rig.targetRot=Math.atan2(-p.x,-p.z);
-    rig.targetPitch=clamp(-Math.asin(p.y),-.74,.94)
+    rig.targetPitch=sightPitch(-Math.asin(p.y))
    }
   }
  }
@@ -42,12 +40,12 @@ function panSight(e,dx,dy){
  const tap=c.taps.get(e.pointerId);
  if(tap)tap.distance+=Math.hypot(dx,dy);
  const sens=(e.pointerType==='mouse'?1.47:1.82)/Math.max(400,Math.min(920,innerHeight))/opticPower()*(c.aim?.72:1);
- rig.targetRot-=dx*sens;rig.targetPitch=clamp(rig.targetPitch+dy*sens,-.74,.94)
+ rig.targetRot-=dx*sens;rig.targetPitch=sightPitch(rig.targetPitch+dy*sens)
 }
 function equipOrPack(){
  if(indoors()||locked()||combat.range)return;
  routePlan=null;clearSight();params.carry=!params.carry;awake();updateToggles();remember();
- if(!params.carry)homeView()
+ if(params.carry)rig.targetPitch=sightPitch(rig.targetPitch)
 }
 function playKey(k){
  const c=combat;
@@ -63,7 +61,6 @@ function playKey(k){
  if(/^Digit[123]$/.test(k)){selectGun(+k[5]-1);return true}
  if(!gunReady())return false;
  if(k==='KeyR')loadGun();
- else if(k==='KeyQ')flipShoulder();
  else if(k==='KeyX')setAim(!c.aim);
  else if(k==='Space')requestShot();
  else if(k==='Escape'&&c.aim)setAim(false);
@@ -72,9 +69,6 @@ function playKey(k){
  else if(k==='KeyE'&&!c.range){equipOrPack();handleAction()}
  else return false;
  return true
-}
-function flipShoulder(){
- combat.shoulder*=-1;note3(combat.shoulder>0?'右肩视角':'左肩视角',1)
 }
 function cycleLight(){
  const h=hourOfDay();
@@ -140,8 +134,8 @@ function rangeInfo(){
 }
 function howTo3(){
  const m=innerWidth<=850||window.matchMedia?.('(pointer: coarse)').matches;
- sheet('how3','射击手记','bag','麦田靶场　·　P3.0',
- '<p class="advice">'+(m?'拖动画面转动镜头，轻点远处调整视线。把准星移到靶心，点右下角红色按钮射击。':'拖动画面调整准星，按住鼠标右键或按 X 瞄准。左键或空格射击，R 换弹，1 / 2 / 3 换枪。')+'</p><p>'+(m?'瞄准时按住「屏息」稳定准星，松开恢复。左手摇杆移动，点「蹲」降低身位。':'WASD 移动，方向键微调准星。C 蹲伏，Q 换肩，瞄准时按住 Shift 屏息，F 归位。')+'</p><h3>三种武器</h3>'+gunBook.map((w,i)=>'<div class="gunrow">'+gunImage(i)+'<div><b>'+w.name+'</b>　'+w.tag+'<small>'+w.mag+'×　·　容量 '+w.cap+' 发　·　换弹 '+w.reload+' 秒</small></div></div>').join('')+
+ sheet('how3','射击手记','bag','麦田靶场　·　P3.0.1',
+ '<p class="advice">'+(m?'拖动画面转动镜头，轻点远处调整视线。把准星移到靶心，点右下角红色按钮射击。':'拖动画面调整准星，按住鼠标右键或按 X 瞄准。左键或空格射击，R 换弹，1 / 2 / 3 换枪。')+'</p><p>'+(m?'瞄准时按住「屏息」稳定准星，松开恢复。左手摇杆移动，点「蹲」降低身位。':'WASD 移动，方向键微调准星。C 蹲伏，瞄准时按住 Shift 屏息，F 归位。')+'</p><h3>三种武器</h3>'+gunBook.map((w,i)=>'<div class="gunrow">'+gunImage(i)+'<div><b>'+w.name+'</b>　'+w.tag+'<small>'+w.mag+'×　·　容量 '+w.cap+' 发　·　换弹 '+w.reload+' 秒</small></div></div>').join('')+
  '<h3>十发挑战</h3><p>依次击中带金色标记的目标，越接近靶心分数越高。每发最高 10 环，打错靶计 0 环。点左上靶标切换时间。</p><h3>旅程</h3><p>靶场与旅程物资独立。旅程中点步枪图标或按 V 收放武器，收枪后可搜寻物品。弹药在农舍储物箱和野外木箱，需在背包里拆盒。</p><footer><button class="primary" id="howClose">知道了</button></footer>',()=>$('#howClose').onclick=panelClose)
 }
 function gunImage(i){
@@ -170,7 +164,7 @@ function initCombat(){
  $('#tools').prepend($('#how3'));$('#tools').prepend($('#toField'));
  $('#toField').onclick=()=>switchWorld(!c.range);$('#challenge').onclick=challenge3;$('#how3').onclick=howTo3;
  $('#scorecard').onclick=rangeInfo;
- $('#side3').onclick=flipShoulder;$('#reset3').onclick=()=>resetLine(false);
+ $('#reset3').onclick=()=>resetLine(false);
  $('#supply3').onclick=()=>{if(!gunReady()||c.reloadU>=0)return;for(let i=0;i<3;i++)c.rounds[i][1]=4*gunBook[i].cap;note3('已领取三种练习弹');gunSfx('in',c.weapon)};
  $('#equip').onclick=equipOrPack;
  $('#fire3').onclick=requestShot;
@@ -260,7 +254,7 @@ function renderSight(dt){
   put('#loadTimer b',reload?'换弹  '+((1-c.reloadU)*w.reload).toFixed(1)+' s':draw?'切换武器':bolt?'拉栓':!box[1]?c.range?'无备弹 · 点补给':'无备弹 · 搜寻物资':'弹匣已空 · 换弹');
   $('#loadTimer i').style.width=(reload?c.reloadU:draw?c.drawU:bolt?c.boltU:0)*100+'%'
  }
- $('#reticle').style.setProperty('--gap',Math.round(6+Math.min(13,700*c.wobble)+14*c.kick-3*c.zoom)+'px');
+ $('#reticle').style.setProperty('--gap',Math.round(5+Math.min(10,540*c.wobble)+10*c.kick-1.5*c.zoom)+'px');
  const shot=c.lastShot,e=$('#roundText'),flash=$('#pulseHit');
  if(shot&&c.shotTime>0){
   c.shotTime=Math.max(0,c.shotTime-dt);

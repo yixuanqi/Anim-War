@@ -14,12 +14,10 @@ function icon(parent,label,path,fn){
 }
 function fit(){
  const w=innerWidth,h=innerHeight;
- const changed=portrait!==(w/h<.91);
  portrait=w/h<.91;
  const pix=Math.min(devicePixelRatio,1.75,Math.sqrt([1880000,955000,460000][quality]/(w*h)));
  renderer.setPixelRatio(pix);renderer.setSize(w,h,false);
  camera.aspect=w/h;camera.updateProjectionMatrix();
- if(changed&&readied&&combat.range&&!locked()&&!combat.challenge&&!combat.aim&&combat.drawU<0&&combat.reloadU<0&&!combat.wait)resetLine(false)
 }
 function homeView(){
  if(combat.range){resetLine(false);return}
@@ -29,7 +27,7 @@ function reset(){
  Object.assign(player,{x:0,z:16,y:land(0,16),heading:PI});
  hero.position.set(0,player.y,16);hero.rotation.y=PI;
  motion.move=motion.run=motion.p=0;params.crouch=false;params.run=false;
- rig.rot=rig.targetRot=0;rig.pitch=rig.targetPitch=.082;rig.zoom=rig.wanted=1;rig.dist=6.25;rig.rise=0;
+ rig.rot=rig.targetRot=0;rig.pitch=rig.targetPitch=.082;rig.zoom=rig.wanted=1;rig.dist=sightDistance();rig.rise=0;
  updateToggles();motion.x=motion.z=0;
 }
 function useCamera(dt,snap=false){
@@ -39,15 +37,17 @@ function useCamera(dt,snap=false){
  rig.pitch=mix(rig.pitch,rig.targetPitch,f);rig.zoom=mix(rig.zoom,rig.wanted,f);
  rig.dress=mix(rig.dress,+dressing,g);
  const q=rig.dress;
- const fov=(portrait?62:51)+2.8*motion.run*motion.move;
+ const fov=fieldFov()+2.8*motion.run*motion.move;
  const bottomSheet=innerWidth<=570||innerWidth<960&&innerHeight>570;
  camera.fov=mix(fov,bottomSheet?54:portrait?51:41,q);
  const a=rig.rot,b=rig.pitch,h=player.y;
- const anchor=V(player.x,h+mix(2.40-.215*motion.low,1.48,q),player.z);
- const offset=V(cos(a),0,-sin(a)).multiplyScalar((portrait?.09:.424)*(1-q));
- const radius=mix(portrait?6.18:6.02,portrait?6.35:5.61,q)*rig.zoom;
+ // Pull the pivot down for close inspection, while keeping the standard
+ // outdoor composition unchanged when drawing or holstering the weapon.
+ const level=mix(1.99,sightHeight,sm(.72,1,rig.zoom));
+ const anchor=V(player.x,h+mix(level,1.48,q),player.z);
+ const radius=mix(sightDistance(),portrait?6.35:5.61,q)*rig.zoom;
  const axis=V(sin(a)*cos(b),sin(b),cos(a)*cos(b));
- let wish=anchor.clone().add(offset).addScaledVector(axis,radius);
+ let wish=anchor.clone().addScaledVector(axis,radius);
  // Arc upward before a wall can force the camera inside the helmet.
  const space=radius*segmentObstruction(anchor,wish);
  const arc=Math.min(5.23,radius*.95);
@@ -57,14 +57,13 @@ function useCamera(dt,snap=false){
  if(rig.rise>.0001){
   const angle=Math.min(b+rig.rise,1.54);
   axis.set(sin(a)*cos(angle),sin(angle),cos(a)*cos(angle));
-  offset.multiplyScalar(1-sm(.04,.68,rig.rise));
   anchor.y-=sm(.04,.79,rig.rise)*(.61-.46*q);
-  wish=anchor.clone().add(offset).addScaledVector(axis,radius);
+  wish=anchor.clone().addScaledVector(axis,radius);
   available=radius*segmentObstruction(anchor,wish);
   if(available<3.46){
     // A glancing collision with a second wall or a trunk.
     const steep=Math.min(1.555,Math.acos(Math.max(.016,(available-.07)*cos(angle)/4.02)));
-    axis.set(sin(a)*cos(steep),sin(steep),cos(a)*cos(steep));offset.setScalar(0);
+    axis.set(sin(a)*cos(steep),sin(steep),cos(a)*cos(steep));
     wish=anchor.clone().addScaledVector(axis,radius);
     available=radius*segmentObstruction(anchor,wish);
   }
@@ -73,11 +72,10 @@ function useCamera(dt,snap=false){
  if(axis.y>.86)available=Math.min(available,mix(radius,3.8,sm(.86,.995,axis.y)));
  const d=Math.max(.38,available-.037);
  rig.dist=snap||d<rig.dist?d:mix(rig.dist,d,1-Math.exp(-dt*5.3));
- const focus=anchor.addScaledVector(offset,Math.min(1,rig.dist/radius));
- camera.position.copy(focus).addScaledVector(axis,rig.dist);
+ camera.position.copy(anchor).addScaledVector(axis,rig.dist);
  camera.position.y=Math.max(camera.position.y,floorAt(camera.position.x,camera.position.z)+.44);
- camera.lookAt(focus);camera.updateProjectionMatrix();
- camera.projectionMatrix.elements[9]=(portrait?-.079:.0)*(1-q)-(bottomSheet?Math.min(.30,176/innerHeight)*q:0);
+ camera.lookAt(anchor);camera.updateProjectionMatrix();
+ camera.projectionMatrix.elements[9]=bottomSheet?-Math.min(.30,176/innerHeight)*q:0;
  if(!bottomSheet)camera.projectionMatrix.elements[8]=-q*Math.min(.33,205/innerWidth);
  camera.updateMatrixWorld();
 }
@@ -98,7 +96,7 @@ function playerFrame(dt){
  if(!locked()){
   const adjust=engage?(combat.aim?.53:1.03)/opticPower():1.94;
   rig.targetRot+=(key('ArrowLeft')-key('ArrowRight'))*dt*adjust;
-  if(engage)rig.targetPitch=clamp(rig.targetPitch+(key('ArrowDown')-key('ArrowUp'))*dt*adjust*.54,-.76,.98)
+  if(engage)rig.targetPitch=sightPitch(rig.targetPitch+(key('ArrowDown')-key('ArrowUp'))*dt*adjust*.54)
  }
  let x=key('KeyD')-key('KeyA')+input.mx,z=Math.max(key('KeyW'),engage?0:key('ArrowUp'))-Math.max(key('KeyS'),engage?0:key('ArrowDown'))+input.mz;
  const distance=Math.hypot(x,z);
@@ -111,7 +109,7 @@ function playerFrame(dt){
  if(path&&!indoors()&&gapTo(routePlan.stop)>1.6&&moves.size===0){
   rig.targetRot+=vAngle(target-PI-rig.targetRot)*(1-Math.exp(-dt*3.7));rig.targetPitch=.19
  }
- const faceGoal=engage?rig.rot+PI-Math.atan2((combat.range?thirdOffset():1.4)*combat.side-.32,combat.focusDepth||24):target;
+ const faceGoal=engage?rig.rot+PI:target;
  const turn=clamp(vAngle(faceGoal-player.heading),-1,1);
  player.heading+=vAngle(faceGoal-player.heading)*(1-Math.exp(-dt*(engage?28:15)));
  hero.rotation.y=player.heading;
@@ -122,7 +120,7 @@ function playerFrame(dt){
  const old=motion.p;
  const ready=engage&&!run;
  const amt=ready?(combat.range?.93:.77):run?.74:0;
- pose(dt,{move:+walking,run:+run,armed:amt,low:+(params.crouch&&!dressing),aim:ready?Math.max(combat.zoom,combat.shoulderPose,combat.range?.89:.5):0,carry:params.carry&&!indoors()&&!locked(),kit:!indoors()&&!locked(),step,turn,
+ pose(dt,{move:+walking,run:+run,armed:amt,low:+(params.crouch&&!dressing),aim:ready?Math.max(combat.zoom,combat.raisePose,combat.range?.89:.5):0,carry:params.carry&&!indoors()&&!locked(),kit:!indoors()&&!locked(),step,turn,
  strafe:engage?x/Math.max(1,distance):0,forward:engage?z/Math.max(1,distance):1});
  if(!locked()&&motion.move>.015){
   const m=Math.min(path?gapTo(waypoint):10,motion.advance*clamp(1-.28*Math.abs(turn),.1,1)*(combat.aim?.65:1));

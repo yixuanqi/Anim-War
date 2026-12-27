@@ -1,29 +1,41 @@
-// Read-only verification of the original P3.0 release. No network calls.
+// Read-only verification of the archived and current P3 releases. No network calls.
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
 const { createHash } = require('node:crypto');
 const release = {
+  version: 'P3.0',
   name: 'Homebound-Rabbit-P3.0.html',
   size: 912339,
   sha256: 'dfda75f866ba7b53e8d668a32447a4213b693147c5d2aeacf733c2ae1528b1e7'
 };
 
-function verify(file = path.join(__dirname, release.name)) {
+const current = {
+  version: 'P3.0.1',
+  size: 911944,
+  sha256: 'dfb11f4a459524603fd50f80d3a37bde0cf51725ae171c6506ce509ae717b0a2'
+};
+
+function inspect(file = path.join(__dirname, release.name)) {
   const bytes = fs.readFileSync(file);
   const digest = createHash('sha256').update(bytes).digest('hex');
-  if (bytes.length !== release.size || digest !== release.sha256) {
-    throw new Error('Expected the original P3.0 file. Got ' + bytes.length +
+  const match = [release, current].find(r => bytes.length === r.size && digest === r.sha256);
+  if (!match || (path.basename(file) === release.name && match !== release)) {
+    throw new Error('Unrecognized P3 build with ' + bytes.length +
       ' bytes, SHA-256 ' + digest + '. No output was written.');
   }
-  return bytes;
+  return { bytes, match };
+}
+
+function verify(file) {
+  return inspect(file).bytes;
 }
 
 // Keep the inline script wrappers out of the Three.js / game test environment.
 function extract(html) {
   const start = html.indexOf('function createToonGradientTexture()');
   const last = html.lastIndexOf('requestAnimationFrame(()=>requestAnimationFrame(()=>runP1()');
-  if (start < 0 || last < start) throw new Error('Missing P3.0 script boundaries');
+  if (start < 0 || last < start) throw new Error('Missing P3 script boundaries');
   const end = html.indexOf('})))', last);
   if (end < 0) throw new Error('Missing end of game bootstrap');
   const game = html.slice(start, end + 4);
@@ -37,8 +49,8 @@ function extract(html) {
 module.exports = { verify, extract, release };
 if (require.main === module) {
   try {
-    const bytes = verify(process.argv[2]);
-    console.log('P3.0 OK', bytes.length, 'bytes', release.sha256);
+    const { bytes, match } = inspect(process.argv[2]);
+    console.log(match.version, 'OK', bytes.length, 'bytes', match.sha256);
   } catch (error) {
     console.error(error.message);
     process.exitCode = 1;
