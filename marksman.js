@@ -57,7 +57,7 @@ function resetLine(refill=true){
 }
 function switchWorld(toRange){
  const c=combat;
- if(toRange===c.range||task)return;
+ if(toRange===c.range||task||life.field31?.captive)return;
  if(panel)panelClose();if(guideUp)closeGuide();
  still();clearSight();routePlan=null;
  document.body.classList.remove('clean','sniping');
@@ -223,7 +223,7 @@ function gunCamera(dt,snap){
 }
 // Resolve the sight first, then trace the barrel to that point to catch near cover.
 const shotRay=new T.Raycaster();
-function trace3(origin,dir,limit){
+function trace3(origin,dir,limit,actors=true){
  const c=combat;
  let d=limit,tg=null,norm=0,kind='air';
  if(c.range&&dir.z<-.001){
@@ -241,7 +241,9 @@ function trace3(origin,dir,limit){
   d=hit.distance;tg=null;kind=hit.object.userData.impact||'wood';
   if(hit.object===c.landMesh)kind='dirt';
  }
- return {d,tg,norm,kind,p:origin.clone().addScaledVector(dir,d)}
+ const guard=actors&&!c.range&&soldierRay31(origin,dir,d);
+ if(guard){d=guard.d;kind='metal'}
+ return {d,tg,norm,kind,enemy:guard?.enemy||null,head:!!guard?.head,p:origin.clone().addScaledVector(dir,d)}
 }
 function releaseShot(){
  const c=combat,w=gunData(),pending=c.queued;
@@ -251,7 +253,10 @@ function releaseShot(){
  const start=hero.position.clone();start.y+=1.13-.26*motion.low;
  const a=muzzle.clone().sub(start),block=c.range?null:trace3(start,a.clone().normalize(),a.length());
  const f=desired.p.clone().sub(muzzle);
- const result=block&&block.kind!=='air'?block:f.dot(dir)<0?desired:trace3(muzzle,f.clone().normalize(),f.length()+.035);
+ let result=block&&block.kind!=='air'?block:f.dot(dir)<0?desired:trace3(muzzle,f.clone().normalize(),f.length()+.035,!desired.enemy);
+ // Keep the target sampled on trigger-down through the raise animation.
+ // The barrel can still hit a wall in front of the player.
+ if(desired.enemy&&result.kind==='air')result=desired;
  const dist=muzzle.distanceTo(result.p);
  c.rounds[c.weapon][0]--;c.wait=w.gap;c.kick=1;c.recoil=w.recoil*(params.crouch?.66:1)*(c.aim?.68:1);
  c.offset=(Math.random()-.5)*c.recoil*.38;c.calm=.55;
@@ -269,7 +274,7 @@ function releaseShot(){
  const correct=!c.challenge||id===c.challenge.order[c.challenge.seq.length];
  c.lastShot={index:id,ring,dist,pt:result.p,damage,correct};c.shotTime=1.32;
  if(c.range)registerRound(id,ring,correct);
- else remember()
+ else {playerShot31(result,damage);remember()}
 }
 function prepBarrel(){
  const c=combat;

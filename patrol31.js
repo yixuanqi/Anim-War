@@ -1,0 +1,239 @@
+// Guards keep only the last seen position (or the source of a sound).
+// All clocks below are in real seconds. The travel clock controls light and fires.
+function makePatrol31(){
+ const routes=[
+  [[0,-9],[0,0]],
+  [[24,3],[12,4],[8,.5],[8,-10],[14,-14],[22,-10],[23,-1]],
+  [[-23,-17],[-27,-22],[-28,-33],[-20,-36],[-17,-28],[-19,-21]],
+  [[7,-36],[7,-45],[7,-56],[6,-63],[7,-56],[7,-45]]
+ ];
+ const camps=outsideStops.filter(s=>s.kind==='camp');
+ const units=routes.map((_,id)=>({id,hp:80}));
+ function initial(id){
+  const [[x,z],[xx,zz]]=routes[id];
+  const yaw=Math.atan2(xx-x,zz-z);
+  return {x,z,yaw,hp:80,way:1,mode:'patrol',speed:0,alert:0,windup:0,
+   cooldown:0,hot:false,lastX:x,lastZ:z,memory:0,pause:0,look:yaw,heard:0,fireSeen:''};
+ }
+ const fields=Object.keys(initial(0));
+ function save(){return units.map(e=>Object.fromEntries(fields.map(k=>[k,e[k]])))}
+ function restore(data){
+  for(const e of units){
+   const s=data?.[e.id],v=initial(e.id);
+   if(s&&Number.isFinite(s.x)&&Number.isFinite(s.z)){
+    for(const k of fields)if(typeof s[k]===typeof v[k]&&(typeof v[k]!=='number'||Number.isFinite(s[k])))v[k]=s[k];
+    v.way=clamp(Math.floor(v.way),0,routes[e.id].length-1);
+    v.hp=clamp(v.hp,0,80);
+    if(!['patrol','suspect','search','chase','aim','down'].includes(v.mode))v.mode='patrol';
+    [v.x,v.z]=displace(v.x,v.z)
+   }
+   if(!v.hp||v.mode==='down'){v.hp=0;v.mode='down';v.speed=v.alert=v.windup=0}
+   Object.assign(e,v,{y:floorAt(v.x,v.z),sees:false,route:null})
+  }
+ }
+ function reset(){
+  const old=save();
+  restore(old.map((s,id)=>s.hp>0?{...initial(id),hp:s.hp}:s))
+ }
+ restore();
+
+ // Match the player's collision radius, including railings and both bridge decks.
+ // Cache local obstacle lists so path checks do not scan every tree in the valley.
+ const bins=new Map();
+ function nearby(x,z){
+  const i=Math.floor(x/6),j=Math.floor(z/6),key=512*i+j;
+  if(!bins.has(key))bins.set(key,blocks.filter(b=>Math.abs(b.x-6*i-3)<b.w+b.d+b.r+3.55&&Math.abs(b.z-6*j-3)<b.w+b.d+b.r+3.55));
+  return bins.get(key)
+ }
+ function open(x,z){
+  const [u,v]=displace(x,z,nearby(x,z));
+  return Math.abs(x-u)+Math.abs(z-v)<.0001
+ }
+ function clear(a,b){
+  const n=Math.ceil(Math.hypot(a.x-b.x,a.z-b.z)/.24);
+  for(let i=1;i<=n;i++)if(!open(mix(a.x,b.x,i/n),mix(a.z,b.z,i/n)))return false;
+  return true
+ }
+ // A* is needed only when the straight path is blocked. Cache the smoothed
+ // route until its destination moves or an obstacle interrupts a step.
+ function plan(start,goal){
+  if(clear(start,goal))return [goal];
+  const first={x:start.x,z:start.z,i:0,j:0,g:0,f:0};
+  const queue=[first],best=new Map([[0,0]]);
+  let end=first,nearest=Infinity;
+  for(let n=0;queue.length&&n<4500;n++){
+   let m=0;
+   for(let k=1;k<queue.length;k++)if(queue[k].f<queue[m].f)m=k;
+   const p=queue[m];queue[m]=queue[queue.length-1];queue.pop();
+   if(p.g>best.get(512*p.i+p.j))continue;
+   const distance=Math.hypot(p.x-goal.x,p.z-goal.z);
+   if(distance<nearest){nearest=distance;end=p}
+   if(distance<.5)break;
+   if(distance<1.6&&clear(p,goal)){end={...goal,prev:p};break}
+   for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++){
+    if(!a&&!b)continue;
+    const i=p.i+a,j=p.j+b,key=512*i+j,g=p.g+(a*b?1.4142:1);
+    if(best.has(key)&&best.get(key)<=g)continue;
+    const x=start.x+i*.85,z=start.z+j*.85;
+    if(!open(x,z)||!open((x+p.x)/2,(z+p.z)/2))continue;
+    best.set(key,g);
+    queue.push({i,j,x,z,g,prev:p,f:g+1.22*Math.hypot(x-goal.x,z-goal.z)/.85})
+   }
+  }
+  const raw=[];
+  for(let p=end;p.prev;p=p.prev)raw.push(p);
+  const path=[];
+  for(let i=raw.length-1,from=start;i>=0;i--){
+   while(i>0&&clear(from,raw[i-1]))i--;
+   path.push(from={x:raw[i].x,z:raw[i].z})
+  }
+  return path
+ }
+ function turn(e,yaw,dt,rate){
+  const diff=vAngle(yaw-e.yaw);
+  e.yaw=vAngle(e.yaw+clamp(diff,-rate*dt,rate*dt));
+  return Math.abs(diff)
+ }
+ function move(e,x,z,speed,dt){
+  let r=e.route;
+  if(!r||Math.hypot(r.x-x,r.z-z)>1.2&&r.age>.48){
+   r=e.route={x,z,path:plan(e,{x,z}),age:0}
+  }
+  r.age+=dt;
+  const p=r.path[0];
+  if(!p){e.speed=0;return true}
+  const dx=p.x-e.x,dz=p.z-e.z,d=Math.hypot(dx,dz);
+  if(d<.13){r.path.shift();if(!r.path.length){e.speed=0;return true}return false}
+  const angle=turn(e,Math.atan2(dx,dz),dt,e.mode==='patrol'?3:5.4);
+  const step=Math.min(d,dt*speed*sm(1.8,.32,angle));
+  const [u,v]=displace(e.x+step*dx/d,e.z+step*dz/d);
+  const moved=Math.hypot(e.x-u,e.z-v);
+  if(step>.01&&moved<step*.3&&r.age>.45)e.route=null;
+  e.x=u;e.z=v;e.speed=moved/dt;
+  return false
+ }
+ function patrol(e,dt){
+  const track=routes[e.id],p=track[e.way];
+  if(e.pause>0){
+   e.pause-=dt;e.speed=0;
+   turn(e,e.look+.71*sin(3.4*e.pause),dt,2.2);return
+  }
+  if(move(e,p[0],p[1],1.1+.064*e.id,dt)){
+   e.route=null;e.way=(e.way+1)%track.length;
+   e.look=e.yaw;e.pause=1.5+.25*e.id;
+  }
+ }
+ function rememberPoint(e,x,z){
+  e.lastX=x;e.lastZ=z;
+  e.memory=clamp(4.6+Math.hypot(x-e.x,z-e.z)/2,8,17)
+ }
+ function investigate(e,x,z,alert){
+  rememberPoint(e,x,z);
+  e.mode='search';e.alert=Math.max(e.alert,alert);e.windup=0;
+  e.look=Math.atan2(x-e.x,z-e.z);e.pause=0;e.route=null
+ }
+ function noise(x,z,radius,shooter){
+  for(const e of units){
+   if(!e.hp||e===shooter||e.id===shooter||e.hot&&e.sees)continue;
+   if(Math.hypot(e.x-x,e.z-z)<=radius)investigate(e,x,z,.66)
+  }
+ }
+ function alertHit(e){
+  if(!e.hp||e.mode==='down')return;
+  investigate(e,player.x,player.z,1);
+  e.hot=true;e.cooldown=Math.max(.54,e.cooldown)
+ }
+ function search(e,dt){
+  e.memory-=dt;
+  if(e.memory<=0){
+   e.hot=false;e.alert=e.windup=e.pause=e.speed=e.memory=0;
+   e.mode='patrol';e.route=null;return
+  }
+  e.alert=Math.min(e.alert,.92,Math.max(.1,e.memory*.17));
+  if(Math.hypot(e.lastX-e.x,e.lastZ-e.z)<.68||move(e,e.lastX,e.lastZ,e.hot?2.42:1.96,dt)){
+   e.speed=0;e.memory=Math.min(e.memory,4.6);
+   turn(e,e.look+1.87*sin(e.memory*1.6),dt,2.4)
+  }
+ }
+ function advance(e,dt,day,light){
+  if(!e.hp||e.mode==='down'){e.mode='down';e.sees=false;e.speed=e.windup=e.alert=0;return}
+  e.cooldown=Math.max(0,e.cooldown-dt);e.heard=Math.max(0,e.heard-dt);
+  const dx=player.x-e.x,dz=player.z-e.z,d=Math.hypot(dx,dz);
+  const yaw=Math.atan2(dx,dz),angle=Math.abs(vAngle(yaw-e.yaw));
+  const low=motion.low>.55,run=motion.run>.5&&motion.move>.32;
+  const hidden=inPlot(player.x,player.z)&&!light;
+  const visibility=(low?.58:1)*(hidden?(low?.59:.82):1);
+  const sight=(mix(8.2,15,day)+(run?3.4:0))*visibility+(light?7:0)+(e.hot?5:0);
+  const cone=e.hot?1.9:e.mode==='search'?1.26:.97;
+  const eye=V(e.x,e.y+1.89,e.z);
+  e.sees=(d<2.05||d<sight&&angle<cone)&&
+   segmentObstruction(eye,V(player.x,player.y+(low?1.05:1.65),player.z))>=1;
+  if(e.sees){
+   if(e.mode!=='chase')e.route=null;
+   e.pause=0;
+   rememberPoint(e,player.x,player.z);
+   if(!e.hot){
+    e.mode='suspect';e.speed=0;
+    e.alert=Math.min(1,e.alert+dt*(run?1.55:low?.7:1)/(d<2.3?.45:.85+.075*d));
+    if(e.alert<1){turn(e,yaw,dt,3.3);return}
+    e.hot=true
+   }
+   e.alert=1;
+   if(d>(e.mode==='aim'?13.5:11.5)||e.cooldown>0&&d>10.4){
+    e.mode='chase';e.windup=0;
+    move(e,player.x,player.z,2.6+.04*e.id,dt);
+    return
+   }
+   e.mode='aim';e.speed=0;
+   if(turn(e,yaw,dt,5.5)>.19||e.cooldown>0){e.windup=0;return}
+   e.windup=Math.min(1,e.windup+dt/(1.25+e.id*.1));
+   if(e.windup>=1){
+    e.windup=0;e.cooldown=1.74+.065*e.id;
+    enemyFire31(e)
+   }
+   return
+  }
+  e.windup=0;
+  if(e.mode==='aim'||e.mode==='chase')investigate(e,e.lastX,e.lastZ,.88);
+  if(motion.move>.32&&!low&&!e.heard&&d<(run?10.8:3.4)){
+   e.heard=.77;investigate(e,player.x,player.z,run?.59:.38)
+  }
+  if(e.mode==='patrol'){
+   for(const s of camps)if(burnLeft(s)>0&&Math.hypot(e.x-s.fx,e.z-s.fz)<mix(20,11,day)){
+    const fire=s.id+'-'+life.burn[s.id];
+    if(e.fireSeen!==fire&&segmentObstruction(eye,V(s.fx,s.y+.97,s.fz))>=1){
+     e.fireSeen=fire;investigate(e,s.x,s.z,.45);break
+    }
+   }
+  }
+  if(e.mode==='suspect'){
+   if(e.alert>.43)investigate(e,e.lastX,e.lastZ,e.alert);
+   else{
+    e.alert=Math.max(0,e.alert-dt*.42);
+    if(e.alert>0)return;
+    e.mode='patrol'
+   }
+  }
+  if(e.mode==='search')search(e,dt);else patrol(e,dt)
+ }
+ // Resolve body separation against the same geometry, never by teleporting.
+ function separate(e,other,limit){
+  const dx=e.x-other.x,dz=e.z-other.z,d=Math.hypot(dx,dz);
+  if(d>=limit)return;
+  const s=Math.min(.18,limit-d);
+  [e.x,e.z]=displace(e.x+s*(d?dx/d:1),e.z+s*(d?dz/d:0))
+ }
+ function tick(dt){
+  if(!(dt>0))return;
+  const h=hourOfDay(),day=sm(5,8,h)*(1-sm(17,20,h));
+  const light=camps.some(s=>burnLeft(s)>0&&Math.hypot(player.x-s.fx,player.z-s.fz)<5.5);
+  for(const e of units){
+   advance(e,dt,day,light);
+   if(!e.hp)continue;
+   separate(e,player,1.12);
+   for(const peer of units)if(peer!==e&&peer.hp)separate(e,peer,1.02);
+   e.y=floorAt(e.x,e.z)
+  }
+ }
+ return {units,tick,noise,alertHit,save,restore,reset}
+}

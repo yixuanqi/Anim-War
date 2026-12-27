@@ -1,5 +1,5 @@
 // One persistent journey. All durations are in game hours throughout.
-const SAVE='homebound.p3.0', capacity=26;
+const SAVE='homebound.p3.1', capacity=26;
 const supplies={
  pistolBox:['手枪弹盒','拆开后装入腰间弹袋，补充 8 发。'],
  rifleBox:['步枪弹盒','拆开后装入腰间弹袋，补充 10 发。'],
@@ -54,7 +54,7 @@ function tickLife(hours,mode='idle'){
     health:dh*(harm?-harm:sleep&&safe?1.33:0),hp:dh*(severe?-severe:sleep&&safe?3.5:0)});
   life.time+=dh;hours-=dh;
   if(life.hp<=0){
-   // No permadeath in the survival-only build.
+   // Exposure and starvation cause fainting. Enemy fire uses capture31 instead.
    life.time+=3;life.hp=22;life.food=Math.max(20,life.food);life.water=Math.max(22,life.water);life.energy=Math.max(26,life.energy);
    life.health=Math.max(life.health,22);life.fainted=true;return false
   }
@@ -94,7 +94,7 @@ function collect(s,only){
 }
 function remember(){
  if(combat.range)return;
- storeAmmo();
+ storeAmmo();saveField31();
  try{
   const p={x:player.x,z:player.z,heading:vAngle(player.heading),rot:vAngle(rig.targetRot),pitch:rig.targetPitch,carry:params.carry,sound:params.sound};
   localStorage.setItem(SAVE,JSON.stringify({version:2,life,p}));canSave=true;
@@ -102,7 +102,7 @@ function remember(){
 }
 function restore(){
  try{
-  const r=JSON.parse(localStorage.getItem(SAVE)||localStorage.getItem('homebound.p2.1'));
+  const r=JSON.parse(localStorage.getItem(SAVE)||localStorage.getItem('homebound.p3.0')||localStorage.getItem('homebound.p2.1'));
   if(r?.version!==2||!r.life?.bag||!Number.isFinite(r.life.time)||!Number.isFinite(r.p.x)||!Number.isFinite(r.p.z))return false;
   life={...freshLife(),...r.life};
   const p=r.p;Object.assign(player,{x:p.x,z:p.z,y:indoors()?0:floorAt(p.x,p.z),heading:p.heading});

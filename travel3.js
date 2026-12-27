@@ -33,6 +33,13 @@ function drawMap(){
    m.fillStyle='#704326';m.fillRect(6*s.x+465,6*s.z+654,31,25);
    m.fillStyle='#ffac50';m.beginPath();m.moveTo(6*s.x+470,6*s.z+676);m.lineTo(6*s.x+480,6*s.z+655);m.lineTo(6*s.x+490,6*s.z+676);m.fill()
  }
+ const stash=life.field31?.cache;
+ if(stash){
+  const x=480+6*stash.x,z=670+6*stash.z;
+  m.fillStyle='#ffcb52';m.strokeStyle='#704326';m.lineWidth=4;
+  m.fillRect(x-15,z-11,30,22);m.strokeRect(x-15,z-11,30,22);
+  title('遗失装备',stash.x,stash.z-4)
+ }
  const me=indoors()?life.home:player;
  m.save();m.translate(480+6*me.x,670+6*me.z);m.rotate(-me.heading);
  m.beginPath();m.moveTo(0,24);m.lineTo(-16,-17);m.lineTo(0,-10);m.lineTo(16,-17);m.closePath();m.strokeStyle='white';m.stroke();m.fillStyle='#d83724';m.fill();m.restore()
@@ -42,7 +49,7 @@ $('#guide').onclick=()=>{
  if(guideUp){closeGuide();return}
  routePlan=null;still();document.body.classList.add('reading');guideUp=true;down.clear();releasePad();drawMap();$('#guidebook').hidden=$('#veil').hidden=false;
 };
-$('#restart').onclick=()=>{life.room=-1;refreshScene();reset();closeGuide();remember()};
+$('#restart').onclick=()=>{if(fieldDanger31()){closeGuide();say('先甩开追兵才能返回营地');return}life.room=-1;refreshScene();reset();closeGuide();remember()};
 $('#hide').onclick=()=>document.body.classList.add('clean');
 $('#show').onclick=()=>document.body.classList.remove('clean');
 $('#center').onclick=homeView;
@@ -120,6 +127,7 @@ function game(t){
  updateGuns(dt);
  const samples=Math.max(1,Math.ceil(dt*36));
  for(let i=0;i<samples;i++)playerFrame(dt/samples);
+ tickField31(dt);
  animateCharacter();followView(dt,t===0);
  cutaway.value.copy(hero.position);cutaway.value.y+=1.6-.21*motion.low;
  const area=region();if(loc!==area){$('#area').textContent=loc=area}
@@ -127,7 +135,7 @@ function game(t){
  if(++counter%6===0)ambience();
  daylight(hourOfDay(),clock,indoors());cottageFrame(hourOfDay(),clock);
  survivalFrame(dt);
- renderSight(dt);
+ renderSight(dt);renderField31(dt);
  if((saveTicker+=dt)>4&&!task){saveTicker=0;remember()}
  renderer.shadowMap.autoUpdate=quality<2||indoors();
  if(quality===2)renderer.shadowMap.needsUpdate=counter%2===0;
@@ -157,7 +165,7 @@ async function runP1(){
  await stageFrame('正在描绘山坡与树影…');
  batch(stage,world);stage.clear();wheat();initDaylight();
  await stageFrame('正在布置农舍和营火…');
- prepareCountry();if(!restore()){params.carry=false;updateToggles()}setupRooms();bootUI();initShotFx();initCombat();readied=true;
+ prepareCountry();if(!restore()){params.carry=true;updateToggles()}setupRooms();bootUI();initShotFx();initCombat();initField31();readied=true;
  game(0);
  $('#loading').hidden=true
 }

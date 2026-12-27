@@ -79,7 +79,14 @@ async function run(){
   await new Promise(resolve=>setTimeout(resolve,2));
   if($('#loading span').textContent?.includes('加载未完成'))throw Error($('#loading span').textContent)
  }
- assert(readied&&c.range,'Must start on the practice line');
+ // Exercise the legacy range and farm scenarios in isolation. field31test
+ // covers the live patrols, including saved games and switching modes.
+ if(typeof front31!=='undefined'&&!c.range){
+  assert(readied,'The journey did not start');
+  for(const e of front31.ai.units){e.hp=0;e.mode='down'}
+  switchWorld(true)
+ }
+ assert(readied&&c.range,'Could not enter the practice line');
  let time=0,n=0;
  function step(){
   assert(queue.length,'RAF loop stopped');
@@ -338,4 +345,5 @@ async function test(){
  assert.equal(data['homebound.p2.1'],p2,'P2 save changed');
  console.log('PASS all',frames.reduce((a,b)=>a+b,0),'simulation frames')
 }
-test().catch(e=>{console.error(e);process.exitCode=1})
+module.exports={context,code};
+if(require.main===module)test().catch(e=>{console.error(e);process.exitCode=1})

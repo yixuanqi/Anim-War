@@ -6,10 +6,12 @@ function say(str,dur=3.3){
  $('#message').textContent=str;$('#message').hidden=false;toastTime=dur
 }
 function panelClose(){
+ if(panel==='captured31'&&life.field31?.captive)return;
  panel=null;document.body.classList.remove('looking');$('#shade').hidden=$('#paper').hidden=true;
  $('#paper').innerHTML='';still()
 }
 function sheet(id,name,art,sub,body,setup){
+ if(life.field31?.captive&&id!=='captured31')return;
  clearSight();
  if(task)return;
  document.body.classList.remove('clean');
@@ -102,7 +104,7 @@ function clockMenu(){
  const moments=[[6.25,'晨曦'],[12,'正午'],[18.25,'晚霞'],[21.5,'星夜']].map(([h,t])=>[until(h),h,t]).sort((a,b)=>a[0]-b[0]);
  const opts=moments.map(([d,h,t],i)=>'<button data-pass="'+i+'"><b>'+t+'</b><small>'+(h<=hourOfDay()?'明日 ':'')+timeStr(h)+'</small></button>').join('');
  sheet('clock','旅途手记','clock','第 '+dayNumber()+' 天　·　'+timeStr(life.time)+'　'+dayPart(hourOfDay()),
- '<p class="advice">走访了 '+Object.keys(life.visits).length+' 间农舍，享用过 '+life.meals+' 份热食。'+(dayNumber()>=4?'你已经在这里度过三天。':'')+'</p><h3>原地等到</h3><div class="periods">'+opts+'</div><p class="tip">等待会消耗饱腹、水分和精力。想恢复精力，可以去农舍睡觉。</p><h3>时间流速</h3><div class="periods speeds">'+[1,4,12].map(n=>'<button data-rate="'+n+'" class="'+(rate===n?'primary':'')+'">'+n+' 倍</button>').join('')+'</div><p class="tip">V 收放武器 · G 靶场 · WASD 移动 · Shift 跑 · 拖动环视 · E 互动 · I 背包 · M 地图 · B 换装 · C 蹲伏 · H 隐藏界面</p><footer><button id="newgame">重新开始</button><span>'+(canSave?'本机自动保存':'浏览器未允许本机存档')+'</span></footer>',()=>{
+ '<p class="advice">走访了 '+Object.keys(life.visits).length+' 间农舍，享用过 '+life.meals+' 份热食。'+(dayNumber()>=4?'你已经在这里度过三天。':'')+'</p><p>击倒 '+(front31.ai?.units.filter(e=>!e.hp).length||0)+' 名巡逻兵　·　被俘 '+(life.field31?.captures||0)+' 次　·　'+(life.field31?.bridged?'已抵达北岸':'沿村道向北穿过双溪桥')+'</p><h3>原地等到</h3><div class="periods">'+opts+'</div><p class="tip">等待会消耗饱腹、水分和精力。想恢复精力，可以去农舍睡觉。</p><h3>时间流速</h3><div class="periods speeds">'+[1,4,12].map(n=>'<button data-rate="'+n+'" class="'+(rate===n?'primary':'')+'">'+n+' 倍</button>').join('')+'</div><p class="tip">V 收放武器 · G 靶场 · WASD 移动 · Shift 跑 · 拖动环视 · E 互动 · I 背包 · M 地图 · B 换装 · C 蹲伏 · H 隐藏界面</p><footer><button id="newgame">重新开始</button><span>'+(canSave?'本机自动保存':'浏览器未允许本机存档')+'</span></footer>',()=>{
   for(const b of document.querySelectorAll('[data-rate]'))b.onclick=()=>{rate=+b.dataset.rate;panelClose();say('时间流速 ×'+rate)};
   for(const b of document.querySelectorAll('[data-pass]'))b.onclick=()=>{
     const h=moments[+b.dataset.pass][0];
@@ -110,7 +112,7 @@ function clockMenu(){
   };
   $('#newgame').onclick=()=>sheet('reset','重新出发','bag','本机的旅程进度将重置','<p>当前物资、时间和探索记录会清空，已选的装扮保留。</p><footer><button id="cancelReset">取消</button><button id="yesReset" class="primary">确认重开</button></footer>',()=>{
     $('#cancelReset').onclick=clockMenu;
-    $('#yesReset').onclick=()=>{panelClose();life=freshLife();restoreAmmo();params.carry=false;refreshScene();rate=1;reset();remember();scenePinStamp='';say('回到了第一天下午')}
+    $('#yesReset').onclick=()=>{panelClose();life=freshLife();clearSight();resetGunTimers();restoreAmmo();params.carry=true;refreshScene();rate=1;reset();loadField31();remember();scenePinStamp='';say('回到了第一天下午')}
   })
  })
 }
@@ -122,6 +124,7 @@ function objective(){
  const enter=near('door'),exit=near('exit'),bed=near('bed'),fire=indoors()?roomFire:near('camp');
  if(life.water<20&&getQty('water'))return plan('喝点水',null,'water',()=>bagMenu('water'));
  if(life.food<20&&Object.keys(life.bag).some(k=>supplies[k][2]?.food))return plan('吃点东西',null,'bread',()=>bagMenu(Object.keys(life.bag).find(k=>supplies[k][2]?.food)));
+ if(!indoors()&&life.field31?.cache)return plan('找回遗失装备',null,'chest',()=>$('#guide').click());
  if(!flags.inside&&enter)return plan('走进'+enter.label,enter);
  const meal=Object.keys(cookbook).find(getQty);
  if(!flags.meal&&meal)return plan('享用'+labelOf(meal),null,meal,()=>bagMenu(meal));
@@ -168,7 +171,7 @@ function paintPins(goal){
    const p=V(s.fx,y,s.fz).project(camera);
    const x=(p.x+1)*W/2;
    let v=(1-p.y)*H/2;
-   if(!indoors()&&Math.abs(x-(W/2-(portrait?.012:.071)*H))<.147*H&&v>H*.39&&v<.98*H){
+   if(!indoors()&&Math.abs(x-W/2)<.147*H&&v>H*.39&&v<.98*H){
      if(v>H*.62&&s!==goal&&s!==nearSite)continue;
      v=H*.39
    }

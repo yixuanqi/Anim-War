@@ -181,6 +181,7 @@ function pose(dt,state){
      const pull=V(-.203,.091+.1*boltLift,.114-.139*boltPull);
      hand.lerp(fwd(pull),peak(bolt,0,.136,.868,1))
     }
+    if(panel==='captured31')hand.lerp(V(s*.723,.91,-.045),sm(0,.78,low));
     const elbow=bend(shoulder,hand,V(s*(.59+.43*armed),-.95-.63*armed,-.63+.57*armed),.285*(1-.12*q));
     if(trigger&&!pistol)elbow.lerp(V(-.48*W,.26*H,.145),ready);
     const wrist=hand.clone().lerp(elbow,.35);

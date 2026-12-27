@@ -49,6 +49,7 @@ function equipOrPack(){
 }
 function playKey(k){
  const c=combat;
+ if(k==='KeyE'&&!combat.range&&recover31())return true;
  if(k==='KeyG'){switchWorld(!c.range);return true}
  if(k==='Slash'){howTo3();return true}
  if(c.range&&['KeyI','Tab','KeyE','KeyT','KeyM','KeyV'].includes(k)){
@@ -134,8 +135,8 @@ function rangeInfo(){
 }
 function howTo3(){
  const m=innerWidth<=850||window.matchMedia?.('(pointer: coarse)').matches;
- sheet('how3','射击手记','bag','麦田靶场　·　P3.0.1',
- '<p class="advice">'+(m?'拖动画面转动镜头，轻点远处调整视线。把准星移到靶心，点右下角红色按钮射击。':'拖动画面调整准星，按住鼠标右键或按 X 瞄准。左键或空格射击，R 换弹，1 / 2 / 3 换枪。')+'</p><p>'+(m?'瞄准时按住「屏息」稳定准星，松开恢复。左手摇杆移动，点「蹲」降低身位。':'WASD 移动，方向键微调准星。C 蹲伏，瞄准时按住 Shift 屏息，F 归位。')+'</p><h3>三种武器</h3>'+gunBook.map((w,i)=>'<div class="gunrow">'+gunImage(i)+'<div><b>'+w.name+'</b>　'+w.tag+'<small>'+w.mag+'×　·　容量 '+w.cap+' 发　·　换弹 '+w.reload+' 秒</small></div></div>').join('')+
+ sheet('how3','射击手记','bag','敌后乡村　·　P3.1.1',
+ '<p class="advice">'+(m?'拖动画面转动镜头，轻点远处调整视线。把准星移到靶心，点右下角红色按钮射击。':'拖动画面调整准星，按住鼠标右键或按 X 瞄准。左键或空格射击，R 换弹，1 / 2 / 3 换枪。')+'</p><p>'+(m?'瞄准时按住「屏息」稳定准星，松开恢复。左手摇杆移动，点「蹲」降低身位。':'WASD 移动，方向键微调准星。C 蹲伏，瞄准时按住 Shift 屏息，F 归位。')+'</p><h3>穿过巡逻线</h3><p>从麦田向北走，穿过风车岭或村道，去双溪桥北岸。灰狼头上的问号代表警觉，红色叹号代表发现了你。蹲进麦田、利用夜色和墙角避开视线。奔跑、枪声和营火都会引来搜查。</p><p>敌人举枪时横移，受伤后在背包里用绷带。生命归零会被俘，脱身后按地图上的金色箱子找回装备。点击步枪按钮收枪，才能搜寻农舍。可随时去靶场练习。</p><h3>三种武器</h3>'+gunBook.map((w,i)=>'<div class="gunrow">'+gunImage(i)+'<div><b>'+w.name+'</b>　'+w.tag+'<small>'+w.mag+'×　·　容量 '+w.cap+' 发　·　换弹 '+w.reload+' 秒</small></div></div>').join('')+
  '<h3>十发挑战</h3><p>依次击中带金色标记的目标，越接近靶心分数越高。每发最高 10 环，打错靶计 0 环。点左上靶标切换时间。</p><h3>旅程</h3><p>靶场与旅程物资独立。旅程中点步枪图标或按 V 收放武器，收枪后可搜寻物品。弹药在农舍储物箱和野外木箱，需在背包里拆盒。</p><footer><button class="primary" id="howClose">知道了</button></footer>',()=>$('#howClose').onclick=panelClose)
 }
 function gunImage(i){
@@ -183,7 +184,9 @@ function initCombat(){
    else if(outsideStops.some(s=>s.id===id&&s.kind==='crate'))Object.assign(b.items,{pistolBox:1,rifleBox:1,scopeBox:1})
   }
  }
- restoreAmmo();prepBarrel();switchWorld(true)
+ restoreAmmo();prepBarrel();
+ $('#toField').classList.add('fieldEntry');$('#toField').setAttribute('aria-label','进入靶场');
+ $('#toField span').textContent='去靶场';
 }
 function renderSight(dt){
  const c=combat,playing=gunReady()&&!routePlan;
@@ -260,6 +263,6 @@ function renderSight(dt){
   c.shotTime=Math.max(0,c.shotTime-dt);
   const text=!shot.ring?'脱靶':!shot.correct?'非指定靶　+0':shot.ring+' 环　·　'+rangeDistance(shot.index)+' m';
   if(c.range){put('#roundText',text);e.classList.toggle('bull',shot.ring===10&&shot.correct);e.style.opacity=Math.min(1,c.shotTime*4);e.style.transform='translate(-50%,'+(-9+9*c.shotTime)+'px)'}
-  flash.style.opacity=shot.ring?clamp((c.shotTime-.97)*4,0,1):0
+  flash.style.opacity=shot.ring||shot.enemy!=null?clamp((c.shotTime-.97)*4,0,1):0
  }else{e.style.opacity=flash.style.opacity=0}
 }

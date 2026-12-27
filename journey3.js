@@ -61,6 +61,9 @@ function finishRoute(){
  const s=routePlan.stop;routePlan=null;still();interact(s)
 }
 function taskStart(kind,seconds,text,stop,item,done,more={}){
+ if((kind==='wait'||kind==='sleep')&&fieldDanger31()){
+  panelClose();say('附近有追兵，脱离搜索后才能休息或等待。');return
+ }
  panelClose();routePlan=null;still();awake();params.crouch=false;updateToggles();
  task={kind,seconds,text,stop,item,done,t:0,u:0,...more};
  if(stop)task.bearing=Math.atan2(stop.fx-player.x,stop.fz-player.z);
@@ -126,7 +129,7 @@ function interact(s){
  }else taskStart('search',2.15,'搜寻'+s.label,s,Object.keys(contents(s))[0],()=>lootMenu(s))
 }
 function handleAction(){
- if(combat.range)return;
+ if(combat.range||recover31())return;
  if(locked())return;
  if(routePlan){routePlan=null;still();return}
  if(nearSite)toSite(nearSite);

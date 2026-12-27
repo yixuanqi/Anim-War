@@ -27,5 +27,8 @@
   "shotfx.js",
   "marksman.js",
   "combat3.js",
+  "sentry31.js",
+  "patrol31.js",
+  "field31.js",
   "travel3.js"
 ]
