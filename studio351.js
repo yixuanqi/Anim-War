@@ -1,11 +1,12 @@
 // A separate boot path. No village generation, player input, clocks or save handling.
 function bootStudio351(){
  document.body.classList.add('studioMode351');
- document.title='归途 · 角色动作检验场 P3.5.1';
+ document.title='归途 · 角色动作检验场 P3.5.2';
  const studio=$('#studio351'),host=$('#canvasHost351');
  studio.hidden=false;host.append(canvas);
  window.removeEventListener?.('resize',fit);
  initArmory();initGestures();setLook32(defaults);
+ const station=rehearsal352();
  const world351=new T.Scene();
  world351.add(hero,sun,sky);sun.intensity=.68;sky.intensity=.56;sun.position.set(-4,6,3.5);
  // A small enamel turntable, engraved ticks and contact shadows.
@@ -61,16 +62,26 @@ function bootStudio351(){
  const flag=(id,on)=>$(id).setAttribute('aria-pressed',String(on));
  let cat=0,c=clips351[0],index=35,playing=true,speed=1,elapsed=0,prior=null,dirty=true,
   yaw=-.55,pitch=.187,zoom=1,seq=0,lastTime=null,scanning=false,report={};
- const categories=['探索','移动','战斗','生存'],angles=[['正面',0],['侧面',-PI/2],['背面',PI],['斜侧',-.55]];
+ let triple=false,advance=false;
+ const categories=['探索','移动','战斗','生存','连续动作'],angles=[['正面',0],['侧面',-PI/2],['背面',PI],['斜侧',-.55]];
  const two=n=>String(n).padStart(2,'0');
  const wardrobe351=[defaults,{...defaults,hat:1,coat:1,bag:1,scarf:1},{...defaults,hat:2,scarf:3,bag:2,coat:3},{...defaults,coat:2,scarf:1}];
  $('#total351').textContent=clips351.length+' 项';
  $('#categories351').innerHTML=categories.map((n,j)=>btn(n,'id="cat351-'+j+'"')).join('');
  $('#views351').innerHTML=angles.map(([n],j)=>btn(n,'id="view351-'+j+'"')).join('');
- const refreshViews=()=>angles.forEach((v,i)=>flag('#view351-'+i,Math.abs(vAngle(v[1]-yaw))<.02));
+ const refreshViews=()=>angles.forEach((v,i)=>flag('#view351-'+i,!triple&&Math.abs(vAngle(v[1]-yaw))<.02));
  angles.forEach(([n,angle],j)=>$('#view351-'+j).onclick=()=>{
-  yaw=angle;zoom=1;pitch=.187;dirty=true;refreshViews()
+  multi(false);yaw=angle;zoom=1;pitch=.187;dirty=true;refreshViews()
  });
+ function multi(value){
+  triple=value;
+  $('#heads352').hidden=!triple;
+  flag('#multi352',triple);
+  refreshViews();dirty=true
+ }
+ $('#multi352').onclick=()=>multi(!triple);
+ $('#set352').onclick=()=>{flag('#set352',station.toggle());dirty=true};
+ $('#auto352').onclick=()=>{advance=!advance;flag('#auto352',advance);if(advance)setPlaying(true)};
  function setPlaying(on){
   playing=on;lastTime=null;
   $('#play351').setAttribute('aria-label',on?'暂停':'播放');
@@ -84,6 +95,7 @@ function bootStudio351(){
  function choose(entry,frame){
   c=entry;cat=c.group;prior=null;elapsed=0;dirty=true;
   $('#clipName351').textContent=c.label;
+  $('#set352').hidden=!['cook','light','toss32','pick','pry32','search'].includes(c.id);
   $('#clipNo351').textContent=categories[cat]+'  /  '+(c.frames/30).toFixed(2)+' 秒';
   $('#frame351').max=c.frames-1;
   if(frame!==undefined)seek(frame);else{index=Math.floor(c.frames*.42);setPlaying(true)}
@@ -109,7 +121,7 @@ function bootStudio351(){
  });
  function resetReport(){
   report={};seq++;scanning=false;
-  $('#report351').innerHTML='<b>拖动旋转 · 滚轮缩放</b><br>空格播放或暂停，方向键逐帧查看。<br>检查当前服装的全部动作，可定位到异常帧。';
+  $('#report351').innerHTML='<b>拖动旋转 · 滚轮缩放</b><br>空格暂停，方向键逐帧查看。<br>「三视图」同步查看三个角度。<br>「场景」切换抽屉、营火等参照物。';
   $('#scan351').disabled=false;
   $('#scan351').innerHTML=ico('M2 8V3H7M17 3H22V8M22 16V21H17M7 21H2V16M7 12L10 15L17 8')+'检查全部动作';
   list()
@@ -168,6 +180,7 @@ function bootStudio351(){
  window.onkeyup=null;
  let drag=null;
  canvas.onpointerdown=e=>{
+  if(triple)return;
   if(!drag){canvas.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY}}
  };
  canvas.onpointermove=e=>{
@@ -208,13 +221,27 @@ function bootStudio351(){
   if(!document.hidden){
    if(playing&&lastTime!=null){
     elapsed+=clamp((stamp-lastTime)/1000,0,.16)*30*speed;
-    if(elapsed>=1){index=(index+Math.floor(elapsed))%c.frames;elapsed%=1;dirty=true}
+    if(elapsed>=1){
+     const next=index+Math.floor(elapsed);
+     if(advance&&next>=c.frames){
+      const start=next-c.frames,entry=clips351[(clips351.indexOf(c)+1)%clips351.length];
+      choose(entry);index=start;
+      $('#clip351-'+entry.id).scrollIntoView?.({block:'nearest',inline:'nearest'})
+     }else{index=next%c.frames;elapsed%=1}
+     dirty=true
+    }
    }
    if(dirty){
     // Also inspect the preceding sample on scrub or a slow GPU.
     if(index>0&&prior?.index!==index-1){
      sampleClip351(c,index-1);
      prior=checkRig351(c,index-1)
+    }
+    // A scrub (or a dropped frame) can discard frame zero. Reconstruct
+    // its loop reference without exposing the comparison pose on screen.
+    if(index===c.frames-1&&loopClip352(c)&&!prior.loopStart){
+     sampleClip351(c,0);
+     prior.loopStart=checkRig351(c,0).loopStart
     }
     sampleClip351(c,index);
     const state=checkRig351(c,index,prior);
@@ -223,11 +250,27 @@ function bootStudio351(){
      feet[i].position.set(l.foot.position.x,.003,l.foot.position.z);
      feet[i].material.opacity=.6*sm(.18,.006,state.plant[i])
     }
-    const dist=zoom*Math.max(7.85,4.78/camera.aspect);
+    station.update(c,index);
+    const frame=host.getBoundingClientRect(),width=Math.max(1,frame.width),height=Math.max(1,frame.height);
+    function draw(angle,aspect){
+    camera.aspect=aspect;
+    const dist=zoom*Math.max(7.85,(triple?4.32:4.78)/camera.aspect);
     const target=V(0,1.30,0);
-    camera.position.copy(target).addScaledVector(V(sin(yaw)*cos(pitch),sin(pitch),cos(yaw)*cos(pitch)),dist);
+    camera.position.copy(target).addScaledVector(V(sin(angle)*cos(pitch),sin(pitch),cos(angle)*cos(pitch)),dist);
     camera.fov=29;camera.lookAt(target);camera.updateProjectionMatrix();camera.updateMatrixWorld(true);
-    renderer.render(world351,camera);showFrame(state);
+    renderer.render(world351,camera)
+    }
+    if(triple){
+     renderer.setScissorTest(true);
+     for(let j=0;j<3;j++){
+      const left=Math.round(j*width/3),w=Math.max(1,Math.round((j+1)*width/3)-left);
+      renderer.setViewport(left,0,w,height);
+      renderer.setScissor(left,0,w,height);
+      draw(angles[j][1],w/height)
+     }
+     renderer.setScissorTest(false);renderer.setViewport(0,0,width,height)
+    }else draw(yaw,width/height);
+    showFrame(state);
     dirty=false;prior=state
    }
    lastTime=stamp

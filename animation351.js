@@ -3,24 +3,31 @@
 const clips351=[
  ['观察','observe',90,0],['读信','letter',51,0],['查看地图','map',90,0],['指北针','compass',85,0],['蹲下速写','plot',96,0],
  ['站立','idle',96,1],['行走','walk',66,1],['奔跑','run',58,1],['蹲伏','duck',78,1],['蹲行','sneak',54,1],
- ['手枪','pistol',72,2],['步枪','rifle',72,2],['狙击瞄准','scope',80,2],['步枪射击','fire',60,2],['换弹','reload',72,2],['拉栓','bolt',42,2],['持枪行走','march',66,2],
+ ['手枪','pistol',72,2],['步枪','rifle',72,2],['狙击瞄准','scope',80,2],['步枪射击','fire',60,2],['换弹','reload',72,2],['拉栓','bolt',23,2],['持枪行走','march',66,2],
  ['包扎','bandage',80,3,'bandage'],['进食','eat',78,3,'bread'],['喝水','drink',72,3,'water'],['打开行囊','bag',90,3],
- ['采集','pick',65,3,'apple'],['搜寻','search',92,3,'wood'],['生火','light',88,3],['搅拌浓汤','cook',114,3],['撬开木板','pry32',90,3,'boards'],['投掷石子','toss32',51,3]
+ ['采集','pick',65,3,'apple'],['搜寻','search',92,3,'wood'],['生火','light',88,3],['搅拌浓汤','cook',114,3],['撬开木板','pry32',90,3,'boards'],['投掷石子','toss32',51,3],
+ ['手枪换弹','reloadPistol',45,2],['狙击枪换弹','reloadScope',96,2],
+ ['持枪与观察','watch352',120,4],['行走跑蹲','pace352',150,4],['行囊与包扎','medic352',117,4],['射击与换弹','service352',144,4]
 ].map(([label,id,frames,group,item])=>({label,id,frames,group,item}));
 const clip351=id=>clips351.find(c=>c.id===id);
 function sampleClip351(c,index){
+ if(c.group===4)return sampleChain352(c,index);
+ chain352=null;
  const {id,group,item,frames}=c;
- const u=clamp(index/(frames-1),0,1),t=u*frames/30;
+ // Only one side of a loop owns its seam. Non-loops keep the last pose.
+ const periodic=loopClip352(c);
+ const u=clamp(index/(frames-(periodic?0:1)),0,1),t=u*frames/30;
  const loop=id==='run'?4:id==='sneak'?2:3;
  const move=+['walk','run','sneak','march'].includes(id),run=+(id==='run');
  const low=id==='duck'?sm(0,.24,u)*sm(1,.78,u):+(id==='sneak');
  const carry=group===2;
  const aim=carry?(id==='march'?.5:id==='fire'?1:sm(.05,.31,u)*sm(.97,.79,u)):0;
- const armed=carry?.77:run*.74,weapon=id==='pistol'?0:id==='scope'||id==='bolt'?2:1;
+ const armed=carry?.77:run*.74,weapon=id==='pistol'||id==='reloadPistol'?0:id==='scope'||id==='bolt'||id==='reloadScope'?2:1;
  const kick=uid=>u<uid?0:Math.exp(-22*(u-uid));
- Object.assign(combat,{weapon,primary:weapon===2?2:1,reloadU:id==='reload'?u:-1,
+ Object.assign(combat,{weapon,primary:weapon===2?2:1,reloadU:id.startsWith('reload')?u:-1,
   drawU:-1,boltU:id==='bolt'?u:-1,elevation:0,kick:id==='fire'?kick(.23)+kick(.68):0});
  const state={move,run,low,armed,aim,carry,kit:true,turn:0,step:()=>({lift:0,slope:0,roll:0})};
+ if(periodic)state.loopPhase=u*TAU;
  Object.assign(motion,{move,run,low,armed,aim,t,p:u*loop%1,x:0,z:0});
  rig.pitch=.09;clock=t;
  pose(0,state);
@@ -40,7 +47,6 @@ function checkRig351(c,index,prior){
  const report=(category,note,side=0)=>issues.push({category,note,side,index,id});
  const local=(o,p)=>o.localToWorld(p.clone());
  const state={id,index,issues,lines,hands:[],elbows:[],ankles:[],phase:motion.p,lengths:[],bends:[],plant:[],shoulders:[]};
- const tight=c.group<=1||['pick','search','cook','toss32'].includes(id);
  const line=(a,b,side,leg=false)=>lines.push({a,b,side,leg});
  const delta=prior&&prior.id===id?index-prior.index:0;
  const finite=p=>Number.isFinite(p.x+p.y+p.z);
@@ -53,9 +59,9 @@ function checkRig351(c,index,prior){
   const drift=sh.distanceTo(origin);
   state.hands.push(tip.clone());state.elbows.push(el.clone());state.lengths.push(upper,fore);state.bends.push(angle);state.shoulders.push(drift);
   if(!finite(sh)||!finite(el)||!finite(tip)||!Number.isFinite(angle))report(0,which+'臂坐标无效',side);
-  if(tight?(Math.abs(upper/.255-1)>.1||Math.abs(fore/.266-1)>.1):Math.max(upper,fore)>(c.group===2?.36:.41)||Math.min(upper,fore)<(c.group===2?.245:.15))
+  if(Math.abs(upper-.255)>.003||Math.abs(fore-.266)>.003)
    report(0,which+'臂长度异常',side);
-  if(drift>(id==='observe'?.095:tight?.12:.18))report(0,which+'肩偏移',side);
+  if(drift>.151)report(0,which+'肩偏移',side);
   if(angle<42||el.x*side<-.09)report(0,which+'肘反折',side);
   const w0=local(torso,sh),w1=local(torso,el),w2=local(torso,tip);
   line(w0,w1,side);line(w1,w2,side);
@@ -81,27 +87,13 @@ function checkRig351(c,index,prior){
   const lengths=[ankle.distanceTo(knee),knee.distanceTo(hip)];
   if(!finite(knee)||!finite(ankle)||Math.max(...lengths)>.39||Math.min(...lengths)<.045)report(2,which+'腿长度异常',side);
   if(delta>0&&delta<=3&&ankle.distanceTo(prior.ankles[j])>.285*delta)report(4,which+'脚跳变',side);
-  // The stage is stationary. Compensate for the distance the root
-  // would have travelled and check each uninterrupted support interval.
-  if(delta>0&&delta<=3&&motion.move){
-   const offset=l.side===1?.5:0;
-   const before=(prior.phase+offset)%1,phase=(motion.p+offset)%1;
-   const stride=mix(1.36,2.84,motion.run)*(1-.32*motion.low)*(1-.222*body.amount);
-   if(phase>before&&phase<.53-.24*motion.run){
-    const slide=ankle.z-prior.ankles[j].z+stride*(phase-before);
-    if(Math.abs(slide)>.012)report(2,which+'支撑脚滑移',side)
-   }
-  }
   // Sample the actual boot sole, not the ankle centre.
   const base=l.foot.children[0],pos=base.geometry.attributes.position;
   let bottom=Infinity;
   for(let n=0;n<pos.count;n++)bottom=Math.min(bottom,V().fromBufferAttribute(pos,n).applyMatrix4(base.matrix).applyMatrix4(l.foot.matrix).y);
   state.plant.push(bottom);
   if(bottom<-.038)report(2,which+'脚陷入地面',side);
-  if(c.group===2&&!(side<0&&id==='bolt')&&!(side>0&&id==='reload')){
-   const expected=side<0?V(-.049,id==='pistol'?-.046:-.034,0):id==='pistol'?V(.158,-.106,.081):V(.117,-.066,combat.weapon===2?.181:.212);
-   if(!gun.visible||gun.worldToLocal(w2.clone()).distanceTo(expected)>.018)report(3,which+'手脱离枪托',side)
-  }
+
  }
  if(Math.min(...state.plant)>.077&&!motion.run)report(2,'双脚悬空');
  if(state.hands[0].distanceTo(state.hands[1])<.168)report(1,'双手重叠');
@@ -124,10 +116,14 @@ function checkRig351(c,index,prior){
    if(!hand.wrap.visible||new T.Line3(brace.elbow,brace.paw.position).closestPointToPoint(pt,true,V()).distanceTo(pt)>.025)report(3,'绷带离开前臂',1)
   }
   if(id==='eat'||id==='drink'){
-   const meal=id==='drink'?hand.water:hand.bread;
+   const meal=hand[c.item]||(id==='drink'?hand.water:hand.bread);
    if(!meal?.visible||meal.getWorldPosition(V()).distanceTo(arms[1].paw.getWorldPosition(V()))>.34)report(3,'食物或水壶脱手')
   }
  }
+ checkProps352(c,index,state,report);
+ checkSet352(c,index,state,report);
+ checkStride352(c,index,state,prior,report);
+ checkWeapon352(c,index,state,report);
  return state
 }
 function inspectClip351(c){

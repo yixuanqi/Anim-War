@@ -51,20 +51,25 @@ function initArmory(){
  pipe(carbine,blue,.085,.773,1.079,.032,.028);
  pipe(carbine,dark,.085,1.024,1.10,.044,.044);
  pipe(carbine,0x151621,.085,1.099,1.104,.026,.026,0);
+ // A scout-style sight clears the round muzzle of the rabbit's face.
+ // Keep the ocular centre in model space even after rigid mesh batching.
+ const sight=group(carbine,0,.106,.52);
+ sight.scale.z=.80;
+ kit.ocular=V(0,.234,-.211).multiply(sight.scale).add(sight.position);
  for(const z of [.014,.268]){
-  box(carbine,blue,0,.158,z,.081,.14,.052,.012,.005);
-  pipe(carbine,dark,.234,z-.024,z+.024,.071)
+  box(sight,blue,0,.087,z,.081,.282,.052,.012,.005);
+  pipe(sight,dark,.234,z-.024,z+.024,.071)
  }
- pipe(carbine,blue,.234,-.14,.38,.059);
- pipe(carbine,dark,.234,-.205,-.095,.078);
- pipe(carbine,0x3a3337,.234,.342,.433,.062,.098);
- pipe(carbine,dark,.234,.426,.521,.100);
- pipe(carbine,brass,.234,.478,.49,.102,.102,.001);
- pipe(carbine,0x4facc7,.234,.522,.526,.082,.082,0);
- pipe(carbine,0x72c6cf,.234,-.211,-.205,.059,.059,0);
- for(const z of [.528,-.213])oval(carbine,0xe7ffff,.023,.255,z,.018,.021,.004,0);
- box(carbine,iron,0,.298,.119,.067,.087,.07,.016,.006);
- box(carbine,dark,0,.343,.119,.092,.033,.089,.012,.004);
+ pipe(sight,blue,.234,-.14,.38,.059);
+ pipe(sight,dark,.234,-.205,-.095,.078);
+ pipe(sight,0x3a3337,.234,.342,.433,.062,.098);
+ pipe(sight,dark,.234,.426,.521,.100);
+ pipe(sight,brass,.234,.478,.49,.102,.102,.001);
+ pipe(sight,0x4facc7,.234,.522,.526,.082,.082,0);
+ pipe(sight,0x72c6cf,.234,-.211,-.205,.059,.059,0);
+ for(const z of [.528,-.213])oval(sight,0xe7ffff,.023,.255,z,.018,.021,.004,0);
+ box(sight,iron,0,.298,.119,.067,.087,.07,.016,.006);
+ box(sight,dark,0,.343,.119,.092,.033,.089,.012,.004);
  for(let i=0;i<4;i++)box(carbine,i%2?0x95753f:0xcb9952,0,.041,.396+i*.032,.11,.166,.029,.012,.002);
  for(const obj of [rifle,carbine]){
   box(obj,brass,0,.049,.564,.098,.146,.022,.008,.003);

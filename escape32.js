@@ -165,7 +165,7 @@ function animateWork32(){
  const {s,t}=work32,u=t/s.seconds;
  if(s.id==='lure'){
   gesture('toss32',u,null,clock);
-  if(u<.49)work32.release=arms[0].paw.getWorldPosition(work32.release||V());
+  if(u<.49)work32.release=handScenes.stone32.getWorldPosition(work32.release||V());
   else{
    const v=(u-.49)/.51;
    const start=work32.release??=arms[0].paw.getWorldPosition(V());

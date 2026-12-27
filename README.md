@@ -1,12 +1,14 @@
 # Anim-War · 归途
 
-P3.5.1「回家的路」是一款 Three.js 第三人称生存冒险游戏。你是一名和第三连失散的兔子士兵。最后听到的集合地点是双溪河北岸的白石教堂。找到部队留下的记号，穿过北坡封锁线，亲自走到蓝白旗下向哨兵报到。
+P3.5.2「回家的路」是一款 Three.js 第三人称生存冒险游戏。你是一名和第三连失散的兔子士兵。最后听到的集合地点是双溪河北岸的白石教堂。找到部队留下的记号，穿过北坡封锁线，亲自走到蓝白旗下向哨兵报到。
 
-[正式旅程 P3.5.1](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1) · [动作检验场](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&studio=1) · [北坡演练 · 自选路线](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&front=1)
+[正式旅程 P3.5.2](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.2) · [动作检验场](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.2&studio=1) · [北坡演练 · 自选路线](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.2&front=1)
 
-[天气体验](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&weather=1) · [直接演练逃脱](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&escape=1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
+[天气体验](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.2&weather=1) · [直接演练逃脱](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.2&escape=1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
 
-## P3.5.1 镜头、操作与动作检验
+## P3.5.2 角色动画与动作检验
+
+兔兵在移动、举枪、读信和使用物品时共用定长的四肢。观察时手掌抬到帽沿，收放纸张时双手随纸边移动，三种武器分别检查换弹过程。河畔和林间营地的交互站位改到较平缓的一侧，锅的位置不变。详见[旧版复现方法与验收记录](P3.5.2-QA.md)。
 
 ### 用鼠标控制兔兵
 
@@ -19,11 +21,13 @@ P3.5.1「回家的路」是一款 Three.js 第三人称生存冒险游戏。你�
 
 ### 复查动作
 
-[动作检验场](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.1&studio=1) 独立加载角色，不读取或写入正式存档。动作库分探索、移动、战斗和生存四类，共 27 个动作。换装预览可切换野战夹克、海蓝大衣、卷袖衬衫和金黄风衣四套搭配。
+[动作检验场](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.2&studio=1) 独立加载角色，不读取或写入正式存档。动作库分探索、移动、战斗、生存和连续动作五类，共 33 项。换装预览可切换野战夹克、海蓝大衣、卷袖衬衫和金黄风衣四套搭配。
 
 1. 选「探索」里的「观察」，切到「背面」复查举手动作。点「骨骼」查看肩、肘和手的位置，再切到「侧面」看手和头盔的距离。也可以拖动旋转，滚轮缩放。
 2. 用空格暂停或播放，按 ← / → 逐帧看，或拖动时间条定位。播放速度可调至 0.1×、0.25×、0.5×、1× 或 1.5×。
-3. 点「检查全部动作」，按每秒 30 帧检查**当前套装**的 2,048 个采样帧。检查项包括关节与臂长、肢体穿插、支撑与步态、手部接触和帧间连续性。若有异常，点报告条目跳到该动作的首个异常帧，查看骨骼。换装后重新检查。
+3. 点「三视图」同时查看正面、侧面和背面。点「连播」按编号继续。选择采集、搜寻、生火、搅拌浓汤、撬开木板或投掷石子时，可切换「场景」显示参照物。
+4. 在「连续动作」里查看持枪与观察、行走跑蹲、行囊与包扎、射击与换弹。拖动时间条可复查交接帧。
+5. 点「检查全部动作」，按每秒 30 帧检查**当前套装**的 2,701 个采样帧。检查项包括关节与臂长、肢体穿插、支撑与步态、手部接触和帧间连续性。若有异常，点报告条目跳到该动作的首个异常帧，查看骨骼。换装后重新检查。
 
 检查通过表示采样帧未触发已有规则。动作是否自然、从游戏实际镜头看会不会遮挡，以及动作之间的过渡，还要在正式旅程中复看。
 
@@ -73,7 +77,7 @@ P3.5.1「回家的路」是一款 Three.js 第三人称生存冒险游戏。你�
 
 保留 P3.0.1 的居中第三人称跟随镜头，瞄准沿画面中心放大。新旅程从乡村开始，兔兵已持步枪。读入旧存档后如果枪还背在身上，按 V 或点步枪图标拔枪。
 
-P3.5.1 可接续 P3.5、P3.4、P3.3、P3.2.1、P3.2 和 P3.1.2 存档。原有衣着、行囊、地图和技能进度随旅程保留。首次载入没有天气数据的旧档时，衣物干燥，体温为 36.8℃。P3.3 之前的存档从新兵开始学习三门技能。
+P3.5.2 可接续 P3.5.1、P3.5、P3.4、P3.3、P3.2.1、P3.2 和 P3.1.2 存档。原有衣着、行囊、地图和技能进度随旅程保留。首次载入没有天气数据的旧档时，衣物干燥，体温为 36.8℃。P3.3 之前的存档从新兵开始学习三门技能。
 
 镜头只淡出挡在玩家与相机之间的近景，西谷仓单独控制墙板。狼兵按碰撞处理后的实际位移和转向迈步，俘虏状态、交互和窗外巡逻不再因为隐藏界面而停止脚步。
 
@@ -216,6 +220,8 @@ Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.ht
 ```sh
 node p3-release.cjs dist/index.html
 node animation-test.cjs --source
+node quality-test.cjs --source
+node weapon-test.cjs --source
 node view-test.cjs --source
 node intel-test.cjs --source
 node north-test.cjs --source
@@ -248,7 +254,7 @@ node field31test.cjs --mobile --fps=8 --surrender
 node field31test.cjs --release --file=dist/index.html --fps=15
 ```
 
-第一条命令检查构建产物与已记录的发布版本是否一致。当前发布包应显示 `P3.5.1 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。该命令检查已登记版本的完整性。开发过程中如果改过源码，可先用 `--source` 验证逻辑。
+第一条命令检查构建产物与已记录的发布版本是否一致。当前发布包应显示 `P3.5.2 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。该命令检查已登记版本的完整性。开发过程中如果改过源码，可先用 `--source` 验证逻辑。
 
 `animation-test.cjs` 检查角色动作。`view-test.cjs` 用投影和场景射线复查农舍门口、角落、交互近景、桥面、树冠、北坡哨卡与西谷仓。复查已构建的发布包可运行下面三条命令。
 
@@ -288,6 +294,8 @@ node mouse-test.cjs --release --file=dist/index.html
 | --- | --- |
 | 游戏启动与帧循环 | `travel3.js`、`controls3.js` |
 | 鼠标接管、暂停与滚轮 | `pointer351.js`、`rangehud.html`、`rangehud.css` |
+| 关节、步态、握持与过渡 | `pose3.js`、`stride352.js`、`weapon352.js`、`flow352.js` |
+| 道具接触与检验场参照物 | `props352.js`、`stage352.js` |
 | 动作采样、检查与预览 | `animation351.js`、`studio351.js`、`studio351.html`、`studio351.css` |
 | 农舍庭院与镜头 | `camera351.js`、`room.js`、`journey3.js` |
 | 回家主线、线索与手记 | `campaign35.js`、`intel35.js`、`journal33.js` |

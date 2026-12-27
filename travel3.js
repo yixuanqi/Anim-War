@@ -104,6 +104,7 @@ function game(t){
  const climate=weather34(),core=body34();
  core.shelter=protected34();core.heat=nearbyHeat34();
  frameBody34(climate,core,dt);
+ finishHands352(liveHands352,dt);
  followView(dt,t===0);
  homeFrame35(dt,null);
  updateCutaway();

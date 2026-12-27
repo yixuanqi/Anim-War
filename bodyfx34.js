@@ -82,37 +82,19 @@ function exhale34(p,w,b,dt,block){
  q.scale.set(size*1.12,size,.01);
  q.material.opacity=strength*.69*sm(0,.12,t)*(1-sm(.14,1.21,t))
 }
-function kneelBody34(k){
- if(!indoors())return kneel33(k);
- for(const {side:s,foot,thigh,calf} of legs){
-  const back=s<0;
-  const hip=V(.17*s,0,0).applyQuaternion(torso.quaternion).add(torso.position);
-  const knee=calf.position.clone().multiplyScalar(2).sub(foot.position)
-    .lerp(back?V(-.206,.162,.027):V(.243,.383,.228),k);
-  foot.position.lerp(back?V(-.217,.33,-.245):V(.26,.219,.185),k);
-  foot.position.y+=back?.036*sin(PI*k):0;
-  foot.quaternion.slerp(new T.Quaternion().setFromEuler(new T.Euler(back?.93:0,s*.18,0,'YXZ')),k);
-  joint(thigh,hip,knee,.112);joint(calf,knee,foot.position,.081)
- }
-}
 function poseHand34(a,target,w,high=false,twist=0){
  if(!w)return;
  const s=a.side,arc=sin(PI*w);
- const shoulder=V(s*(high?.426:.352),high?.678:.534,high?.142:.095);
+ const shoulder=V(s*.309*(1+.086*body.amount),.658*(1-.183*body.amount),.006);
  const point=a.paw.position.clone().lerp(target,w);
  point.x+=s*(high?.153:.086)*arc;
  point.z+=.056*arc;
  // The bulky rounded jackets require an outward elbow guide and a sweep
  // around the silhouette as each paw comes up from its backward swing.
  const guide=high?V(s*1.19,-.91,.42):V(s*.86,-1,.04);
- const aim=bend(shoulder,target,guide,high?.344:.321);
- const jointAt=a.elbow.clone().lerp(aim,w);
- jointAt.x+=s*.052*arc;
- // Use the blended elbow only to guide the bend. Solving again along
- // the wrist arc prevents a sleeve from compressing as the paw rises.
  const origin=a.shoulder.clone().lerp(shoulder,w);
- const elbow=bend(origin,point,jointAt.sub(origin),mix(.262,high?.344:.321,w));
- dressArm(a,origin,elbow,point);
+ const pole=a.elbow.clone().sub(a.shoulder).normalize().lerp(guide,sm(0,.68,w));
+ solveArm352(a,origin,point,pole);
  a.paw.rotation.z+=w*twist
 }
 function taskPose34(p,action,t){
@@ -127,7 +109,7 @@ function taskPose34(p,action,t){
  torso.quaternion.slerp(new T.Quaternion().setFromEuler(new T.Euler(lean,turn,.042*sway,'YXZ')),k);
  if(warm){
   torso.position.lerp(V(0,.373+.008*sin(t*3.3),.012),k);
-  kneelBody34(k)
+  kneel33(k)
  }
  head.rotation.x=mix(head.rotation.x,pitch,k);head.rotation.y=mix(head.rotation.y,-turn+.092*sway,k);
  head.rotation.z+=.051*sway*k;
@@ -257,7 +239,9 @@ function quietBody34(p,w,b,t,dt,wet,cold,hot){
   case 'brim':case 'wipe':{
    const wipe=p.pose==='wipe',sweep=wipe?sm(.26,.62,u)*(1-sm(1.18,1.68,u))*(.5+.5*sin(7.3*u)):0;
    head.rotation.y=mix(head.rotation.y,-.044+.056*sweep,k);
-   head.rotation.z+=k*(wipe?-.118:.034);
+   head.rotation.z+=k*(wipe?.127:.203);
+   head.position.y-=.057*k;
+   head.position.z-=.074*k;
    head.rotation.x=mix(head.rotation.x, wipe?.102:-.075,k);
    // Resolve the contact after the head has moved, including the round
    // body scale. Wipe beneath the rim, keeping the sleeve outside the eye.

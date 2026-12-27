@@ -12,7 +12,32 @@ function joint(m,a,b,overlap){
   m.scale.y=(line.length()*.5+overlap)/m.userData.rad;
   m.quaternion.setFromUnitVectors(Y,line.normalize());
 }
+// Torso-space two-bone IK. A slight clavicle roll is allowed, but never
+// lengthen the upper arm/forearm to close an impossible grip.
+function solveArm352(a,base,goal,pole,roll=.145){
+ const home=V(.309*a.side*(1+.086*body.amount),.658*(1-.183*body.amount),.006);
+ const origin=base.clone().sub(home).clampLength(0,roll).add(home);
+ const upper=.255,lower=.266;
+ const dir=goal.clone().sub(origin);
+ if(dir.lengthSq()<1e-10)dir.set(0,-1,0);
+ dir.normalize();
+ const distance=origin.distanceTo(goal);
+ const minLen=.19,maxLen=.519;
+ origin.addScaledVector(dir,distance-clamp(distance,minLen,maxLen)).sub(home).clampLength(0,roll).add(home);
+ dir.subVectors(goal,origin);
+ let length=dir.length();
+ if(length<1e-6)dir.set(0,-1,0);else dir.divideScalar(length);
+ length=clamp(length,minLen,maxLen);
+ const axis=(upper*upper-lower*lower+length*length)/(2*length);
+ const guide=pole.clone().addScaledVector(dir,-pole.dot(dir));
+ if(guide.lengthSq()<1e-9)guide.crossVectors(dir,Math.abs(dir.y)<.95?Y:V(0,0,1));
+ const elbow=origin.clone().addScaledVector(dir,axis).addScaledVector(guide.normalize(),sqrt(Math.max(0,upper*upper-axis*axis)));
+ dressArm(a,origin,elbow,origin.clone().addScaledVector(dir,length))
+}
 function dressArm(arm,shoulder,elbow,hand){
+  if(Math.abs(shoulder.distanceTo(elbow)-.255)>1e-5||Math.abs(elbow.distanceTo(hand)-.266)>1e-5){
+   return solveArm352(arm,shoulder,hand,elbow.clone().sub(shoulder))
+  }
   const {upper,fore,cuff,paw}=arm;
   arm.shoulder.copy(shoulder);arm.elbow.copy(elbow);
   // Keep the sleeve hem a paw's breadth behind the grip even on long reaches.
@@ -67,9 +92,33 @@ function swingArm(arm,shoulder,phase,move,run,low,breath){
   const hand=V(s*lower,-b*cos(fore),b*sin(fore)).add(elbow);
   dressArm(arm,shoulder,elbow,hand)
 }
+// The sole stays fixed on the floor. On a slope the hidden hip socket
+// takes up any residual reach instead of lengthening either bone. The
+// sagittal bend pole rotates with the shin through kneeling and toe-off.
+function solveLeg352(leg,hip){
+ const ankle=leg.foot.position,len=.255*(1-.222*body.amount);
+ const dir=ankle.clone().sub(hip),span=dir.length();
+ const reach=2*sqrt(len*len-.0005);
+ if(span>reach)hip.addScaledVector(dir,(span-reach)/span);
+ const pole=V(0,dir.z,-dir.y);
+ if(pole.lengthSq()<1e-7)pole.set(0,0,1);
+ pole.normalize();pole.x=.135*leg.side;
+ const knee=bend(hip,ankle,pole,len);
+ joint(leg.thigh,hip,knee,.112);joint(leg.calf,knee,ankle,.081)
+}
+function soleHeight352(tilt){
+ return .168*cos(tilt)+.054*sin(tilt)+.1735*Math.abs(sin(tilt))+.049
+}
+// The left boot bears the weight. Lift the right heel before drawing the
+// foot back and set the toe down only when horizontal travel has finished.
+function trailStep352(w){
+ const travel=sm(.18,.79,w),tilt=.84*sm(.1,.87,w);
+ return {travel,tilt,rise:soleHeight352(tilt)+.065*sin(PI*w)}
+}
 const motion={t:0,p:0,run:0,move:0,aim:0,armed:0,low:0,x:0,z:0};
 function pose(dt,state){
   const m=motion;
+  if(!m.t&&state.carry&&state.armed>=.69){m.armed=state.armed;m.aim=state.aim}
   for(const k of ['move','run','aim','armed','low']){
     m[k]=mix(m[k],state[k],1-Math.exp(-dt*(k==='move'?13:10)));
   }
@@ -89,16 +138,24 @@ function pose(dt,state){
   const sideStep=Math.min(1,Math.abs(strafe));
   const q=body.amount, L=1-.222*q, H=1-.183*q, W=1+.086*q;
   const stride=mix(1.36,2.84,run)*(1-.32*low)*L,hz=mix(1.27,1.92,run)*(1-.18*low)*(1+.072*q);
+  // Start the first step under the centre of mass rather than sliding
+  // a resting boot straight out to the long-stride landing position.
+  if(dt&&state.move&&move&&!m.stepping&&move<.84)m.p=.25;
+  m.stepping=!!state.move;
   m.p=(m.p+dt*hz*move)%1;m.t+=dt;
   const advance=stride*dt*hz*move; m.advance=advance;
   m.x+=(sin(hero.rotation.y)*forward-cos(hero.rotation.y)*strafe)*advance;
   m.z+=(cos(hero.rotation.y)*forward+sin(hero.rotation.y)*strafe)*advance;
-  const t=m.t,phase=m.p*TAU,beat=sin(phase),swing=cos(phase),breath=sin(t*2.72);
-  // The planted interval shortens from .53 to .29 of a stride at speed.
-  // Advance the chest and arms by half that difference, plus a small lead.
-  const armPhase=phase+TAU*(.12*run+.01),counterSwing=cos(armPhase);
-  const shift=.02*move*beat, dip=cos(phase*2-.95);
-  const hips=.22+L*(.466-.308*low+move*((-.03-.029*dip)+run*(.052-.074*cos(phase*2-1.61))));
+  const t=m.t,phase=m.p*TAU,beat=sin(phase),swing=cos(phase);
+  // During cyclic studio shots close each secondary oscillator as well.
+  // Gameplay keeps its natural frequencies and never resets at step zero.
+  const wave=(rate,cycles=1)=>state.loopPhase==null?t*rate:state.loopPhase*cycles;
+  const breath=sin(wave(2.72)),plantSpan=stepSupport352(run);
+  const armPhase=phase+TAU*(.26-.5*plantSpan),counterSwing=cos(armPhase);
+  const shift=.02*move*beat,dip=cos(phase*2-.95);
+  const standing=.466-.308*low;
+  const walking=.378-.044*cos(phase*2),running=.364-.054*cos(phase*2-1.38);
+  const hips=.217+L*mix(standing,mix(mix(walking,running,run),.224-.01*dip,low),move);
   const lean=.012+move*(.07+.235*run)+low*.275+aim*.086;
   torso.position.set(shift,hips+.009*breath,-.045*low-.055*kick);
   torso.rotation.order='YXZ';
@@ -112,41 +169,79 @@ function pose(dt,state){
   head.position.set(-.009*ready,.829*H+.393*(1+.196*q)-.002*aim+.009*breath,.024*aim);
   scarf.position.y=.829*H;
   head.rotation.order='YXZ';
-  head.rotation.set(-.66*lean+.021*sin(2.72*t-.5)+aim*.088+.023*move*dip-.64*ready*elev+.204*loading-.044*kick,
-    .13*sin(t*.96)*(1-move)*(1-aim)+.093*move*counterSwing+(kind===2?.387:.262)*aim+(carry?.063*armed:0)+.17*state.turn,
-    -.035*cos(t*1.3)*(1-move)+.027*beat*move+.13*aim-.08*loading);
+  head.rotation.set(-.66*lean+.021*sin(wave(2.72)-.5)+aim*.088+.023*move*dip-.64*ready*elev+.204*loading-.044*kick,
+    .13*sin(wave(.96))*(1-move)*(1-aim)+.093*move*counterSwing+(kind===2?.387:.262)*aim+(carry?.063*armed:0)+.17*state.turn,
+    -.035*cos(wave(1.3))*(1-move)+.027*beat*move+.13*aim-.08*loading);
   for(let i=0;i<2;i++){
     const s=i*2-1;
-    const flick=Math.pow(Math.max(0,cos(t*1.73+1.4*i)),40)*sin(t*22);
+    const flick=Math.pow(Math.max(0,cos(wave(1.73)+1.4*i+.77)),40)*sin(wave(22,9));
     ears[i].rotation.order='ZXY';
     ears[i].rotation.set(-.055-.039*breath-move*(.18+.47*run+.12*sin(phase*2-.8+i*.55))-.25*low+.11*flick-.19*kick-.059*cycling-.085*state.turn*s, .12*s,
-       -s*(.346+.079*kick+.037*sin(t*2.8+i)+.06*flick+.035*move*beat));
-    eyes[i].scale.y=(1+.102*q)*(1-.47*kick)*(1-.985*Math.pow(Math.max(0,cos(1.6*t+1.25+.32*sin(t))),95));
+       -s*(.346+.079*kick+.037*sin(wave(2.8)+i)+.06*flick+.035*move*beat));
+    eyes[i].scale.y=(1+.102*q)*(1-.47*kick)*(1-.985*Math.pow(Math.max(0,cos(wave(1.6)+1.25+.32*sin(wave(1)))),95));
     const r=ribbons[i];
     r.rotation.order='YXZ';
-    r.rotation.set(-.83+i*.34+.09*sin(t*3+i)+move*(.29+run*.35+.15*sin(phase*2+i*.6)),.97-i*.39+.12*sin(t*2+i)+.09*move*beat,.55-i*.41+.21*sin(t*3.1+i));
+    r.rotation.set(-.83+i*.34+.09*sin(wave(3)+i)+move*(.29+run*.35+.15*sin(phase*2+i*.6)),.97-i*.39+.12*sin(wave(2)+i)+.09*move*beat,.55-i*.41+.21*sin(wave(3.1)+i));
   }
-  // Support interval moves at precisely the same speed as the floor.
-  for(const {side:s,thigh,calf,foot} of legs){
-    const u=(m.p+(s===1?.5:0))%1, support=.53-run*.24;
-    const f=clamp((u-support)/(1-support),0,1), lift=sin(PI*f);
-    const z=move*stride*(u<support ? support*.5-u : -.5*support*cos(PI*f)-(.051+.036*run)*sin(TAU*f));
-    const tilt=move*lift*(.32+.81*run+.43*cos(PI*f)) + low*(s<0?.82:0)*(1-move);
-    const ankle=V(s*(.167*W+.039*low+.027*aim+.032*sideStep*move)-.49*z*strafe,.207+move*lift*L*(.124+run*(.14+.087*cos(PI*f)))+.109*low*(s<0?1:0)*(1-move),
-      .069*s*aim+z*forward+low*L*(1-move)*(s>0?.308:-.265));
-    const soleLimit=.168*cos(tilt)+.054*sin(tilt)+.1735*Math.abs(sin(tilt))+.049;
-    ankle.y=Math.max(ankle.y,soleLimit);
+  // The boot travels backwards at floor speed while planted. Lift only
+  // during swing. A stationary aim changes the torso, not either foot.
+  for(const leg of legs){
+    const {side:s,foot}=leg;
+    const u=(m.p+(s===1?.5:0))%1;
+    const f=clamp((u-plantSpan)/(1-plantSpan),0,1),lift=sin(PI*f);
+    const z=move*(u<plantSpan?stride*(plantSpan*.5-u):
+      -.5*stride*plantSpan*cos(PI*f)-.041*L*sin(TAU*f));
+    const down=trailStep352(s<0?low*(1-sqrt(move)):0);
+    const rollBack=move*lift*(.24+.54*run+.27*cos(PI*f));
+    let tilt=rollBack*forward+down.tilt;
+    const ankle=V(s*(.167*W+.032*sideStep*move)-.49*z*strafe,
+      Math.max(down.rise+move*lift*L*(.09+.081*run),soleHeight352(tilt)),
+      z*forward-.232*down.travel);
+    // A changing stride must not re-scale an existing footprint. Integrate
+    // displacement until toe-off, then relax the residual through swing.
+    // Sampling a single clip frame with dt=0 has no temporal state.
+    const prev=dt&&m.t>dt?leg.contact352:null;
+    const sameStep=prev&&u>=prev.u;
+    let offset=0,released=false;
+    if(sameStep&&move>.001){
+      const planted=prev.planted&&u<plantSpan;
+      const grounded=prev.z-advance*forward;
+      released=prev.released||!state.move||Math.abs(grounded)>.29;
+      if(planted&&!released){
+        offset=grounded-ankle.z;
+        ankle.z=grounded
+      }else{
+        offset=prev.offset;
+        ankle.z+=offset*(1-sm(0,.64,f))*move;
+        if(released&&Math.abs(ankle.z-grounded)>.005)ankle.y+=.046*sm(0,.15,move)*(1-sm(0,.3,f))
+      }
+    }
+    // During a braking crouch, carry the heel *below* the hips while
+    // the ankle crosses under them. Otherwise the knee can flip backwards.
+    const cross=1-sm(.018,.185,Math.abs(ankle.z+.044*low));
+    const ceiling=hips-.1*cross;
+    if(ankle.y>ceiling){
+      ankle.y=ceiling;
+      tilt=clamp(tilt,-1.2,Math.max(0,(ceiling-.217)/.225))
+    }
+    leg.contact352={u,planted:u<plantSpan&&!released,z:ankle.z,offset,released};
     const step=state.step(ankle.x,ankle.z);
     ankle.y+=step.lift;
-    const hip=V(shift+s*.156*W,hips,-.044*low);
-    const knee=bend(hip,ankle,V(.12*s,0,1),.255*L);
-    if(s<0)knee.lerp(V(-.221,.155,.058),low*(1-move));
-    foot.position.copy(ankle);foot.rotation.set(tilt*forward-step.slope,s*.092-.215*strafe*move,step.roll+.29*tilt*strafe,'YXZ');
-    joint(thigh,hip,knee,.112);joint(calf,knee,ankle,.081);
+    foot.position.copy(ankle);
+    foot.rotation.set(tilt-step.slope,s*.092-.215*strafe*move,step.roll+.29*rollBack*strafe,'YXZ');
+    solveLeg352(leg,V(shift+s*.156*W,hips,-.044*low))
   }
   const k=fieldKit;
   const fwd=p=>p.applyQuaternion(gun.quaternion).add(gun.position);
   const quat=(x,y,z)=>new T.Quaternion().setFromEuler(new T.Euler(x,y,z,'YXZ'));
+  if(carry&&ready>0&&!pistol){
+   // Pivot from the waist when pitching. Otherwise the rifle is levelled
+   // through the jacket on descents and outside arm reach on ascents.
+   const shoulder=quat(-elev,0,0).multiply(quat(.105,kind===2?-.417:-.311,.01));
+   const fit=ready*(kind===2?.96:.75);
+   torso.quaternion.slerp(shoulder,fit);
+   head.quaternion.slerp(quat(.024,kind===2?.402:.285,.128),fit)
+  }
   const magLift=peak(reload,.225,.39,.615,.75);
   const magStow=peak(reload,.335,.49,.552,.68);
   const boltPull=peak(bolt,.28,.46,.56,.75);
@@ -170,21 +265,28 @@ function pose(dt,state){
    }
   }
   gun.visible=carry;gun.scale.setScalar(1);
-  const readyPos=pistol?V(-.171,.441,.451):V(-.229+.038*low,H*(.377+.11*low+.034*run),.472+.051*low);
+  const readyPos=pistol?V(-.065,.492,.517):V(-.229+.038*low,H*(.377+.11*low+.034*run),.472+.051*low);
   readyPos.y+=.012*move*dip;
   gun.position.set(-.575-.029*W,.178+.039*breath+move*(.053+.046*run),.101-.156*move*swing).lerp(readyPos,armed);
   gun.quaternion.copy(quat(pistol?.61:-.572-.12*swing*move,.16,-.16))
-    .slerp(quat(pistol?.12:-.262-.054*move*swing-lean*.38+.083*low+.21*run,pistol?.578:1.283-.13*move-.84*low+.091*low*move,-.097),armed);
+    .slerp(quat(pistol?.12:(kind===2?-.058:-.262)-.054*move*swing-lean*.38+.083*low+.21*run,pistol?.578:1.283-.13*move-.84*low+.091*low*move,-.097),armed);
   // Seat the scoped stock below the cheek. Tilting the barrel steeply
   // swings its butt outboard to stay clear of the oversized round head.
-  const aiming=pistol?V(-.125,.503,.637):kind===2?V(-.434,.426,.408):V(-.309,.555,.366);
+  const sight=torso.quaternion.clone().invert().multiply(quat(-elev,0,0));
+  const aiming=pistol?V(-.097,.47,.54):V(-.244,.514,.336);
   aiming.x-=(pistol?.084:.213)*Math.max(0,elev)+.082*Math.max(0,-elev);
   aiming.y+=.072*sin(elev);
   aiming.z-=.168*(1-cos(elev));
+  if(kind===2&&k){
+   // Fit the eye box to the actual moving head. Maintain eye relief through
+   // the sight picture, allowing for the non-uniform scale of the rifle.
+   const eye=eyes[0].position.clone().multiply(head.scale).applyQuaternion(head.quaternion).add(head.position);
+   const localEye=k.ocular.clone().add(V(0,.054,-.079)).multiply(k.models[2].scale);
+   aiming.copy(eye).sub(localEye.applyQuaternion(sight))
+  }
   gun.position.lerp(aiming,aim);
   // Remove the chest's movement from the sight. Aiming down local +Z now
   // stays aligned at any yaw, stance or stride, without rolling the barrel.
-  const sight=torso.quaternion.clone().invert().multiply(quat(-elev,0,0));
   gun.quaternion.slerp(sight,aim);
   if(c?.range&&carry){
     const relax=1-ramp(aim,.9,1);
@@ -192,23 +294,22 @@ function pose(dt,state){
     gun.rotation.y-=(pistol?.065:.178)*relax
   }
   if(cycling){
-   gun.position.lerp(V(-.263,.488,.412),cycling);
+   gun.position.lerp(V(-.191,.365,.407),cycling);
    gun.quaternion.slerp(quat(-.156,.515,-.19),cycling)
   }
   if(loading){
-   gun.position.lerp(V(pistol?-.114:-.182,.526+.036*lockPull,.537),loading);
-   gun.quaternion.slerp(quat(-.34-.109*lockPull,pistol?.425:.655,.453),loading)
+   gun.position.lerp(V(pistol?-.103:-.172,.463-.035*lockPull,.469),loading);
+   gun.quaternion.slerp(quat(-.112-.065*lockPull,pistol?.425:.655,.181),loading)
   }
   if(change){
-   const at=pistol?k.tucked.position:V(-.553,.29,-.227);
-   gun.position.lerp(at,change);
-   if(!pistol){
-    gun.position.x-=.186*sin(change*PI);
-    gun.quaternion.slerp(quat(-1.26,.395,-.107),change);
-   }else gun.quaternion.slerp(k.tucked.quaternion,change)
+   // All weapons pass through one hand-off point outside the belt. The
+   // receiver stays low through the frame when the equipped model changes.
+   gun.position.lerp(V(-.493,.263,.126),change);
+   gun.position.x-=.049*sin(PI*change);
+   gun.quaternion.slerp(quat(.547,.226,-.18),change)
   }
-  gun.position.z-=kick*(pistol?.072:.095);
-  gun.rotation.x-=kick*(pistol?.235:kind===2?.133:.092);
+  gun.position.z-=kick*(pistol?.072:kind===2?.028:.095);
+  gun.rotation.x-=kick*(pistol?.235:kind===2?.063:.092);
   if(k){
    const {mag,slot}=k.mags[kind];
    mag.position.copy(slot);mag.rotation.set(pistol?.254:0,0,0);
@@ -222,34 +323,53 @@ function pose(dt,state){
     mag.rotation.x+=magStow*.48
    }
   }
-  for(const arm of arms){
-    const {side:s}=arm;
-    const shoulder=V(.309*s*W,.658*H-(s<0?.062*aim:0),.006);
-    const trigger=s<0;
-    const contact=!carry?0:trigger?1:ramp(Math.max(armed,aim),.1,.69)*(1-change)*(pistol?1-run:1);
-    if(contact<1)swingArm(arm,shoulder,armPhase,move,run,low,breath);
-    if(!contact)continue;
-    // The support paw stays on the stock when moving. Let its shoulder roll
-    // forward as the gun comes up, then release only for a draw or reload.
-    if(!trigger)shoulder.addScaledVector(V(-.062,-.011,.145),contact);
-    const hand=fwd(trigger?V(-.049,pistol?-.046:-.034,0):pistol?V(.158,-.106,.081):V(.117,-.066,kind===2?.181:.212));
-    if(contact<1)hand.lerp(arm.paw.position,1-contact);
-    if(!trigger&&reload>=0){
-     const mag=k.mags[kind].mag;
-     const gripMag=mag.position.clone().multiply(k.models[kind].scale).add(V(.082,-.055,0));
-     hand.lerp(fwd(gripMag),peak(reload,.094,.219,.764,.831));
-     hand.lerp(fwd(V(.061,.198,.109-lockPull*.099)),peak(reload,.752,.816,.887,.98));
-    }
-    if(trigger&&cycling){
-     const pull=V(-.203,.091+.1*boltLift,.114-.139*boltPull);
-     hand.lerp(fwd(pull),peak(bolt,0,.136,.868,1))
-    }
-    const elbow=bend(shoulder,hand,V(s*1.17,-1.18,.32),.295);
-    if(!trigger){
-     // Guide the support sleeve around the bulky jacket instead of through it.
-     elbow.z=Math.max(elbow.z,.36*(1-ramp(elbow.x,.14,.46)));
-     if(contact<1)elbow.lerp(arm.elbow,1-contact)
-    }
-    dressArm(arm,shoulder,elbow,hand);
+  // Solve the rigid weapon and both grips together. Project the weapon
+  // into reach first, keeping the fore-end in the supporting paw even on a
+  // running stride. Resolve the elbows only after both grips have settled.
+  const grips=[V(-.049,pistol?-.046:-.034,0),pistol?V(.158,-.106,.081):V(.117,-.066,kind===2?.181:.212)];
+  const origins=arms.map(a=>V(.309*a.side*W,.658*H,.006));
+  if(reload>=0){
+   const mag=k.mags[kind].mag;
+   const gripMag=mag.position.clone().multiply(k.models[kind].scale).add(pistol?V(.129,-.092,0):V(.082,-.055,0));
+   grips[1].lerp(gripMag,peak(reload,.094,.219,.703,.8));
+   if(pistol)grips[1].lerp(V(.153,.16,.046+k.slide.position.z),peak(reload,.755,.82,.89,.98))
+  }
+  if(!pistol&&(bolt>=0||reload>=0)){
+   // The bolt throw is on the right. The left paw returns under the
+   // fore-end before the trigger paw leaves the stock to work the knob.
+   const lever=k.bolts[kind];
+   const grip=V(-.117,0,0).applyQuaternion(lever.quaternion).add(lever.position)
+                .multiply(k.models[kind].scale).add(V(-.052,.018,.035));
+   grips[0].lerp(grip,Math.max(peak(bolt,0,.17,.829,1),peak(reload,.742,.82,.89,.992)))
+  }
+  const folded=1-change;
+  const support=ramp(Math.max(armed,aim),.1,.69)*folded*(pistol?1-run:1);
+  if(carry){
+   for(let j=0;j<2;j++){
+    if(j&&!support)continue;
+    const dir=fwd(grips[j].clone()).sub(origins[j]),d=dir.length();
+    if(d>.648)gun.position.addScaledVector(dir,(.648-d)*(j?support:1)/d)
+   }
+  }
+  for(const [j,arm] of arms.entries()){
+   const s=arm.side,contact=!carry?0:j?support:1;
+   if(contact<1)swingArm(arm,origins[j],armPhase,move,run,low,breath);
+   if(!contact&&(!change||!j))continue;
+   const hand=fwd(grips[j]);
+   const pole=V(s*1.17,-1.18,.32);
+   if(contact<1){
+    hand.lerp(arm.paw.position,1-contact);
+    pole.lerp(arm.elbow.clone().sub(origins[j]).normalize(),1-contact)
+   }
+   if(change){
+    // Free the support hand before lowering the rifle. Follow a curved path
+    // across the front of the jacket rather than the chord through it.
+    if(j){
+     const parked=V(.417,.263,.335);
+     hand.lerp(parked,change);
+     hand.z+=.176*sin(PI*change)
+    }else pole.lerp(V(-1,.24,.28),change)
+   }
+   solveArm352(arm,origins[j],hand,pole)
   }
 }

@@ -30,9 +30,9 @@ function check(){
  assert(studioMode351&&document.body.classList.contains('studioMode351'));
  assert($('#loading').hidden&&!readied,'studio must not boot the campaign');
  assert($('#canvasHost351').children.includes(canvas));
- assert.equal(clips351.length,27);
- assert.equal(new Set(clips351.map(c=>c.id)).size,27);
- assert.equal(clips351.reduce((n,c)=>n+c.frames,0),2048);
+ assert.equal(clips351.length,33);
+ assert.equal(new Set(clips351.map(c=>c.id)).size,33);
+ assert.equal(clips351.reduce((n,c)=>n+c.frames,0),2701);
  assert.equal($('#clipName351').textContent,clip351('observe').label);
  click('#play351');tick();
  const stopped=+slider.value;tick(100);assert.equal(+slider.value,stopped);
@@ -66,9 +66,16 @@ function check(){
   ['idle',1,/进入头部/,()=>arms[0].paw.position.copy(torso.worldToLocal(head.getWorldPosition(V())))],
   ['walk',2,/陷入地面/,()=>{legs[0].foot.position.y-=.4}],
   ['letter',3,/道具缺失/,()=>{fieldPose33.letter.visible=false}],
-  ['march',2,/支撑脚滑移/,prior=>{prior.ankles[0].z+=.08}],
+  // Frame 34 now falls exactly on toe-off. Inject on a planted interval.
+  ['march',2,/支撑脚滑移/,prior=>{prior.ankles[0].z+=.08},3],
   ['rifle',3,/脱离枪托/,()=>{arms[0].paw.position.z+=.065}],
-  ['run',4,/手跳变/,prior=>{prior.hands[0].x+=.8}]
+  ['run',4,/手跳变/,prior=>{prior.hands[0].x+=.8}],
+  ['cook',3,/锅内/,()=>{handScenes.spoon.position.z+=.5}],
+  ['pry32',3,/木板/,()=>{handScenes.iron32.position.y-=.41}],
+  ['light',3,/引火物/,()=>{handScenes.spark.position.x+=.39}],
+  ['toss32',3,/石子完全藏/,()=>{handScenes.stone32.position.copy(hero.worldToLocal(arms[0].paw.getWorldPosition(V())))},19],
+  ['map',3,/地图脱手/,()=>{fieldPose33.book.position.z+=.6}],
+  ['watch352',4,/手跳变/,prior=>{prior.hands[0].y+=.38},18]
  ];
  let auditing=false,inject=false;
  checkRig351=function(c,index,prior){
@@ -76,7 +83,7 @@ function check(){
   assert.equal(index,seen.get(c.id)||0,c.id+' sample order');
   if(index)assert.equal(prior.index,index-1);
   seen.set(c.id,index+1);
-  const fault=inject&&index===Math.floor(c.frames/2)&&faults.find(f=>f[0]===c.id);
+  const fault=inject&&faults.find(f=>f[0]===c.id&&index===(f[4]??Math.floor(c.frames/2)));
   if(fault){fault[3](prior);hero.updateWorldMatrix(true,true)}
   const state=originalCheck(c,index,prior);
   if(fault){
@@ -98,7 +105,7 @@ function check(){
   auditing=false;
   assert(!scan.disabled&&!pending.length);
   for(const c of clips351)assert.equal(seen.get(c.id),c.frames,c.id);
-  assert.match(report.innerHTML,/27 个动作 · 2048 帧/);
+  assert.match(report.innerHTML,/33 个动作 · 2701 帧/);
   tick();assert.equal(+slider.value,20);
   return [...seen.values()].reduce((a,b)=>a+b,0)
  }
@@ -110,16 +117,16 @@ function check(){
   changeLook(i);total+=batch();
   assert.match(report.innerHTML,/未触发异常规则/)
  }
- assert.equal(total,8192);
- console.log('PASS 4 outfits × 27 actions,',total,'frames, cancellation and preview isolation');
+ assert.equal(total,10804);
+ console.log('PASS 4 outfits × 33 actions,',total,'frames, cancellation and preview isolation');
  inject=true;batch();
  assert.equal(caught.size,faults.length);
- for(const [id] of faults){
+ for(const [id,,,,frame] of faults){
   const c=clip351(id);
   assert(report.innerHTML.includes('jump351-'+id));
   click('#jump351-'+id);tick();
   assert.equal($('#clipName351').textContent,c.label);
-  assert.equal(+slider.value,Math.floor(c.frames/2));
+  assert.equal(+slider.value,frame??Math.floor(c.frames/2));
   assert(pressed('#bones351'));
   assert.equal($('#signal351').dataset.state,'true','test fault leaked into preview')
  }
@@ -144,6 +151,55 @@ function check(){
  const slip=checkRig351(walk,3,prior);
  assert(slip.issues.some(p=>p.category===2&&p.note.includes('支撑脚滑移')));
  assert(!slip.issues.some(p=>p.category===4));
+ // Force a seam defect while jumping straight to the final frame.
+ // Scrubbing and ordinary playback should both have a frame-zero reference.
+ for(const id of ['idle','walk']){
+  const c=clip351(id);
+  let notes;
+  checkRig351=function(clip,i,prev){
+   if(clip===c&&i===c.frames-1){
+    if(id==='idle'){eyes[0].scale.y=0;ears[0].rotation.x+=.38}
+    else motion.p=0
+   }
+   const result=originalCheck(clip,i,prev);
+   if(clip===c&&i===c.frames-1)notes=result.issues.map(x=>x.note);
+   return result
+  };
+  click('#cat351-1');click('#clip351-'+id);seek(c.frames-1);
+  assert(notes.includes(id==='idle'?'眼睑循环跳变':'步态首尾重复'));
+  if(id==='idle')assert(notes.includes('耳朵循环跳变'));
+  assert($('#metric351-4').classList.contains('warn351'));
+  checkRig351=originalCheck;
+  seek(c.frames-1);assert.equal($('#signal351').dataset.state,'true')
+ }
+ // Four sub-threshold drifts are one detectable slip during a fixed plant.
+ const crouch=clip351('duck');
+ let support;
+ for(let i=0;i<5;i++){
+  sampleClip351(crouch,i);
+  legs[1].foot.position.z+=.006*i;
+  hero.updateWorldMatrix(true,true);
+  support=checkRig351(crouch,i,support)
+ }
+ assert(support.issues.some(p=>p.note==='左脚原地滑移'));
+ sampleClip351(crouch,8);
+ legs[0].calf.position.y+=.086;
+ assert(checkRig351(crouch,8).issues.some(p=>/腿伸缩/.test(p.note)));
+ console.log('PASS scrubbed loop seams, accumulated crouch slip and shin length controls');
+ // The three cameras must use a single pose, including while paused.
+ let draws=[],activeScissor=false;
+ renderer.setScissorTest=on=>activeScissor=on;
+ renderer.setScissor=renderer.setViewport=()=>{};
+ renderer.render=(scene,cam)=>draws.push([cam.position.clone(),arms[0].paw.getWorldPosition(V()),scene.getObjectByName('交互参照物').visible]);
+ click('#cat351-3');click('#clip351-cook');seek(44);draws=[];
+ click('#multi352');tick();
+ assert.equal(draws.length,3);assert(!activeScissor);
+ assert(draws[0][0].z>0&&draws[1][0].x<0&&draws[2][0].z<0);
+ assert(draws.every(([,hand,set])=>hand.distanceTo(draws[0][1])<1e-6&&set));
+ click('#set352');tick();assert(!draws.at(-1)[2]);
+ click('#view351-2');tick();assert(!pressed('#multi352'));
+ seek(113);click('#auto352');tick();tick(100);
+ assert.equal($('#clipName351').textContent,clip351('pry32').label);
  assert.deepEqual(storageAccess,[],'studio accessed campaign storage');
  console.log('PASS injected arm stretch, head collision, buried foot, missing letter, foot slide, broken gun grip, hand jump, frame links, live warnings and save isolation')
 }

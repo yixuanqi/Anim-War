@@ -88,21 +88,18 @@ function fieldProps33(p){
  rigid(needle)
 }
 
-// Lower one knee while keeping the soles fitted to the local terrain. The
-// initial knee comes from the planted ankle and calf, even when crouched.
+// Share the crouch step with drawing, warming, searching and cooking.
 function kneel33(w){
- const c=cos(hero.rotation.y),s=sin(hero.rotation.y);
- for(const {side,foot,thigh,calf} of legs){
-  const back=side<0,x=back?-.226:.263,z=back?-.244:.193;
-  const floor=clamp(floorAt(player.x+c*x+s*z,player.z+c*z-s*x)-player.y,-.09,.13);
-  const hip=V(side*.17,0,0).applyQuaternion(torso.quaternion).add(torso.position);
-  const jointAt=back?V(-.204,.162,.026):V(.248,.402+floor,.215);
-  const knee=calf.position.clone().multiplyScalar(2).sub(foot.position).lerp(jointAt,w);
-  foot.position.lerp(V(x,(back?.326:.217)+floor,z),w);
-  if(back)foot.position.y+=.036*sin(PI*w);
-  foot.quaternion.slerp(new T.Quaternion().setFromEuler(new T.Euler(back?.938:0,side*.186,0,'YXZ')),w);
-  joint(thigh,hip,knee,.112);joint(calf,knee,foot.position,.081)
- }
+ const leg=legs[0],boot=leg.foot;
+ const step=trailStep352(w);
+ const z=mix(boot.position.z,-.232,step.travel);
+ const floor=indoors()?0:clamp(floorAt(player.x+cos(hero.rotation.y)*boot.position.x+sin(hero.rotation.y)*z,
+  player.z+cos(hero.rotation.y)*z-sin(hero.rotation.y)*boot.position.x)-player.y,-.09,.13);
+ const turn=boot.rotation.x;
+ boot.rotation.x=mix(turn,.84,sm(.1,.87,w));
+ boot.position.z=z;
+ boot.position.y=step.rise+soleHeight352(boot.rotation.x)-soleHeight352(step.tilt)+floor;
+ for(const l of legs)solveLeg352(l,V(l.side*.17,0,0).applyQuaternion(torso.quaternion).add(torso.position))
 }
 
 function frameFieldPose33(dt,kind,u=0){
@@ -133,42 +130,46 @@ function frameFieldPose33(dt,kind,u=0){
  const breath=sin(2.65*t),sweep=sin(2.1*t),write=sm(.218,.765,f);
  const glance=draw?sm(.44,.535,f)*(1-sm(.535,.62,f)):0;
  const low=motion.low;
- const lean=draw?.144+.021*breath-.072*glance:shade?.049+.18*low:.069+.13*low;
- const twist=draw?-.16+.05*sweep:shade?-.154+.022*sweep:letter?-.085+.039*sweep:reading?.011*sweep:-.208+.043*sweep;
- const yaw=shade?.064*sweep+.128:draw?-.111+.03*sweep:letter?.089*sweep:reading?.101*sweep:-.118+.045*sweep;
- const tilt=shade?clamp(rig.pitch*.32+.109,.057,.193):draw?.302-.31*glance:.287+.029*breath;
+ const lean=draw?.144+.021*breath-.072*glance:shade?.084+.095*low:.069+.13*low;
+ const twist=draw?-.16+.05*sweep:shade?-.428+.046*sweep:letter?-.085+.039*sweep:reading?.011*sweep:-.208+.043*sweep;
+ const yaw=shade?.089*sweep+.118:draw?-.111+.03*sweep:letter?.089*sweep:reading?.101*sweep:-.118+.045*sweep;
+ const tilt=shade?clamp(rig.pitch*.26-.051,-.104,.058)-.065*low:draw?.302-.31*glance:.287+.029*breath;
  if(draw)torso.position.lerp(V(-.026,.371+.005*breath,.017),w);
  torso.quaternion.slerp(new T.Quaternion().setFromEuler(new T.Euler(lean,twist,draw?.052:.014*sweep,'YXZ')),w);
  if(draw)kneel33(w);
  head.rotation.x=mix(head.rotation.x,tilt,w);head.rotation.y=mix(head.rotation.y,yaw,w);
- head.rotation.z=mix(head.rotation.z,shade?.139:draw?-.055:.022*breath,w);
+ head.rotation.z=mix(head.rotation.z,shade?.231:draw?-.055:.022*breath,w);
  // Incline the head toward the hand instead of shifting the shoulder up
  // against the cheek. The elbow stays below the palm even on a low scan.
- if(shade)head.position.y-=.052*w;
+ if(shade){head.position.y-=.059*w;head.position.z-=.11*w}
  for(let i=0;i<2;i++){
   ears[i].rotation.x+=w*((shade?-.1:.121)+.052*sin(t*4.6+i)-glance*.16);
   ribbons[i].rotation.x+=w*(lean*.22+.058*sin(4*t+i))
  }
  // Rigid props open about their hinges and travel out from the hip.
- const ready=sm(.22,.93,w),raise=.11*(1-ready);
+ // Approach a closed item at belt height first. Unfold along the free
+ // dimension only once both paws are in place. The width remains rigid.
+ const grip=shade?w:Math.min(1,w/.71),ready=sm(.65,1,w),raise=.097*(1-ready);
+ const fold=.26+.74*ready;
+ const lifted=w>.675;
  let right,left;
  if(shade){
   // Pin the edge of the raised paw to the brim even as the head scans.
-  right=V(-.586,steelCap.visible?-.077:-.096,.211).multiply(head.scale)
+  right=V(-.478,steelCap.visible?-.076:-.069,.411).multiply(head.scale)
    .applyQuaternion(head.quaternion).add(head.position);
   left=V(.427,.262+.015*breath,.279)
  }else if(letter){
   const page=p.letter;
-  page.visible=ready>.001;page.scale.setScalar(ready);
-  page.position.set(.008*sweep,.416+.012*breath-raise,.548);
+  page.visible=lifted;page.scale.set(1,1,fold);
+  page.position.set(.008*sweep,.416+.012*breath-raise,.548-.186*(1-ready));
   page.rotation.set(-.805+.046*breath,.06*sweep,.021*sweep,'YXZ');
   page.updateMatrix();
   left=V(.311,-.081,-.085).applyMatrix4(page.matrix);
   right=V(-.311,-.081,-.085).applyMatrix4(page.matrix)
  }else if(draw||reading){
   const b=p.book;
-  b.visible=ready>.001;b.scale.setScalar(ready);
-  b.position.set(draw?.002:.008,.363+.007*breath-raise,draw?.556:.547);
+  b.visible=lifted;b.scale.set(1,1,fold);
+  b.position.set(draw?.002:.008,.363+.007*breath-raise,(draw?.556:.547)-.158*(1-ready));
   b.rotation.set((draw?-.286:-.494)+.025*sweep,.015+.036*sweep,.024*breath,'YXZ');
   b.updateMatrix();
   left=V(.261,-.14,-.123).applyMatrix4(b.matrix);
@@ -179,14 +180,14 @@ function frameFieldPose33(dt,kind,u=0){
    const tip=p.curve.getPointAt(write).add(V(0,lift,0)).applyMatrix4(b.matrix);
    const axis=V(-.744+.089*sin(f*35),.89,-.036+.053*cos(f*39)).normalize().applyQuaternion(b.quaternion);
    right=tip.clone().addScaledVector(axis,.183);
-   const size=sm(.73,.99,w);
+   const size=sm(.88,1,w);
    p.pen.visible=size>.001;p.pen.scale.setScalar(size);
    p.pen.position.copy(right).lerp(tip,size);p.pen.quaternion.setFromUnitVectors(Y,axis)
   }
  }else{
   const d=p.dial;
-  d.visible=ready>.001;d.scale.setScalar(Math.max(.001,ready));
-  d.position.set(-.095,.377+.012*breath-raise,.516);
+  d.visible=lifted;d.scale.setScalar(1);
+  d.position.set(-.095,.377+.012*breath-raise,.516-.116*(1-ready));
   d.rotation.set(-.19+.052*breath,.06*sweep,.041*breath,'YXZ');
   p.cap.rotation.x=2.24*sm(.55,1,w);
   // Project geographic north into the inclined dial plane, including the
@@ -198,5 +199,5 @@ function frameFieldPose33(dt,kind,u=0){
   right=V(-.169,-.133,-.064).applyMatrix4(d.matrix);
   left=V(.309,.013,-.059).applyMatrix4(d.matrix)
  }
- for(const a of arms)reachArm351(a,a.side<0?right:left,w,shade&&a.side<0)
+ for(const a of arms)reachArm351(a,a.side<0?right:left,grip,shade&&a.side<0)
 }

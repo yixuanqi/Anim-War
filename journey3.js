@@ -156,6 +156,7 @@ function handleAction(){
 }
 // Present the rabbit in the open part of the room even beside a wall.
 const roomLook=()=>clamp(-player.x*.115,-.62,.62);
+let bagOpened352;
 function animateCharacter(){
  const a=task,k=a?.kind;
  if(k==='sleep'){
@@ -163,6 +164,8 @@ function animateCharacter(){
   hero.position.set(p.x,p.y,p.z);hero.rotation.y=p.yaw;
  }
  const isBag=panel==='bag';
+ if(!isBag)bagOpened352=null;
+ else bagOpened352??=clock;
  if(indoors()){
   if(dressing)hero.rotation.y=player.heading+roomLook()-rig.rot;
   else if(isBag||['eat','drink','bandage'].includes(k)){
@@ -170,8 +173,11 @@ function animateCharacter(){
    hero.rotation.y=player.heading+vAngle(roomLook()+.47-player.heading)*turn
   }
  }
- const height=indoors()&&a?.stop?.kind==='hearth'?.21:0;
- gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'||k==='plot33'||k==='read35'||k?.endsWith('34')?null:k,isBag||k==='sleep'?.5:a?.u||0,a?.item,clock,height,indoors()?1.55:1.6)
+ // Account for the slope under the outdoor stove and the raised hearth.
+ const cooking=k==='cook'&&a.stop;
+ const height=cooking?a.stop.y-player.y:indoors()&&a?.stop?.kind==='hearth'?.21:0;
+ const distance=cooking?Math.hypot(a.stop.fx-player.x,a.stop.fz-player.z):indoors()?1.55:1.6;
+ gesture(isBag?'bag':k==='sleep'?'sleep':k==='wait'||k==='door'||k==='plot33'||k==='read35'||k?.endsWith('34')?null:k,isBag?Math.min(.5,(clock-bagOpened352)/2.87):k==='sleep'?.5:a?.u||0,a?.item,clock,height,distance)
 }
 const viewEye=V(),lookAt=V();
 function followView(dt,instant=false){

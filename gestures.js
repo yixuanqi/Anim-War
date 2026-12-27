@@ -71,7 +71,7 @@ function initGestures(){
  cord(tea,0xffefa7,[[.111,.081,0],[.19,.085,0],[.202,.021,0],[.13,-.064,0],[.096,-.06,0]],.019);
  const spoon=prop('spoon');
  pin(spoon,0xb8622e,V(0,-.056,0),V(0,1,0),.025,.006);
- oval(spoon,0xc37432,0,-.07,0,.081,.128,.041,.009);
+ oval(spoon,0xc37432,0,-.007,0,.073,.091,.039,.009);
  oval(spoon,0xeaa764,0,1,0,.041,.069,.043,.006);
  const spark=prop('spark');
  pin(spark,0xffcb74,V(0,0,0),V(0,.384,0),.018,.004);
@@ -138,14 +138,14 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
  let lx=0,blink=false;
  if(bendDown){
   const bob=search?sin(phase*4)*.048*reach:cook?swirl*.033:0;
-  hip=pick?.392:.354;
-  lean=pick?.255+.66*reach:search?.33+.14*reach+bob:light?.44+.26*reach:.332+.074*rock;
+  hip=cook?.576:pick?.392:.354;
+  lean=pick?.255+.66*reach:search?.33+.14*reach+bob:light?.44+.26*reach:.036+.021*rock;
   offset=pick?-.062+.083*reach:cook?.066:.025;
-  roll=pick?.095*reach:.046+bob;
-  twist=search?.175*swirl:pick?.16*reach:cook?.125*swirl:.097;
+  roll=pick?.095*reach:cook?-.094+.018*swirl:.046+bob;
+  twist=search?.175*swirl:pick?.16*reach:cook?.026*swirl:.097;
   pitch=.28-.68*lean+(light?.24:pick?.178:0);
   look=search?-.2*swirl:cook?-.14*swirl:-.119;
-  lx=pick?-.08*reach:-.048;ear=.02+.25*reach+.08*rock;
+  lx=pick?-.08*reach:cook?0:-.048;ear=.02+.25*reach+.08*rock;
  }else if(kind==='pry32'){
   lean=.18+.073*sin(time*5);twist=.067*cos(phase*6);
   hip=.52;offset=.085;pitch=.023;ear=.08*swirl;
@@ -155,13 +155,13 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   lean=.066+.355*reach;offset=.09*reach;pitch=.167-.54*lean;twist=.14*reach;look=-.125;ear=.13*reach;
  }else if(eat||drink){
   lean=.044-.115*hold;
-  pitch=drink?.196-.547*hold:.153-.12*bite+.051*cos(3*phase)*put;
+  pitch=drink?.246-.158*hold:.226-.073*bite+.051*cos(3*phase)*put;
   look=drink?.04:-.099*hold;ear=.103-.211*hold+.065*sin(phase*3);
   blink=hold>.89&&u<.59;
  }else if(wrap){
   pitch=.255+.032*put;lean=.071+.039*put;twist=.084;look=.16;ear=.125;
  }else if(bag){
-  gear.pack.visible=gear.straps.visible=false;
+  gear.pack.visible=gear.straps.visible=w<.37&&wearing.bag!==2;
   pitch=.324+.052*sin(time*4.1);lean=.145;look=.138*sin(time*2.24);ear=.16;twist=.05;
  }else if(sl){
   // Turn over the rabbit's back. The +Z axis now points to the pillow.
@@ -186,19 +186,17 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
    }else ribbons[i].rotation.x+=w*(.23*lean+.049*sin(time*4+i));
    if(blink){eyes[i].visible=false;h.lids[i].visible=true}
  }
- // Kneeling: toes on the floor and the near knee planted, not simply scaled legs.
- if(bendDown||sl){
-  for(const {side:s,thigh,calf,foot} of legs){
-   const ankle=sl?V(-s*.181,.194,.18):s<0?V(-.207,.331,-.257):V(.245,.217,.217);
-   const knee=sl?V(-s*.195,.285,.36):s<0?V(-.204,.157,.023):V(.235,.399,.231);
-   const pelvis=V(.17*s,0,0).applyQuaternion(torso.quaternion).add(torso.position);
-   const k=thigh.position.clone().multiplyScalar(2).sub(V(s*.169,.585,0)).lerp(knee,w);
-   foot.position.lerp(ankle,w);
-   // Keep the outside corner of the heel above the ground throughout the roll.
-   if(sl)foot.position.y+=.107*sin(PI*w);
-   else if(s<0)foot.position.y+=.029*sin(PI*w);
-   foot.quaternion.slerp(new T.Quaternion().setFromEuler(sl?new T.Euler(-1.41,PI-.16*s,.01,'YXZ'):new T.Euler(s<0?.94:0,s*.199,0,'YXZ')),w);
-   joint(thigh,pelvis,k,.112);joint(calf,k,foot.position,.081);
+ if(cook){
+  for(const l of legs)solveLeg352(l,V(l.side*.17,0,0).applyQuaternion(torso.quaternion).add(torso.position))
+ }else if(bendDown)kneel33(w);
+ else if(sl){
+  for(const l of legs){
+   const {side:s,foot}=l;
+   const hip=V(.17*s,0,0).applyQuaternion(torso.quaternion).add(torso.position);
+   foot.position.lerp(V(-s*.181,.23,.21),w);
+   foot.position.y+=.107*sin(PI*w);
+   foot.quaternion.slerp(new T.Quaternion().setFromEuler(new T.Euler(-1.41,PI-.16*s,.01,'YXZ')),w);
+   solveLeg352(l,hip)
   }
  }
  const world=p=>p.applyQuaternion(torso.quaternion).add(torso.position);
@@ -208,6 +206,10 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
  };
  const cargo=typeof item==='string'&&h[item]&&h.props.includes(h[item])?h[item]:h.apple;
  let L=world(V(-.355,.29,.38)),R=world(V(.355,.29,.38)),brace,stirBowl;
+ // Close the hands on the item at belt level, then lift it. Only the
+ // bitten food changes size. The prop never floats on the approach arc.
+ const grip=sm(.67,1,w),takeItem=w>.67;
+ const engage=eat||drink||water?Math.min(1,w/.69):w;
  if(search||pick){
   const take=fade(pick?.35:.51,pick?.63:.76),grab=fade(pick?.285:.45,pick?.38:.53);
   // The prop travels from the ground or drawer to the jacket pocket.
@@ -220,19 +222,28 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   show(cargo,L,.86*grab*(1-fade(.776,.88)),.036,.065,item==='wood'?1.17:.23);
  }else if(kind==='pry32'){
   const stroke=sin(time*5);
-  L=world(V(-.246,.6+.057*stroke,.486+.022*stroke));
+  // Orbit the grip around the slot so the blade has a fixed fulcrum.
+  // The free hand and the head follow the movement of the shoulder.
+  const arc=V(.026*cos(time*4),-.039+.084*stroke,-.47).setLength(.4745);
+  L=item==='boards'?V(-.24,1.04,1.187).add(arc):world(V(-.246,.6+.057*stroke,.486+.022*stroke));
   R=world(V(.249,.585-.05*stroke,.507));
-  if(item==='boards')show(h.iron32,L.clone().add(V(0,.01,.15)),w,-.12*stroke,.02,.16)
+  if(item==='boards'){
+   const iron=show(h.iron32,L,1,.66*(1-w),.02,.16);
+   iron.quaternion.slerp(new T.Quaternion().setFromUnitVectors(V(0,0,1),arc.negate().normalize()),sm(.5,.96,w))
+  }
  }else if(kind==='toss32'){
   // A sidearm arc outside the round head, then follow through to the hip.
   const f=fade(.18,.49),out=fade(.5,.815);
   L=world(V(-.577-.116*sin(PI*f)+.122*f,.445+.123*f-.302*out,-.254+.732*f-.138*out));
   R=world(V(.498,.315,.241-.25*f));
-  if(f<1)show(h.stone32,L,w)
+  if(f<1&&w>.13)show(h.stone32,L,1)
  }else if(cook){
-  L=world(V(-.305+.075*swirl,.377+.032*rock+.20*fireHeight,.497+.034*rock));
+  // Work from a standing stance. Lift the wooden spoon over the rim
+  // before dipping it, then lift it clear before bringing it back.
+  const dip=fade(.239,.31)*(1-fade(.72,.786));
+  L=V(-.59+.04*swirl,1.357+.016*rock+.73*fireHeight,.556+.034*rock);
   R=world(V(.384,.237,.326));
-  stirBowl=V(.12*swirl,.89+.022*rock+fireHeight,fireDistance-.021+.124*rock)
+  stirBowl=V(.071*swirl,.928+.004*rock+fireHeight+.19*(1-dip),fireDistance+.039+.052*rock)
  }else if(light){
   const strike=sin(phase*5)*.06*(1-fade(.46,.51));
   L=V(-.201+strike,.476-.119*reach+fireHeight,.635+.142*reach+.47*(fireDistance-1.42));
@@ -241,23 +252,23 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   match.quaternion.setFromUnitVectors(Y,V(.23,-.065,.89).normalize());
   h.ember.visible=u>.393;h.ember.scale.setScalar(1+.21*swirl);
  }else if(water){
-  const mid=V(-.103,.938-.227*reach,.51+.347*reach);
+  const mid=world(V(-.098,.245,.40)).lerp(V(-.103,.938-.227*reach,.51+.347*reach),grip);
   L=mid.clone().add(V(-.142,.026,-.034));R=mid.clone().add(V(.138,.11,-.036));
-  show(h.water,mid,fade(.063,.214)*(1-fade(.74,.915)),1.69*reach,0,.12);
+  show(h.water,mid,+takeItem,1.69*reach,0,.12);
  }else if(eat||drink){
   // The flask pivots about its rim rather than rotating about its centre.
   const mouth=V(0,-.222,.427).multiply(head.scale).applyQuaternion(head.quaternion).add(head.position);
   const mug=item==='tea',bowl=item==='soup'||item==='stew'||item==='tin';
   const food=drink&&!mug?h.water:cargo;
   const angle=mug?-.91*hold:drink?-1.26*hold:bowl?-.56*hold:.097-.241*bite;
-  const rim=mug?V(0,.13,-.112):drink?V(0,.239,0):bowl?V(0,.049,-.168):V(0,.065,-.121);
-  const mid=V(0,.353,.492).lerp(mouth.sub(rim.applyAxisAngle(V(1,0,0),angle)),drink?hold:bite);
-  const size=fade(.057,.21)*(1-fade(.724,.925))*(eat&&!bowl?1-.24*fade(.437,.593):1);
-  const piece=show(food,world(mid),size);
+  const rim=mug?V(0,.13,-.112):drink?V(0,.239,0):bowl?V(0,.049,-.168):item==='herb'?V(0,.059,-.046):item==='berry'?V(0,.062,-.065):item==='carrot'?V(0,.055,-.061):V(0,.065,-.121);
+  const mid=V(0,.244+.109*grip,.374+.118*grip).lerp(mouth.sub(rim.applyAxisAngle(V(1,0,0),angle)),drink?hold:bite);
+  const size=(takeItem?1:0)*(eat&&!bowl?1-.18*fade(.437,.593):1);
+  const piece=show(food,world(mid.clone()),size);
   piece.quaternion.copy(torso.quaternion).multiply(new T.Quaternion().setFromEuler(new T.Euler(angle,0,item==='carrot'?1.33:0)));
-  const r=drink?.164:bowl?.211:.182;
-  const grip=drink&&!mug?-.142*hold:-.043;
-  L=mid.clone().add(V(-r,-.05,grip));R=mid.clone().add(V(r,-.05,grip));
+  const r=mug?.159:drink?.187:item==='tin'?.188:bowl?.217:item==='herb'?.156:.213;
+  const palm=drink&&!mug?-.059*hold:-.059;
+  L=world(mid.clone().add(V(-r,-.043,palm)));R=world(mid.clone().add(V(r,-.043,palm)));
  }else if(wrap){
   // Brace one sleeve and work across the exposed side of the forearm.
   // Both the roll and the working paw follow the same local contact normal.
@@ -276,10 +287,14 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   R=world(tip);
   L=world(wrapPoint);
  }else if(bag){
-  const t=sin(time*3.55);
-  show(h.bag,world(V(0,.194,.538)),w,.086,.04*breath);
-  h.flap.rotation.x=.49+.044*breath;h.map.position.y=.171+.039*t;
-  L=world(V(-.293,.195,.504));R=world(V(.144+.079*breath,.439+.059*t,.461));
+  // Retrieve the satchel around the hip by its top handle. The second
+  // paw waits while it swings around, then raises the flap and checks it.
+  const t=sin(time*3.55),turn=sm(.36,1,w);
+  const centre=V(-.673*(1-turn),.248+.056*sin(PI*turn),-.165+.682*turn);
+  show(h.bag,world(centre.clone()),+(w>=.37),.086,.04*breath);
+  h.flap.rotation.x=PI-(PI-.49-.044*breath)*grip;h.map.position.y=-.043+(.214+.039*t)*grip;
+  L=world(centre.clone().add(V(-.27*turn,.136*(1-turn),-.034*turn)));
+  R=world(V(.144+.079*breath,.439+.059*t,.461));
  }else if(sl){
   L=world(V(-.091,.31,.346));R=world(V(.10,.259,.354));
  }
@@ -289,7 +304,7 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
  for(const [i,arm] of arms.entries()){
   const s=arm.side,fromBag=!bag&&u<.198&&h.bagPose?.[i];
   const shoulder=arm.shoulder.clone(),target=local(s<0?L:R);
-  if(search||pick||cook||kind==='toss32'){
+  if(search||pick||cook||kind==='toss32'||kind==='pry32'||light){
    reachArm351(arm,target,w);
    if(s<0){
     const grip=world(arm.paw.position.clone());
@@ -302,21 +317,22 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
      const axis=grip.clone().sub(stirBowl);
      spoon.position.lerp(grip,1-size);
      spoon.scale.y*=axis.length()+.125;spoon.quaternion.setFromUnitVectors(Y,axis.normalize())
-    }else h.stone32.position.copy(grip)
+    }else if(kind==='pry32')h.iron32.position.copy(grip).add(V(0,0,.15).applyQuaternion(h.iron32.quaternion));
+    else if(light)h.spark.position.copy(grip);
+    else h.stone32.position.copy(grip).add(V(-.073,.096,.066).applyQuaternion(torso.quaternion))
    }
    continue
   }
-  if(wrap&&s<0)shoulder.addScaledVector(V(.054,-.029,.094),w);
-  const pole=wrap?V(-1,-.36,.53):V(s*.89,-.86,-.51);
-  const elbow=wrap&&s>0?brace:bend(shoulder,target,pole,.273);
-  elbow.lerp(fromBag?fromBag.elbow:arm.elbow,1-w);
-  const point=target.clone().lerp(fromBag?fromBag.hand:arm.paw.position,1-w);
-  if(wrap&&!fromBag){
-   const arc=sin(PI*w);
-   point.x+=s*.118*arc;point.z+=.115*arc;
-   elbow.x+=s*.094*arc;elbow.z+=.044*arc
-  }
-  dressArm(arm,shoulder,elbow,point);
+  const blend=bag?(s<0?Math.min(1,w/.39):sm(.42,1,w)):engage;
+  const point=target.clone().lerp(fromBag?fromBag.hand:arm.paw.position,1-blend);
+  const arc=sin(PI*blend);
+  point.x+=s*(wrap?.118:.05)*arc;point.z+=(wrap?.115:.038)*arc;
+  const pole=(fromBag?fromBag.elbow:arm.elbow).clone().sub(shoulder).normalize();
+  const guide=wrap?(s>0?brace.clone().sub(shoulder):V(-1,-.36,.53)):V(s*.89,-.86,-.51);
+  pole.lerp(guide,sm(0,.68,blend));
+  solveArm352(arm,shoulder,point,pole);
+  point.copy(arm.paw.position);
+  const elbow=arm.elbow;
   if(wrap&&s<0){
    h.bandage.position.add(point.clone().sub(target).applyQuaternion(torso.quaternion))
   }else if(wrap){

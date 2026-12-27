@@ -254,9 +254,9 @@ function shareSoup35(cup,paws,t,u){
  cup.position.set(0,.375+.279*u+.01*breath,.558+.053*u);
  cup.rotation.x=.48*u;
  for(const a of paws){
-  const s=a.side,shoulder=V(.343*s,.538,.11);
+  const s=a.side,shoulder=V(.336*s,.538,.006);
   const grip=V(.237*s,-.069,-.017).applyQuaternion(cup.quaternion).add(cup.position);
-  dressArm(a,shoulder,bend(shoulder,grip,V(s,-1,.03),.317),grip)
+  solveArm352(a,shoulder,grip,V(s,-1,.03))
  }
  for(let j=1;j<=4;j++){
   const cloud=cup.children[j],p=(t*.83+j*.25)%1;
@@ -292,15 +292,15 @@ function companions35(c,t,arrival){
   const nod=ready?sm(4.26,4.63,arrival.t)*sm(5.29,4.63,arrival.t):0;
   n.skull.rotation.y*=1-optics;n.skull.rotation.x=.173*nod;
   n.skull.rotation.z*=1-optics;
-  n.glasses.position.set(0,.361+.664*optics,.46+.217*optics);
+  n.glasses.position.set(0,.361+.637*optics,.46+.133*optics);
   n.glasses.rotation.x=1.056*(1-optics);
   for(const a of n.paws){
    const s=a.side;
-   let hand=V(.445*s,.102,.106).lerp(V(.387*s,1.016,.635),optics);
-   if(s===1)hand.lerp(V(.772+.115*sin(8*t),1.031+.069*cos(8*t),.28),wave);
-   if(s===-1)hand.lerp(V(-.617,1.105,.377),salute);
-   const shoulder=V(s*(.351+.092*salute),.539+.122*Math.max(salute,optics,wave),.106+.07*optics);
-   dressArm(a,shoulder,bend(shoulder,hand,V(s,-.86,.07),.352),hand)
+   let hand=V(.445*s,.102,.106).lerp(V(.417*s,.969,.484),optics);
+   if(s===1)hand.lerp(V(.71+.088*sin(8*t),.958+.063*cos(8*t),.232),wave);
+   if(s===-1)hand.lerp(V(-.599,1.013,.353),salute);
+   const shoulder=V(.336*s,.538,.006);
+   solveArm352(a,shoulder,hand,V(s,-.86,.07))
   }
  }
 }
@@ -366,9 +366,9 @@ function greeting35(c,t){
   eyes[j].scale.y=1.1-1.03*sm(2.66,2.99,seconds)*sm(4.9,4.07,seconds)
  }
  for(const l of legs){
-  const s=l.side,knee=V(.201*s,.446,.259);
-  l.foot.position.set(s*.219,.213,.439);l.foot.rotation.set(-.05,.15*s,0);
-  joint(l.thigh,V(.177*s,.582,0),knee,.117);joint(l.calf,knee,l.foot.position,.085)
+  const s=l.side;
+  l.foot.position.set(s*.219,.222,.32);l.foot.rotation.set(-.05,.15*s,0);
+  solveLeg352(l,V(.177*s,.526,.076))
  }
  const cap=wearing.hat===0?c.cap:c.beret;
  cap.position.set(.895,h,-200.09);cap.rotation.y=-.5;

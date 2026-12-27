@@ -49,7 +49,7 @@ async function check(){
    // Check actual surface contact. A head-local rectangular target allowed
    // long rubber arms and made a temple salute look like a distant wave.
    const skinGap=Math.hypot(brim.x/.528,brim.y/.413,brim.z/.476);
-   assert(skinGap>1.17&&skinGap<1.32&&brim.z>.17&&brim.x<-.50,'paw clipped or missed temple');
+   assert(skinGap>1.17&&skinGap<1.32&&brim.z>eyes[0].position.z-.054&&brim.y>eyes[0].position.y&&brim.x<-.39,'paw failed to shade eyes');
    if(!outfit){
     const verts=helmet.geometry.attributes.position,point=writer.paw.getWorldPosition(V());
     let gap=Infinity;

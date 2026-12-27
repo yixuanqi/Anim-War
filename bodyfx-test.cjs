@@ -27,9 +27,8 @@ async function check(){
   }
   assert(arms[0].paw.position.distanceTo(arms[1].paw.position)>.225,'intersected paws '+tag);
   for(const [i,a] of arms.entries()){
-   for(const n of [a.elbow.distanceTo(a.shoulder),a.elbow.distanceTo(a.paw.position)]){
-    assert(n<.39&&n>.19,'arm length '+n+' '+tag)
-   }
+   assert(Math.abs(a.elbow.distanceTo(a.shoulder)-.255)<.001,'upper arm '+tag);
+   assert(Math.abs(a.elbow.distanceTo(a.paw.position)-.266)<.001,'forearm '+tag);
    if(previous)assert(previous[i].distanceTo(a.paw.position)<7.5*dt,'wrist jump '+tag);
    const v=head.worldToLocal(a.paw.getWorldPosition(V()));
    const gap=Math.hypot(v.x/.529,v.y/.411,v.z/.482);

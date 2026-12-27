@@ -23,10 +23,11 @@ function makeCookfire(parent,pos,indoor=false){
  }
  const bar=mesh(base,new T.CylinderGeometry(.035,.035,1.31,8),iron,.007);bar.rotation.z=PI/2;bar.position.y=1.42;
  const pot=group(base,0,.824,0);
- oval(pot,metal,0,-.042,0,.443,.272,.43,.022);
+ // Leave an open mouth under the rim for the spoon and the soup.
+ turned(pot,metal,[[0,-.314],[.25,-.30],[.394,-.19],[.436,-.038],[.411,.111],[.373,.111],[.386,-.053],[.341,-.16],[0,-.243]],1,.012);
  const lip=mesh(pot,new T.TorusGeometry(.406,.04,7,24),0x696771,.011);lip.position.y=.11;lip.rotation.x=-PI/2;
  const handle=mesh(pot,new T.TorusGeometry(.425,.022,5,18,PI),iron,.006);handle.position.y=.135;
- oval(pot,0x291e1b,0,.114,0,.394,.014,.394,0);
+ oval(pot,0x291e1b,0,.032,0,.379,.014,.379,0);
  const soup=oval(steam,0xffb136,0,.95,0,.387,.022,.387,0);
  for(let i=0;i<7;i++)oval(steam,i%2?0xf3712c:0x9abe46,.24*sin(4*i),.974,.23*cos(4*i),.071,.03,.063,0);
  const flames=[],dust=[],puffs=[];
@@ -95,7 +96,11 @@ function prepareCountry(){
  for(const [x,z] of [[-19,-26],[19,6],[1,-60],[12,-78],[-31,22]])bundle(x,z,'crate',{bandage:1,tin:1,bread:1},'旧木箱');
  bundle(-47,-125,'crate',{bread:1,water:1,bandage:1,wood:2},'猎人的行囊');
  for(const [fx,fz,label] of [[-1.99,5.24,'麦田营地'],[-22.2,-34.1,'风车营地'],[24,-31,'果园营地'],[1,-54,'河畔营地'],[-43,-125,'林间营地']]){
-  const s=add({x:fx+.35,z:fz+1.58,fx,fz,kind:'camp',label,verb:'营火',reach:2.05});
+  // The south bank can be nearly a metre below the stove. Approach
+  // from the level side instead of stretching the arm across the slope.
+  const x=fx+.35,y=land(fx,fz);
+  const z=fz+(y-floorAt(x,fz+1.58)>.25? -1.58:1.58);
+  const s=add({x,z,fx,fz,kind:'camp',label,verb:'营火',reach:2.05});
   makeCookfire(scene,s);disc(fx,fz,.57,.53,false);
   const h=land(fx-1.56,fz);
   const matRoll=box(scene,0x738157,fx-1.56,h+.076,fz,.83,.14,2.84,.04,.014);
