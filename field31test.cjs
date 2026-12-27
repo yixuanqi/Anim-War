@@ -11,9 +11,9 @@ async function exercise(saved){
   const message=$('#loading span').textContent;
   if(message?.includes('加载未完成'))throw Error(message)
  }
- assert(readied&&!combat.range&&!indoors(),'P3.1 should open in the countryside');
+ assert(readied&&!combat.range&&!indoors(),'P3.2 should open in the countryside');
  const squad=front31.ai.units;
- assert(squad.length>=4,'missing patrols');
+ assert(squad.length>=6,'missing patrols or stockade wardens');
  const guard=squad.find(e=>e.id===0);
  let t=0;
  function step(){
@@ -69,7 +69,10 @@ async function exercise(saved){
   assert.deepEqual(life.bag,saved.bag,'cold boot changed inventory');
   assert.equal(guard.hp,saved.hp,'wounded guard healed on reload');
   console.log('PASS recovered equipment and sentry health persisted on reload');
-  selectGun(0);pump(.65);targetChest();requestShot();pump(.5);
+  place(guard.x,guard.z+7);
+  selectGun(0);pump(.65);
+  if(!combat.rounds[0][0]){loadGun();pump(2)}
+  targetChest();requestShot();pump(.5);
   assert.equal(guard.hp,0,'finishing shot did not incapacitate wounded guard');
   assert.equal(guard.mode,'down');
   const drops=()=>life.field31.drops.filter(o=>o.id===guard.id);
@@ -85,19 +88,22 @@ async function exercise(saved){
  }
 
  if(saved?.stage==='captured'){
-  pump(.25);
-  assert(life.field31.captive&&panel==='captured31','cold boot bypassed capture');
+  awake();pump(.25);
+  const data=life.field31;
+  assert(data.captive?.phase==='barn'&&!locked(),'cold boot bypassed playable capture');
   key('Escape');lift('Escape');key('KeyG');lift('KeyG');
   pump(.25);
-  assert(panel==='captured31'&&!combat.range&&locked(),'capture bypass via escape or training');
-  const time=life.time;
-  $(surrender31?'#wait31':'#escape31').click();
-  until(()=>!life.field31.captive&&!locked(),6,'escape did not finish');
-  assert(Math.abs(life.time-time-(surrender31?6:1))<.01&&life.hp>=(surrender31?36:24),'escape cost or recovery incorrect');
-  const cache=life.field31.cache;
-  assert(cache&&Number.isFinite(cache.x)&&Number.isFinite(cache.z),'missing confiscated equipment');
+  assert(data.captive?.phase==='barn'&&!combat.range,'capture bypass via escape or training');
+  const windowPoint=yardPoint32(-9,4.1);
+  place(windowPoint.x,windowPoint.z);
+  handleAction();pump(.5);
+  assert.equal(data.captive?.phase,'barn','window escape completed instantly');
+  until(()=>data.captive?.phase==='yard'&&!locked(),5,'window escape did not finish');
+  assert(player.z<YARD32.z+3&&!data.captive.armed,'window exit did not leave the player disarmed outside the barn');
+  const cache=data.cache,shed=yardPoint32(11,-10);
+  assert(cache&&cache.x===shed.x&&cache.z===shed.z,'missing confiscated equipment at shed');
   const remainder=totals();
-  assert(remainder[0]<=4&&remainder[1]===0&&remainder[2]===0,'unearned ammunition after escape');
+  assert(remainder.every(n=>n===0),'unearned ammunition after escape');
   assert.deepEqual(cache.ammo.map((n,i)=>n+remainder[i]),saved.rounds,'missing confiscated rounds');
   assert(Math.hypot(player.x-cache.x,player.z-cache.z)>2.4,'teleported to cache');
   recover31();
@@ -107,6 +113,7 @@ async function exercise(saved){
   changeQty('apple',filler);
   recover31();
   assert.deepEqual(totals(),saved.rounds,'full bag blocked ammunition recovery');
+  assert(data.captive?.armed,'recovered weapons unavailable');
   assert(life.field31.cache&&loadOf(cache.items)>0,'full inventory destroyed leftover supplies');
   changeQty('apple',-filler);
   recover31();
@@ -118,8 +125,12 @@ async function exercise(saved){
   recover31();pump(.25);
   assert.deepEqual(totals(),saved.rounds,'repeated recovery created extra rounds');
   assert.deepEqual(life.bag,bag,'repeated recovery created extra supplies');
+  const east=yardPoint32(26,9.5);
+  place(east.x,east.z);pump(5);
+  assert.equal(data.captive?.phase,'yard','gate crossing bypassed pursuit timer');
+  until(()=>!data.captive,5,'safe withdrawal did not conclude the escape');
   remember();
-  console.log('PASS captive reload, forced choice, escape cost and one-time recovery');
+  console.log('PASS captive reload, window exit, one-time recovery and safe withdrawal');
   return {stage:'escaped',rounds:totals(),bag,hp:guard.hp}
  }
 
@@ -217,7 +228,7 @@ async function exercise(saved){
  setAim(false);
  const rounds=totals(),bag={...life.bag};
  if(surrender31){
-  until(()=>life.hp<=28&&life.hp>0,70,'low health never reached');
+  until(()=>life.hp<30&&life.hp>0,70,'low health never reached');
   assert(!$('#giveup31').hidden,'no surrender option');
   $('#giveup31').click();
   assert.equal(panel,'yield31');
@@ -225,8 +236,8 @@ async function exercise(saved){
   assert(life.field31.captive,'surrender did not start capture');
   console.log('PASS voluntary surrender')
  }else until(()=>!!life.field31.captive,70,'remaining exposed did not lead to capture');
- until(()=>panel==='captured31',5,'capture panel missing');
- assert(save().life.field31.captive,'capture missing from storage');
+ until(()=>life.field31.captive?.phase==='barn',5,'playable barn missing');
+ assert.equal(save().life.field31.captive?.phase,'barn','capture missing from storage');
  console.log('PASS outgoing rifle hit, field ammunition and capture');
  return {stage:'captured',rounds,bag}
 }
@@ -250,6 +261,6 @@ async function test(){
   p:{x:0,z:16,heading:Math.PI,rot:0,pitch:.082,carry:false,sound:false}});
  api.localStorage.setItem('homebound.p3.0',raw);
  await Function(...Object.keys(api),'checkpoint31',code+'\nreturn ('+exercise.toString()+')(checkpoint31)')(...Object.values(api),{stage:'migration',raw});
- console.log('PASS P3.1 field integration')
+ console.log('PASS P3.2 field integration')
 }
 test().catch(error=>{console.error(error);process.exitCode=1});

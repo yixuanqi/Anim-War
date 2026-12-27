@@ -1,7 +1,7 @@
 // Patrols live in the journey only. Scene objects never enter the saved game.
 const front31={ai:null,actors:[],grace:0,flash:0,hit:0,close:0,banner:0,outsideTime:0,near:null};
 function freshField31(){
- return {captures:0,captive:null,cache:null,drops:[],guards:null,evaded:0,bridged:false}
+ return {captures:0,escapes:0,disarmed:false,mercy:0,refused:false,captive:null,cache:null,drops:[],guards:null,evaded:0,bridged:false}
 }
 function saveField31(){
  if(!front31.ai||combat.range||!life.field31)return;
@@ -24,9 +24,9 @@ function initField31(){
  f.boxes=Array.from({length:f.actors.length+1},(_,i)=>supplyCase31(i===0));
  $('#pickup31').onclick=recover31;
  $('#giveup31').onclick=()=>{
-  if(!fieldDanger31()||locked())return;
-  sheet('yield31','放下武器？','bag','可以脱身，但得回到这里找回装备',
-   '<p>巡逻队会收走大部分弹药和部分补给。你可以先撤到掩体后包扎，也可以放下武器接受扣押。</p><footer><button id="yield31">放下武器</button><button id="stay31" class="primary">继续抵抗</button></footer>',()=>{
+  if(!canYield32()||locked())return;
+  sheet('yield31','放下武器？','bag','押往西谷仓 · 装备会被收走',
+   '<p>看守会为你止血，收走全部枪弹与背包。你需要亲自逃出谷仓，可在东侧棚屋找回装备。继续抵抗有死亡风险，生命归零会清空本局。</p><footer><button id="yield31">放下武器</button><button id="stay31" class="primary">继续抵抗</button></footer>',()=>{
     $('#stay31').onclick=panelClose;
     $('#yield31').onclick=()=>{panelClose();capture31('主动放下武器')}
    })
@@ -41,7 +41,14 @@ function loadField31(){
  });
  f.grace=data.guards?2.8:0;f.flash=f.hit=f.close=0;f.outsideTime=life.time;f.near=null;
  f.engaged=false;f.banner=0;f.flashText='';
- if(data.captive)capturedPanel31()
+ if(data.captive&&!data.captive.phase){
+  // A P3.1 fall at 0 HP was a capture with a guaranteed recovery.
+  // Do not reinterpret a pending rescue from that release as a death.
+  if(life.hp<=0)life.hp=Math.min(24,hpMax());
+  capture31(data.captive.reason,true)
+ }
+ if(data.captive)data.captive.free=0;
+ syncCustody32()
 }
 // Compare the last presented pose against the same ray used for the landscape.
 // Only test on demand (aim, tap or shot), never on every frame of a patrol.
@@ -67,6 +74,7 @@ function soldierRay31(o,d,limit){
 function playerShot31(result,damage){
  const f=front31,e=result.enemy;
  f.grace=0;
+ if(life.hp<30){life.field31.refused=true;life.field31.mercy=0}
  // A new shot supersedes the previous hit even when it misses.
  f.hit=0;f.flashText='';
  combat.lastShot.damage=0;combat.lastShot.enemy=null;
@@ -91,7 +99,7 @@ function playerPoint31(){
 }
 function enemyFire31(e){
  const f=front31;
- if(e.hp<=0||f.grace>0||combat.range||indoors()||life.field31.captive||!active)return;
+ if(e.hp<=0||f.grace>0||combat.range||indoors()||inBarn32()||life.field31.captive&&!life.field31.captive.armed||mercy32()||isDead32()||!active)return;
  const a=f.actors[e.id],start=V(e.x,e.y+1.38,e.z),to=playerPoint31();
  const from=a.actor.muzzle();
  const dist=start.distanceTo(to);
@@ -119,58 +127,9 @@ function enemyFire31(e){
  const taken=Math.min(Math.ceil(life.hp),loss);
  gains({hp:-loss,health:-2,energy:-3});
  f.flash=1;f.loss=taken;rate=1;
- if(life.hp<=0)capture31('交火中负伤倒地');
- else remember()
-}
-function capture31(reason){
- if(combat.range||indoors()||life.field31?.captive)return;
- const data=life.field31;
- if(task){task=null;document.body.classList.remove('busy');$('#fade').style.opacity=0}
- clearSight();resetGunTimers();still();routePlan=null;rate=1;params.carry=params.crouch=params.run=false;updateToggles();
- // Retain earlier unrecovered supplies if captured twice. No free ammo on escape.
- const box=data.cache||{items:{},ammo:[0,0,0]};
- box.x=player.x;box.z=player.z;
- for(const [i,rounds] of combat.rounds.entries()){
-  const sum=rounds[0]+rounds[1],keep=i===0?Math.min(4,sum):0;
-  box.ammo[i]+=sum-keep;
-  rounds[0]=keep;rounds[1]=0
- }
- for(const k of [...boxIds,'tin','bread']){
-  const n=Math.min(getQty(k),boxIds.includes(k)?Infinity:1);
-  if(n){box.items[k]=(box.items[k]||0)+n;changeQty(k,-n)}
- }
- data.cache=loadOf(box.items)||box.ammo.some(Boolean)?box:null;
- combat.weapon=0;data.captures++;data.captive={reason,where:region()};
- front31.flash=0;front31.close=0;front31.hit=0;
- capturedPanel31();remember()
-}
-function capturedPanel31(){
- const data=life.field31,cap=data.captive,box=data.cache;
- const inventory=box?'在'+cap.where+'留下了 '+box.ammo.reduce((a,b)=>a+b,0)+' 发弹药和 '+loadOf(box.items)+' 格物资。地图上的金色箱子标出回收地点。':'这次没有留下可回收的物资。';
- sheet('captured31','被俘了','bag',cap.reason+' · 第 '+dayNumber()+' 天 '+timeStr(life.time),
-  '<p class="advice">押送队在谷仓换岗。窗栓松了，门外只剩一名哨兵。</p><p>'+inventory+'</p>'+
-  '<button class="row" id="escape31">'+itemIcon('exit')+'<div><strong>趁换岗翻窗</strong><small>1 小时后 · '+timeStr(life.time+1)+'　消耗精力，至少恢复到 24 生命</small></div><b>快走</b></button>'+
-  '<button class="row" id="wait31">'+itemIcon('bed')+'<div><strong>等押送队离开</strong><small>6 小时后 · '+timeStr(life.time+6)+'　多消耗食水，在谷仓休息，至少恢复到 36 生命</small></div><b>等待</b></button>',()=>{
-   $('#backPaper').hidden=true;$('#escape31').onclick=()=>escape31(false);$('#wait31').onclick=()=>escape31(true)
-  })
-}
-function escape31(rest){
- const data=life.field31;
- if(!data.captive)return;
- data.captive=null;panelClose();
- life.hp=Math.max(24,life.hp);
- tickLife(rest?6:1,rest?'sleep':'idle');
- if(!rest)gains({energy:-12});
- life.hp=Math.min(hpMax(),Math.max(life.hp,rest?36:24));
- reset();params.carry=false;combat.weapon=0;updateToggles();
- if(data.cache&&gapTo(data.cache)<6){
-  const [x,z]=displace(0,26);Object.assign(player,{x,z,y:floorAt(x,z)});
-  hero.position.set(x,player.y,z)
- }
- front31.ai.reset();front31.grace=6;front31.engaged=false;
- front31.actors.forEach(a=>{a.shots=0;a.lock=null;a.fire=a.hurt=0});
- resetGunTimers();refreshScene();remember();
- say(data.cache?'已脱身。沿金色箱子标记回收弹药和物资。':'已脱身。去农舍找补给。',4)
+ if(life.hp<=0){die32('交火中倒下');return}
+ if(life.hp<30)life.bleeding=true;
+ remember()
 }
 function supplyCase31(lost){
  const root=group(scene);
@@ -189,10 +148,11 @@ function withinReach31(s){
  return gapTo(s)<=2.4&&segmentObstruction(V(player.x,player.y+1.26,player.z),V(s.x,floorAt(s.x,s.z)+.83,s.z))>=1
 }
 function recover31(){
- if(locked()||indoors()||combat.range)return false;
+ if(locked()||indoors()||combat.range||inBarn32()||work32)return false;
  const s=boxes31().filter(Boolean).sort((a,b)=>gapTo(a)-gapTo(b)).find(o=>withinReach31(o));
  if(!s)return false;
  const data=life.field31,got=[];
+ unpack32(s,got);
  for(const [i,n] of s.ammo.entries())if(n){
   combat.rounds[i][1]+=n;s.ammo[i]=0;got.push(gunBook[i].name+'弹 ×'+n)
  }
@@ -206,7 +166,7 @@ function recover31(){
   else data.drops=data.drops.filter(o=>o!==s)
  }
  if(got.length)remember();
- say(got.length?'收回 '+got.join('、'):'背包已满，剩余物资留在原处');return true
+ say(got.includes('武器与行囊')?'已取回装备，按 V 或点步枪拔枪。看守会开火！':got.length?'收回 '+got.join('、'):'背包已满，剩余物资留在原处');return true
 }
 function tickField31(dt){
  const f=front31;
@@ -215,24 +175,31 @@ function tickField31(dt){
  f.outsideTime=life.time;
  f.grace=Math.max(0,f.grace-dt);
  f.hit=Math.max(0,f.hit-dt);f.flash=Math.max(0,f.flash-dt*1.75);f.banner=Math.max(0,f.banner-dt);
+ const data=life.field31;
+ if(life.hp>=30){data.refused=false;data.mercy=0}
  f.ai.tick(dt);
+ if(isDead32())return;
  if(indoors()){
   f.close=0;
   for(const a of f.actors){a.lock=null;a.hurt=a.fire=0}
   return
  }
- if(life.field31.captive)return;
+ if(inBarn32())return;
+ if(canYield32()&&active){
+  data.mercy=(data.mercy||0)+dt;
+  if(data.mercy>=6)data.refused=true
+ }
  const danger=fieldDanger31();
  if(danger&&routePlan&&gapTo(routePlan.stop)>2.5){routePlan=null;still();say('发现敌情，已停下。可以蹲伏绕行或拔枪。',2)}
  if(danger)rate=1;
  const seen=f.ai.units.some(e=>e.hp>0&&(e.mode==='aim'||e.mode==='chase'));
  if(seen)f.engaged=true;
- if(!danger&&f.engaged){
+ if(!danger&&f.engaged&&!data.captive){
   f.engaged=false;f.banner=3;life.field31.evaded++;remember()
  }
- const cornered=life.hp<=28&&f.ai.units.some(e=>e.hp>0&&e.hot&&e.sees&&gapTo(e)<2.7);
+ const cornered=(mercy32()||data.captive&&!data.captive.armed)&&f.ai.units.some(e=>e.hp>0&&e.hot&&e.sees&&gapTo(e)<2.3);
  f.close=cornered?f.close+dt:0;
- if(f.close>=1.8&&!f.grace&&active){capture31('负伤后被近身制服');return}
+ if(f.close>=1.8&&!f.grace&&active){capture31(data.captive?'被看守抓回':'负伤后被近身制服');return}
  for(const e of f.ai.units){
   const a=f.actors[e.id];
   if(e.mode==='aim'&&e.windup>.57){if(!a.lock)a.lock=playerPoint31()}
@@ -240,7 +207,7 @@ function tickField31(dt){
   a.hurt=Math.max(0,a.hurt-dt*3.7);a.fire=Math.max(0,a.fire-dt*6.2);
   if(e.hp===0)a.down=Math.min(1,a.down+dt*1.35)
  }
- if(!life.field31.bridged&&player.z<river(player.x)-5.2){
+ if(!data.captive&&!life.field31.bridged&&player.z<river(player.x)-5.2){
   life.field31.bridged=true;remember();say('穿过了巡逻线。北岸有水井和可过夜的农舍。')
  }
 }
@@ -259,7 +226,7 @@ function bearing31(e){
 function renderField31(dt){
  const f=front31;
  if(!f.ai)return;
- const out=!indoors()&&!combat.range,show=out&&!locked();
+ const out=!indoors()&&!combat.range,show=out&&!locked()&&!inBarn32();
  $('#encounter31').hidden=!show;
  $('#hurt31').hidden=!show||!f.flash;
  if(f.flash)$('#hurt31').style.opacity=String(f.flash);
@@ -305,10 +272,11 @@ function renderField31(dt){
  const pickup=$('#pickup31'),yieldButton=$('#giveup31');
  pickup.hidden=!f.near;
  if(f.near)pickup.textContent=(innerWidth>850?'E　':'')+(f.near===life.field31.cache?'取回装备':'拾取补给');
- yieldButton.hidden=!!f.near||life.hp>28||!fieldDanger31();
+ yieldButton.hidden=!canYield32();
+ if(!yieldButton.hidden)yieldButton.textContent=(innerWidth>850?'Y　':'')+'放下武器 · '+Math.ceil(6-life.field31.mercy)+' 秒';
  const state=peak?.mode||'quiet',danger=state==='aim'||state==='chase';
  let title='',sub='',amount=0;
- const count=f.ai.units.filter(e=>e.hp>0).length;
+ const count=f.ai.units.filter(e=>e.hp>0&&(e.id<4||atStockade32(player.x,player.z,7))).length;
  if(peak){
   const d=Math.round(gapTo(peak)),bearing=bearing31(peak);
   const text={patrol:'巡逻兵',suspect:'正在警觉',search:peak.heard>0&&!peak.hot?'听到动静':'正在搜索',chase:'发现了你',aim:peak.windup>0?'敌方瞄准':'正在交火'};
@@ -317,11 +285,13 @@ function renderField31(dt){
   amount=state==='aim'?peak.windup:peak.alert
  }
  if(state==='patrol'&&!params.carry)sub=innerWidth<851?'点步枪拔枪，或蹲伏绕行':'V 拔枪，或按 C 蹲伏绕行';
+ if(peak?.id>=4)title=title.replace('巡逻兵','看守');
+ if(!canArm32()&&state==='patrol')sub='蹲下绕过看守，注意脚步声';
  if(f.close>0){title='即将被俘';sub='快拉开距离';amount=f.close/1.8}
  if(!danger&&f.banner>0){title='已脱离交火';sub='可以整理背包和包扎伤口'}
  if(!count){title='巡逻线已清除';sub='沿村道向北穿过双溪桥'}
- if(!danger&&(state==='quiet'||state==='patrol')&&life.field31.cache){title=bearing31(life.field31.cache)+'  遗失装备  ·  '+Math.ceil(gapTo(life.field31.cache))+' m';sub='沿金色箱子标记找回物资'}
- const alert=$('#alert31');alert.hidden=!title||(!count&&life.field31.bridged&&!life.field31.cache);
+ if(!life.field31.captive&&!danger&&(state==='quiet'||state==='patrol')&&life.field31.cache){title=bearing31(life.field31.cache)+'  遗失装备  ·  '+Math.ceil(gapTo(life.field31.cache))+' m';sub='沿金色箱子标记找回物资'}
+ const alert=$('#alert31');alert.hidden=!title||life.field31.captive&&!danger&&state!=='search'&&state!=='suspect'||(!count&&life.field31.bridged&&!life.field31.cache);
  alert.dataset.tone=f.close||danger?'red':state==='search'||state==='suspect'?'amber':'calm';
  put('#state31',title);put('#tip31',sub);
  $('#gauge31').hidden=!amount;$('#level31').style.width=(100*clamp(amount,0,1)).toFixed(1)+'%';

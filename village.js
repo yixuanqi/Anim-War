@@ -116,19 +116,19 @@ function construct(){
  }
  for(let i=0;i<105;i++){
   const x=rr(-62,62),z=rr(-103,44);
-  if((x>-34&&x<26&&z>-75&&z<25)||inPlot(x,z)||pathDist(x,z)<2||Math.abs(z-river(x))<6||x>19&&x<43&&z>-32&&z<-7)continue;
+  if(atStockade32(x,z,3)|| (x>-34&&x<26&&z>-75&&z<25)||inPlot(x,z)||pathDist(x,z)<2||Math.abs(z-river(x))<6||x>19&&x<43&&z>-32&&z<-7)continue;
   if(blocks.some(b=>Math.hypot(b.x-x,b.z-z)<b.w+b.d+b.r+2))continue;
   addTree(x,z,rr(.69,1.21),one(['oak','oak','poplar','pine']));
  }
  for(let i=0;i<120;i++){
   const x=rr(-60,60),z=rr(-100,42);
-  if(inPlot(x,z)||pathDist(x,z)<1||Math.abs(z-river(x))<6||(x<9&&x>-4&&z>-18&&z<24))continue;
+  if(atStockade32(x,z,2)||inPlot(x,z)||pathDist(x,z)<1||Math.abs(z-river(x))<6||(x<9&&x>-4&&z>-18&&z<24))continue;
   flora.bush(x,z,rr(.51,1.31));
  }
  for(const a of [[-22,-21,.85],[-21,-22,1.2],[-32,-22,1.45],[7.3,12.2,.92],[8.9,12.5,1.15],[5.8,1.55,.9],[4.83,10.75,.79],[11.5,6,.69],[-4.9,-16,.98],[-8,27,1.1]])flora.bush(...a);
  for(let i=0;i<132;i++){
   const a=TAU*i/132,x=68*Math.cos(a),z=-30+79*Math.sin(a);
-  if(Math.abs(z-river(x))>6){
+  if(Math.abs(z-river(x))>6&&!atStockade32(x,z,4)){
     const s=rr(.8,1.38),h=land(x,z),r=rr(1.8,3.6);
     fieldBox(x,h+1.7,z,.65,5,.65,0x965b30,0);
     const g=new T.SphereGeometry(1,7,5).scale(r,rr(3.4,5.2)*s,r);
@@ -158,4 +158,5 @@ function construct(){
   const x=rr(-71,71),z=river(x)+one([-1,1])*rr(5.24,7.71);
   if(!ford(x)&&i%2)flora.flowers(x,z,rr(.73,1.2),i%3)
  }
+ buildStockade32();
 }

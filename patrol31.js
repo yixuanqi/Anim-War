@@ -1,18 +1,21 @@
 // Guards keep only the last seen position (or the source of a sound).
 // All clocks below are in real seconds. The travel clock controls light and fires.
 function makePatrol31(){
+ const yard=points=>points.map(([x,z])=>[YARD32.x+x,YARD32.z+z]);
  const routes=[
   [[0,-9],[0,0]],
   [[24,3],[12,4],[8,.5],[8,-10],[14,-14],[22,-10],[23,-1]],
   [[-23,-17],[-27,-22],[-28,-33],[-20,-36],[-17,-28],[-19,-21]],
-  [[7,-36],[7,-45],[7,-56],[6,-63],[7,-56],[7,-45]]
+  [[7,-36],[7,-45],[7,-56],[6,-63],[7,-56],[7,-45]],
+  yard([[6,-6]]),
+  yard([[-11,-3],[2,-3],[3,12],[12,12],[12,0],[2,-3]])
  ];
  const camps=outsideStops.filter(s=>s.kind==='camp');
  const units=routes.map((_,id)=>({id,hp:80}));
  function initial(id){
-  const [[x,z],[xx,zz]]=routes[id];
+  const [[x,z],[xx,zz]=[x-1,z+1]]=routes[id];
   const yaw=Math.atan2(xx-x,zz-z);
-  return {x,z,yaw,hp:80,way:1,mode:'patrol',speed:0,alert:0,windup:0,
+  return {x,z,yaw,hp:80,way:routes[id].length>1?1:0,mode:'patrol',speed:0,alert:0,windup:0,lure:false,
    cooldown:0,hot:false,lastX:x,lastZ:z,memory:0,pause:0,look:yaw,heard:0,fireSeen:''};
  }
  const fields=Object.keys(initial(0));
@@ -34,6 +37,13 @@ function makePatrol31(){
  function reset(){
   const old=save();
   restore(old.map((s,id)=>s.hp>0?{...initial(id),hp:s.hp}:s))
+ }
+ const wardens=units.slice(4);
+ function resetWardens(){
+  for(const e of wardens)if(e.hp>0){
+   const post=initial(e.id);
+   Object.assign(e,post,{hp:e.hp,y:floorAt(post.x,post.z),sees:false,route:null})
+  }
  }
  restore();
 
@@ -114,13 +124,16 @@ function makePatrol31(){
  }
  function patrol(e,dt){
   const track=routes[e.id],p=track[e.way];
+  if(track.length===1&&Math.hypot(e.x-p[0],e.z-p[1])<.25){
+   e.speed=0;e.route=null;turn(e,-PI/4,dt,2.2);return
+  }
   if(e.pause>0){
    e.pause-=dt;e.speed=0;
    turn(e,e.look+.71*sin(3.4*e.pause),dt,2.2);return
   }
-  if(move(e,p[0],p[1],1.1+.064*e.id,dt)){
+  if(move(e,p[0],p[1],e.id>=4?1.05:1.1+.064*e.id,dt)){
    e.route=null;e.way=(e.way+1)%track.length;
-   e.look=e.yaw;e.pause=1.5+.25*e.id;
+   e.look=e.yaw;e.pause=e.id>=4?1.35:1.5+.25*e.id;
   }
  }
  function rememberPoint(e,x,z){
@@ -129,15 +142,36 @@ function makePatrol31(){
  }
  function investigate(e,x,z,alert,sound=false){
   rememberPoint(e,x,z);
+  e.lure=false;
   e.mode='search';e.alert=Math.max(e.alert,alert);e.windup=0;
   e.look=Math.atan2(x-e.x,z-e.z);e.pause=0;e.route=null;
   e.heard=sound ? .9 : 0
+ }
+ // The barn stays solid. A sound inside draws listeners to the nearest
+ // exterior wall, never through it or onto an unreachable interior waypoint.
+ function outsideBarn(x,z){
+  const a=x-YARD32.x,b=z-YARD32.z;
+  if(a< -14||a> -2||b<3||b>15)return [x,z];
+  if(Math.abs(a+8)>Math.abs(b-9))return [YARD32.x+(a< -8?-15.2:-.8),z];
+  return [x,YARD32.z+(b<9?1.8:16.2)]
+ }
+ function distract(x,z){
+  for(const e of wardens)if(e.hp>0){
+   const offset=x+(e.id===4?.8:-.8);
+   investigate(e,open(offset,z)?offset:x,z,.62,true);
+   // Allow time to route around cover, then linger at the source.
+   e.lure=true;e.memory+=16
+  }
  }
  function noise(x,z,radius,shooter){
   for(const e of units){
    // Do not let a friendly rifle redirect a guard who is already in contact.
    if(!e.hp||e===shooter||e.id===shooter||e.hot&&(e.sees||shooter!=null))continue;
-   if(Math.hypot(e.x-x,e.z-z)<=radius)investigate(e,x,z,.66,true)
+   if(Math.hypot(e.x-x,e.z-z)>radius)continue;
+   if(e.id>=4){
+    if(!atStockade32(x,z,7)||e.lure&&radius<18)continue;
+    investigate(e,...outsideBarn(x,z),.66,true)
+   }else if(!atStockade32(x,z))investigate(e,x,z,.66,true)
   }
  }
  function alertHit(e){
@@ -145,12 +179,13 @@ function makePatrol31(){
   investigate(e,player.x,player.z,1,true);
   e.hot=true;e.cooldown=Math.max(.54,e.cooldown)
  }
+ function standDown(e){
+  e.hot=e.lure=e.sees=false;e.alert=e.windup=e.pause=e.speed=e.memory=e.heard=0;
+  e.mode='patrol';e.route=null
+ }
  function search(e,dt){
   e.memory-=dt;
-  if(e.memory<=0){
-   e.hot=false;e.alert=e.windup=e.pause=e.speed=e.memory=0;
-   e.mode='patrol';e.route=null;return
-  }
+  if(e.memory<=0){standDown(e);return}
   e.alert=Math.min(e.alert,.92,Math.max(.1,e.memory*.17));
   // Face a fresh sound before pathfinding can steer toward a side street.
   // Keep the window short so a wall still leads to a search around it.
@@ -158,20 +193,27 @@ function makePatrol31(){
    e.speed=0;turn(e,e.look,dt,6.6);return
   }
   if(Math.hypot(e.lastX-e.x,e.lastZ-e.z)<.68||move(e,e.lastX,e.lastZ,e.hot?2.42:1.96,dt)){
-   e.speed=0;e.memory=Math.min(e.memory,4.6);
+   e.speed=0;e.memory=Math.min(e.memory,e.lure?12:4.6);
    turn(e,e.look+1.87*sin(e.memory*1.6),dt,2.4)
   }
  }
  function advance(e,dt,day,light){
   if(!e.hp||e.mode==='down'){e.mode='down';e.sees=false;e.speed=e.windup=e.alert=0;return}
   e.cooldown=Math.max(0,e.cooldown-dt);e.heard=Math.max(0,e.heard-dt);
+  const captive=life.field31?.captive,warden=e.id>=4;
   // Indoor coordinates are local to the room. Guards can still be seen
   // from the windows but have no line of sight to the rabbit inside.
-  if(indoors()){
+  if(indoors()||captive?.phase==='barn'){
    e.sees=false;e.windup=0;
    if(e.mode!=='patrol'&&e.mode!=='search')investigate(e,e.lastX,e.lastZ,.65);
    if(e.mode==='search')search(e,dt);else patrol(e,dt);
    return
+  }
+  // Keep the compound patrol local. Crossing the gate alone does not
+  // break pursuit, but running out of the perimeter does.
+  if(warden&&!atStockade32(player.x,player.z,7)){
+   if(e.mode!=='patrol')standDown(e);
+   patrol(e,dt);return
   }
   const dx=player.x-e.x,dz=player.z-e.z,d=Math.hypot(dx,dz);
   const yaw=Math.atan2(dx,dz),angle=Math.abs(vAngle(yaw-e.yaw));
@@ -180,11 +222,12 @@ function makePatrol31(){
   const visibility=(low?.58:1)*(hidden?(low?.59:.82):1);
   // Keep the same focus while switching from investigation to suspicion.
   const focused=e.mode!=='patrol';
-  const sight=(mix(8.2,15,day)+(run?3.4:0))*visibility+(light?7:0)+(e.hot?5:focused?2:0);
+  const baseSight=warden?mix(6.5,11.5,day):mix(8.2,15,day);
+  const sight=e.lure?6*visibility:(baseSight+(run?3.4:0))*visibility+(light?7:0)+(e.hot?5:focused?2:0);
   // Vision falls off at the sides. A glimpse starts a turn, not a shot.
   const side=sm(.68,PI/2,angle),edge=e.hot?2.3:focused?2.08:1.9;
   const reach=sight*(1-.30*side)*(1-sm(PI/2,edge,angle));
-  const steps=motion.move>.32?(low?1.75:run?13:5.6):0;
+  const steps=motion.move>.32?(low?1.75:e.lure?3.5:run?13:5.6):0;
   const close=d<(low?1.65:2.4);
   const eye=V(e.x,e.y+1.89,e.z);
   const visibleAt=h=>segmentObstruction(eye,V(player.x,player.y+h,player.z))>=1;
@@ -193,6 +236,7 @@ function makePatrol31(){
   const exposed=body||check&&visibleAt(1.94-.45*motion.low);
   e.sees=exposed&&(d<reach||close&&angle<edge);
   if(e.sees){
+   e.lure=false;
    if(e.mode!=='chase')e.route=null;
    e.pause=e.heard=0;
    rememberPoint(e,player.x,player.z);
@@ -204,6 +248,12 @@ function makePatrol31(){
     e.hot=true
    }
    e.alert=1;
+   if(captive?.phase==='yard'&&!captive.armed||mercy32()){
+    e.mode='chase';e.windup=0;
+    if(d>1.4)move(e,player.x,player.z,2.8,dt);
+    else {e.speed=0;e.route=null;turn(e,yaw,dt,5.5)}
+    return
+   }
    if(d>(e.mode==='aim'?13.5:11.5)||e.cooldown>0&&d>10.4){
     e.mode='chase';e.windup=0;
     move(e,player.x,player.z,2.6+.04*e.id,dt);
@@ -257,10 +307,10 @@ function makePatrol31(){
   for(const e of units){
    advance(e,dt,day,light);
    if(!e.hp)continue;
-   if(!indoors())separate(e,player,1.12);
+   if(!indoors()&&life.field31?.captive?.phase!=='barn')separate(e,player,1.12);
    for(const peer of units)if(peer!==e&&peer.hp)separate(e,peer,1.02);
    e.y=floorAt(e.x,e.z)
   }
  }
- return {units,tick,noise,alertHit,save,restore,reset}
+ return {units,tick,noise,distract,alertHit,save,restore,reset,resetWardens}
 }

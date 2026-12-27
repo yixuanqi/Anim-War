@@ -197,12 +197,6 @@ function pose(dt,state){
     const trigger=s<0;
     const contact=!carry?0:trigger?1:ramp(Math.max(armed,aim),.1,.69)*(1-change)*(pistol?1-run:1);
     if(contact<1)swingArm(arm,shoulder,armPhase,move,run,low,breath);
-    if(panel==='captured31'){
-     const up=sm(0,.78,low);
-     const hand=arm.paw.position.clone().lerp(V(s*.723,.91,-.045),up);
-     const elbow=arm.elbow.clone().lerp(bend(shoulder,hand,V(s,-1,-.22),.279),up);
-     dressArm(arm,shoulder,elbow,hand);continue
-    }
     if(!contact)continue;
     // The support paw stays on the stock when moving. Let its shoulder roll
     // forward as the gun comes up, then release only for a draw or reload.

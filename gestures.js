@@ -9,6 +9,10 @@ function initGestures(){
   const dir=b.clone().sub(a),m=mesh(p,new T.CylinderGeometry(r,r,dir.length(),10),col,ink);
   m.position.lerpVectors(a,b,.5);m.quaternion.setFromUnitVectors(Y,dir.normalize());return m
  };
+ const pry=prop('iron32');
+ box(pry,0x536279,0,0,0,.09,.054,.54,.01,.004);
+ box(pry,0xc3d1cf,0,0,.276,.104,.046,.097,.01,.002);
+ oval(prop('stone32'),0x8a7660,0,0,0,.099,.086,.107,.006);
  const apple=prop('apple');
  for(const s of [-1,1])oval(apple,s<0?0xe43f24:0xf34127,s*.047,.013,0,.109,.14,.151,.005);
  pin(apple,0x6c4223,V(0,.093,0),V(.035,.209,0),.014);
@@ -142,6 +146,11 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   pitch=.28-.68*lean+(light?.24:pick?.178:0);
   look=search?-.2*swirl:cook?-.14*swirl:-.119;
   lx=pick?-.08*reach:-.048;ear=.02+.25*reach+.08*rock;
+ }else if(kind==='pry32'){
+  lean=.18+.073*sin(time*5);twist=.067*cos(phase*6);
+  hip=.52;offset=.085;pitch=.023;ear=.08*swirl;
+ }else if(kind==='toss32'){
+  twist=.39-.83*fade(.21,.52);lean=.27*fade(.24,.5);ear=.16*swirl;
  }else if(water){
   lean=.066+.355*reach;offset=.09*reach;pitch=.167-.54*lean;twist=.14*reach;look=-.125;ear=.13*reach;
  }else if(eat||drink){
@@ -208,6 +217,16 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   R=pick?V(.411,.496,.377):V(.353,.724-.07*rock,.704-.059*swirl);
   const found=L.clone().add(V(-.008,.092,.069));
   show(cargo,found,.86*grab*(1-fade(.776,.88)),.036,.065, item==='wood'?1.17:.23);
+ }else if(kind==='pry32'){
+  const stroke=sin(time*5);
+  L=world(V(-.246,.6+.057*stroke,.486+.022*stroke));
+  R=world(V(.249,.585-.05*stroke,.507));
+  if(item==='boards')show(h.iron32,L.clone().add(V(0,.01,.15)),w,-.12*stroke,.02,.16)
+ }else if(kind==='toss32'){
+  const f=fade(.18,.49);
+  L=world(V(-.5,.81+.135*sin(PI*f),-.24+.687*f));
+  R=world(V(.448,.41,.2-.25*f));
+  if(f<1)show(h.stone32,L,w)
  }else if(cook){
   L=V(-.263+.083*swirl,1.053+.046*rock+.53*fireHeight,.755+.05*rock);
   R=V(.292,.685,.613);

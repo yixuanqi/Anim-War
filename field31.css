@@ -80,9 +80,5 @@
  body:not(.armedPlay) #alert31{top:calc(var(--top) + 158px)}
  #encounter31 #giveup31{left:auto;right:10px;top:calc(var(--top) + 113px)}
 }
-#paper[data-id=captured31] #backPaper{display:none}
-@media(min-width:940px){
- #paper[data-id=captured31]{left:var(--edge);transform:translateY(-50%);width:min(37vw,455px)}
-}
 #instruction3 .journeyKey31{display:none}
 body:not(.training) #instruction3 .journeyKey31{display:inline}

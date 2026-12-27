@@ -10,7 +10,7 @@ const combat={range:false,sleepingRolls:[],primary:1,weapon:1,rounds:[],aim:fals
  reloadU:-1,drawU:-1,boltU:-1,boltDelay:0,wait:0,opening:0,queued:null,smoothEye:false,eyeDistance:0,
  calm:0,cool:0,fatigue:0,marks:[],challenge:null,lastShot:null,best:0,bestSaved:true,elapsed:0,folded:false};
 const practiceKey='homebound.range.3',gunData=()=>gunBook[combat.weapon];
-const gunReady=()=>!indoors()&&!locked()&&params.carry;
+const gunReady=()=>canArm32()&&!indoors()&&!locked()&&params.carry;
 const opticPower=()=>mix(1,gunData().mag,combat.zoom);
 // The camera orbits a point just above the ears. Moving along this same axis
 // for zoom keeps the point under the reticle fixed at every target distance.
@@ -57,7 +57,7 @@ function resetLine(refill=true){
 }
 function switchWorld(toRange){
  const c=combat;
- if(toRange===c.range||task||life.field31?.captive)return;
+ if(isDead32()||toRange===c.range||task||life.field31?.captive)return;
  if(panel)panelClose();if(guideUp)closeGuide();
  still();clearSight();routePlan=null;
  document.body.classList.remove('clean','sniping');
@@ -81,7 +81,7 @@ function switchWorld(toRange){
  }
  for(const m of c.sleepingRolls)m.visible=!c.range&&!indoors();
  c.course.root.visible=c.range;
- syncRangeHud();
+ syncRangeHud();syncCustody32();
  document.body.classList.toggle('training',c.range);
  document.body.classList.remove('armedPlay','glass','trial');
  scenePinStamp='force';c.panelStamp='';c.smoothEye=false;nearSite=null;missionStamp='';
@@ -92,7 +92,7 @@ function switchWorld(toRange){
 }
 function selectGun(i){
  const c=combat;
- if(indoors()||locked()||i<0||i>2||c.drawU>=0)return;
+ if(!canArm32()||indoors()||locked()||i<0||i>2||c.drawU>=0)return;
  routePlan=null;
  if(!params.carry){params.carry=true;updateToggles();rig.targetPitch=sightPitch(rig.targetPitch)}
  else if(i===c.weapon)return;

@@ -10,6 +10,14 @@ const defaults={shape:1,hat:0,scarf:0,coat:0,bag:0};
 const wearing={...defaults};
 const body={amount:1};
 const storageKey='homebound.p3.wardrobe';
+let syncLook32;
+function setLook32(look){
+ Object.assign(wearing,defaults);
+ for(const [k,v] of Object.entries(wardrobe)){
+  if(Number.isInteger(look?.[k])&&v.labels[look[k]])wearing[k]=look[k];
+ }
+ applyLook();syncLook32?.()
+}
 function applyLook(){
  const {shape,hat,scarf:neck,coat,bag}=wearing;
  const q=body.amount=1, H=1-.183*q,W=1+.086*q;
@@ -50,9 +58,7 @@ function applyLook(){
 function initWardrobe(){
  try{
   const saved=JSON.parse(localStorage.getItem(storageKey)||localStorage.getItem('homebound.p2.wardrobe')||localStorage.getItem('homebound.p1.wardrobe')||localStorage.getItem('homebound.p01.wardrobe'));
-  for(const [k,v] of Object.entries(wardrobe)){
-    if(Number.isInteger(saved?.[k])&&v.labels[saved[k]])wearing[k]=saved[k];
-  }
+  setLook32(saved);
  }catch{}
  const container=$('#wardrobe'), rows={};
  const fold=$('#fold');
@@ -63,11 +69,13 @@ function initWardrobe(){
   const next=icon(row,'下一款'+item.title,'M9 5l7 7-7 7',()=>cycle(k,1));
   label.onclick=()=>cycle(k,1);$('#slots').append(row);
  }
+ function lockedLook(){return isDead32()||!!life.field31?.captive}
  function cycle(k,d){let n=wardrobe[k].labels.length;choose(k,(wearing[k]+d+n)%n)}
  function choose(k,i){
+  if(lockedLook())return;
   if(k)wearing[k]=i;
   applyLook();sync();
-  try{localStorage.setItem(storageKey,JSON.stringify(wearing))}catch{}
+  if(readied)remember();
  }
  function sync(){
   for(const [k,row] of Object.entries(rows)){
@@ -78,6 +86,7 @@ function initWardrobe(){
 
  }
  function open(v){
+  if(v&&lockedLook())return;
   document.body.classList.toggle('dressing',v);
   fold.setAttribute('aria-expanded',v);
   $('#fold span').textContent=v?'收起':'换装';
@@ -85,9 +94,9 @@ function initWardrobe(){
  }
  fold.onclick=()=>open(!document.body.classList.contains('dressing'));
  $('#close').onclick=()=>open(false);
- $('#reset').onclick=()=>{Object.assign(wearing,defaults);choose()};
- window.addEventListener('keydown',e=>{if(e.code==='KeyB'&&readied&&!task&&!panel&&!guideUp&&!e.repeat&&!e.ctrlKey&&!e.metaKey)fold.click()});
- applyLook();sync();open(false);
+ $('#reset').onclick=()=>{if(!lockedLook()){Object.assign(wearing,defaults);choose()}};
+ window.addEventListener('keydown',e=>{if(e.code==='KeyB'&&readied&&!lockedLook()&&!task&&!panel&&!guideUp&&!e.repeat&&!e.ctrlKey&&!e.metaKey)fold.click()});
+ syncLook32=sync;applyLook();sync();open(false);
 }
 function patchIcon(k,i){
  let fill='',drawing='';

@@ -1,4 +1,4 @@
-"""Build P3.1 using only checked-in sources and the Python standard library."""
+"""Build P3.2 using only checked-in sources and the Python standard library."""
 import json
 from pathlib import Path
 
@@ -9,6 +9,10 @@ PARTS = {
     '/*CLOSET*/': 'closet.css',
     '/*SURVIVAL_CSS*/': 'p2.css',
     '/*RANGE_CSS*/': 'rangehud.css',
+    '/*ENDING_CSS*/': 'ending32.css',
+    '/*ESCAPE_CSS*/': 'escape32.css',
+    '<!--ESCAPE_HUD-->': 'escape32.html',
+    '<!--ENDING_HUD-->': 'ending32.html',
     '/*FIELD_CSS*/': 'field31.css',
     '<!--FIELD_HUD-->': 'field31.html',
     '<!--WARDROBE-->': 'ui.html',

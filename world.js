@@ -5,6 +5,10 @@ function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/429496
 const rr=(a,b)=>mix(a,b,rand()), one=a=>a[Math.floor(rand()*a.length)];
 const sq=x=>x*x,sm=(a,b,v)=>{const f=clamp((v-a)/(b-a),0,1);return f*f*(3-2*f)};
 const wave=(x,z,dx,dz,w,d)=>Math.exp(-sq((x-dx)/w)-sq((z-dz)/d));
+const drill32=typeof location!=='undefined'&&new URLSearchParams(location.search).get('escape')==='1';
+const YARD32={x:-70,z:-12,y:4};
+const yardPoint32=(x,z)=>({x:YARD32.x+x,z:YARD32.z+z});
+const atStockade32=(x,z,pad=0)=>Math.abs(x-YARD32.x)<=17.5+pad&&Math.abs(z-YARD32.z)<=22.5+pad;
 const river=x=>-46+2.6*sin((x-7)*.094);
 // Each end of a bridge rests on its own bank. The western road is on
 // a hill, several metres higher than the eastern crossing.
@@ -27,6 +31,10 @@ function naturalLand(x,z){
 }
 function land(x,z){
  const h=naturalLand(x,z);
+ if(atStockade32(x,z,6)){
+  const edge=Math.max(Math.abs(x-YARD32.x)-17.5,Math.abs(z-YARD32.z)-22.5);
+  return mix(YARD32.y,h,sm(1.2,6,edge))
+ }
  for(const b of bridges){
   const side=Math.abs(x-b.x)-b.w,d=Math.abs(z-b.z);
   if(side>3.8||d>bridgeHalf+3.6)continue;
@@ -110,17 +118,22 @@ function displace(x,z,objs=blocks){
     if(near&&Math.abs(delta)<4.75)x=near.x+Math.sign(x-near.x)*(near.w-.48);
     else z=river(x)+Math.sign(delta||1)*5.1;
    }
-   x=clamp(x,-62,62);z=clamp(z,-103,43);
+   // The west track opens onto the detention yard.
+   if(x< -62&&(z< -39||z>16)){
+    if(-62-x<Math.max(-39-z,z-16))x=-62;
+    else z=clamp(z,-39,16)
+   }
+   x=clamp(x,-93,62);z=clamp(z,-103,43);
  }
  return [x,z]
 }
-function segmentObstruction(a,b){
+function segmentObstruction(a,b,barnCutaway=false){
  let limit=1;
  const minX=Math.min(a.x,b.x)-.25,maxX=Math.max(a.x,b.x)+.25;
  const minZ=Math.min(a.z,b.z)-.25,maxZ=Math.max(a.z,b.z)+.25;
  const dx=b.x-a.x,dz=b.z-a.z;
  for(const p of blocks){
-   if(!p.cam)continue;
+   if(!p.cam||barnCutaway&&p.barn32)continue;
    // The same test serves both the close camera and long guard sightlines.
    const pad=p.w+p.d+p.r;
    if(p.x<minX-pad||p.x>maxX+pad||p.z<minZ-pad||p.z>maxZ+pad)continue;
@@ -258,7 +271,7 @@ function pathDist(x,z){
  }
  return dist
 }
-const plots=[[-36,-8,-5.28,23],[-33,8,-13,24],[10,10,37,33],[44,-21,59,12],[-50,-70,-36,-51],[25,-93,50,-79],[12,-40,30,-36]];
+const plots=[[-36,-8,-5.28,23],[-33,8,-13,24],[10,10,37,33],[44,-21,59,12],[-50,-70,-36,-51],[25,-93,50,-79],[12,-40,30,-36],[-51,-34,-46,-25],[-51,-6,-45,3]];
 function inPlot(x,z){return plots.some(([l,t,r,b])=>l<x&&r>x&&t<z&&b>z)}
 const linen=document.createElement('canvas');linen.width=linen.height=globalThis.innerWidth<960?2048:3072;
 const pen=linen.getContext('2d'), span=204.8, texScale=linen.width/span;

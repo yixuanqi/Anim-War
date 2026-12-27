@@ -12,6 +12,7 @@
   "mill.js",
   "houses.js",
   "world.js",
+  "stockade32.js",
   "village.js",
   "air.js",
   "controls3.js",
@@ -31,5 +32,7 @@
   "sentry31.js",
   "patrol31.js",
   "field31.js",
+  "escape32.js",
+  "ending32.js",
   "travel3.js"
 ]

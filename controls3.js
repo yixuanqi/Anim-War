@@ -43,13 +43,13 @@ function useCamera(dt,snap=false){
  const a=rig.rot,b=rig.pitch,h=player.y;
  // Pull the pivot down for close inspection, while keeping the standard
  // outdoor composition unchanged when drawing or holstering the weapon.
- const level=mix(1.99,sightHeight,sm(.72,1,rig.zoom));
+ const level=mix(1.99,sightHeight,sm(.72,1,rig.zoom))-(life.field31?.captive ? .58:0);
  const anchor=V(player.x,h+mix(level,1.48,q),player.z);
  const radius=mix(sightDistance(),portrait?6.35:5.61,q)*rig.zoom;
  const axis=V(sin(a)*cos(b),sin(b),cos(a)*cos(b));
  let wish=anchor.clone().addScaledVector(axis,radius);
  // Arc upward before a wall can force the camera inside the helmet.
- const space=radius*segmentObstruction(anchor,wish);
+ const space=inBarn32()?radius:radius*segmentObstruction(anchor,wish,cutBarn32());
  const arc=Math.min(5.23,radius*.95);
  const rise=space>=arc?0:Math.max(0,Math.acos(clamp((space-.07)/arc,.032,1))-b)*sm(arc,arc-.78,space);
  rig.rise=(!snap&&Number.isFinite(rig.rise)&&rig.rise>rise)?mix(rig.rise,rise,1-Math.exp(-dt*7)):rise;
@@ -59,13 +59,13 @@ function useCamera(dt,snap=false){
   axis.set(sin(a)*cos(angle),sin(angle),cos(a)*cos(angle));
   anchor.y-=sm(.04,.79,rig.rise)*(.61-.46*q);
   wish=anchor.clone().addScaledVector(axis,radius);
-  available=radius*segmentObstruction(anchor,wish);
+  available=radius*segmentObstruction(anchor,wish,cutBarn32());
   if(available<3.46){
     // A glancing collision with a second wall or a trunk.
     const steep=Math.min(1.555,Math.acos(Math.max(.016,(available-.07)*cos(angle)/4.02)));
     axis.set(sin(a)*cos(steep),sin(steep),cos(a)*cos(steep));
     wish=anchor.clone().addScaledVector(axis,radius);
-    available=radius*segmentObstruction(anchor,wish);
+    available=radius*segmentObstruction(anchor,wish,cutBarn32());
   }
  }
  // Keep the shot below the eaves of low cottages and outside the canopy.
@@ -121,7 +121,7 @@ function playerFrame(dt){
  const old=motion.p;
  const ready=engage&&!run;
  const amt=ready?(combat.range?.93:.77):run?.74:0;
- pose(dt,{move:+walking,run:+run,armed:amt,low:panel==='captured31'?.82:+(params.crouch&&!dressing),aim:ready?Math.max(combat.zoom,combat.raisePose,combat.range?.89:.5):0,carry:params.carry&&!indoors()&&!locked(),kit:!indoors()&&!locked(),step,turn,
+ pose(dt,{move:+walking,run:+run,armed:amt,low:+(params.crouch&&!dressing),aim:ready?Math.max(combat.zoom,combat.raisePose,combat.range?.89:.5):0,carry:canArm32()&&params.carry&&!indoors()&&!locked(),kit:canArm32()&&!indoors()&&!locked(),step,turn,
  strafe:engage?x/Math.max(1,distance):0,forward:engage?z/Math.max(1,distance):1});
  if(!locked()&&motion.move>.015){
   const m=Math.min(path?gapTo(waypoint):10,motion.advance*clamp(1-.28*Math.abs(turn),.1,1)*(combat.aim?.65:1));
@@ -250,7 +250,7 @@ stick.onpointerdown=e=>{padID=e.pointerId;stick.setPointerCapture(padID);joystic
 stick.onpointermove=joystick;
 stick.onpointerup=stick.onpointercancel=stick.onlostpointercapture=releasePad;
 window.onkeydown=e=>{
- if(!readied||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+ if(!readied||isDead32()||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
  const k=e.code;
  if(task)return;
  if(k==='Escape'&&mouseDrag){e.preventDefault();clearSight();return}

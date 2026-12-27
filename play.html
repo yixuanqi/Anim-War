@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><!--
-/*LICENSE*/--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#65c4ef"><title>归途 · 敌后乡村 P3.1.2</title>
+/*LICENSE*/--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#65c4ef"><title>归途 · 囚徒与生死 P3.2</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#98ddfa;color:#543524;font:16px system-ui,'Microsoft YaHei',sans-serif;touch-action:none;--edge:clamp(18px,2.7vw,47px)}
@@ -71,11 +71,11 @@ svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke
 @media(max-width:959px){#wardrobe{top:auto}}
 @media(max-height:570px) and (min-width:571px){#wardrobe{top:50%;max-height:94vh;transform:translateY(-50%)}}
 .dressing .play,.reading .play,.clean .hud,body:not(.clean) #show, [hidden]{display:none!important}
-/*SURVIVAL_CSS*//*RANGE_CSS*//*FIELD_CSS*/
+/*SURVIVAL_CSS*//*RANGE_CSS*//*FIELD_CSS*//*ESCAPE_CSS*//*ENDING_CSS*/
 </style></head>
 <body>
 <canvas id="field" aria-label="归途，兔兵的乡间小路"></canvas>
-<div id="badge" class="play hud"><svg viewBox="0 0 46 50"><path d="M9 45Q19 26 31 8M18 33Q9 32 10 20Q20 23 18 33 M23 24Q15 20 19 10Q27 16 23 24 M28 16Q24 6 35 2Q37 13 28 16M26 23Q30 13 42 16Q37 26 26 23M20 33Q25 24 37 27Q32 36 20 33M13 42Q24 40 30 44" fill="#ffe78a" stroke="#fffbdf"/></svg><div><small>归途 · P3.1.2</small><div id="area">风车麦田</div></div></div>
+<div id="badge" class="play hud"><svg viewBox="0 0 46 50"><path d="M9 45Q19 26 31 8M18 33Q9 32 10 20Q20 23 18 33 M23 24Q15 20 19 10Q27 16 23 24 M28 16Q24 6 35 2Q37 13 28 16M26 23Q30 13 42 16Q37 26 26 23M20 33Q25 24 37 27Q32 36 20 33M13 42Q24 40 30 44" fill="#ffe78a" stroke="#fffbdf"/></svg><div><small>归途 · P3.2</small><div id="area">风车麦田</div></div></div>
 <div id="tools" class="play hud"><button id="bagButton" title="背包 · I" aria-label="背包"></button>
 <button title="乡间地图 · M" id="guide" aria-label="乡间地图"><svg viewBox="0 0 24 24"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17m6-14v17" fill="#f7d890"/><path d="M3 14l6-4 6 4 6-4" stroke="#82a45a"/></svg><span>地图</span></button>
 <button id="fold" title="试衣间 · B" aria-label="试衣间"><svg viewBox="0 0 24 24"><path d="M9 6a3 3 0 1 1 3 3v2L2 18v1h20v-1l-10-7" fill="#b4c373"/></svg><span>换装</span></button>
@@ -91,12 +91,21 @@ svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.9;stroke
 </div>
 <div id="hint" class="play hud" hidden><span><kbd>WASD</kbd>移动</span><span><kbd>Shift</kbd>奔跑</span><span><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></svg>拖动旋转 · 滚轮缩放</span><span><kbd>E</kbd>互动</span></div>
 <button id="show" aria-label="显示界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12 12 27 2 12ZM9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/></svg></button>
-<!--WARDROBE--><!--PANELS--><!--RANGE_HUD--><!--FIELD_HUD-->
+<!--WARDROBE--><!--PANELS--><!--RANGE_HUD--><!--FIELD_HUD--><!--ESCAPE_HUD--><!--ENDING_HUD-->
 <div id="veil" hidden></div>
 <section id="guidebook" hidden><h2>乡间地图<button aria-label="关闭地图" id="shut"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button></h2><canvas width="960" height="980" id="map"></canvas><p>红色箭头指示位置和朝向<button id="restart">回到麦田</button></p></section>
-<div id="loading"><svg viewBox="0 0 72 78" style="stroke-width:2.6"><g fill="#fff7df"><ellipse cx="23" cy="18" rx="9" ry="18" transform="rotate(-23 23 18)"/><ellipse cx="49" cy="18" rx="9" ry="18" transform="rotate(23 49 18)"/><path fill="#df4934" d="M47 60Q59 59 65 73L50 70 43 76 39 64"/><rect x="17" y="56" width="37" height="12" rx="6" fill="#ed4b32"/><ellipse cx="36" cy="44" rx="26" ry="19"/><path fill="#8e953f" d="M5 43Q10 17 36 17Q62 17 67 43Z"/><path d="M12 37H60" stroke="#c7c95d"/><path d="M23 48v3m26-3v3" stroke-width="4"/><path d="M34 53h4l-2 2z" stroke="#db7253"/><path d="M31 56q3 3 5 0 2 3 5 0" stroke-width="1.6"/></g></svg><strong>归途 · 敌后乡村</strong><i></i><span>正在铺开麦田与炊烟…</span></div>
+<div id="loading"><svg viewBox="0 0 72 78" style="stroke-width:2.6"><g fill="#fff7df"><ellipse cx="23" cy="18" rx="9" ry="18" transform="rotate(-23 23 18)"/><ellipse cx="49" cy="18" rx="9" ry="18" transform="rotate(23 49 18)"/><path fill="#df4934" d="M47 60Q59 59 65 73L50 70 43 76 39 64"/><rect x="17" y="56" width="37" height="12" rx="6" fill="#ed4b32"/><ellipse cx="36" cy="44" rx="26" ry="19"/><path fill="#8e953f" d="M5 43Q10 17 36 17Q62 17 67 43Z"/><path d="M12 37H60" stroke="#c7c95d"/><path d="M23 48v3m26-3v3" stroke-width="4"/><path d="M34 53h4l-2 2z" stroke="#db7253"/><path d="M31 56q3 3 5 0 2 3 5 0" stroke-width="1.6"/></g></svg><strong>归途 · 囚徒与生死</strong><i></i><span>正在铺开麦田与炊烟…</span></div>
 <script>window.onerror=(m)=>{let n=document.querySelector('#loading');n.hidden=false;n.querySelector('span').textContent='加载未完成 · '+m}</script>
 <script>/*THREE*/</script><script>
 'use strict';
+// Keep the optional escape rehearsal isolated from every campaign key.
+(function(localStorage){
 /*GAME*/
+})( (()=>{
+ if(new URLSearchParams(location.search).get('escape')==='1'){
+  const memory=new Map();
+  return {getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k)}
+ }
+ try{return window.localStorage}catch{return null}
+})() );
 </script></body></html>

@@ -7,6 +7,7 @@ function still(){
  releaseInput();motion.move=motion.run=0;
 }
 function toSite(s){
+ if(life.field31?.captive&&s?.kind!=='escape32')return;
  if(combat.range)return;
  if(locked())return;
  if(!s)return;
@@ -99,8 +100,8 @@ function stepTask(dt){
  if(a.hours){
   a.startHour??=life.time;
   const q=sm(.14,.87,a.u),prev=a.moved||0;
-  if(!life.fainted)tickLife(a.hours*(q-prev),a.kind==='sleep'?'sleep':'idle');
-  if(q===1&&!life.fainted)life.time=Math.round((a.startHour+a.hours)*1e9)/1e9;
+  if(!tickLife(a.hours*(q-prev),a.kind==='sleep'?'sleep':'idle'))return;
+  if(q===1)life.time=Math.round((a.startHour+a.hours)*1e9)/1e9;
   a.moved=q;$('#doing').textContent=a.text+'  ·  '+timeStr(life.time)
  }
  $('#progress').style.width=(a.u*100)+'%';
@@ -111,6 +112,7 @@ function stepTask(dt){
 }
 function interact(s){
  if(!s||locked())return;
+ if(life.field31?.captive)return s.kind==='escape32'&&act32(s);
  const k=s.kind;
  if(k==='door'||k==='exit')return changeRoom(s);
  if(k==='well'){
@@ -130,6 +132,7 @@ function interact(s){
 }
 function handleAction(){
  if(combat.range||recover31())return;
+ if(life.field31?.captive)return act32();
  if(locked())return;
  if(routePlan){routePlan=null;still();return}
  if(nearSite)toSite(nearSite);
