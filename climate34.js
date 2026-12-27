@@ -62,6 +62,7 @@ function strain34(){
  return {cold:sm(36,33,t),hot:sm(37.5,40,t)}
 }
 function protected34(){
+ if(underArch35(player.x,player.z)||Math.abs(player.x+49)<4.2&&Math.abs(player.z+129)<3.83)return true;
  if(indoors()||inBarn32()||Math.abs(player.x+59)<4.45&&Math.abs(player.z+22.5)<4.99)return true;
  // Only the strip under the awning counts. No rainfall protection through walls.
  for(const f of farmSites){
@@ -104,6 +105,9 @@ function campRain34(w,dh){
 }
 function thermalStep34(dh,mode){
  const b=body34(),k=kit34(),w=weather34(),r=rating34();
+ const trip=march35();
+ if(w.rain>.21&&!trip.seenRain){trip.showers++;trip.seenRain=true}
+ if(w.rain<.04)trip.seenRain=false;
  const sleep=mode==='sleep',run=mode==='run',walking=mode==='walk',escort=mode==='escort',barn=inBarn32()||escort;
  const shelter=b.shelter=protected34()||escort;
  campRain34(w,dh);
@@ -126,6 +130,11 @@ function thermalStep34(dh,mode){
   }else if(coat===i){
    wet[i]=clamp(wet[i]+dh*(rainLoad-(1-sm(.03,.32,rain))*dry*[1,.48,1.36,1.2][i]+(run&&b.temp>=38.5?7:0)),0,100)
   }else wet[i]=Math.max(0,wet[i]-dh*2)
+ }
+ // Wade through the culvert. A shell protects the torso, not the boots.
+ if(!indoors()&&!escort&&inDrain35(player.x,player.z)){
+  wet[coat]=Math.min(100,wet[coat]+dh*(coat===2?23:69));
+  b.wet=Math.min(100,b.wet+dh*48)
  }
  const soak=wet[coat]/100;
  b.wet=clamp(b.wet+dh*(rainLoad*(.26+soak*.62)+soak*10-(1-sm(.1,.45,rain))*dry*.9+(run&&b.temp>=38.5?9:0)),0,100);

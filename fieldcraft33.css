@@ -105,3 +105,22 @@ body.reading :is(#message,#notice3),body:is(.looking,.busy,.ended32) #lens33{dis
  #folio33 .steps33>div{font-size:12px}
  #journal33 button,#journal33 #shutNotes33{padding:3px 9px}
 }
+#folio33 .letter35{padding:6px 18px 5px 4px}
+#folio33 .post35{padding:14px 16px 12px;border:1px solid #c8a478;background:linear-gradient(104deg,#faf1d5,#fff9e6 57%,#f6e3be);box-shadow:1px 3px 1px #69433121;transform:rotate(-.75deg);margin:0 0 22px}
+#folio33 .post35 i{float:right;font-size:12px;color:#9c4630;border:1px dashed #ae5744;transform:rotate(7deg);padding:3px 5px}
+#folio33 .post35 p{font:600 16px/1.65 STKaiti,KaiTi,serif;letter-spacing:.04em;margin-bottom:7px}
+#journal33 #folio33 .story35{display:block;border-radius:4px 8px 7px 5px;border-left:4px solid #3b726b;width:100%;margin:0 0 10px;line-height:1.6;font-size:14px;text-align:left;white-space:normal}
+#folio33 .story35 i{float:right;font-size:12px;color:#285849;font-style:normal}
+#folio33 .story35 small{margin:2px 0 6px}
+#journal33 #folio33 .story35[data-tone=hint]{border-left-color:#bd7938}
+#journal33 #folio33 .story35[data-tone=old]{border-left-color:#b45640;background:#ead5ba99}
+#journal33 #folio33 .story35[data-tone=old] i{color:#a34432}
+#journal33 #folio33 #chart35{border-radius:9px;background:#34635c;color:#fff2cd;padding:7px 14px}
+@media(max-width:590px){
+ #journal33 nav button{min-width:0;font-size:13px;letter-spacing:0;padding:6px 3px}
+ #journal33 #folio33 .letter35{display:flex;flex-direction:column;padding:4px}
+ #journal33 .post35{order:1;margin:14px 2px 5px}
+ #journal33 #folio33 .letter35 h3{margin:4px 0}
+ #journal33 #folio33 .letter35 p{font-size:14px;line-height:1.65;margin-bottom:6px}
+ #journal33 #folio33 .findings35{padding:8px 4px}
+}

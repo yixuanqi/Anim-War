@@ -2,7 +2,7 @@
 let task=null,panel=null,routePlan=null,nearSite=null,rate=1,readied=false,toastTime=0,saveTicker=0;
 const locked=()=>!!(task||panel||guideUp||dressing);
 const gapTo=s=>Math.hypot(s.x-player.x,s.z-player.z);
-const walkable=(x,z)=>indoors()?room.collide(x,z):displace(x,z);
+const walkable=(x,z)=>indoors()?room.collide(x,z):displace(x,z,blocks,params.crouch);
 function still(){
  releaseInput();motion.move=motion.run=0;
 }
@@ -126,6 +126,8 @@ function interact(s){
  if(!s||locked())return;
  if(life.field31?.captive)return s.kind==='escape32'&&act32(s);
  const k=s.kind;
+ if(k==='sign35')return read35(s);
+ if(k==='salute35')return meet35();
  if(k==='door'||k==='exit')return changeRoom(s);
  if(k==='well'){
   if(loadOf()>=capacity)return say('背包已满，先腾出一些空间');
@@ -144,6 +146,7 @@ function interact(s){
 }
 function handleAction(){
  if(combat.range||recover31())return;
+ if(!locked()&&contact35())return interact(contact35());
  if(life.field31?.captive)return act32();
  if(locked())return;
  if(routePlan){routePlan=null;still();return}

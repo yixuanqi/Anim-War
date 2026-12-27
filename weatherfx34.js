@@ -135,6 +135,7 @@ function rainCurtain34(){
     float depth=-eye.z;
     float fade=smoothstep(1.9,5.,depth)*(1.-smoothstep(12.,19.,depth));
     alpha34=smoothstep(dryView34,dryView34+.5,depth)*fade*(.24+stroke34.y*.44)*(1.-tail*.77)*smoothstep(0.,.16,dRain);
+    if((abs(p.x-37.)<2.22 && abs(p.z+150.)<3.1 && p.y<5.1)||(abs(p.x+49.)<4.2 && abs(p.z+129.)<3.83 && p.y<10.)) alpha34=0.;
     gl_Position=projectionMatrix*eye;
    }`,
   fragmentShader:`

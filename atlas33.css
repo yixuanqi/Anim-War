@@ -103,3 +103,4 @@ body.reading #veil{z-index:10;background:#2a1c14a3;backdrop-filter:blur(3px)}
  #stamps33 button{font-size:11px}
 }
 #guidebook #abandon33{min-height:34px;background:transparent;text-decoration:underline;text-underline-offset:3px;color:#924429;font-size:13px;box-shadow:none;margin-top:4px}
+#guidebook #turn35{position:absolute;right:3.8%;bottom:5.8%;background:#376c63;color:#fff2ce;border:1.5px solid #563724;border-radius:7px;box-shadow:0 2px 3px #6a3a21aa;padding:7px 12px;font:700 clamp(12px,1.45vw,15px)/1.45 STKaiti,serif;letter-spacing:.1em}

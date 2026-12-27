@@ -27,6 +27,21 @@ function naturalLand(x,z){
  h+=5.25*wave(x,z,-23,-27,16,17)+2.4*wave(x,z,-60,17,16,28)+3.2*wave(x,z,51,21,26,17);
  h+=4.4*wave(x,z,14,-89,27,22)+4.6*wave(x,z,-50,-80,26,23)+3.1*wave(x,z,52,-75,19,21)+3.5*wave(x,z,-14,48,23,13);
  h+=sm(50,85,Math.abs(x))*6+sm(39,62,z)*5+sm(-91,-119,z)*4;
+ if(z< -96){
+  // The saddle beyond the church falls away into a shallow valley,
+  // then crests once more before the tents come into view.
+  const flank=sm(45,76,Math.abs(x));
+  let ridge=4.2+flank*7+.29*sin(.21*x+.09*z)+.19*cos(.22*z-x*.12);
+  ridge+=3.9*wave(x,z,-20,-128,14,16)+1.7*wave(x,z,-44,-150,19,15);
+  ridge+=2.58*wave(x,z,21,-132,10,12)+1.5*wave(x,z,48,-160,14,12);
+  ridge+=3.6*wave(x,z,-4,-170,35,7.6)+1.2*wave(x,z,43,-174,31,7);
+  ridge=mix(ridge,4.15,sm(20,9,Math.abs(x))*sm(20,12,Math.abs(z+148)));
+  ridge=mix(ridge,5.4,sm(10,3,Math.abs(x+49))*sm(9,4,Math.abs(z+129)));
+  const trench=sm(8.6,2.4,Math.abs(x-37))*sm(25,12,Math.abs(z+150));
+  ridge=mix(ridge,2.25,trench);
+  ridge=mix(ridge,5+flank*7+sm(-224,-254,z)*11,sm(-171,-180,z));
+  h=mix(h,ridge,sm(-96,-112,z))
+ }
  return mix(-1.77,h,sm(2.9,7.05,bank));
 }
 function land(x,z){
@@ -139,7 +154,7 @@ function barrier(x,z,w,d,angle,y0,y1,r=0,cam=true,grade=0){
 function disc(x,z,r,h,cam=true){const y=land(x,z);barrier(x,z,0,0,0,y-1,y+h,r,cam)}
 function solid(x,z,w,d,angle,h,cam=true){const y=land(x,z);barrier(x,z,w,d,angle,y-1.7,y+h,0,cam)}
 function local(p,x,z) {const a=x-p.x,b=z-p.z;return [a*p.c-b*p.s,a*p.s+b*p.c]}
-function displace(x,z,objs=blocks){
+function displace(x,z,objs=blocks,duck=false){
  for(let i=0;i<3;i++){
    for(const b of objs){
     if(Math.abs(b.x-x)>b.w+b.d+b.r+.55 || Math.abs(b.z-z)>b.w+b.d+b.r+.55)continue;
@@ -168,7 +183,8 @@ function displace(x,z,objs=blocks){
     if(-62-x<Math.max(-39-z,z-16))x=-62;
     else z=clamp(z,-39,16)
    }
-   x=clamp(x,-93,62);z=clamp(z,-103,43);
+   x=clamp(x,-93,62);z=clamp(z,-225,43);
+   if(!duck&&underArch35(x,z))z=z< -150?-153.61:-146.39;
  }
  return [x,z]
 }
@@ -328,9 +344,14 @@ function pathDist(x,z){
 }
 const plots=[[-36,-8,-5.28,23],[-33,8,-13,24],[10,10,37,33],[44,-21,59,12],[-50,-70,-36,-51],[25,-93,50,-79],[12,-40,30,-36],[-51,-34,-46,-25],[-51,-6,-45,3]];
 function inPlot(x,z){return plots.some(([l,t,r,b])=>l<x&&r>x&&t<z&&b>z)}
-const linen=document.createElement('canvas');linen.width=linen.height=globalThis.innerWidth<960?2048:3072;
+const linen=document.createElement('canvas');
+linen.width=globalThis.innerWidth<960?1792:2432;
+linen.height=Math.round(linen.width*345/207);
 const pen=linen.getContext('2d'), span=204.8, texScale=linen.width/span;
-pen.setTransform(texScale,0,0,texScale,linen.width/2,linen.height/2+texScale*28);
+// Extend north without moving the original bridge grid by even a fraction
+// of a cell. The southern edge remains at +74.4 metres.
+const landDepth35=span*345/207;
+pen.setTransform(texScale,0,0,linen.height/landDepth35,linen.width/2,linen.height*(1-74.4/landDepth35));
 function spot(x,z,w,d,col,rotate=0){
  pen.fillStyle=col;pen.beginPath();pen.ellipse(x,z,w,d,rotate,0,TAU);pen.fill()
 }
@@ -338,7 +359,7 @@ function contact(x,z,w,d){
  spot(x,z,w,d,'#613d2133');spot(x,z,w*1.23,d*1.23,'#8354131f')
 }
 function drawFields(){
- pen.fillStyle='#97b633';pen.fillRect(-104,-132,210,210);
+ pen.fillStyle='#97b633';pen.fillRect(-104,-268,210,346);
  for(let i=0;i<6700;i++){
   spot(rr(-87,86),rr(-117,62),rr(.4,4),rr(.15,1.43),one(['#accc3066','#77ad3d52','#cddd4349','#6ba94327']),rr(-.3,.3))
  }
@@ -372,7 +393,7 @@ function drawFields(){
 }
 function terrain(){
  const tex=new T.CanvasTexture(linen);tex.anisotropy=2;
- const g=new T.PlaneGeometry(span,span,207,207);g.rotateX(-PI/2);g.translate(0,0,-28);
+ const g=new T.PlaneGeometry(span,landDepth35,207,345);g.rotateX(-PI/2);g.translate(0,0,74.4-landDepth35/2);
  const p=g.attributes.position;
  for(let i=0;i<p.count;i++)p.setY(i,land(p.getX(i),p.getZ(i)));
  g.computeVertexNormals();

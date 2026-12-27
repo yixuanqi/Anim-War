@@ -130,9 +130,12 @@ function construct(){
   const a=TAU*i/132,x=68*Math.cos(a),z=-30+79*Math.sin(a);
   if(Math.abs(z-river(x))>6&&!atStockade32(x,z,4)){
     const s=rr(.8,1.38),h=land(x,z),r=rr(1.8,3.6);
+    const height=rr(3.4,5.2)*s,color=one([0x5f9936,0x71a345,0x829e29,0x608a3b]);
+    // Continue the formerly closed northern tree ring along the new flanks.
+    if(z< -74&&Math.abs(x)<64)continue;
     fieldBox(x,h+1.7,z,.65,5,.65,0x965b30,0);
-    const g=new T.SphereGeometry(1,7,5).scale(r,rr(3.4,5.2)*s,r);
-    env.mesh(stage,g,one([0x5f9936,0x71a345,0x829e29,0x608a3b]),0).position.set(x,h+5.64*s,z)
+    const g=new T.SphereGeometry(1,7,5).scale(r,height,r);
+    env.mesh(stage,g,color,0).position.set(x,h+5.64*s,z)
    }
  }
  for(const {width,pts} of paths){

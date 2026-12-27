@@ -7,7 +7,7 @@ function cutBarn32(){
  const x=player.x-YARD32.x,z=player.z-YARD32.z;
  return x>=-2&&x<7.7&&z>3&&z<15||z<=3&&z> -6.7&&x>-14&&x< -2
 }
-const canArm32=()=>combat.range||!life.field31?.disarmed;
+const canArm32=()=>combat.range||!life.field31?.disarmed&&!friendly35();
 const mercy32=()=>life.hp>0&&life.hp<30&&!life.field31?.refused&&
  (!life.field31?.captive||life.field31.captive.armed);
 const canYield32=()=>!combat.range&&!indoors()&&mercy32()&&
@@ -19,7 +19,8 @@ const spots32=[
  ['ration',-12,10.45,-12,12,'拿干粮和水','bread',1],
  ['lure',-3,-2,-12,-9,'投石引开看守','wood',1.25],
  ['gap',17.5,-18,17.5,-18,'篱笆缺口','exit',0],
- ['gate',17.5,9.5,17.5,9.5,'东门','exit',0]
+ ['gate',17.5,9.5,17.5,9.5,'东门','exit',0],
+ ['barn',-5.3,4.3,-5.3,3,'读刻字','map',1.35]
 ].map(([id,x,z,fx,fz,label,icon,seconds])=>({id,...yardPoint32(x,z),fx:YARD32.x+fx,fz:YARD32.z+fz,label,icon,seconds,kind:'escape32'}));
 let work32=null;
 function syncCustody32(){
@@ -88,7 +89,7 @@ function unpack32(box,got){
 }
 function usable32(s){
  const c=life.field31?.captive;
- if(!c||!s.seconds)return false;
+ if(!c||!s.seconds||s.id==='barn'&&known35('barn'))return false;
  if(s.id==='lure')return c.phase==='yard'&&!c.lure&&gapTo(s)<11&&atStockade32(player.x,player.z);
  return inBarn32()&&!c[s.id]
 }
@@ -120,13 +121,14 @@ function tickEscape32(dt){
   if(motion.move>.08||gapTo(w)>.12||!usable32(s)){work32=null;say('动作中断',1);return}
   // A quiet exit can be prepared while a guard walks past. At the
   // last board listen before emerging, with E available to risk it.
-  const footsteps=s.id==='boards'&&front31.ai.units.some(e=>e.id>=4&&e.hp>0&&gapTo(e)<10);
+  const footsteps=s.id==='boards'&&front31.ai.units.some(e=>isWarden35(e)&&e.hp>0&&gapTo(e)<10);
   if(!w.force&&footsteps&&w.t+dt>=s.seconds-.74){
    w.waiting=true;w.t=s.seconds-.74;return
   }
   w.waiting=false;w.t+=dt;
   if(w.t+1e-7>=s.seconds){
    work32=null;
+   if(s.id==='barn'){learn35('barn');say(intelText35('barn'),6)}
    if(s.id==='scrap'){c.scrap=true;say('拿到铁片，可以安静地拆下木板。')}
    if(s.id==='ration'){
     c.ration=data.rationTaken=true;changeQty('bread',1);changeQty('water',1);say('拿到面包和水，打开背包即可食用。')

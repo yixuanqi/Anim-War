@@ -1,5 +1,6 @@
 // Guards keep only the last seen position (or the source of a sound).
 // All clocks below are in real seconds. The travel clock controls light and fires.
+const relief35=()=>life.time%1<1/3;
 function makePatrol31(){
  const yard=points=>points.map(([x,z])=>[YARD32.x+x,YARD32.z+z]);
  const routes=[
@@ -8,15 +9,20 @@ function makePatrol31(){
   [[-23,-17],[-27,-22],[-28,-33],[-20,-36],[-17,-28],[-19,-21]],
   [[7,-36],[7,-45],[7,-56],[6,-63],[7,-56],[7,-45]],
   yard([[6,-6]]),
-  yard([[-11,-3],[2,-3],[3,12],[12,12],[12,0],[2,-3]])
+  yard([[-11,-3],[2,-3],[3,12],[12,12],[12,0],[2,-3]]),
+  [[-38,-136],[-38,-149],[-41,-158],[-38,-149]],
+  [[1,-147]],
+  [[-14,-132],[12,-132]],
+  [[31,-160],[38,-160],[26,-160]]
  ];
  const camps=outsideStops.filter(s=>s.kind==='camp');
  const units=routes.map((_,id)=>({id,hp:80}));
  function initial(id){
-  const [[x,z],[xx,zz]=[x-1,z+1]]=routes[id];
+  const start=id>=6&&id!==7?(body34().seed>>>(id-6))%routes[id].length:0;
+  const [x,z]=routes[id][start],[xx,zz]=routes[id].length>1?routes[id][(start+1)%routes[id].length]:[x,z+1];
   const yaw=Math.atan2(xx-x,zz-z);
-  return {x,z,yaw,hp:80,way:routes[id].length>1?1:0,mode:'patrol',speed:0,alert:0,windup:0,lure:false,
-   cooldown:0,hot:false,lastX:x,lastZ:z,memory:0,pause:0,look:yaw,heard:0,fireSeen:''};
+  return {x,z,yaw,hp:80,way:(start+1)%routes[id].length,mode:'patrol',speed:0,alert:0,windup:0,lure:false,
+   cooldown:0,hot:false,lastX:x,lastZ:z,memory:0,pause:0,look:yaw,heard:0,fireSeen:'',checked:0};
  }
  const fields=Object.keys(initial(0));
  function save(){return units.map(e=>Object.fromEntries(fields.map(k=>[k,e[k]])))}
@@ -31,18 +37,18 @@ function makePatrol31(){
     [v.x,v.z]=displace(v.x,v.z)
    }
    if(!v.hp||v.mode==='down'){v.hp=0;v.mode='down';v.speed=v.alert=v.windup=0}
-   Object.assign(e,v,{y:floorAt(v.x,v.z),sees:false,route:null})
+   Object.assign(e,v,{y:floorAt(v.x,v.z),sees:false,route:null,inspectAt:0})
   }
  }
  function reset(){
   const old=save();
   restore(old.map((s,id)=>s.hp>0?{...initial(id),hp:s.hp}:s))
  }
- const wardens=units.slice(4);
+ const wardens=units.filter(isWarden35);
  function resetWardens(){
   for(const e of wardens)if(e.hp>0){
    const post=initial(e.id);
-   Object.assign(e,post,{hp:e.hp,y:floorAt(post.x,post.z),sees:false,route:null})
+   Object.assign(e,post,{hp:e.hp,y:floorAt(post.x,post.z),sees:false,route:null,inspectAt:0})
   }
  }
  restore();
@@ -124,6 +130,15 @@ function makePatrol31(){
  }
  function patrol(e,dt){
   const track=routes[e.id],p=track[e.way];
+  if(e.id===7){
+   // The sentry physically leaves the road during the clock's relief period.
+   // A search or an engagement overrides the schedule until contact is lost.
+   const away=relief35(),goal=away?[10,-137]:p;
+   if(e.away!==away){e.away=away;e.route=null}
+   if(Math.hypot(e.x-goal[0],e.z-goal[1])>.4)move(e,...goal,away?2.48:2.08,dt);
+   else{e.speed=0;e.route=null;turn(e,away?PI/2:.48*sin(life.time*21),dt,2.4)}
+   return
+  }
   if(track.length===1&&Math.hypot(e.x-p[0],e.z-p[1])<.25){
    e.speed=0;e.route=null;turn(e,-PI/4,dt,2.2);return
   }
@@ -168,7 +183,7 @@ function makePatrol31(){
    // Do not let a friendly rifle redirect a guard who is already in contact.
    if(!e.hp||e===shooter||e.id===shooter||e.hot&&(e.sees||shooter!=null))continue;
    if(Math.hypot(e.x-x,e.z-z)>radius)continue;
-   if(e.id>=4){
+   if(isWarden35(e)){
     if(!atStockade32(x,z,7)||e.lure&&radius<18)continue;
     investigate(e,...outsideBarn(x,z),.66,true)
    }else if(!atStockade32(x,z))investigate(e,x,z,.66,true)
@@ -200,7 +215,7 @@ function makePatrol31(){
  function advance(e,dt,day,light){
   if(!e.hp||e.mode==='down'){e.mode='down';e.sees=false;e.speed=e.windup=e.alert=0;return}
   e.cooldown=Math.max(0,e.cooldown-dt);e.heard=Math.max(0,e.heard-dt);
-  const captive=life.field31?.captive,warden=e.id>=4;
+  const captive=life.field31?.captive,warden=isWarden35(e);
   // Indoor coordinates are local to the room. Guards can still be seen
   // from the windows but have no line of sight to the rabbit inside.
   if(indoors()||captive?.phase==='barn'){
@@ -212,6 +227,10 @@ function makePatrol31(){
   // Keep the compound patrol local. Crossing the gate alone does not
   // break pursuit, but running out of the perimeter does.
   if(warden&&!atStockade32(player.x,player.z,7)){
+   if(e.mode!=='patrol')standDown(e);
+   patrol(e,dt);return
+  }
+  if(friendly35()){
    if(e.mode!=='patrol')standDown(e);
    patrol(e,dt);return
   }
@@ -303,10 +322,20 @@ function makePatrol31(){
  function tick(dt){
   if(!(dt>0))return;
   const h=hourOfDay(),day=sm(5,8,h)*(1-sm(17,20,h));
-  const light=camps.some(s=>burnLeft(s)>0&&Math.hypot(player.x-s.fx,player.z-s.fz)<5.5);
+  const light=(!indoors()&&litNorth35(player.x,player.z))||camps.some(s=>burnLeft(s)>0&&Math.hypot(player.x-s.fx,player.z-s.fz)<5.5);
   for(const e of units){
+   if(e.id>=6&&(indoors()?life.home?.z??0:player.z)>-63&&e.mode==='patrol')continue;
    advance(e,dt,day,light);
    if(!e.hp)continue;
+   if(e.id>=6&&e.mode==='patrol'&&!indoors()&&!friendly35()&&clock>=(e.inspectAt||0)){
+    e.inspectAt=clock+.7;
+    const casualty=units.find(o=>o.id>=6&&!o.hp&&!(e.checked&(1<<o.id))&&Math.hypot(e.x-o.x,e.z-o.z)<10&&
+     segmentObstruction(V(e.x,e.y+1.7,e.z),V(o.x,o.y+.39,o.z))>=1);
+    if(casualty){
+     e.checked|=1<<casualty.id;
+     investigate(e,casualty.x,casualty.z,.66)
+    }
+   }
    if(!indoors()&&life.field31?.captive?.phase!=='barn')separate(e,player,1.12);
    for(const peer of units)if(peer!==e&&peer.hp)separate(e,peer,1.02);
    e.y=floorAt(e.x,e.z)

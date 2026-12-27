@@ -14,6 +14,8 @@
   "world.js",
   "stockade32.js",
   "village.js",
+  "north35.js",
+  "home35.js",
   "air.js",
   "controls3.js",
   "survival3.js",
@@ -40,11 +42,14 @@
   "atlas33.js",
   "survey33.js",
   "journal33.js",
+  "intel35.js",
   "kit34.js",
   "climate34.js",
   "weatherfx34.js",
   "bodyfx34.js",
   "fieldlife34.js",
   "sound34.js",
+  "campaign35.js",
+  "return35.js",
   "travel3.js"
 ]

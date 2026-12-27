@@ -77,7 +77,7 @@ function burnLeft(s){const h=s?(life.burn[s.id]||0)-life.time:0;return h>1e-7?h:
 function stoke(s){
  const left=burnLeft(s),n=left?1:2;
  if(getQty('wood')<n||left>=12)return false;
- changeQty('wood',-n);body34().fuel[s.id]=0;(body34().ignited??={})[s.id]=life.time;life.burn[s.id]=life.time+Math.min(12,left+(left?3:6));life.flags.fire=true;return true
+ changeQty('wood',-n);if(!left)march35().fires++;body34().fuel[s.id]=0;(body34().ignited??={})[s.id]=life.time;life.burn[s.id]=life.time+Math.min(12,left+(left?3:6));life.flags.fire=true;return true
 }
 function possible(s,id){
  const [cost,h]=cookbook[id];return burnLeft(s)>=h&&Object.entries(cost).every(([k,n])=>getQty(k)>=n)

@@ -92,6 +92,7 @@ function wardrobeCamera(on){
  }else if(prior){[rig.targetRot,rig.targetPitch,rig.wanted]=prior;prior=null}
 }
 function playerFrame(dt){
+ if(!indoors()&&!combat.range)holdDrain35();
  const key=k=>+down.has(k);
  const engage=gunReady()&&!routePlan;
  if(!locked()){
@@ -121,7 +122,7 @@ function playerFrame(dt){
  const old=motion.p;
  const ready=engage&&!run;
  const amt=ready?(combat.range?.93:.77):run?.74:0;
- pose(dt,{move:+walking,run:+run,armed:amt,low:+(params.crouch&&!dressing),aim:ready?Math.max(combat.zoom,combat.raisePose,combat.range?.89:.5):0,carry:canArm32()&&params.carry&&!indoors()&&!locked(),kit:canArm32()&&!indoors()&&!locked(),step,turn,
+ pose(dt,{move:+walking,run:+run,armed:amt,low:+(params.crouch&&!dressing),aim:ready?Math.max(combat.zoom,combat.raisePose,combat.range?.89:.5):0,carry:canArm32()&&params.carry&&!indoors()&&!locked(),kit:(canArm32()||friendly35()&&!life.field31?.disarmed)&&!indoors()&&!locked(),step,turn,
  strafe:engage?x/Math.max(1,distance):0,forward:engage?z/Math.max(1,distance):1});
  if(!locked()&&motion.move>.015){
   const m=Math.min(path?gapTo(waypoint):10,motion.advance*clamp(1-.28*Math.abs(turn),.1,1)*(combat.aim?.65:1));

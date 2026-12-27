@@ -1,12 +1,13 @@
 let chosen='',missionStamp='',hintAge=0,scenePinStamp='',missionNow=null;
 const labelOf=id=>supplies[id][0],roundStat=k=>k==='hp'?Math.ceil(life.hp):Math.round(life[k]);
 const yields=id=>Object.entries(supplies[id][2]||{}).map(([k,n])=>statNames[k]+' +'+n).join('　');
-const isEmpty=s=>!!s?.loot&&loadOf(contents(s))===0;
+const isEmpty=s=>s?.kind==='sign35'?known35(s.id):!!s?.loot&&loadOf(contents(s))===0;
 function say(str,dur=3.3){
  $('#message').textContent=str;$('#message').hidden=false;toastTime=dur
 }
 function panelClose(){
  if(isDead32())return;
+ $('#album35').hidden=true;
  panel=null;document.body.classList.remove('looking');$('#shade').hidden=$('#paper').hidden=true;
  $('#paper').innerHTML='';still()
 }
@@ -107,21 +108,21 @@ function clockMenu(){
  const moments=[[6.25,'晨曦'],[12,'正午'],[18.25,'晚霞'],[21.5,'星夜']].map(([h,t])=>[until(h),h,t]).sort((a,b)=>a[0]-b[0]);
  const opts=moments.map(([d,h,t],i)=>'<button data-pass="'+i+'"><b>'+t+'</b><small>'+(h<=hourOfDay()?'明日 ':'')+timeStr(h)+'</small></button>').join('');
  sheet('clock','旅途手记','clock','第 '+dayNumber()+' 天　·　'+timeStr(life.time)+'　'+dayPart(hourOfDay()),
- forecast34()+'<button class="openNotes33" id="notesTime33">战地手记　·　辨向　绘图　狙击　›</button><p class="advice">走访了 '+Object.keys(life.visits).length+' 间农舍，享用过 '+life.meals+' 份熟食。'+(dayNumber()>=4?'你已经在这里度过三天。':'')+'</p><p>'+(trial34?'天气体验 · 暂停巡逻':'击倒 '+(front31.ai?.units.filter(e=>!e.hp).length||0)+' 名巡逻兵　·　被俘 '+(life.field31?.captures||0)+' 次　·　逃脱 '+(life.field31?.escapes||0)+' 次')+'　·　'+(life.field31?.bridged?'已抵达北岸':'沿村道向北穿过双溪桥')+'</p><h3>原地等到</h3><div class="periods">'+opts+'</div><p class="tip">等待会消耗饱腹、水分和精力。想恢复精力，可以去农舍睡觉。</p><h3>时间流速</h3><div class="periods speeds">'+[1,4,12].map(n=>'<button data-rate="'+n+'" class="'+(rate===n?'primary':'')+'">'+n+' 倍</button>').join('')+'</div><p class="tip">V 收放武器 · G 靶场 · WASD 移动 · Shift 跑 · 拖动环视 · E 互动 · I 背包 · M 地图 · B 换装 · C 蹲伏 · H 隐藏界面</p><footer><button id="newgame">重新开始</button><span>'+(trial34||drill32?'体验进度不保存':canSave?'本机自动保存':'浏览器未允许本机存档')+'</span></footer>',()=>{
+ forecast34()+archiveButton35()+'<button class="openNotes33" id="notesTime33">战地手记　·　辨向　绘图　狙击　›</button><p class="advice">走访了 '+Object.keys(life.visits).length+' 间农舍，享用过 '+life.meals+' 份熟食。'+(dayNumber()>=4?'你已经在这里度过三天。':'')+'</p><p>'+(trial34?'天气体验 · 暂停巡逻':'击倒 '+(front31.ai?.units.filter(e=>!e.hp).length||0)+' 名巡逻兵　·　被俘 '+(life.field31?.captures||0)+' 次　·　逃脱 '+(life.field31?.escapes||0)+' 次')+'　·　'+(life.field31?.bridged?'已抵达北岸':'沿村道向北穿过双溪桥')+'</p><h3>原地等到</h3><div class="periods">'+opts+'</div><p class="tip">等待会消耗饱腹、水分和精力。想恢复精力，可以去农舍睡觉。</p><h3>时间流速</h3><div class="periods speeds">'+[1,4,12].map(n=>'<button data-rate="'+n+'" class="'+(rate===n?'primary':'')+'">'+n+' 倍</button>').join('')+'</div><p class="tip">V 收放武器 · G 靶场 · WASD 移动 · Shift 跑 · 拖动环视 · E 互动 · I 背包 · M 地图 · B 换装 · C 蹲伏 · H 隐藏界面</p><footer><button id="newgame">重新开始</button><span>'+(trial34||drill32||frontTrial35?'体验进度不保存':canSave?'本机自动保存':'浏览器未允许本机存档')+'</span></footer>',()=>{
   $('#notesTime33').onclick=()=>{panelClose();notebook33()};
-  bindForecast34();
+  bindForecast34();bindArchive35();
   for(const b of document.querySelectorAll('[data-rate]'))b.onclick=()=>{rate=+b.dataset.rate;panelClose();say('时间流速 ×'+rate)};
   for(const b of document.querySelectorAll('[data-pass]'))b.onclick=()=>{
     const h=moments[+b.dataset.pass][0];
     taskStart('wait',3.95,'等候',null,null,()=>{rate=1;say('第 '+dayNumber()+' 天　·　'+dayPart(hourOfDay()))},{hours:h})
   };
-  $('#newgame').onclick=()=>sheet('reset','重新出发','bag',trial34||drill32?'只重置此次体验':'本机的旅程进度将重置','<p>当前物资、时间和探索记录会清空，装扮也会重置。</p><footer><button id="cancelReset">取消</button><button id="yesReset" class="primary">确认重开</button></footer>',()=>{
+  $('#newgame').onclick=()=>sheet('reset','重新出发','bag',trial34||drill32||frontTrial35?'只重置此次体验':'本机的旅程进度将重置','<p>当前物资、时间和探索记录会清空，装扮也会重置。</p><footer><button id="cancelReset">取消</button><button id="yesReset" class="primary">确认重开</button></footer>',()=>{
     $('#cancelReset').onclick=clockMenu;
     $('#yesReset').onclick=()=>newRun32()
   })
  })
 }
-const markFor={wood:'wood',well:'water',crate:'chest',apple:'apple',berry:'berry',pantry:'bread',door:'house',exit:'exit',rack:'wood',camp:'fire',hearth:'fire',bed:'bed',chest:'chest'};
+const markFor={sign35:'map',salute35:'house',wood:'wood',well:'water',crate:'chest',apple:'apple',berry:'berry',pantry:'bread',door:'house',exit:'exit',rack:'wood',camp:'fire',hearth:'fire',bed:'bed',chest:'chest'};
 function objective(){
  const flags=life.flags,zone=inZone();
  function near(kind,fn=()=>true){return zone.filter(s=>s.kind===kind&&fn(s)).sort((a,b)=>gapTo(a)-gapTo(b))[0]}
@@ -129,7 +130,12 @@ function objective(){
  const enter=near('door'),exit=near('exit'),bed=near('bed'),fire=indoors()?roomFire:near('camp');
  if(life.water<20&&getQty('water'))return plan('喝点水',null,'water',()=>bagMenu('water'));
  if(life.food<20&&Object.keys(life.bag).some(k=>supplies[k][2]?.food))return plan('吃点东西',null,'bread',()=>bagMenu(Object.keys(life.bag).find(k=>supplies[k][2]?.food)));
- if(!indoors()&&life.field31?.cache)return plan('找回遗失装备',null,'chest',()=>$('#guide').click());
+ if(!indoors()&&life.field31?.cache&&player.z> -52)return plan('找回遗失装备',null,'chest',()=>$('#guide').click());
+ if(!indoors()&&player.z< -48&&!trial34){
+  const here=contact35();
+  if(here)return plan(here.kind==='salute35'?'向三连报到':here.verb+here.label,here);
+  return plan(nextIntel35(),null,'map',openIntel35)
+ }
  if(!flags.inside&&enter)return plan('走进'+enter.label,enter);
  const meal=Object.keys(cookbook).find(getQty);
  if(!flags.meal&&meal)return plan('享用'+labelOf(meal),null,meal,()=>bagMenu(meal));
@@ -147,7 +153,7 @@ function objective(){
  if(!flags.rested)return bed?plan('在木床上休息',bed):plan('找个住处睡一觉',enter);
  if(indoors())return plan('出门继续探索',exit);
  if(life.water<40&&getQty('water')<1)return plan('去井边打水',near('well'));
- if(dayNumber()>=4)return plan('查看三日旅程',null,'clock',clockMenu);
+ if(!trial34)return plan(nextIntel35(),null,'map',openIntel35);
  const next=near('door',s=>!life.visits[s.index]);
  return next?plan('探访'+next.label,next):plan('查看旅途手记',null,'clock',clockMenu)
 }
@@ -167,7 +173,7 @@ const hudCache={};
 function put(id,str){if(hudCache[id]!==str){$(id).textContent=str;hudCache[id]=str}}
 function paintPins(goal){
  const W=innerWidth,H=innerHeight,max=indoors()?14:26;
- const sites=inZone().filter(s=>gapTo(s)<max&&!isEmpty(s));
+ const sites=inZone().filter(s=>gapTo(s)<max&&!isEmpty(s)&&(s.kind!=='salute35'||friendly35()));
  const ordered=sites.sort((a,b)=>(a===goal?-1:b===goal?1:gapTo(a)-gapTo(b)));
  let selected=[],limit=indoors()?6:5;
  for(const s of ordered){
@@ -183,7 +189,7 @@ function paintPins(goal){
    if(p.z>1||p.z<0||x<20||x>W-20||v<55||v>H-45)continue;
    if(v<133&&(x<210||x>W-260))continue;
    if(selected.some(o=>Math.hypot(o.x-x,o.v-v)<(W<720?39:49)))continue;
-   const tagged=s===goal&&(!indoors()||gapTo(s)>2.8);
+   const tagged=(s.kind==='sign35'||s.kind==='salute35'||s===goal)&&(!indoors()||gapTo(s)>2.8);
    selected.push({s,x,v,tagged})
  }
  const stamp=selected.map(o=>o.s.id+(o.tagged?'+':'')).join();

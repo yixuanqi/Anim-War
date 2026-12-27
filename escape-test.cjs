@@ -56,7 +56,7 @@ async function escapeTests(){
  console.log('PASS disarm, barn routes, hunger, iron scrap, movement/E interruption and timed exit');
  key('KeyE');up('KeyE');
  until(()=>data.captive.lure,1.5,'stone lure');
- assert(front31.ai.units.slice(4).some(e=>e.lure));
+ assert(front31.ai.units.filter(isWarden35).some(e=>e.lure));
  // Keep the camera pointed along the open lane south of the crates.
  assert(Math.abs(vAngle(rig.targetRot+Math.PI/2))<.1,'throw spun the camera away from the gate');
  assert(rig.rise<.01,'barn wall forced a top-down camera');pump(5);

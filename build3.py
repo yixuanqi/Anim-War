@@ -1,4 +1,5 @@
-"""Build P3.4 using only checked-in sources and the Python standard library."""
+"""Build P3.5 using only checked-in sources and the Python standard library."""
+import base64
 import json
 from pathlib import Path
 
@@ -24,6 +25,9 @@ PARTS = {
     '/*CRAFT33*/': 'fieldcraft33.css',
     '<!--ATLAS33-->': 'atlas33.html',
     '<!--CRAFT33-->': 'fieldcraft33.html',
+    '/*RETURN35*/': 'return35.css',
+    '<!--RETURN35-->': 'return35.html',
+    '/*SCORE35*/': 'reunion.mp3',
     '/*THREE*/': 'three.js',
 }
 
@@ -48,7 +52,8 @@ def build():
         if html.count(token) != 1:
             raise SystemExit('Expected exactly one ' + token + ' in play.html')
     for token, filename in PARTS.items():
-        html = html.replace(token, read(filename))
+        payload = base64.b64encode((ROOT / filename).read_bytes()).decode('ascii') if token == '/*SCORE35*/' else read(filename)
+        html = html.replace(token, payload)
     html = html.replace('/*GAME*/', game)
 
     out = ROOT / 'dist' / 'index.html'

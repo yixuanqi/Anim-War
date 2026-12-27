@@ -57,6 +57,8 @@ function takeChart33(box){
  const s=skills33();
  if(s.map){
   breakRoute33();
+  (s.map.captures??=[]).push({x:player.x,z:player.z,time:life.time});
+  s.map.captures=s.map.captures.slice(-12);
   box.chart=mergeCharts33(box.chart,s.map);s.map=null
  }
  if(s.compass)box.needle=true;
@@ -76,6 +78,8 @@ function mergeCharts33(a,b){
  for(const [i,t] of Object.entries(b.shelters||{})){
   a.shelters??={};a.shelters[i]=Math.max(a.shelters[i]||0,t)
  }
+ if(b.roster35)a.roster35=true;
+ a.captures=(a.captures||[]).concat(b.captures||[]).slice(-12);
  a.pins=a.pins.concat(b.pins).slice(-32);
  a.routes=a.routes.concat(b.routes).slice(-16);
  a.recording=b.recording;a.goal=b.goal;
@@ -83,7 +87,7 @@ function mergeCharts33(a,b){
 }
 function returnChart33(box,got){
  const s=skills33();
- if(box.chart){s.map=mergeCharts33(box.chart,s.map);delete box.chart;got.push('手绘地图')}
+ if(box.chart){s.map=mergeCharts33(box.chart,s.map);refineGoal35(s.map);delete box.chart;got.push('手绘地图')}
  if(box.needle){s.compass=true;delete box.needle;got.push('指南针')}
 }
 function arrival33(p){
@@ -96,7 +100,8 @@ function setGoal33(p){
  const from=indoors()?life.home:player;
  const d=Math.hypot(p.x-from.x,p.z-from.z);
  m.goal={x:p.x,z:p.z,label:p.label,kind:p.kind,known:m.points.some(q=>q.id===p.id&&q.kind!=='post'),
-  start:life.trek,far:d>=14,back:m.points.some(q=>q.id===p.id&&q.reached)}
+  start:life.trek,far:d>=14,back:m.points.some(q=>q.id===p.id&&q.reached)};
+ if(p.rumour)m.goal.rumour35=p.report
 }
 function trailLength33(line){
  let n=0;
@@ -126,6 +131,7 @@ function toggleRoute33(){
 }
 function recordPoint33(p){
  const s=skills33(),m=s.map;if(!m||combat.range||isDead32())return;
+ const clue=scoutKey35(p);if(clue)learn35(clue);
  const old=m.points.find(q=>q.id===p.id);
  const point={id:p.id,label:p.label,kind:p.kind,x:p.x,z:p.z,time:life.time,
   reached:!!old?.reached||gapTo(p)<=arrival33(p)};
@@ -162,9 +168,9 @@ function walkChart33(){
  if(g){
   const d=gapTo(g);
   if(d>=14)g.far=true;
-  if(g.far&&d<=arrival33(g)&&life.trek-g.start>=9){
+  if((g.far&&life.trek-g.start>=9||!g.known&&life.trek-g.start>=1)&&d<=arrival33(g)){
    if(g.known){s.visited=true;if(g.back)s.returned=true}
-   m.goal=null;checkSkills33();say('抵达 · '+g.label);remember()
+   m.goal=null;checkSkills33();say((g.rumour35?'到达线索附近 · ':'抵达 · ')+g.label);remember()
   }
  }
  for(const p of m.points){

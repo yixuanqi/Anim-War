@@ -7,7 +7,7 @@ async function check(){
   await new Promise(resolve=>setTimeout(resolve,2))
  }
  assert(readied,'game did not start');
- const ai=front31.ai,guards=ai.units.slice(4),[post,rover]=guards;
+ const ai=front31.ai,guards=ai.units.filter(isWarden35),[post,rover]=guards;
  const here=(e,x,z)=>Math.hypot(e.x-YARD32.x-x,e.z-YARD32.z-z);
  const place=(x,z)=>{
   const p=yardPoint32(x,z);
@@ -19,7 +19,8 @@ async function check(){
  const old=ai.save().slice(0,4);
  old[1].hp=32;
  ai.restore(old);
- assert.equal(ai.units.length,6);
+ assert.equal(ai.units.length,10);
+ assert.equal(guards.length,2);
  assert.equal(ai.units[1].hp,32);
  assert(here(post,6,-6)<.01&&here(rover,-11,-3)<.01);
  Object.assign(rover,{hp:0,mode:'down'});

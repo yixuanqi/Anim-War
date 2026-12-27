@@ -93,7 +93,8 @@ function prepareCountry(){
  for(const [x,z] of [[-2.92,12.64],[3.76,6.02],[9,1],[13.55,8.7],[-8,-17],[-23,-22],[15,-31],[-25,-35],[3,-56],[15,-71.8],[34.8,-23],[-39,3],[-5,26],[-8.15,-83.64]])bundle(x,z,'wood',{wood:2},'干柴');
  for(const [x,z] of [[-3.25,8],[7.64,13],[-16,-11],[-29,-26],[2.3,-37.7],[20,-13],[33,-30],[-27,-57],[3.75,-77.1]])bundle(x,z,'berry',{berry:2,herb:1},'野莓丛');
  for(const [x,z] of [[-19,-26],[19,6],[1,-60],[12,-78],[-31,22]])bundle(x,z,'crate',{bandage:1,tin:1,bread:1},'旧木箱');
- for(const [fx,fz,label] of [[-1.99,5.24,'麦田营地'],[-22.2,-34.1,'风车营地'],[24,-31,'果园营地'],[1,-54,'河畔营地']]){
+ bundle(-47,-125,'crate',{bread:1,water:1,bandage:1,wood:2},'猎人的行囊');
+ for(const [fx,fz,label] of [[-1.99,5.24,'麦田营地'],[-22.2,-34.1,'风车营地'],[24,-31,'果园营地'],[1,-54,'河畔营地'],[-43,-125,'林间营地']]){
   const s=add({x:fx+.35,z:fz+1.58,fx,fz,kind:'camp',label,verb:'营火',reach:2.05});
   makeCookfire(scene,s);disc(fx,fz,.57,.53,false);
   const h=land(fx-1.56,fz);
@@ -102,6 +103,7 @@ function prepareCountry(){
  }
 }
 function setupRooms(){
+ addSites35();
  savedFog=scene.fog;
  outdoors=scene.children.filter(n=>![sun,sun.target,hero,sky].includes(n));
  houseRoot=group(scene);room=makeFarmRoom(houseRoot);
@@ -111,6 +113,7 @@ function setupRooms(){
   insideStops.push(s)
  }
  insideStops.push({kind:'exit',verb:'出门',x:0,z:4.9,fx:0,fz:5.45,y:.25,label:'回到乡路',reach:1.52});
+ letterSite35();
  roomLight=new T.PointLight(0xffdea2,.4,16,1.35);roomLight.position.set(-1,4.5,1);scene.add(roomLight);
  emberLamp=new T.PointLight(0xffad55,0,7.3,1.7);scene.add(emberLamp);
  scene.background=new T.Color(0x352639);
@@ -125,6 +128,7 @@ function refreshScene(){
  document.body.classList.toggle('inside',inside);
  if(!inside){roomLight.intensity=0;return}
  for(const s of insideStops){
+  if(s.kind==='sign35')continue;
   s.id='room'+life.room+'-'+s.kind;
   if(s.kind==='rack')s.loot={wood:3};
   if(s.kind==='pantry')s.loot=life.room%3===1?{tin:1,carrot:2,potato:1,berry:1}:{potato:2,carrot:1,water:1,bread:1};

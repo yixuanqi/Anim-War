@@ -41,7 +41,7 @@ function sightSites33(){
   ['main','bridge','双溪大桥',7,river(7),1,1.5],['west','bridge','西侧小桥',-29,river(-29),1,1.5],
   ['barn','barn','西谷仓',-78,-3,7,5]
  ])list.push({id,kind,label,x,z,size,y:floorAt(x,z)+h});
- return list
+ return list.concat(scoutSites35())
 }
 let sites33;
 function inSight33(p){
@@ -65,7 +65,7 @@ function targets33(){
  for(const p of all){
   if(p.model&&!p.model.visible)continue;
   const d=gapTo(p),offset=Math.abs(vAngle(azimuth33(p)+rig.rot)),post=p.kind==='post';
-  const landmark=['mill','church','barn'].includes(p.kind),place=landmark||p.kind==='house';
+  const landmark=['mill','church','barn','pennant'].includes(p.kind),place=landmark||p.kind==='house';
   const dist=(night?(landmark?32:post?22:18):landmark?90:post?48:place?45:35)*watchDistance34();
   if(d>dist||offset>(d<3.8?PI:d<8?.78:.33))continue;
   const pos=V(p.x,p.y,p.z).project(camera);
@@ -164,6 +164,7 @@ function view33(dt){
  $('#nextSite33').hidden=!!q||v.needle||v.list.length<2;
  v.elapsed=old===v.id&&motion.move<.25?v.elapsed+dt:0;
  const ready=v.elapsed>=studyTime33();
+ if(ready&&p)scoutReport35(v,p);
  const sky=atNight33()?polaris33:daylightVector33(hourOfDay());
  const skyPos=camera.position.clone().addScaledVector(sky,100).project(camera);
  const onSky=v.skyVisible=!blockedSky34()&&skyPos.z>0&&skyPos.z<1&&Math.abs(skyPos.x)<.95&&Math.abs(skyPos.y)<.93;
@@ -192,7 +193,8 @@ function view33(dt){
   if(p&&(chosen||!onSky||Math.abs(skyPos.x)>.21))mark(p.pos,p.label);
   else if(onSky)mark(skyPos,atNight33()?'北极星':'太阳');
   title=p?p.label+(p.seen?' · 已记录':'')+(s.nav>=3?'  '+Math.round(p.d)+' 米':''):'环顾四周';
-  hint=!s.map?'进农舍按 M 补领绘图纸。':p&&!p.can?'再靠近些，熟练后可在远处测绘。':
+  if(p&&!p.seen&&known35(scoutKey35(p)))title+=' · 已确认';
+  hint=p?.report&&known35(p.report)?intelText35(p.report):!s.map?'进农舍按 M 补领绘图纸。':p&&!p.can?'再靠近些，熟练后可在远处测绘。':
     p?.post?'只记下目击位置，狼兵还会移动。':clue.ready===false?clue.clue:clue.method==='星光'?'寻找有十字光芒的北极星。':'拖动观察，借'+clue.method+'辨认北方。'
  }
  put('#viewTitle33',title);put('#viewHint33',hint);

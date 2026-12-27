@@ -27,7 +27,7 @@ function traceTravel32(final=false){
  if(point&&final!==true&&sq(at.x-point[0])+sq(at.z-point[1])<4)return;
  route.push([Math.round(at.x*10)/10,Math.round(at.z*10)/10]);
  // Bound save size even on multi-day journeys.
- if(route.length>320)route.shift()
+ if(route.length>320)route.splice(0,160,...route.slice(0,160).filter((p,i)=>!(i%2)))
 }
 function die32(reason){
  if(isDead32()||combat.range||!ownsRun32())return;
@@ -45,6 +45,8 @@ function die32(reason){
  showEnding32()
 }
 function showEnding32(){
+ if(ending32?.won){restoreAlbum35();return}
+ stopHome35();
  endSurvey33();stamp33=0;$('#master33').hidden=true;
  const end=ending32;
  still();task=routePlan=nearSite=null;panel='ending32';
@@ -55,10 +57,10 @@ function showEnding32(){
  const page=$('#ending32');
  page.hidden=false;page.classList.toggle('stale32',!!end.stale);
  const again=$('#newRun32');
- again.textContent=end.stale?'读取最新进度':drill32?'重新演练':'重新出发';
- $('#endTitle32').textContent=end.stale?'旅程已在另一页更新':drill32?'演练结束':'旅程结束';
+ again.textContent=end.stale?'读取最新进度':practice35()?'重新演练':'重新出发';
+ $('#endTitle32').textContent=end.stale?'旅程已在另一页更新':practice35()?'演练结束':'旅程结束';
  $('#endNote32').textContent=end.stale?'本页已停止存档，请读取最新进度。':
-  drill32?'本次演练已结束，正式旅程的存档不受影响。':
+  practice35()?'本次演练已结束，正式旅程的存档不受影响。':
   canSave?'本次旅程的装备、物资、技能与手绘地图已清空。重新出发将从第一天开始。':'浏览器未能保存此次死亡记录。本页的旅程已结束。';
  $('#endTitle32').focus();
  if(end.stale)return;
@@ -80,7 +82,7 @@ function newRun32(){
   const {trail,...summary}=ending32;lastJourney32=summary
  }
  endSurvey33();stamp33=0;$('#master33').hidden=true;
- ending32=null;
+ ending32=null;stopHome35();
  panelClose();routePlan=task=nearSite=missionNow=null;chosen='';
  rate=1;active=false;hintAge=saveTicker=toastTime=0;scenePinStamp=missionStamp=loc='';
  document.body.classList.remove('ended32','busy','clean','sniping','glass','trial','armedPlay');
@@ -93,7 +95,7 @@ function newRun32(){
  Object.assign(motion,{t:0,low:0,aim:0,armed:0});rig.dress=0;
  refreshScene();reset();loadField31();traceTravel32();
  remember(true);last=0;
- if(drill32)startDrill32();else if(trial34)startWeather34();
+ if(drill32)startDrill32();else if(trial34)startWeather34();else if(frontTrial35)startFront35();
  if(paused32){paused32=false;requestAnimationFrame(game)}
 }
 function initEnding32(){
@@ -101,11 +103,12 @@ function initEnding32(){
  // Keep browser shortcuts available, but no world input through the report.
  window.addEventListener('keydown',e=>{
   if(!isDead32())return;
+  if(ending32?.won&&['Tab','Enter','Space'].includes(e.code))return;
   e.stopImmediatePropagation();
   if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.code!=='Tab'&&
     !(e.target===$('#newRun32')&&!e.repeat&&['Enter','Space'].includes(e.code)))e.preventDefault()
  },true);
- if(!drill32&&!trial34){
+ if(!drill32&&!trial34&&!frontTrial35){
   window.addEventListener('storage',e=>{
    if((e.key===SAVE||e.key===null)&&!ending32?.stale)ownsRun32()
   })
@@ -122,8 +125,18 @@ function drawTrail32(points){
   ink.fillStyle=fill;ink.beginPath();ink.arc(x,z,r,0,TAU);ink.fill()
  };
  const stroke=(width,color)=>{ink.lineWidth=width;ink.strokeStyle=color;ink.stroke()};
- ink.save();ink.setTransform(4.9,0,0,4.9,495,642);
- ink.fillStyle='#ead9a5';ink.fillRect(-102,-132,175,205);
+ const northern=points?.some(p=>p[1]< -116);
+ ink.save();
+ if(northern)ink.setTransform(3.33,0,0,3.33,469,782);
+ else ink.setTransform(4.9,0,0,4.9,495,642);
+ ink.fillStyle='#ead9a5';ink.fillRect(-156,-244,300,330);
+ if(northern){
+  ink.fillStyle='#b7bf80';ink.fillRect(-62,-161,124,23);
+  ink.fillStyle='#885234';
+  for(const [a,b] of [[-62,-41],[-35,-4],[4,34],[40,62]])ink.fillRect(a,-151,b-a,2);
+  ink.fillStyle='#305f83';ink.font='bold 5px system-ui';ink.textAlign='center';
+  ink.fillText('三连驻地',0,-193);ink.fillText('西林',-38,-155);ink.fillText('公路',0,-155);ink.fillText('水沟',37,-155)
+ }
  for(const [x,z,x1,z1] of plots){
   ink.fillStyle='#dfb967';ink.fillRect(x,z,x1-x,z1-z);
   ink.beginPath();
@@ -136,8 +149,8 @@ function drawTrail32(points){
   mark(x,z,2.4,'#abb070');mark(x-.7,z-.6,1.7,'#bbbd84')
  }
  ink.beginPath();
- for(let n=-100;n<80;n+=10){ink.moveTo(n,-135);ink.lineTo(n,75)}
- for(let n=-130;n<80;n+=10){ink.moveTo(-105,n);ink.lineTo(80,n)}
+ for(let n=-100;n<80;n+=10){ink.moveTo(n,northern?-240:-135);ink.lineTo(n,75)}
+ for(let n=northern?-240:-130;n<80;n+=10){ink.moveTo(-105,n);ink.lineTo(80,n)}
  stroke(.11,'#986b4044');
  ink.beginPath();for(let x=-105;x<=80;x++)ink.lineTo(x,river(x));
  stroke(8,'#769999');stroke(7,'#94b9b4');

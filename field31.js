@@ -154,6 +154,7 @@ function recover31(){
  if(!s)return false;
  const data=life.field31,got=[];
  unpack32(s,got);
+ if(s!==data.cache&&learn35('order'))got.push('值勤单 · 北哨整点换防');
  if(s!==data.cache&&!s.needleTaken&&!skills33().compass){
   s.needleTaken=true;skills33().compass=true;got.push('黄铜指南针 · 观察时可用')
  }
@@ -226,7 +227,7 @@ function tickField31(dt){
  f.close=cornered?f.close+dt:0;
  if(f.close>=1.8&&!f.grace&&active){capture31(data.captive?'被看守抓回':'负伤后被近身制服');return}
  if(!data.captive&&!life.field31.bridged&&player.z<river(player.x)-5.2){
-  life.field31.bridged=true;remember();say('穿过了巡逻线。北岸有水井和可过夜的农舍。')
+  life.field31.bridged=true;remember();say('到达北岸。去白石教堂外找撤离留言。')
  }
 }
 function screenPoint31(p,pad=22){
@@ -293,7 +294,8 @@ function renderField31(dt){
  if(!yieldButton.hidden)yieldButton.textContent=(innerWidth>850?'Y　':'')+'放下武器 · '+Math.ceil(6-life.field31.mercy)+' 秒';
  const state=peak?.mode||'quiet',danger=state==='aim'||state==='chase';
  let title='',sub='',amount=0;
- const count=f.ai.units.filter(e=>e.hp>0&&(e.id<4||atStockade32(player.x,player.z,7))).length;
+ const north=player.z< -98;
+ const count=f.ai.units.filter(e=>e.hp>0&&(north?e.id>=6:e.id<4||isWarden35(e)&&atStockade32(player.x,player.z,7))).length;
  if(peak){
   const d=Math.round(gapTo(peak)),bearing=bearing31(peak);
   const text={patrol:'巡逻兵',suspect:'正在警觉',search:peak.heard>0&&!peak.hot?'听到动静':'正在搜索',chase:'发现了你',aim:peak.windup>0?'敌方瞄准':'正在交火'};
@@ -302,13 +304,14 @@ function renderField31(dt){
   amount=state==='aim'?peak.windup:peak.alert
  }
  if(state==='patrol'&&!params.carry)sub=innerWidth<851?'点步枪拔枪，或蹲伏绕行':'V 拔枪，或按 C 蹲伏绕行';
- if(peak?.id>=4)title=title.replace('巡逻兵','看守');
+ if(peak?.id>=6)title=title.replace('巡逻兵','哨兵');
+ else if(peak&&isWarden35(peak))title=title.replace('巡逻兵','看守');
  if(!canArm32()&&state==='patrol')sub='蹲下绕过看守，注意脚步声';
  if(f.close>0){title='即将被俘';sub='快拉开距离';amount=f.close/1.8}
  if(!danger&&f.banner>0){title='已脱离交火';sub='可以整理背包和包扎伤口'}
- if(!count){title='巡逻线已清除';sub='沿村道向北穿过双溪桥'}
+ if(!count&&!peak){title=north?'北坡已安全':'巡逻线已清除';sub=north?'越过山坡寻找蓝白旗':'沿村道向北穿过双溪桥'}
  if(!life.field31.captive&&!danger&&(state==='quiet'||state==='patrol')&&life.field31.cache){title=bearing31(life.field31.cache)+'  遗失装备  ·  '+Math.ceil(gapTo(life.field31.cache))+' m';sub='沿金色箱子标记找回物资'}
- const alert=$('#alert31');alert.hidden=trial34||!title||life.field31.captive&&!danger&&state!=='search'&&state!=='suspect'||(!count&&life.field31.bridged&&!life.field31.cache);
+ const alert=$('#alert31');alert.hidden=friendly35()||trial34||!title||life.field31.captive&&!danger&&state!=='search'&&state!=='suspect'||(!count&&life.field31.bridged&&!life.field31.cache);
  alert.dataset.tone=f.close||danger?'red':state==='search'||state==='suspect'?'amber':'calm';
  put('#state31',title);put('#tip31',sub);
  $('#gauge31').hidden=!amount;$('#level31').style.width=(100*clamp(amount,0,1)).toFixed(1)+'%';

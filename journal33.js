@@ -20,14 +20,14 @@ function tips33(k){
   '地图会圈出情报点周围的危险地带，并估算路线消耗。那是上次看到狼兵的地方，随时可能变化。'
  ][s.cart]
 }
-function notebook33(tab='sum'){
+function notebook33(tab='return'){
  if(isDead32()||task||panel||combat.range||dressing)return;
  endSurvey33();still();routePlan=null;guideUp=book33=true;document.body.classList.add('reading');
  $('#guidebook').hidden=true;$('#veil').hidden=$('#journal33').hidden=false;
  const s=skills33(),m=s.map,kinds=['nav','cart','sniper'];
  $('#date33').textContent='第 '+dayNumber()+' 天　'+timeStr(life.time)+'　·　'+region();
  $('#papers33').textContent=(m?'手绘地图 · '+m.points.length+' 处地物 · '+m.routes.length+' 段路线':'图纸被扣 · 农舍可补领')+(s.compass?'　指南针在身':'');
- for(const k of ['sum',...kinds]){
+ for(const k of ['return','sum',...kinds]){
   const btn=$('#'+k+'33');btn.setAttribute('aria-pressed',String(k===tab));
   btn.onclick=()=>notebook33(k)
  }
@@ -38,7 +38,8 @@ function notebook33(tab='sum'){
   sniper:'<circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="3" fill="#cb5731"/><path d="M24 1v16m0 14v16M1 24h16m14 0h16"/>'
  };
  const icon=k=>'<svg viewBox="0 0 48 48">'+art[k]+'</svg>';
- if(tab==='sum'){
+ if(tab==='return')intelPage35(page,s);
+ else if(tab==='sum'){
   const past=s.log.slice(0,3).map(e=>'<p><b>第 '+(1+Math.floor(e.time/24))+' 天 · '+e.area+'</b>　'+notes33[e.key][e.level-1]+'</p>').join('');
   page.innerHTML='<div class="skills33">'+kinds.map(k=>'<button id="leaf'+k+'33">'+icon(k)+'<div><b>'+skillData33[k][0]+'</b><small>'+skillData33[k][s[k]+1]+'</small></div><strong>'+ranks33[s[k]]+'　›</strong></button>').join('')+'</div>'+
    '<aside><h3>沿途见闻</h3>'+(past||'<p>队伍往北走了。只要记住风车和河流，我一定能跟上。</p><p>先找个安全的地方，画下第一处营地。</p>')+'</aside>';

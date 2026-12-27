@@ -4,7 +4,7 @@ const reticle33={
  run:null,watch:null,observed:false,seconds:0,probe:0,quiet:0,
  relax:0,exhale:0,distance:0
 };
-const scopePosts33=[['村道',0,-4],['农舍',14,-2],['风车岭',-23,-24],['双溪桥',7,-45],['西谷看守营',YARD32.x,YARD32.z]];
+const scopePosts33=[['村道',0,-4],['农舍',14,-2],['风车岭',-23,-24],['双溪桥',7,-45],['西谷看守营',YARD32.x,YARD32.z],['松林',-38,-149],['公路检查站',0,-149],['东沟',37,-149]];
 function scopeDistrict33(e){
  const d=([,x,z])=>Math.hypot(e.x-x,e.z-z);
  return scopePosts33.reduce((best,p,i)=>d(p)<d(scopePosts33[best])?i:best,0)

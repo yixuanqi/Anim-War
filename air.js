@@ -26,6 +26,11 @@ function heavens(){
   }
   const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pts,3));g.setAttribute('color',new T.Float32BufferAttribute(colors,3));g.setIndex(ids);
   const distant=new T.Mesh(g,new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide,fog:false}));scene.add(distant);distant.position.z=-28;
+  moving.push((t,dt,eye=camera)=>{
+   // Keep every panoramic layer behind the valley, even on the northern ridge.
+   distant.position.z=Math.min(-28,eye.position.z+12);
+   distant.position.x=eye.position.x*.39
+  });
  }
  const cloudMat=new T.ShaderMaterial({vertexShader:`varying vec3 N;void main(){N=normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,fragmentShader:`varying vec3 N;
  void main(){float h=normalize(N).y;gl_FragColor=vec4(mix(vec3(.79,.89,.946),vec3(1.,.987,.939),smoothstep(-.85,.3,h)),1.);}`});
@@ -38,8 +43,9 @@ function heavens(){
    m.scale.set(rr(4,6),j===0?6.5:rr(2.01,4.39),4.9);m.position.set(4.2*j,m.scale.y*.67,rr(-1.2,1.2))
   }
   if(cloud.position.z<-65&&cloud.position.x>14&&cloud.position.x<61)cloud.position.x+=34;
-  const ref=cloud.position.x,alt=cloud.position.y;
-  moving.push(t=>{
+  const ref=cloud.position.x,alt=cloud.position.y,baseZ=cloud.position.z;
+  moving.push((t,dt,eye=camera)=>{
+   cloud.position.z=baseZ+Math.min(0,eye.position.z+50)*.94;
    const b=skyFX34.dCover.value;
    cloud.position.x=ref+sin(t*.018+skyFX34.drift34.value*.047)*(8+13*b);
    cloud.position.y=alt-b*6;

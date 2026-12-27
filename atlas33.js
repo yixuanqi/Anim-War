@@ -1,7 +1,9 @@
 // A north-up field sheet. Drawing uses a private seed so opening the map
 // never changes a loot roll or a patrol. Only the unmarked paper is cached.
 const atlas33=(()=>{
- const N=1024,X=x=>601+x*5.68,Y=z=>683+z*5.68,ink='#664527',cream='#fff2c9',red='#b02e24',blue='#1c6464';
+ let north=false;
+ const offset=()=>north?1372:683;
+ const N=1024,X=x=>601+x*5.68,Y=z=>offset()+z*5.68,ink='#664527',cream='#fff2c9',red='#b02e24',blue='#1c6464';
  const symbols={
   water:['水源','#21789d','M12 2Q5 11 5 15a7 7 0 0 0 14 0Q19 11 12 2ZM8 15q0 3 3 3'],
   food:['食物','#97501c','M3 13Q4 5 15 4C23 3 23 12 18 17Q12 22 5 20Q1 19 3 13ZM8 8l3 4m2-7 3 4'],
@@ -12,7 +14,8 @@ const atlas33=(()=>{
   look:['瞭望','#476736','M1.5 12Q12-3 22.5 12 12 27 1.5 12ZM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0'],
   flag:['自定','#643d5b','M12 2v6m-1 8v6M2 12h6m8 0h6M19 12a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM12 12h.1']
  };
- let g,seed,baseMap,memoryMap,tool='',selected=null,selection='',sheet,notice='',bound=false;
+ const layers=[];
+ let g,seed,tool='',selected=null,selection='',sheet,notice='',bound=false;
  const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
  const wig=n=>(rand()*2-1)*n;
  function paint(fill,stroke,width){
@@ -147,6 +150,60 @@ const atlas33=(()=>{
   for(const [c,w] of [['#a17238',23],['#e8be74',20],['#fff0be',16]])line(road,c,w);
   g.setLineDash([2,4,4,7]);line(road,'#9573419a',1.5);g.setLineDash([])
  }
+ function northland(){
+  // The second sheet overlaps the first around the church. Both use the
+  // same metres per pixel, including pin input, route tracing and zoom.
+  for(const [x,z,size] of [[-38,-199,29],[43,-189,21],[-30,-144,34],[39,-119,18],[0,-103,26]]){
+   for(let k=0;k<4;k++){
+    const edge=[];
+    for(let j=0;j<=62;j++){
+     const angle=TAU*j/62,r=size*5.68*(.52+.17*k+.07*sin(angle*4)+wig(.015));
+     edge.push(X(x)+r*cos(angle),Y(z)+.9*r*sin(angle))
+    }
+    wash(X(x),Y(z),size*5.5,size*5.6,'#88a46315',37);
+    line(edge,'#9572344e',1.65)
+   }
+  }
+  for(const [x,z,n,d] of [[-46,-134,46,15],[-27,-153,23,14],[-38,-179,31,13],[-20,-206,28,15],[29,-204,23,14],[54,-147,35,13],[20,-115,11,12]]){
+   const pts=[];
+   for(let i=0;i<n;i++)pts.push([X(x+wig(d)),Y(z+wig(d))]);
+   for(const [a,b] of pts.sort((a,b)=>a[1]-b[1]))tree(a,b,.52+rand()*.7,true)
+  }
+  const road=[[21,-95],[23,-99],[16,-107],[3,-116],[0,-127],[0,-137]].flatMap(([x,z])=>[X(x),Y(z)]);
+  for(const [col,width] of [['#ab804c',20],['#f0d197',17],['#ffefbf',13]])line(road,col,width);
+  g.setLineDash([2,5]);line(road,'#987041',1.6);g.setLineDash([]);
+  text('北 方 山 岭',X(-11),Y(-217),27,'#5e6b40');
+  text('松 林',X(-46),Y(-169),22,'#596b46');
+  local(X(53),Y(-117),.72,-.12,()=>{
+   for(let i=0;i<3;i++)poly([-31+i*29,0,i*29,-60+wig(14),33+i*29,0],'#c3b885','#705333',3)
+  })
+ }
+ function intelRoutes(){
+  const q=reportedSites35();
+  const pick=id=>q.find(p=>p.report===id);
+  if(north&&q.some(p=>p.z< -110)){
+   const y=Y(-150);
+   g.setLineDash([15,9]);line([X(-62),y,X(62),y],red,3);g.setLineDash([]);
+   for(let x=-60;x<62;x+=8){
+    line([X(x)-6,y-6,X(x)+6,y+6],red,2);
+    line([X(x)-6,y+6,X(x)+6,y-6],red,2)
+   }
+   text('封 锁 线',X(-14),y-24,19,red)
+  }
+  function path(id,lead,beyond){
+   const p=pick(id);if(!p)return;
+   const pts=lead.concat([[p.x,p.z]],p.rumour?[]:beyond).flatMap(([x,z])=>[X(x),Y(z)]);
+   line(pts,'#fff4d580',9);
+   g.setLineDash(p.rumour?[7,10]:[]);
+   line(pts,p.rumour?'#37687ca8':'#266693',p.rumour?4:5);g.setLineDash([])
+  }
+  if(north){
+   path('west',[[-15,-108],[-32,-117],[-42,-131]], [[-38,-150],[-43,-159],[-39,-169]]);
+   path('road',[[0,-127]], [[0,-169]]);
+   path('drain',[[37,-120]],[[37,-169]]);
+   path('flag',[[0,-177]],[])
+  }else path('westBridge',[[-24,-29],[-28,-35]],[[-29,-56],[-31,-62]]);
+ }
  function stream(memory){
   const course=[];
   for(let i=-112;i<86;i+=.7)course.push(X(i),Y(river(i))+wig(.85));
@@ -181,7 +238,7 @@ const atlas33=(()=>{
   local(150,884,1,-.057,()=>{
    line([-96,-33,-30,-32,-24,-27,22,-27,29,-32,96,-33],ink,2);
    for(const i of [-1,0,1])poly([i*12,-33,i*12+4,-37,i*12,-41,i*12-4,-37],ink);
-   text(memory?'记 忆 草 图':'双 溪 河 谷',0,3,32);
+   text(memory?'记 忆 草 图':north?'北 坡 小 径':'双 溪 河 谷',0,3,32);
    line([-97,30,0,33,97,30],ink,2);line([-71,36,0,38,71,36],ink,1);
    text('CARNET  DE  ROUTE',0,58,16,'#82572d',null)
   });
@@ -192,7 +249,10 @@ const atlas33=(()=>{
  }
  function underlay(memory){
   const c=document.createElement('canvas');c.width=c.height=1536;setup(c.getContext('2d'));
-  seed=3751;paper();if(!memory)land();stream(memory);compass();title(memory);texture();return c
+  seed=north?1795:3751;paper();
+  if(north){if(!memory)northland()}
+  else{if(!memory)land();stream(memory)}
+  compass();title(memory);texture();return c
  }
  function block(x,y,w,h,c,b=ink,l=2){
   poly([x,y,x+w,y-1,x+w-1,y+h,x+1,y+h],c,b,l)
@@ -259,7 +319,22 @@ const atlas33=(()=>{
   block(-4,-21,9,10,cream)
  }
  function pointIcon(p){
-  if(p.kind==='house'||p.kind==='barn')house(p.kind==='barn');
+  if(p.rumour){
+   ring(0,-13,29,'#755838','#fae5b4cb');text('?',0,-12,46,'#775439',cream,4)
+  }else if(p.kind==='pennant'){
+   line([0,0,0,-61],ink,5);
+   poly([0,-60,48,-46,0,-26],'#377495',ink,3);
+   poly([1,-51,41,-45,1,-36],'#fef1c9');oval(0,-62,5,5,'#f1bd56',ink,2)
+  }else if(p.kind==='forest'){
+   tree(-13,2,1.3,true);tree(13,1,1.1,true);
+   line([-7,6,4,-9,0,-16,3,-23],cream,5)
+  }else if(p.kind==='checkpoint'){
+   block(-26,-40,52,41,'#9d4434',ink,3);
+   line([-12,-31,11,-8],cream,7);line([11,-31,-12,-8],cream,7)
+  }else if(p.kind==='culvert'){
+   block(-31,-30,62,32,'#c7a580',ink,3);oval(0,-7,18,17,'#594937');
+   poly([-15,-8,15,-8,25,8,-27,8],'#7dabb4',ink,2);line([-10,-1,6,-1],cream,3)
+  }else if(p.kind==='house'||p.kind==='barn')house(p.kind==='barn');
   else if(p.kind==='well')well();
   else if(p.kind==='bridge')bridge();
   else if(p.kind==='mill')mill();
@@ -323,7 +398,9 @@ const atlas33=(()=>{
    const {x,z}=farmSites[i];
    homes.push({id:'home'+i,kind:'house',x,z,time,label:houseNames[i],shelter:true})
   }
-  const all=signs.concat(m.points,homes),fixed=p=>['church','mill','bridge'].includes(p.kind);
+  const clues=reportedSites35().filter(p=>!m.points.some(q=>q.id===p.id));
+  const all=signs.concat(m.points,homes,clues).filter(p=>Y(p.z)>25&&Y(p.z)<N-22);
+  const fixed=p=>!p.rumour&&['church','mill','bridge'].includes(p.kind);
   all.sort((p,q)=>Number(fixed(q))-Number(fixed(p)));
   for(const p of all){
    const x=X(p.x),y=Y(p.z),large=fixed(p),bridge=p.kind==='bridge';
@@ -343,10 +420,10 @@ const atlas33=(()=>{
   text('风 车 麦 田',X(-22),Y(7),23,'#7e5624','#ffe491');
   for(const e of callouts){
    const {p,a,b,h,bridge,large,rough}=e;
-   if(p===selected)ring(a,b,large?45:31,'#9a4d1e','#ffd358ba');
-   g.globalAlpha=rough?.84:1;
+   if(same(p,selected))ring(a,b,large?45:31,'#9a4d1e','#ffd358ba');
+   g.globalAlpha=p.kind==='post'&&life.time-p.time>5?.45:rough?.84:1;
    local(a,b+h,large?1:.81,0,()=>pointIcon(p));g.globalAlpha=1;
-   if(!large&&m.points.length+homes.length>4&&p!==selected)continue;
+   if(!large&&!p.report&&m.points.length+homes.length>4&&p!==selected)continue;
    const size=large?25:22,w=p.label.length*size/2+4;
    const side=p.x<0?-1:1;
    for(const [tx,ty] of [[a+(bridge?side*(w+25):0),b+(bridge?0:h+22)],[a+side*(w+26),b],[a-side*(w+26),b],[a,b-(large?69:40)]]){
@@ -358,7 +435,7 @@ const atlas33=(()=>{
  function chart(s){
   const m=s.map,here=me(),x=X(here.x),y=Y(here.z);
   const cache=life.field31?.cache;
-  const bg=m?(baseMap??=underlay(false)):(memoryMap??=underlay(true));
+  const bg=layers[2*Number(north)+Number(!m)]??=underlay(!m);
   seed=1861;setup($('#map').getContext('2d'));
   g.scale(zoom,zoom);g.translate(-left,-top);g.drawImage(bg,0,0,N,N);
   const canLocate=exact(s);
@@ -367,12 +444,18 @@ const atlas33=(()=>{
    ring(u,v,52,'#b43423','#e4543035')
   }
   if(m){
-   for(const p of m.points)if(p.kind==='post'&&s.cart>=3)ring(X(p.x),Y(p.z),18*5.68,'#b73926b0','#b7392623');
+   intelRoutes();
+   for(const p of m.captures||[]){
+    const a=X(p.x),b=Y(p.z);
+    for(const d of [-1,1])oval(a+9*d,b-6*d,11,6,null,'#703520',4,-.6);
+    line([a-3,b-12,a+3,b-2,a-1,b+4,a+4,b+13],cream,6)
+   }
+   for(const p of m.points)if(p.kind==='post'&&s.cart>=3&&life.time-p.time<=5)ring(X(p.x),Y(p.z),18*5.68,'#b73926b0','#b7392623');
    for(const r of m.routes)route(r,false);
    if(m.recording)route(m.recording,true);
    records(m);
    for(const p of m.pins){
-    if(p===selected)ring(X(p.x),Y(p.z),30,'#b14b29','#ffd264b3');
+    if(same(p,selected))ring(X(p.x),Y(p.z),30,'#b14b29','#ffd264b3');
     symbol(p.kind,X(p.x),Y(p.z),1)
    }
   }
@@ -417,7 +500,7 @@ const atlas33=(()=>{
   map.onlostpointercapture=map.onpointerup=map.onpointercancel=e=>{if(pan?.id===e.pointerId)pan=null}
  }
  function reset(){
-  zoom=1;left=top=0;pan=null;suppress=false;
+  north=(me()?.z??0)< -104;zoom=1;left=top=0;pan=null;suppress=false;
   selected=sheet=null;callouts.length=0;tool=selection=notice=''
  }
  const same=(p,q)=>p&&q&&p.x===q.x&&p.z===q.z&&p.label===q.label;
@@ -426,6 +509,9 @@ const atlas33=(()=>{
  function bind(){
   if(bound)return;
   bound=true;bindZoom();
+  $('#turn35').onclick=()=>{
+   const to=!north;reset();north=to;sheet=skills33().map;draw()
+  };
   for(const [key,[label,tint,d]] of Object.entries(symbols)){
    const b=document.createElement('button');
    b.setAttribute('aria-label','标记'+label);b.dataset.ink=key;
@@ -463,8 +549,8 @@ const atlas33=(()=>{
   const b=$('#map').getBoundingClientRect();
   const a=left+(e.clientX-b.x)*N/b.width/zoom,v=top+(e.clientY-b.y)*N/b.height/zoom;
   if(!Number.isFinite(a+v))return;
-  const x=Math.round((a-601)/5.68*10)/10,z=Math.round((v-683)/5.68*10)/10;
-  const inside=x>=-93&&x<=62&&z>=-103&&z<=43&&(x>=-62||z>=-39&&z<=16);
+  const x=Math.round((a-601)/5.68*10)/10,z=Math.round((v-offset())/5.68*10)/10;
+  const inside=x>=-93&&x<=62&&z>=-225&&z<=43&&(x>=-62||z>=-39&&z<=16);
   notice=selection='';selected=null;
   if(tool){
    if(!inside){notice='这处在行军范围外，请换个位置。';draw();return}
@@ -516,8 +602,11 @@ const atlas33=(()=>{
   }else if(p){
    title=(selection==='mark'?'手绘 · ':'')+p.label;
    note=selection==='landmark'?'出发前得到的草图。到附近观察后可以实地测绘。':markerTime(p)+(p.shelter?' 到访':' 记录');
-   if(p.kind==='post')note+=s.cart>=3?'。红圈估计巡逻范围，敌人可能已离开。':'。敌人可能已离开。';
-   else if(s.cart>=2)note+=' · 直线约 '+Math.round(Math.hypot(p.x-me().x,p.z-me().z))+' 米';
+   const intel=p.note35||scoutKey35(p)||scoutKey35({id:p.kind==='bridge'?'main':p.kind});
+   if(intel&&known35(intel))note=(p.rumour?'听闻 · 大致位置。':'已确认。')+intelText35(intel);
+   if(p.kind==='post'&&life.time-p.time>5)note+=' · 情报过时，请重新侦察。';
+   else if(p.kind==='post')note+=s.cart>=3?'。红圈估计巡逻范围，敌人可能已离开。':'。敌人可能已离开。';
+   else if(s.cart>=2&&!p.rumour)note+=' · 直线约 '+Math.round(Math.hypot(p.x-me().x,p.z-me().z))+' 米';
    note+=homeNote34(p);
    prompt.hidden=false;prompt.textContent=same(p,goal)?'取消目的地':'设为目的地'
   }else if(goal){
@@ -525,8 +614,8 @@ const atlas33=(()=>{
    note='红旗处是你选定的地点。点别处的图记可更换目的地。';
    prompt.hidden=false;prompt.textContent='取消目的地'
   }else{
-   title=exact(s)?'红箭头标出所在位置和朝向':'你在红色虚线圈附近';
-   note=zoom>1?'拖动查看各处，点图记可指定目的地。':'在野外按 Q 观察、E 速写。选标记后点图落笔，点图记可指定目的地。'
+   title=Y(me().z)<0||Y(me().z)>N?'你在另一张图上':exact(s)?'红箭头标出所在位置和朝向':'你在红色虚线圈附近';
+   note=zoom>1?'拖动查看各处，点图记可指定目的地。':'虚线问号是传闻，按 Q 观察核实，E 速写。点图记设为目的地。'
   }
   $('#place33').textContent=title;
   $('#note33').textContent=notice||note
@@ -535,7 +624,9 @@ const atlas33=(()=>{
   bind();
   const s=skills33(),m=s.map,locked=!!life.field31?.captive;
   if(sheet!==m){reset();sheet=m;$('#guidebook .margin33').scrollTop=0}
-  $('#atlasTitle33').textContent=m?'行军地图':'记忆草图';
+  $('#atlasTitle33').textContent=m?(north?'北坡地图':'行军地图'):'记忆草图';
+  $('#turn35').textContent=north?'河谷 ↓':'北坡 ↑';
+  $('#turn35').title=north?'翻到河谷':'翻到北坡';
   $('#surveyCount33').textContent=m?ranks33[s.cart]+' · 实绘 '+m.points.length+' 处 · 路线 '+m.routes.length+' 段':'西谷仓 · 遗失装备';
   $('#here33').textContent=exact(s)?'位置':'约略位置';
   $('#here33').classList.toggle('exact33',exact(s));
@@ -561,7 +652,18 @@ const atlas33=(()=>{
   $('#restart').disabled=locked;
   notes(s);chart(s)
  }
- return {draw,reset}
+ function locate(id){
+  const m=skills33().map;
+  const spot=reportedSites35().find(p=>p.report===id)||m?.points.find(p=>p.id===id);
+  north=(spot?.z??0)< -104;
+  zoom=1;left=top=0;selected=null;tool=selection=notice='';
+  draw();
+  if(!m)return;
+  const e=callouts.find(({p})=>spot?p.id===spot.id:id==='mill'?p.kind==='mill':id==='mainBridge'&&p.kind==='bridge'&&p.x===7);
+  if(!e)return;
+  selected=e.p;selection=e.rough?'landmark':'point';draw()
+ }
+ return {draw,reset,locate}
 })();
 function drawMap(){atlas33.draw()}
 function resetAtlas33(){atlas33.reset()}
