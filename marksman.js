@@ -106,21 +106,24 @@ function loadGun(){
  if(mag>=gunData().cap){note3('弹匣已满');return}
  if(n<1){note3(c.range?'点补给领取练习弹':'备弹不足，去背包拆开弹盒');return}
  if(c.boltU>=0||c.boltDelay>0){c.reloadNext=true;return}
- c.queued=null;c.reloadNext=false;c.aim=false;c.steady=false;c.reloadU=0;c.raisePose=0;
+ c.queued=null;c.reloadNext=false;c.aim=!!mouseDrag?.right;c.steady=false;c.reloadU=0;c.raisePose=0;
 }
 function clearSight(){
+ endMouseDrag();
  const c=combat;c.aim=false;c.steady=false;c.queued=null;c.pendingAim=false;c.taps?.clear();
- c.heldRight=false;c.mouseHold=false;c.reloadNext=false;
+ c.reloadNext=false;
 }
 function setAim(on){
  const c=combat;
- if(!gunReady()||c.drawU>=0||c.reloadU>=0)return;
+ if(!on){endMouseDrag();c.aim=c.steady=false;return}
+ // Zoom is independently suppressed by draw, reload and bolt animations.
+ if(!gunReady()||!mouseDrag?.right&&(c.drawU>=0||c.reloadU>=0))return;
  awake();routePlan=null;
- if(on&&!c.aim){
+ if(!c.aim){
   const hit=trace3(camera.position,camera.getWorldDirection(V()),88);
   c.focusDepth=clamp(hit.d-c.eyeDistance,3,70)
  }
- c.aim=on;if(!on)c.steady=false;
+ c.aim=true;
 }
 function requestShot(){
  const c=combat;
@@ -143,7 +146,7 @@ function requestShot(){
 function updateGuns(dt){
  const c=combat,w=gunData();
  if(!gunReady()||routePlan){
-  if(c.aim||c.steady||c.queued)clearSight();
+  if(c.aim||c.steady||c.queued||mouseDrag)clearSight();
   c.drawU=c.reloadU=c.boltU=-1;c.reloadNext=false;c.boltDelay=0;
   c.zoom=c.kick=c.raisePose=c.recoil=c.offset=c.calm=0;c.wait=Math.max(0,c.wait-dt);return
  }
@@ -171,12 +174,12 @@ function updateGuns(dt){
  }
  if(c.boltDelay>0&&(c.boltDelay-=dt)<=0){c.boltU=0;gunSfx('bolt',c.weapon)}
  if(c.boltU>=0&&(c.boltU+=dt/.76)>=1){c.boltU=-1;if(c.reloadNext)loadGun()}
- const steady=c.aim&&!c.winded&&(c.steady||down.has('ShiftLeft')||down.has('ShiftRight'))&&motion.move<.24;
+ const show=c.aim&&c.boltU<0&&c.reloadU<0&&c.drawU<0;
+ const steady=show&&!c.winded&&(c.steady||down.has('ShiftLeft')||down.has('ShiftRight'))&&motion.move<.24;
  c.breath=clamp(c.breath+dt*(steady?-1/(2.25+life.energy*.027):.28),0,1);
  if(!c.breath)c.winded=true;else if(c.breath>.53)c.winded=false;
  c.hold=!!steady;
  c.fatigue=mix(c.fatigue,motion.run*motion.move,1-Math.exp(-dt*(motion.run>.35?3:1.26)));
- const show=c.aim&&c.boltU<0&&c.reloadU<0&&c.drawU<0;
  c.zoom=clamp(c.zoom+(show?1:-1)*dt/(show?w.raise:.16),0,1);
  c.raisePose= Math.max(0,Math.min(1,c.raisePose+(c.calm>0?dt*16:-dt*5)));
  // Raise the muzzle toward the sight line from the rabbit's hand height.

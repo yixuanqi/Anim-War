@@ -47,7 +47,7 @@ function drawMap(){
 $('#shut').onclick=$('#veil').onclick=closeGuide;
 $('#guide').onclick=()=>{
  if(guideUp){closeGuide();return}
- routePlan=null;still();document.body.classList.add('reading');guideUp=true;down.clear();releasePad();drawMap();$('#guidebook').hidden=$('#veil').hidden=false;
+ routePlan=null;still();document.body.classList.add('reading');guideUp=true;drawMap();$('#guidebook').hidden=$('#veil').hidden=false;
 };
 $('#restart').onclick=()=>{if(fieldDanger31()){closeGuide();say('先甩开追兵才能返回营地');return}life.room=-1;refreshScene();reset();closeGuide();remember()};
 $('#hide').onclick=()=>document.body.classList.add('clean');
@@ -131,7 +131,8 @@ function game(t){
  animateCharacter();followView(dt,t===0);
  cutaway.value.copy(hero.position);cutaway.value.y+=1.6-.21*motion.low;
  const area=region();if(loc!==area){$('#area').textContent=loc=area}
- if(!indoors())for(let fn of moving)fn(clock,dt);
+ if(indoors())room.windows.draw(farmSites[life.room],hourOfDay(),clock,dt);
+ else for(let fn of moving)fn(clock,dt);
  if(++counter%6===0)ambience();
  daylight(hourOfDay(),clock,indoors());cottageFrame(hourOfDay(),clock);
  survivalFrame(dt);
@@ -139,9 +140,10 @@ function game(t){
  if((saveTicker+=dt)>4&&!task){saveTicker=0;remember()}
  renderer.shadowMap.autoUpdate=quality<2||indoors();
  if(quality===2)renderer.shadowMap.needsUpdate=counter%2===0;
+ const focus=indoors()?farmSites[life.room]:player;
  for(const o of world.children)if(o.userData.ink){
   const center=o.geometry.boundingSphere.center;
-  o.visible=sq(center.x-player.x)+sq(center.z-player.z)<sq(quality===2?39:68);
+  o.visible=sq(center.x-focus.x)+sq(center.z-focus.z)<sq(quality===2?39:68);
  }
  renderer.render(scene,camera);requestAnimationFrame(game)
 }
@@ -170,7 +172,7 @@ async function runP1(){
  $('#loading').hidden=true
 }
 window.addEventListener('pagehide',()=>{if(readied)remember()});
- document.addEventListener('visibilitychange',()=>{if(document.hidden&&readied){clearSight();remember();}last=0});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&readied){releaseInput();remember();}last=0});
  function fireCrackle(){
   if(!noise)return;const a=audioCtx,n=a.createBufferSource(),v=a.createGain(),f=a.createBiquadFilter(),now=a.currentTime;
   n.buffer=noise;f.type='bandpass';f.frequency.value=1400+Math.random()*2100;

@@ -114,6 +114,7 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
    steelCap.visible=wearing.hat===0;beret.visible=wearing.hat===1;
    h.active=false
  }
+ if(kind!=='bag'&&kind!=='bandage'&&kind!=='eat'&&kind!=='drink')h.bagPose=null;
  if(!kind)return;
  u=clamp(u,0,1);
  const fade=(a,b)=>{const w=clamp((u-a)/(b-a),0,1);return w*w*(3-2*w)};
@@ -149,7 +150,7 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   look=drink?.04:-.099*hold;ear=.103-.211*hold+.065*sin(phase*3);
   blink=hold>.89&&u<.59;
  }else if(wrap){
-  pitch=.29+.022*swirl;lean=.096;twist=.094;look=.13;ear=.156;
+  pitch=.255+.032*put;lean=.071+.039*put;twist=.084;look=.16;ear=.125;
  }else if(bag){
   gear.pack.visible=gear.straps.visible=false;
   pitch=.324+.052*sin(time*4.1);lean=.145;look=.138*sin(time*2.24);ear=.16;twist=.05;
@@ -197,7 +198,7 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   o.visible=size>.004;o.position.copy(point);o.scale.setScalar(Math.max(.001,size));o.rotation.set(ax,ay,az,'YXZ');return o
  };
  const cargo=typeof item==='string'&&h[item]&&h.props.includes(h[item])?h[item]:h.apple;
- let L=world(V(-.355,.29,.38)),R=world(V(.355,.29,.38));
+ let L=world(V(-.355,.29,.38)),R=world(V(.355,.29,.38)),brace;
  if(search||pick){
   const take=fade(pick?.35:.51,pick?.63:.76),grab=fade(pick?.285:.45,pick?.38:.53);
   const home=V(-.329,.996,.504);
@@ -241,9 +242,22 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   const grip=drink&&!mug?-.142*hold:-.043;
   L=mid.clone().add(V(-r,-.05,grip));R=mid.clone().add(V(r,-.05,grip));
  }else if(wrap){
-  R=world(V(.081,.307,.545));
-  L=world(V(.105+.122*swirl,.31+.121*rock,.395-.042*swirl));
-  show(h.bandage,L.clone().add(V(.069,.016,.026)),fade(.079,.238)*(1-fade(.702,.89)),.674,.08,phase*2);
+  // Brace one sleeve and work across the exposed side of the forearm.
+  // Both the roll and the working paw follow the same local contact normal.
+  const stroke=.67-1.22*fade(.22,.42)+1.12*fade(.43,.566)-.96*fade(.576,.73)+.39*fade(.73,.81);
+  const press=fade(.682,.787),rise=.027*put-.014*press;
+  brace=V(.252,.322+rise,.235);
+  const tip=V(.307,.363+rise-.023*stroke,.532);
+  const axis=tip.clone().sub(brace).normalize();
+  const radial=V(-axis.z,0,axis.x).normalize().applyAxisAngle(axis,-stroke);
+  const centre=brace.clone().lerp(tip,.452+.066*fade(.3,.707));
+  const wrapPoint=centre.clone().addScaledVector(radial,.343-.081*press);
+  const size=.726*fade(.096,.206)*(1-press);
+  const roll=show(h.bandage,world(wrapPoint.clone().addScaledVector(radial,-.174*size)),size);
+  roll.quaternion.copy(torso.quaternion).multiply(new T.Quaternion().setFromUnitVectors(Y,axis));
+  roll.rotateY(-stroke*2.4);
+  R=world(tip);
+  L=world(wrapPoint);
  }else if(bag){
   const t=sin(time*3.55);
   show(h.bag,world(V(0,.194,.538)),w,.086,.04*breath);
@@ -252,17 +266,33 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
  }else if(sl){
   L=world(V(-.091,.31,.346));R=world(V(.10,.259,.354));
  }
- for(const {side:s,upper,fore,cuff,paw} of arms){
-  const shoulder=V(.336*s,.538,.006);
-  const point=paw.position.clone().lerp(local(s<0?L:R),w);
-  const elbow=bend(shoulder,point,V(s*.89,-.86,-.51),.273);
-  const wrist=point.clone().lerp(elbow,.347);
-  joint(upper,shoulder,elbow,.111);joint(fore,elbow,wrist,.088);
-  cuff.position.copy(wrist);cuff.quaternion.copy(fore.quaternion);
-  paw.position.copy(point);paw.quaternion.copy(fore.quaternion);
-  if(wrap&&s>0){
-    show(h.wrap,world(wrist.clone().lerp(elbow,.48)),fade(.258,.593)*(1-fade(.796,.93)));
-    h.wrap.quaternion.copy(torso.quaternion).multiply(fore.quaternion)
+ // An item selected from the bag starts in the previous two-handed pose.
+ // Blend the elbow itself so the bend never snaps as the action begins.
+ if(bag)h.bagPose??=arms.map(()=>({hand:V(),elbow:V()}));
+ for(const [i,arm] of arms.entries()){
+  const s=arm.side,fromBag=!bag&&u<.198&&h.bagPose?.[i];
+  const shoulder=arm.shoulder.clone(),target=local(s<0?L:R);
+  if(wrap&&s<0)shoulder.addScaledVector(V(.054,-.029,.094),w);
+  const pole=wrap?V(-1,-.36,.53):V(s*.89,-.86,-.51);
+  const elbow=wrap&&s>0?brace:bend(shoulder,target,pole,.273);
+  elbow.lerp(fromBag?fromBag.elbow:arm.elbow,1-w);
+  const point=target.clone().lerp(fromBag?fromBag.hand:arm.paw.position,1-w);
+  if(wrap&&!fromBag){
+   const arc=sin(PI*w);
+   point.x+=s*.118*arc;point.z+=.115*arc;
+   elbow.x+=s*.094*arc;elbow.z+=.044*arc
+  }
+  dressArm(arm,shoulder,elbow,point);
+  if(wrap&&s<0){
+   h.bandage.position.add(point.clone().sub(target).applyQuaternion(torso.quaternion))
+  }else if(wrap){
+   const centre=elbow.clone().lerp(point,.452+.066*fade(.3,.707));
+   const strip=show(h.wrap,world(centre),fade(.235,.319)*(1-fade(.84,.94)));
+   strip.scale.y*=.36+.64*fade(.285,.724);
+   strip.quaternion.copy(torso.quaternion).multiply(arm.fore.quaternion)
+  }
+  if(bag){
+   h.bagPose[i].hand.copy(point);h.bagPose[i].elbow.copy(elbow)
   }
  }
 }

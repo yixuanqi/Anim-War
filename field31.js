@@ -210,12 +210,17 @@ function recover31(){
 }
 function tickField31(dt){
  const f=front31;
- if(!f.ai||combat.range||indoors()||panel||guideUp||dressing||task?.kind==='door'||dt<=0)return;
+ if(!f.ai||combat.range||panel||guideUp||dressing||task?.kind==='door'||dt<=0)return;
  if(life.time-f.outsideTime>1)f.ai.reset();
  f.outsideTime=life.time;
  f.grace=Math.max(0,f.grace-dt);
  f.hit=Math.max(0,f.hit-dt);f.flash=Math.max(0,f.flash-dt*1.75);f.banner=Math.max(0,f.banner-dt);
  f.ai.tick(dt);
+ if(indoors()){
+  f.close=0;
+  for(const a of f.actors){a.lock=null;a.hurt=a.fire=0}
+  return
+ }
  if(life.field31.captive)return;
  const danger=fieldDanger31();
  if(danger&&routePlan&&gapTo(routePlan.stop)>2.5){routePlan=null;still();say('发现敌情，已停下。可以蹲伏绕行或拔枪。',2)}

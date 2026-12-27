@@ -6,7 +6,10 @@ body:not(.training) #rangeHead,.training :is(#guide,#hide,#lower,#mission,#tags,
 #combatHUD{inset:0;z-index:1;pointer-events:none;overflow:hidden;font-variant-numeric:tabular-nums}
 #combatHUD button{pointer-events:auto;cursor:pointer;touch-action:manipulation}
 .armedPlay canvas#field{cursor:default}
-.armedPlay canvas#field:active{cursor:none}
+/* Mask all HUD hit targets only while a mouse gesture owns the game canvas.
+   Some browsers drop :active during a right/left button chord. */
+body.mouseLook canvas#field{cursor:none}
+body.mouseLook>:not(#field),body.mouseLook>:not(#field) *{pointer-events:none!important}
 .armedPlay #pad,.armedPlay #mobile,.armedPlay #lower{z-index:2}
 .armedPlay #lower{bottom:auto;top:calc(var(--top) + 60px)}
 #rangeHead{top:var(--top);left:var(--edge);display:flex;gap:12px;align-items:center;z-index:2}

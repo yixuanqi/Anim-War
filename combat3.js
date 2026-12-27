@@ -3,21 +3,15 @@ function note3(text,duration=1.85){
 }
 function rangePointerStart(e){
  const c=combat;
- if(e.button===2){
-  c.heldRight=true;setAim(true);
- }else if(e.button===0&&e.pointerType==='mouse'&&(e.buttons&2)){requestShot();return true}
- c.taps.set(e.pointerId,{x:e.clientX,y:e.clientY,button:e.button,type:e.pointerType,distance:0});
+ c.taps.set(e.pointerId,{button:e.button,distance:0});
  if(c.taps.size>1)for(const info of c.taps.values())info.distance=100;
- return false
 }
 function endTriggerPointer(e){
  const c=combat,t=c.taps?.get(e.pointerId);
  if(!t)return;
  c.taps.delete(e.pointerId);
- if(t.button===2){c.heldRight=false;setAim(false)}
  if(e.type==='pointerup'&&t.button===0&&t.distance<6&&gunReady()){
-  if(t.type==='mouse')requestShot();
-  else if(Math.hypot(e.clientX-innerWidth/2,e.clientY-innerHeight/2)<26)requestShot();
+  if(Math.hypot(e.clientX-innerWidth/2,e.clientY-innerHeight/2)<26)requestShot();
   else{
    // A tap re-centres the view on the world point, never scores a hit by itself.
    const p=V(2*e.clientX/innerWidth-1,1-2*e.clientY/innerHeight,.5).unproject(camera).sub(camera.position).normalize();
@@ -39,7 +33,7 @@ function panSight(e,dx,dy){
  const c=combat;
  const tap=c.taps.get(e.pointerId);
  if(tap)tap.distance+=Math.hypot(dx,dy);
- const sens=(e.pointerType==='mouse'?1.47:1.82)/Math.max(400,Math.min(920,innerHeight))/opticPower()*(c.aim?.72:1);
+ const sens=(mouseDrag||e.pointerType==='mouse'?1.47:1.82)/Math.max(400,Math.min(920,innerHeight))/opticPower()*(c.aim?.72:1);
  rig.targetRot-=dx*sens;rig.targetPitch=sightPitch(rig.targetPitch+dy*sens)
 }
 function equipOrPack(){
@@ -173,8 +167,6 @@ function initCombat(){
  $('#reload3').onclick=loadGun;
  const steady=$('#breath3');steady.onpointerdown=e=>{e.preventDefault();steady.setPointerCapture(e.pointerId);c.steady=true};
  steady.onpointerup=steady.onpointercancel=steady.onlostpointercapture=()=>c.steady=false;
- canvas.addEventListener('mousedown',e=>{if(e.button===0&&c.heldRight){e.preventDefault();requestShot()}});
- window.addEventListener('mouseup',e=>{if(e.button===2&&c.heldRight){c.heldRight=false;setAim(false)}});
  // Per-save migration. A previously emptied container stays empty.
  if(!life.loadout){
   const places=Object.entries(life.stores);

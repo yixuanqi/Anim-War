@@ -14,7 +14,7 @@ function makeFarmRoom(interior){
  const board=new T.MeshLambertMaterial({vertexColors:true,emissive:0x090503});
  const fabric=makeStorybookMat(0xffffff,true);fabric.vertexColors=true;
  const ink=new T.MeshBasicMaterial({color:0x4d2818,side:T.BackSide});
- const outside=new T.MeshBasicMaterial({vertexColors:true});
+ const windows=makeFarmWindows(interior);
  const reflection=new T.MeshBasicMaterial({color:0xffdf86,transparent:true,opacity:.15,depthWrite:false,blending:T.AdditiveBlending});
  const wick=new T.MeshBasicMaterial({color:0xffb735});
  let batches=new Map(),owner=interior;
@@ -114,12 +114,8 @@ function makeFarmRoom(interior){
  flat(0,5.22,2.6,1.27,0x77462c,.011);
  flat(0,5.22,2.45,1.12,0xba8250,.019);
  for(const x of [-1,-.88,.88,1]) flat(x,5.22,.04,1.06,0xfbd59e,.027);
- // Each pane contains layered hills and trees behind gingham curtains.
+ // Sashes and curtains stand in front of the shared view into the village.
  function windowAt(cx){
-  B(cx,3.67,-5.88,3.3,3.07,.12,0x85d3f6,0,null,outside);
-  O(cx-.45,2.11,-5.775,1.1,.87,.034,0x94b583,0,null,outside);
-  O(cx+.63,2.13,-5.74,.98,.71,.028,0xb2ca60,0,null,outside);
-  for(const x of [-.95,.8,1.07])O(cx+x,2.92,-5.71,.23,x>.9?.64:.83,.032,0x7fab56,0,null,outside);
   for(const y of [2.13,3.52,5.21])B(cx,y,-5.65,3.43,y===3.52?.091:.184,.154,wood,.01);
   for(const x of [-1.6,0,1.6])B(cx+x,3.68,-5.65,.132,3.07,.164,oak,.01);
   B(cx,2.05,-5.55,3.67,.17,.622,rim);
@@ -133,7 +129,7 @@ function makeFarmRoom(interior){
   }
   for(let j=-2;j<=2;j++)O(cx+.44*j,5.225,-5.476,.36,.265,.2,0xffffff,.008,null,fabric);
  }
- windowAt(-5.69);windowAt(5.22);
+ for(const cx of windows.centres)windowAt(cx);
  // Sunlit rectangles on the floor. Animated with daylight intensity.
  for(let i=0;i<2;i++)for(let k=0;k<2;k++)flat(-3.15+i*1.23-.26*k,-1.73+1.66*k,1.10,1.56,0xffffff,.071,reflection,.169);
  function jug(x,y,z,c,s=1){
@@ -361,13 +357,11 @@ function makeFarmRoom(interior){
   else{o.visible=q<.999;o.scale.setScalar(Math.max(.001,1-q))}
  }
  const tints=[0xbf4931,0x3c8191,0x799044,0xb35d3e,0x547399,0x9d4752];
- const night=new T.Color(0x506cba),day=new T.Color(0xffffff),dusk=new T.Color(0xff9760);
  let previous=-1;
  function update(hour,fire,variant,t,status){
   const daylit=Math.sin((hour-6)*PI/12);
   const daylight=Math.max(0,Math.min(1,(daylit+.155)*2.22));
   const sunset=Math.max(0,1-Math.abs(daylit)*3.2);
-  outside.color.copy(night).lerp(day,daylight).lerp(dusk,sunset*.8);
   reflection.opacity=.225*daylight*(.54+.46*Math.sin(hour*.41-1.535));
   halos.opacity=(.21+.035*Math.sin(t*4.906))*(1-daylight*.81);
   shafts.opacity=.076*daylight+.011*sunset;
@@ -384,5 +378,5 @@ function makeFarmRoom(interior){
   if(status)for(const key of ['pantry','rack','chest'])if(status[key]!==undefined)searched(key,status[key])
  }
  update(8,false,0,0);
- return {sites,collide,update,searched}
+ return {sites,collide,update,searched,windows}
 }

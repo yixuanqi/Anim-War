@@ -42,19 +42,19 @@ const base=makeStorybookMat(0xffffff,true);base.vertexColors=true;
 
 const contourMat=new T.MeshBasicMaterial({color:0x50341f,side:T.BackSide});
 const plankMat=new T.MeshLambertMaterial({vertexColors:true});
-const cutaway={value:V()};
+const cutaway={value:V()},cutawayEnabled={value:true};
 // In tight spots a roof overhang or a low branch can still eclipse the avatar.
 // Only remove geometry in front of the rabbit, feathering a tunnel in world units.
 for(const material of [landscapeMat,contourMat]){
  material.onBeforeCompile=s=>{
-  s.uniforms.bunnyFocus=cutaway;s.uniforms.viewEye={value:camera.position};
+  s.uniforms.bunnyFocus=cutaway;s.uniforms.cutawayEnabled=cutawayEnabled;
   s.vertexShader='varying vec3 localPoint;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
     localPoint=(modelMatrix*vec4(position,1.)).xyz;`);
-  s.fragmentShader='varying vec3 localPoint; uniform vec3 bunnyFocus,viewEye;\n'+s.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
-    vec3 dir=bunnyFocus-viewEye;
-    vec3 v=localPoint-viewEye;
+  s.fragmentShader='varying vec3 localPoint; uniform vec3 bunnyFocus; uniform bool cutawayEnabled;\n'+s.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
+    vec3 dir=bunnyFocus-cameraPosition;
+    vec3 v=localPoint-cameraPosition;
     float t=dot(v,dir)/dot(dir,dir);
-    if(t<.93&&localPoint.y>bunnyFocus.y-1.36){
+    if(cutawayEnabled&&t<.93&&localPoint.y>bunnyFocus.y-1.36){
      float radius=length(v-t*dir);
      float edge=smoothstep(.65,1.0,t);
      float border=mix(1.64,.82,edge);

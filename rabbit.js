@@ -86,7 +86,8 @@ for(const side of [-1,1]){
   const fore=oval(torso,green,0,0,0,.121,.19,.119,.011);
   const cuff=turned(torso,0x85802f,[[0,-.047],[.104,-.047],[.119,-.04],[.123,.03],[.116,.044],[0,.044]],1,.008);
   const paw=oval(torso,fur,0,0,0,.113,.127,.115,.011);
-  arms.push({upper,fore,cuff,paw,side});
+  // Shared joint centres in torso space, used for both gait and prop contact.
+  arms.push({upper,fore,cuff,paw,side,shoulder:V(),elbow:V()});
   const thigh=oval(hero,olive,0,0,0,.153,.224,.159,.011);
   const calf=oval(hero,olive,0,0,0,.134,.19,.135,.01);
   const foot=group(hero);

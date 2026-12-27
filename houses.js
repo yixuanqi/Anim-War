@@ -93,9 +93,11 @@ function createBuilders(env) {
     place(add(frame,new T.SphereGeometry(.086,7,5),0xffb738,.012),.473,1.22,.325);
     box(frame,0,-.098,.32,2.27,.361,.73,0xdab38c,.027);
     box(frame,0,3.193,.163,.317,.285,.153,0xffdcad,.023);
+    return frame;
   }
   function window(p,x,y,shutter,features=false){
     const panel=group(p,x,y,.015);
+    panel.scale.x=p.userData.paneWidth;
     box(panel,0,0,.069,1.42,1.62,.16,0x785136,.039);
     box(panel,0,0,.16,1.21,1.406,.048,0x493934);
     box(panel,0,.318,.19,1.105,.605,.025,0x616158);
@@ -129,31 +131,47 @@ function createBuilders(env) {
       }
     }
   }
-  function house(x,z,yaw=0,scale=1,variant=0){
-    const p=at(x,z,yaw,scale),v=variant%3;
+  function house({x,z,a,s,v:variant,sy,paneScale}){
+    const p=at(x,z,a,s),v=variant%3;
+    p.scale.y=sy;
+    const roofRatio=s/sy;
+    function facade(x,z,yaw){
+      const side=wallSide(p,x,z,yaw);
+      side.userData.paneWidth=paneScale/s;
+      return side
+    }
     const [cream,shutter,...tiles]=palettes[v];
-    walls(p,10,7.4,6.1,9.2,cream);
-    roof(p,10,7.4,6.1,3.1,tiles);
+    walls(p,10,7.4,6.1,6.1+3.1*roofRatio,cream);
+    // Keep the same roof pitch, chimney proportions and tile depth on narrow lots.
+    const top=group(p,0,6.1,0);top.scale.y=roofRatio;
+    roof(top,10,7.4,0,3.1,tiles);
     const flip=v===1?-1:1;
-    const front=wallSide(p,0,3.7,0),back=wallSide(p,0,-3.7,pi);
+    const front=facade(0,3.7,0),back=facade(0,-3.7,pi);
     trim(front,10);trim(back,10);
-    door(front,-2.346*flip,0);
+    const doorX=-2.346*flip,doorWidth=1.32+.2*(s-.84);
+    door(front,doorX,0).scale.x=doorWidth/s;
+    const dx=doorX*s,dz=4.61*s;
+    const rise=env.height(x,z)-env.height(x+dx*Math.cos(a)+dz*Math.sin(a),z+dz*Math.cos(a)-dx*Math.sin(a));
+    if(rise>.23){
+      box(front,doorX,-.27,.61,2.44*doorWidth/s,.29,.83,0xcdab86,.017);
+      if(rise>.49)box(front,doorX,-.47,.84,2.54*doorWidth/s,.27,1.04,0xc49770,.015);
+    }
     window(front,1.92*flip,1.94,shutter,true);
     window(front,1.867*flip,4.676,shutter);
     if(v!==0) window(front,-2.318*flip,4.676,shutter);
     for(const s of sides){
       window(back,2.37*s,4.615,shutter);
       window(back,2.37*s,1.916,s>0?shutter:null);
-      const end=wallSide(p,5*s,0,s*pi/2);
+      const end=facade(5*s,0,s*pi/2);
       trim(end,7.4);
-      window(end,0,6.91,null);
+      window(end,0,6.1+.81*roofRatio,null);
       window(end,s*1.438,2,shutter);
       window(end,-s*1.169,4.19,null);
     }
     const cx=-2.553*flip;
-    box(p,cx,8.924,-.76,1.041,3.447,.95,0xf2cea0,.053);
-    box(p,cx,10.548,-.76,1.272,.356,1.199,0xffdfad,.053);
-    box(p,cx,10.728,-.76,.84,.065,.701,0x6e4935);
+    box(top,cx,2.824,-.76,1.041,3.447,.95,0xf2cea0,.053);
+    box(top,cx,4.448,-.76,1.272,.356,1.199,0xffdfad,.053);
+    box(top,cx,4.628,-.76,.84,.065,.701,0x6e4935);
     return p;
   }
   function chapelWindow(p,x,y,s){

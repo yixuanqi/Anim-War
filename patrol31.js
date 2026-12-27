@@ -158,6 +158,14 @@ function makePatrol31(){
  function advance(e,dt,day,light){
   if(!e.hp||e.mode==='down'){e.mode='down';e.sees=false;e.speed=e.windup=e.alert=0;return}
   e.cooldown=Math.max(0,e.cooldown-dt);e.heard=Math.max(0,e.heard-dt);
+  // Indoor coordinates are local to the room. Guards can still be seen
+  // from the windows but have no line of sight to the rabbit inside.
+  if(indoors()){
+   e.sees=false;e.windup=0;
+   if(e.mode!=='patrol'&&e.mode!=='search')investigate(e,e.lastX,e.lastZ,.65);
+   if(e.mode==='search')search(e,dt);else patrol(e,dt);
+   return
+  }
   const dx=player.x-e.x,dz=player.z-e.z,d=Math.hypot(dx,dz);
   const yaw=Math.atan2(dx,dz),angle=Math.abs(vAngle(yaw-e.yaw));
   const low=motion.low>.55,run=motion.run>.5&&motion.move>.32;
@@ -230,7 +238,7 @@ function makePatrol31(){
   for(const e of units){
    advance(e,dt,day,light);
    if(!e.hp)continue;
-   separate(e,player,1.12);
+   if(!indoors())separate(e,player,1.12);
    for(const peer of units)if(peer!==e&&peer.hp)separate(e,peer,1.02);
    e.y=floorAt(e.x,e.z)
   }

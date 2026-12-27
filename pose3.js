@@ -12,6 +12,30 @@ function joint(m,a,b,overlap){
   m.scale.y=(line.length()*.5+overlap)/m.userData.rad;
   m.quaternion.setFromUnitVectors(Y,line.normalize());
 }
+function dressArm(arm,shoulder,elbow,hand){
+  const {upper,fore,cuff,paw}=arm;
+  arm.shoulder.copy(shoulder);arm.elbow.copy(elbow);
+  // Keep the sleeve hem a paw's breadth behind the grip even on long reaches.
+  const wrist=hand.clone().lerp(elbow,Math.min(.5,.104/Math.max(.001,hand.distanceTo(elbow))));
+  joint(upper,shoulder,elbow,.111);joint(fore,elbow,wrist,.088);
+  cuff.position.copy(wrist);cuff.quaternion.copy(fore.quaternion);
+  paw.position.copy(hand);paw.quaternion.copy(fore.quaternion);
+}
+// Free arms swing from the shoulder. Driving the paw directly made the elbow
+// flip on the backswing and stretched the sleeves on every running stride.
+function swingArm(arm,shoulder,phase,move,run,low,breath){
+  const s=arm.side;
+  const drive=move*(1-.35*low);
+  const sweep=s*cos(phase-.08),follow=s*cos(phase-.35);
+  const upper=-.155-.24*run-.16*low+drive*sweep*(.43+.34*run);
+  const fore=.31+.62*run+.42*low+drive*follow*(.39+.37*run)+.03*breath;
+  const outward=.141+.018*run+.004*breath;
+  const lower=.082+.012*move-.037*run-.03*low;
+  const a=sqrt(.255*.255-outward*outward),b=sqrt(.266*.266-lower*lower);
+  const elbow=V(s*outward,-a*cos(upper),a*sin(upper)).add(shoulder);
+  const hand=V(s*lower,-b*cos(fore),b*sin(fore)).add(elbow);
+  dressArm(arm,shoulder,elbow,hand)
+}
 const motion={t:0,p:0,run:0,move:0,aim:0,armed:0,low:0,x:0,z:0};
 function pose(dt,state){
   const m=motion;
@@ -39,13 +63,16 @@ function pose(dt,state){
   m.x+=(sin(hero.rotation.y)*forward-cos(hero.rotation.y)*strafe)*advance;
   m.z+=(cos(hero.rotation.y)*forward+sin(hero.rotation.y)*strafe)*advance;
   const t=m.t,phase=m.p*TAU,beat=sin(phase),swing=cos(phase),breath=sin(t*2.72);
+  // The planted interval shortens from .53 to .29 of a stride at speed.
+  // Advance the chest and arms by half that difference, plus a small lead.
+  const armPhase=phase+TAU*(.12*run+.01),counterSwing=cos(armPhase);
   const shift=.02*move*beat, dip=cos(phase*2-.95);
   const hips=.22+L*(.466-.308*low+move*((-.03-.029*dip)+run*(.052-.074*cos(phase*2-1.61))));
   const lean=.012+move*(.07+.235*run)+low*.275+aim*.086;
   torso.position.set(shift,hips+.009*breath,-.045*low-.055*kick);
   torso.rotation.order='YXZ';
   torso.rotation.set(lean-.082*kick-.26*ready*elev+.05*loading,
-    -.16*move*swing*(1-.76*armed)-(kind===2?.402:.277)*aim-.08*armed-.18*low+.19*change-.06*loading,
+    -.16*move*counterSwing*(carry?1-.76*armed:1)-(kind===2?.402:.277)*aim-(carry?.08*armed:0)-.18*low+.19*change-.06*loading,
     -.045*move*beat-.008*breath+.064*state.turn+.052*move*strafe);
   jacket.scale.y=1 + .008*breath;
   gear.tail.position.y=.028-.018*q+.014*breath+.019*dip*move;
@@ -55,7 +82,7 @@ function pose(dt,state){
   scarf.position.y=.829*H;
   head.rotation.order='YXZ';
   head.rotation.set(-.66*lean+.021*sin(2.72*t-.5)+aim*.088+.023*move*dip-.64*ready*elev+.204*loading-.044*kick,
-    .13*sin(t*.96)*(1-move)*(1-aim)+.093*move*swing+(kind===2?.387:.262)*aim+.063*armed+.17*state.turn,
+    .13*sin(t*.96)*(1-move)*(1-aim)+.093*move*counterSwing+(kind===2?.387:.262)*aim+(carry?.063*armed:0)+.17*state.turn,
     -.035*cos(t*1.3)*(1-move)+.027*beat*move+.13*aim-.08*loading);
   for(let i=0;i<2;i++){
     const s=i*2-1;
@@ -72,7 +99,7 @@ function pose(dt,state){
   for(const {side:s,thigh,calf,foot} of legs){
     const u=(m.p+(s===1?.5:0))%1, support=.53-run*.24;
     const f=clamp((u-support)/(1-support),0,1), lift=sin(PI*f);
-    const z= u<support ? stride*(support*.5-u) : stride*(-.5*support*cos(PI*f)-(.051+.036*run)*sin(TAU*f));
+    const z=move*stride*(u<support ? support*.5-u : -.5*support*cos(PI*f)-(.051+.036*run)*sin(TAU*f));
     const tilt=move*lift*(.32+.81*run+.43*cos(PI*f)) + low*(s<0?.82:0)*(1-move);
     const ankle=V(s*(.167*W+.039*low+.027*aim+.032*sideStep*move)-.49*z*strafe,.207+move*lift*L*(.124+run*(.14+.087*cos(PI*f)))+.109*low*(s<0?1:0)*(1-move),
       .069*s*aim+z*forward+low*L*(1-move)*(s>0?.308:-.265));
@@ -164,13 +191,24 @@ function pose(dt,state){
     mag.rotation.x+=magStow*.48
    }
   }
-  for(const {side:s,upper,fore,cuff,paw} of arms){
+  for(const arm of arms){
+    const {side:s}=arm;
     const shoulder=V(.309*s*W,.658*H-(s<0?.062*aim:0),.006);
     const trigger=s<0;
-    const grip=fwd(trigger?V(-.049,pistol?-.046:-.034,0):pistol?V(.095,-.043,.078):V(.059,-.047,kind===2?.295:.337));
-    const swingZ=s*move*swing*(.241+.178*run);
-    const hand=V(s*(.473-.03*run)*W,.14*H+move*(.084+.12*run)+Math.abs(swingZ)*.37,.064+swingZ+.17*move*run);
-    hand.lerp(grip,!carry?0:trigger?1:Math.max(armed,aim)*(1-change));
+    const contact=!carry?0:trigger?1:ramp(Math.max(armed,aim),.1,.69)*(1-change)*(pistol?1-run:1);
+    if(contact<1)swingArm(arm,shoulder,armPhase,move,run,low,breath);
+    if(panel==='captured31'){
+     const up=sm(0,.78,low);
+     const hand=arm.paw.position.clone().lerp(V(s*.723,.91,-.045),up);
+     const elbow=arm.elbow.clone().lerp(bend(shoulder,hand,V(s,-1,-.22),.279),up);
+     dressArm(arm,shoulder,elbow,hand);continue
+    }
+    if(!contact)continue;
+    // The support paw stays on the stock when moving. Let its shoulder roll
+    // forward as the gun comes up, then release only for a draw or reload.
+    if(!trigger)shoulder.addScaledVector(V(-.062,-.011,.145),contact);
+    const hand=fwd(trigger?V(-.049,pistol?-.046:-.034,0):pistol?V(.158,-.106,.081):V(.117,-.066,kind===2?.181:.212));
+    if(contact<1)hand.lerp(arm.paw.position,1-contact);
     if(!trigger&&reload>=0){
      const mag=k.mags[kind].mag;
      const gripMag=mag.position.clone().multiply(k.models[kind].scale).add(V(.082,-.055,0));
@@ -181,12 +219,12 @@ function pose(dt,state){
      const pull=V(-.203,.091+.1*boltLift,.114-.139*boltPull);
      hand.lerp(fwd(pull),peak(bolt,0,.136,.868,1))
     }
-    if(panel==='captured31')hand.lerp(V(s*.723,.91,-.045),sm(0,.78,low));
-    const elbow=bend(shoulder,hand,V(s*(.59+.43*armed),-.95-.63*armed,-.63+.57*armed),.285*(1-.12*q));
-    if(trigger&&!pistol)elbow.lerp(V(-.48*W,.26*H,.145),ready);
-    const wrist=hand.clone().lerp(elbow,.35);
-    joint(upper,shoulder,elbow,.111);joint(fore,elbow,wrist,.088);
-    cuff.position.copy(wrist);cuff.quaternion.copy(fore.quaternion);
-    paw.position.copy(hand);paw.quaternion.copy(fore.quaternion);
+    const elbow=bend(shoulder,hand,V(s*1.17,-1.18,.32),.295);
+    if(!trigger){
+     // Guide the support sleeve around the bulky jacket instead of through it.
+     elbow.z=Math.max(elbow.z,.36*(1-ramp(elbow.x,.14,.46)));
+     if(contact<1)elbow.lerp(arm.elbow,1-contact)
+    }
+    dressArm(arm,shoulder,elbow,hand);
   }
 }

@@ -51,14 +51,14 @@ function makeCookfire(parent,pos,indoor=false){
 }
 function prepareCountry(){
  const add=(o)=>{o.id=o.id||'field'+outsideStops.length;o.y??=land(o.fx,o.fz);outsideStops.push(o);return o};
- for(const [index,{x,z,a,s,v}] of farmSites.entries()){
+ for(const [index,{x,z,a,s,v,sy,paneScale}] of farmSites.entries()){
   const point=(dx,dz)=>({x:x+s*(dx*cos(a)+dz*sin(a)),z:z+s*(dz*cos(a)-dx*sin(a))});
   const flip=v%3===1?-1:1,p=point(-2.346*flip,4.18),q=point(-2.346*flip,5.68);
   const [xx,zz]=displace(q.x,q.z);
-  add({id:'home'+index,kind:'door',index,x:xx,z:zz,fx:p.x,fz:p.z,y:land(x,z)+2.95*s,label:houseNames[index],verb:'进入',reach:2.45});
+  add({id:'home'+index,kind:'door',index,x:xx,z:zz,fx:p.x,fz:p.z,y:land(x,z)+3.12*sy,label:houseNames[index],verb:'进入',reach:2.45});
   for(const [dx,dy,dz,angle] of [[1.92*flip,1.94,3.927,0],[1.867*flip,4.676,3.927,0],[2.37,1.916,-3.927,PI],[-5.227,2,-1.438,-PI/2],[5.227,2,-1.438,PI/2]]){
    const pos=point(dx,dz),mat=new T.MeshBasicMaterial({color:0xffcd76,transparent:true,opacity:0,depthWrite:false,fog:true});
-   const w=new T.Mesh(new T.PlaneGeometry(1.18*s,1.35*s),mat);w.position.set(pos.x,land(x,z)+dy*s,pos.z);
+   const w=new T.Mesh(new T.PlaneGeometry(1.18*paneScale,1.35*sy),mat);w.position.set(pos.x,land(x,z)+dy*sy,pos.z);
    w.rotation.y=a+angle;scene.add(w);windowglows.push(w)
   }
  }
@@ -119,7 +119,8 @@ function setupRooms(){
 function refreshScene(){
  const inside=indoors();
  for(const n of outdoors)n.visible=!inside;
- houseRoot.visible=inside;
+ houseRoot.visible=inside;cutawayEnabled.value=!inside;
+ room.windows.invalidate();
  scene.fog=inside?null:savedFog;
  document.body.classList.toggle('inside',inside);
  if(!inside){roomLight.intensity=0;return}
@@ -133,6 +134,11 @@ function refreshScene(){
   }
  }
 }
+function villageFrame(hour,observer){
+ const day=sm(5,8,hour)*(1-sm(17,20,hour));
+ for(const w of windowglows){w.visible=day<.98;w.material.opacity=(1-day)*.87}
+ for(const o of props2)o.g.visible=!combat.range&&sq(o.s.fx-observer.x)+sq(o.s.fz-observer.z)<920&&!!loadOf(contents(o.s));
+}
 function cottageFrame(hour,t){
  const inside=indoors(),day=sm(5,8,hour)*(1-sm(17,20,hour));
  if(inside){
@@ -142,10 +148,7 @@ function cottageFrame(hour,t){
   roomLight.intensity=.52-.25*day;
   let empty={};for(const s of insideStops)if(s.loot)empty[s.kind]=+!loadOf(contents(s));
   room.update(hour,burnLeft(roomFire)>0,life.room,t,empty);
- }else{
-  for(const w of windowglows){w.visible=day<.98;w.material.opacity=(1-day)*.87}
-  for(const o of props2){o.g.visible=!combat.range&&sq(o.s.fx-player.x)+sq(o.s.fz-player.z)<920&&!!loadOf(contents(o.s))}
- }
+ }else villageFrame(hour,player);
  let nearest=24;emberLamp.intensity=0;
  for(const f of activeFires){
   if(f.indoor!==inside)continue;

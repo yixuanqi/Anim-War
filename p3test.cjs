@@ -62,6 +62,8 @@ function context(){
  class Renderer{
   constructor(){this.shadowMap={};this.domElement={width,height}}
   setSize(){}setPixelRatio(){}
+  setRenderTarget(target){this.target=target}
+  getRenderTarget(){return this.target||null}
   render(scene,camera){
    ++count;scene.updateMatrixWorld();camera.updateMatrixWorld();
    finite(camera.projectionMatrix.elements,'projection');finite(camera.matrixWorld.elements,'camera');

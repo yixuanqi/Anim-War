@@ -115,13 +115,14 @@ function initArmory(){
  // Another instance of the appropriate long arm shares GPU geometry with the
  // animated version. A holstered sidearm peeks out below the pack.
  const belt=kit.belt=group(torso);
- const caseAt=kit.caseAt=V(-.397,.083,-.111);
+ // Seat the holster behind the hip to leave the sleeve a clear swing path.
+ const caseAt=kit.caseAt=V(-.301,.072,-.263);
  const holster=group(belt,...caseAt.toArray());
- holster.rotation.order='YXZ';holster.rotation.x=1.68;holster.rotation.z=PI*.5;
+ holster.rotation.set(1.68,-.79,PI*.5,'YXZ');
  box(holster,hide,0,.068,.172,.206,.265,.397,.061,.01);
  box(holster,wood,0,.068,.051,.224,.28,.068,.024,.007);
  oval(holster,brass,0,.212,.066,.029,.011,.029,.004);
- const pocket=group(belt,.305,.112,.205);
+ const pocket=group(belt,.273,.092,.224);
  pocket.rotation.y=.81;
  box(pocket,hide,0,0,0,.222,.192,.11,.036,.008);
  box(pocket,wood,0,.038,.04,.238,.101,.062,.021,.006);

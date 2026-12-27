@@ -55,9 +55,13 @@ function addTree(x,z,s,kind='oak'){
  if(s>.7)flora.flowers(x+.56,z+.25,.84,rand()<.6?0:1)
 }
 function house(x,z,a,s,v){
- farmSites.push({x,z,a,s,v});buildings.house(x,z,a,s,v);
- solid(x,z,10.2*s,7.6*s,a,8.3*s);
- for(const k of [-3,3]){const px=x+k*s*cos(a)+4.13*s*sin(a),pz=z+4.13*s*cos(a)-k*s*sin(a);
+ // Lots vary in width, but a helmet and ears have to fit every doorway.
+ // Keep the street, collision footprint and saved door coordinates unchanged.
+ const sy=1.24+.24*(s-.84),paneScale=Math.min(1.12,1.21*s);
+ const farm={x,z,a,s,v,sy,paneScale};
+ farmSites.push(farm);buildings.house(farm);
+ solid(x,z,10.2*s,7.6*s,a,6.1*sy+2.2*s);
+ for(const k of [-4.38,4.38]){const px=x+k*s*cos(a)+4.13*s*sin(a),pz=z+4.13*s*cos(a)-k*s*sin(a);
   flora.bush(px,pz,.64*s);flora.flowers(px+.4,pz+.61,s,v%3)}
 }
 function construct(){
@@ -102,7 +106,7 @@ function construct(){
  fence(-4.03,24,-4.03,-8,3);fence(-4.03,-8,-33,-8);fence(-24,24,-4.03,24);
  fence(-36,-9,-36,8,1);fence(10,11.1,9.9,33.1,3);fence(26.5,-11,26.5,-8);
  fence(-4,-62,-17,-68);fence(-38,-57,-48,-57);
- for(const a of [[-6.6,-18.3,1.05,'poplar'],[-3.6,-20,.86,'poplar'],[10.8,8.5,1.22],[19,-12,1.05],[26,6,.72],[-39,-24,1.08],[0,-37,.81],[17,-37,.84],[-14,-54,1.1],[-6,-55,.87,'poplar'],[35,-69,1.28],[3,-88,1.04,'poplar'],[21,-83.3,.96,'poplar'],[-13,31,1.14],[-7,29,.9,'apple'],[7.7,25.8,1.06],[33,9,1.13],[-46,-42,.89],[36,-39,.86],[-33,-29,.85,'apple']])addTree(...a);
+ for(const a of [[-6.6,-18.3,1.05,'poplar'],[-3.6,-20,.86,'poplar'],[10.8,8.5,1.22],[21.55,-10.1,1.05],[26,6,.72],[-39,-24,1.08],[0,-37,.81],[17,-37,.84],[-14,-54,1.1],[-6,-55,.87,'poplar'],[35,-69,1.28],[3,-88,1.04,'poplar'],[21,-83.3,.96,'poplar'],[-13,31,1.14],[-7,29,.9,'apple'],[7.7,25.8,1.06],[33,9,1.13],[-46,-42,.89],[36,-39,.86],[-33,-29,.85,'apple']])addTree(...a);
  for(let i=0;i<4;i++)for(let j=0;j<4;j++){
   const x=22.5+i*5.35,z=-12.59-j*5.27;
   if(pathDist(x,z)>.86)addTree(x,z,rr(.79,1.07),'apple')

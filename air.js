@@ -14,7 +14,7 @@ function heavens(){
     gl_FragColor=vec4(air,1.);
   }`
  }));globe.renderOrder=-5;
- scene.add(globe);moving.push(()=>globe.position.copy(camera.position));
+ scene.add(globe);moving.push((t,dt,eye=camera)=>globe.position.copy(eye.position));
  for(let j=0;j<3;j++){
   const pts=[],ids=[],colors=[];
   const top=new T.Color([0x9ad4dd,0x86c8d2,0x70b6ba][j]),bot=new T.Color(0xe1e9ad);
@@ -84,7 +84,7 @@ function wheat(){
  const texture=new T.CanvasTexture(sheet);texture.generateMipmaps=true;
  const mat=new T.MeshBasicMaterial({map:texture,alphaTest:.42,vertexColors:true,side:T.DoubleSide});
  const clock={value:0},foot={value:V()};
- moving.push(t=>{clock.value=t;foot.value.copy(hero.position)});
+ moving.push(t=>{clock.value=t;if(indoors())foot.value.set(500,0,500);else foot.value.copy(hero.position)});
  mat.onBeforeCompile=s=>{
   s.uniforms.uT=clock;s.uniforms.uPos=foot;
   s.vertexShader='uniform float uT;uniform vec3 uPos;\n'+s.vertexShader.replace('#include <begin_vertex>',`vec3 transformed=vec3(position);

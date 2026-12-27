@@ -4,8 +4,7 @@ const locked=()=>!!(task||panel||guideUp||dressing);
 const gapTo=s=>Math.hypot(s.x-player.x,s.z-player.z);
 const walkable=(x,z)=>indoors()?room.collide(x,z):displace(x,z);
 function still(){
- if(!combat.range&&locked())clearSight();
- down.clear();releasePad();moves.clear();motion.move=motion.run=0;
+ releaseInput();motion.move=motion.run=0;
 }
 function toSite(s){
  if(combat.range)return;
@@ -64,8 +63,9 @@ function taskStart(kind,seconds,text,stop,item,done,more={}){
  if((kind==='wait'||kind==='sleep')&&fieldDanger31()){
   panelClose();say('附近有追兵，脱离搜索后才能休息或等待。');return
  }
+ const fromBag=panel==='bag';
  panelClose();routePlan=null;still();awake();params.crouch=false;updateToggles();
- task={kind,seconds,text,stop,item,done,t:0,u:0,...more};
+ task={kind,seconds,text,stop,item,done,t:0,u:0,fromBag,...more};
  if(stop)task.bearing=Math.atan2(stop.fx-player.x,stop.fz-player.z);
  document.body.classList.add('busy');
  $('#doing').textContent=text;$('#progress').style.width='0%';
@@ -148,7 +148,7 @@ function animateCharacter(){
  if(indoors()){
   if(dressing)hero.rotation.y=player.heading+roomLook()-rig.rot;
   else if(isBag||['eat','drink','bandage'].includes(k)){
-   const turn=isBag?1:sm(0,.19,a.u)*(1-sm(.81,1,a.u));
+   const turn=isBag?1:(a.fromBag?1:sm(0,.19,a.u))*(1-sm(.81,1,a.u));
    hero.rotation.y=player.heading+vAngle(roomLook()+.47-player.heading)*turn
   }
  }

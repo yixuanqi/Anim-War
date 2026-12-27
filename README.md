@@ -1,10 +1,12 @@
 # Anim-War · 归途
 
-P3.1「敌后乡村」是一款 Three.js 第三人称游戏。你扮演一名与部队失散的兔子士兵，从风车麦田出发，越过巡逻线，到双溪桥北岸寻找水井和落脚的农舍。沿途可以搜寻物资、生火做饭、换装和休息。
+P3.1.1「敌后乡村」是一款 Three.js 第三人称游戏。你扮演一名与部队失散的兔子士兵，从风车麦田出发，越过巡逻线，到双溪桥北岸寻找水井和落脚的农舍。沿途可以搜寻物资、生火做饭、换装和休息。
 
-[在线试玩 P3.1](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
+[在线试玩 P3.1.1](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.1.1) · [下载原始 P3.0 单文件](Homebound-Rabbit-P3.0.html)
 
 保留 P3.0.1 的居中第三人称跟随镜头，拖动画面转向，瞄准沿画面中心放大。新旅程从乡村开始，兔兵已持步枪。读入旧存档后如果枪还背在身上，按 V 或点步枪图标拔枪。
+
+P3.1.1 沿用 P3.1 存档。兔兵走跑时会交替摆臂，包扎时会托住受伤的前臂。村里的农舍加高了门框和楼层。靠近壁炉两侧的窗户可以观察这座农舍后方的实景和经过的巡逻兵。
 
 ## 穿过巡逻线
 
@@ -42,6 +44,8 @@ Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.ht
 | V / E / I | 旅程中收放武器 / 互动 / 背包 |
 | M / T | 乡间地图 / 时间与旅程 |
 
+持枪时在画面上按住鼠标右键瞄准，移动鼠标转向，点左键射击。松开右键或按 Esc 退出瞄准。浏览器不允许锁定指针时会切换为窗口内拖动，遇到屏幕边缘可松开再按。也可以按 X 切换瞄准。
+
 触屏上用左侧摇杆移动，拖动画面转动视角，点右侧按钮瞄准、射击或换弹。
 
 ## 校验与回归
@@ -50,6 +54,9 @@ Windows 可运行 `py -3 build3.py`。用浏览器打开生成的 `dist/index.ht
 
 ```sh
 node p3-release.cjs dist/index.html
+node posetest.cjs --source
+node mouse-test.cjs --source
+node window-test.cjs --source
 node p3test.cjs --fps=30
 node p3test.cjs --mobile --legacy --fps=8
 node field31test.cjs --fps=15
@@ -57,7 +64,9 @@ node field31test.cjs --mobile --fps=8 --surrender
 node field31test.cjs --release --file=dist/index.html --fps=15
 ```
 
-第一条命令检查构建产物与已记录的发布版本是否一致。当前应显示 `P3.1 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。
+第一条命令检查构建产物与已记录的发布版本是否一致。当前应显示 `P3.1.1 OK`。省略文件参数时，校验根目录中保留的 P3.0 原版。
+
+`posetest.cjs` 检查手脚相位、关节连接和包扎动作。`mouse-test.cjs` 模拟浏览器的按键顺序、锁定与失焦，检查瞄准、开火和界面状态。`window-test.cjs` 检查 13 座农舍的门窗、室内外切换和窗外巡逻。
 
 `p3test.cjs` 隔离巡逻兵后检查镜头居中、准星与命中点、三种武器、靶场计分、农舍搜寻、烹饪、睡眠和冷启动。可用 `node p3test.cjs --source` 直接测试源码，或用 `node p3test.cjs --release` 测试原始单文件。
 
@@ -73,7 +82,7 @@ node field31test.cjs --release --file=dist/index.html --fps=15
 | --- | --- |
 | 游戏启动与帧循环 | `travel3.js`、`controls3.js` |
 | 兔兵、换装与动作 | `rabbit.js`、`closet3.js`、`pose3.js`、`gestures.js` |
-| 乡村、农舍与昼夜 | `world.js`、`village.js`、`houses.js`、`room.js`、`daylight.js` |
+| 乡村、农舍与昼夜 | `world.js`、`village.js`、`houses.js`、`room.js`、`windows.js`、`daylight.js` |
 | 生存、物资与交互 | `survival3.js`、`camps3.js`、`journey3.js`、`menus3.js` |
 | 武器、靶场与音效 | `armory.js`、`marksman.js`、`rangeprops.js`、`shotfx.js`、`combat3.js` |
 | 灰狼、巡逻、交战与俘虏 | `sentry31.js`、`patrol31.js`、`field31.js`、`field31.html`、`field31.css` |
