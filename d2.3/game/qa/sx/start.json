@@ -1,0 +1,195 @@
+{
+  "sha256": "3ae5ab864451cfcee5c8883fd2bea375ee326e6d5b556fb8a3591a4ec95bd8ea",
+  "tests": {
+    "01": true,
+    "no rifle after reload": true,
+    "wet but unseen": true,
+    "dry": true,
+    "rise and climb": true,
+    "replay": true,
+    "exposed standing": true,
+    "corrupt active": true,
+    "recover on next save": true,
+    "quota": true,
+    "no dead retry": true,
+    "incompatible preserved": true,
+    "west window in/out": true,
+    "one note": true,
+    "coat": true,
+    "no duplicate food": true,
+    "alert interrupts wait before injury": true,
+    "dive releases alert hold": true,
+    "west road all the way to fence": true,
+    "east edge": true,
+    "end with no kill": true,
+    "clerk checks scale and returns": true,
+    "sentinels": true,
+    "touchStand": true,
+    "touchDrop": true,
+    "touchPause": true
+  },
+  "details": {
+    "dry": [
+      7.125190007719096,
+      29.76497719437949
+    ],
+    "rise and climb": [
+      8.532941985861557,
+      21.310714276824687,
+      52
+    ],
+    "replay": {
+      "tape": [
+        [
+          0,
+          "KeyZ",
+          true
+        ],
+        [
+          0,
+          "KeyZ",
+          false
+        ],
+        [
+          27,
+          "KeyW",
+          true
+        ],
+        [
+          161,
+          "KeyW",
+          false
+        ],
+        [
+          161,
+          "look",
+          -87,
+          24
+        ],
+        [
+          161,
+          "KeyQ",
+          true
+        ],
+        [
+          161,
+          "KeyQ",
+          false
+        ]
+      ],
+      "stop": 205
+    },
+    "exposed standing": [
+      {
+        "tick": 78,
+        "time": 940.8666666666667,
+        "type": "notice",
+        "detail": "man"
+      },
+      {
+        "tick": 78,
+        "time": 940.8666666666667,
+        "type": "grainDown",
+        "detail": "man"
+      },
+      {
+        "tick": 81,
+        "time": 940.9,
+        "type": "grain",
+        "detail": 1
+      },
+      {
+        "tick": 89,
+        "time": 940.9888888888889,
+        "type": "shot",
+        "detail": {
+          "who": "guard",
+          "hit": true
+        }
+      },
+      {
+        "tick": 89,
+        "time": 940.9888888888889,
+        "type": "hurt",
+        "detail": {
+          "hp": 9.169666666666654,
+          "from": "guard"
+        }
+      }
+    ],
+    "west window in/out": [
+      -20.76,
+      -23.28
+    ],
+    "alert interrupts wait before injury": 1,
+    "clerk checks scale and returns": [
+      [
+        0,
+        15,
+        0
+      ],
+      [
+        1,
+        20,
+        2.3
+      ],
+      [
+        8,
+        -8.2,
+        -8.5
+      ],
+      [
+        12,
+        0.6,
+        -4.8
+      ],
+      [
+        0,
+        15.1,
+        0.1
+      ],
+      [
+        4,
+        9.1,
+        1.8
+      ],
+      [
+        8,
+        -8.2,
+        -8.5
+      ],
+      [
+        13,
+        10.7,
+        5.2
+      ],
+      [
+        1,
+        19.9,
+        2.3
+      ],
+      [
+        6,
+        -3.1,
+        -5
+      ],
+      [
+        10,
+        -9.5,
+        -7.8
+      ],
+      [
+        0,
+        15.1,
+        0.2
+      ],
+      [
+        0,
+        15.1,
+        0.2
+      ]
+    ]
+  },
+  "errors": [],
+  "failures": []
+}

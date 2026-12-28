@@ -1,0 +1,4013 @@
+{
+ "sha256": "3ae5ab864451cfcee5c8883fd2bea375ee326e6d5b556fb8a3591a4ec95bd8ea",
+ "browser": "159.0.8154.113",
+ "pageErrors": [],
+ "stepHz": 30,
+ "marks": [
+  5370,
+  5700,
+  6150,
+  6990,
+  10770,
+  10800,
+  11100,
+  11610
+ ],
+ "scenarios": [
+  {
+   "id": "normal/normalSpeed",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": 10800,
+   "gone": 11136,
+   "summaries": [
+    {
+     "tick": 5370,
+     "door": [
+      "shut",
+      -12,
+      0,
+      false,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       -0.05362416999539657,
+       -10.999825747234125,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       0.46213379089033524,
+       2.1063446600039404,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -6.382948910777524,
+       4.424631533073007,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -2.7088924406882198,
+       2.1715825054645554,
+       80,
+       "duty",
+       "捆扎车粮",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       -8.173198140865482,
+       -8.494611784911834,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.8,
+       4.6,
+       25,
+       "duty",
+       "候送",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": []
+    },
+    {
+     "tick": 5700,
+     "door": [
+      "shut",
+      -11.879230769230775,
+      0,
+      false,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       7.880379826872587,
+       -6.096796109741008,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       -1.560653164152249,
+       2.13723918430057,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -10.895549646409785,
+       -0.6622569658790994,
+       80,
+       "duty",
+       "卸下门板",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -10.812214933205416,
+       0.8115179138455813,
+       80,
+       "duty",
+       "托住门沿",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       -9.255815170771571,
+       -8.571350373651736,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.8,
+       4.6,
+       25,
+       "duty",
+       "候送",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ]
+     ]
+    },
+    {
+     "tick": 6150,
+     "door": [
+      "carry",
+      -4.133586305513535,
+      5.230391332622338,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.592761223701652,
+       1.8105825369980657,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.0405036161638246,
+       2.1015793839457375,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -4.154411733466237,
+       3.3806916034778896,
+       80,
+       "duty",
+       "送绒生到棚下",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -4.1650666035815735,
+       7.030612672287706,
+       80,
+       "duty",
+       "送绒生到棚下",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       7.2220537697671245,
+       -1.3636776576951708,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.133586305513535,
+       5.230391332622338,
+       25,
+       "duty",
+       "门板担架",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ]
+     ]
+    },
+    {
+     "tick": 6990,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       10.3913740468681,
+       6.1412011990600766,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       0.45916911011371386,
+       2.1062245307214,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -2.487958806803115,
+       2.3947447903287777,
+       80,
+       "duty",
+       "捆扎车粮",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       16.560848847990354,
+       0.8121070150835832,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ]
+     ]
+    },
+    {
+     "tick": 10770,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.058753596627307,
+       3.1337515110923055,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       1.7362870572345366,
+       2.1966932296496653,
+       80,
+       "duty",
+       "登车等大栎",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -3.7964069527393063,
+       1.9519748419651517,
+       80,
+       "duty",
+       "等车长",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ]
+     ]
+    },
+    {
+     "tick": 10800,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "depart",
+      12,
+      0.0013888888888888887,
+      3.9751947467816843e-7,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.058753596627307,
+       3.1337515110923055,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       1.9010794816016268,
+       0.5410878691529677,
+       80,
+       "duty",
+       "开车出院",
+       true,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -2.898810976048265,
+       0.34834038003441775,
+       80,
+       "duty",
+       "押车北上",
+       true,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10800,
+       "depart",
+       12
+      ]
+     ]
+    },
+    {
+     "tick": 11100,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "depart",
+      12,
+      29.91138888888872,
+      6.2,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.967505806276735,
+       7.832004860217761,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       31.811388888888718,
+       6.74,
+       80,
+       "duty",
+       "开车出院",
+       true,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       27.01138888888872,
+       6.55,
+       80,
+       "duty",
+       "押车北上",
+       true,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10800,
+       "depart",
+       12
+      ]
+     ]
+    },
+    {
+     "tick": 11610,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "gone",
+      12,
+      34.051388888888724,
+      6.2,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.027993146697534,
+       3.139805900923551,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       35.95138888888872,
+       6.74,
+       80,
+       "duty",
+       "开车出院",
+       true,
+       true,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       31.151388888888725,
+       6.55,
+       80,
+       "duty",
+       "押车北上",
+       true,
+       true,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10800,
+       "depart",
+       12
+      ],
+      [
+       11136,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "normal/oneWait",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [
+    2700
+   ],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": 10800,
+   "gone": 11136,
+   "summaries": []
+  },
+  {
+   "id": "normal/segmented",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [
+    2700,
+    5400,
+    5544,
+    5773,
+    6089,
+    8790,
+    10800,
+    11136
+   ],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": 10800,
+   "gone": 11136,
+   "summaries": []
+  },
+  {
+   "id": "normal/resume",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": 10800,
+   "gone": 11136,
+   "summaries": []
+  },
+  {
+   "id": "delayed/normalSpeed",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [],
+   "hammer": 5814,
+   "detached": 6043,
+   "safe": 6851,
+   "departure": 11040,
+   "gone": 11376,
+   "summaries": [
+    {
+     "tick": 5370,
+     "door": [
+      "shut",
+      -12,
+      0,
+      false,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       -0.05362416999539657,
+       -10.999825747234125,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       0.46213379089033524,
+       2.1063446600039404,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -6.382948910777524,
+       4.424631533073007,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -2.7088924406882198,
+       2.1715825054645554,
+       80,
+       "duty",
+       "捆扎车粮",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       -8.173198140865482,
+       -8.494611784911834,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.8,
+       4.6,
+       25,
+       "duty",
+       "候送",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": []
+    },
+    {
+     "tick": 5700,
+     "door": [
+      "shut",
+      -12,
+      0,
+      false,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       7.880379826872587,
+       -6.096796109741008,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       -1.560653164152249,
+       2.13723918430057,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -7.5375463278317945,
+       3.0199309767083973,
+       80,
+       "duty",
+       "敲平铁钉",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -4.441326904605689,
+       1.8808100755322201,
+       80,
+       "duty",
+       "托住门沿",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       -9.255815170771571,
+       -8.571350373651736,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.8,
+       4.6,
+       25,
+       "duty",
+       "候送",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ]
+     ]
+    },
+    {
+     "tick": 6150,
+     "door": [
+      "carry",
+      -7.557027558301844,
+      2.3473664710144777,
+      false,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.592761223701652,
+       1.8105825369980657,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.0405036161638246,
+       2.1015793839457375,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -7.561673874919145,
+       0.513570191007446,
+       80,
+       "duty",
+       "抬门接绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -7.573031537761438,
+       4.164290395434703,
+       80,
+       "duty",
+       "抬门接绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       7.2220537697671245,
+       -1.3636776576951708,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.8,
+       4.6,
+       25,
+       "duty",
+       "候送",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "tick": 6990,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       10.3913740468681,
+       6.1412011990600766,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       0.45916911011371386,
+       2.1062245307214,
+       80,
+       "duty",
+       "检修车轮",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -0.2802537760708202,
+       7.189571197515693,
+       80,
+       "duty",
+       "捆扎车粮",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       16.560848847990354,
+       0.8121070150835832,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ]
+     ]
+    },
+    {
+     "tick": 10770,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.058753596627307,
+       3.1337515110923055,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       1.7362870572345366,
+       2.1966932296496653,
+       80,
+       "duty",
+       "登车等大栎",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -3.7964069527393063,
+       1.9519748419651517,
+       80,
+       "search",
+       "等车长",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ]
+     ]
+    },
+    {
+     "tick": 10800,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.058753596627307,
+       3.1337515110923055,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       1.7362870572345366,
+       2.1966932296496653,
+       80,
+       "duty",
+       "登车等大栎",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -3.7964069527393063,
+       1.9519748419651517,
+       80,
+       "search",
+       "等车长",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ]
+     ]
+    },
+    {
+     "tick": 11100,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "depart",
+      12,
+      2.6263888888888896,
+      1.1596048031260588,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       8.837516015068305,
+       1.4706960810970715,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       3.7891791497743417,
+       2.7563260715977798,
+       80,
+       "duty",
+       "开车出院",
+       true,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       0.12754427946406327,
+       -0.35309993275219137,
+       80,
+       "duty",
+       "押车北上",
+       true,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ],
+      [
+       11040,
+       "resume",
+       "oak"
+      ],
+      [
+       11040,
+       "depart",
+       12
+      ]
+     ]
+    },
+    {
+     "tick": 11610,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "gone",
+      12,
+      34.051388888888724,
+      6.2,
+      false
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       8.645426789924684,
+       -0.1956322023010488,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       35.95138888888872,
+       6.74,
+       80,
+       "duty",
+       "开车出院",
+       true,
+       true,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       31.151388888888725,
+       6.55,
+       80,
+       "duty",
+       "押车北上",
+       true,
+       true,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ],
+      [
+       11040,
+       "resume",
+       "oak"
+      ],
+      [
+       11040,
+       "depart",
+       12
+      ],
+      [
+       11376,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delayed/oneWait",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [
+    2700
+   ],
+   "hammer": 5814,
+   "detached": 6043,
+   "safe": 6851,
+   "departure": 11040,
+   "gone": 11376,
+   "summaries": []
+  },
+  {
+   "id": "delayed/segmented",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [
+    2700,
+    5814,
+    6043,
+    6359,
+    9060,
+    11376
+   ],
+   "hammer": 5814,
+   "detached": 6043,
+   "safe": 6851,
+   "departure": 11040,
+   "gone": 11376,
+   "summaries": []
+  },
+  {
+   "id": "delayed/resume",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [],
+   "hammer": 5814,
+   "detached": 6043,
+   "safe": 6851,
+   "departure": 11040,
+   "gone": 11376,
+   "summaries": []
+  },
+  {
+   "id": "noDriver/normalSpeed",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": null,
+   "gone": null,
+   "summaries": [
+    {
+     "tick": 5370,
+     "door": [
+      "shut",
+      -12,
+      0,
+      false,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       -0.05362416999539657,
+       -10.999825747234125,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -6.382948910777524,
+       4.424631533073007,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -2.7088924406882198,
+       2.1715825054645554,
+       80,
+       "duty",
+       "捆扎车粮",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       -8.173198140865482,
+       -8.494611784911834,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.8,
+       4.6,
+       25,
+       "duty",
+       "候送",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": []
+    },
+    {
+     "tick": 5700,
+     "door": [
+      "shut",
+      -11.879230769230775,
+      0,
+      false,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       7.880379826872587,
+       -6.096796109741008,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -10.895549646409785,
+       -0.6622569658790994,
+       80,
+       "duty",
+       "卸下门板",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -10.812214933205416,
+       0.8115179138455813,
+       80,
+       "duty",
+       "托住门沿",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       -9.255815170771571,
+       -8.571350373651736,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.8,
+       4.6,
+       25,
+       "duty",
+       "候送",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ]
+     ]
+    },
+    {
+     "tick": 6150,
+     "door": [
+      "carry",
+      -4.133586305513535,
+      5.230391332622338,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.592761223701652,
+       1.8105825369980657,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       -4.154411733466237,
+       3.3806916034778896,
+       80,
+       "duty",
+       "送绒生到棚下",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -4.1650666035815735,
+       7.030612672287706,
+       80,
+       "duty",
+       "送绒生到棚下",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       7.2220537697671245,
+       -1.3636776576951708,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       -4.133586305513535,
+       5.230391332622338,
+       25,
+       "duty",
+       "门板担架",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ]
+     ]
+    },
+    {
+     "tick": 6990,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       10.3913740468681,
+       6.1412011990600766,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -2.487958806803115,
+       2.3947447903287777,
+       80,
+       "duty",
+       "捆扎车粮",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       16.560848847990354,
+       0.8121070150835832,
+       80,
+       "duty",
+       "过秤盖章",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ]
+     ]
+    },
+    {
+     "tick": 10770,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.058753596627307,
+       3.1337515110923055,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -3.7964069527393063,
+       1.9519748419651517,
+       80,
+       "duty",
+       "等车长",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ]
+     ]
+    },
+    {
+     "tick": 10800,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       9.058753596627307,
+       3.1337515110923055,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -3.7964069527393063,
+       1.9519748419651517,
+       80,
+       "duty",
+       "等车长",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ]
+     ]
+    },
+    {
+     "tick": 11100,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       8.18395398368513,
+       -4.413049096779494,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -3.7964069527393063,
+       1.9519748419651517,
+       80,
+       "duty",
+       "等车长",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ]
+     ]
+    },
+    {
+     "tick": 11610,
+     "door": [
+      "bed",
+      2.593026923209164,
+      11.593403846278939,
+      true,
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     "truck": [
+      "parked",
+      12,
+      0,
+      0,
+      true
+     ],
+     "grain": {
+      "left": 6,
+      "loose": []
+     },
+     "team": [
+      [
+       "guard",
+       2.141646153165768,
+       -10.878436767496607,
+       80,
+       "duty",
+       "守院门",
+       false,
+       false,
+       false
+      ],
+      [
+       "driver",
+       2.2,
+       2.1,
+       0,
+       "duty",
+       "当班",
+       false,
+       false,
+       false
+      ],
+      [
+       "man",
+       1.039367957883197,
+       11.482641659878542,
+       80,
+       "duty",
+       "照看绒生",
+       false,
+       false,
+       false
+      ],
+      [
+       "oak",
+       -3.7964069527393063,
+       1.9519748419651517,
+       80,
+       "duty",
+       "等车长",
+       false,
+       false,
+       false
+      ],
+      [
+       "clerk",
+       15.080616526468019,
+       0.16616331936720946,
+       80,
+       "duty",
+       "回来复核账本",
+       false,
+       false,
+       false
+      ],
+      [
+       "patient",
+       2.593026923209164,
+       11.593403846278939,
+       25,
+       "duty",
+       "棚下养伤",
+       false,
+       false,
+       false
+      ]
+     ],
+     "events": [
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       9720,
+       "ledger",
+       "回秤房"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noDriver/oneWait",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [
+    2700
+   ],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": null,
+   "gone": null,
+   "summaries": []
+  },
+  {
+   "id": "noDriver/segmented",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [
+    2700,
+    5400,
+    5544,
+    5773,
+    6089,
+    8790,
+    11490
+   ],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": null,
+   "gone": null,
+   "summaries": []
+  },
+  {
+   "id": "noDriver/resume",
+   "same": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "waits": [],
+   "hammer": 5544,
+   "detached": 5773,
+   "safe": 6581,
+   "departure": null,
+   "gone": null,
+   "summaries": []
+  }
+ ],
+ "counterexamples": [
+  {
+   "label": "one missing porter: relief only after delay",
+   "ok": true,
+   "events": [
+    [
+     5542,
+     "toolDown",
+     "石榴"
+    ],
+    [
+     5820,
+     "relief",
+     "guard"
+    ],
+    [
+     6162,
+     "hammer",
+     "小心钉子"
+    ],
+    [
+     6391,
+     "doorOff",
+     [
+      "guard",
+      "oak"
+     ]
+    ],
+    [
+     6707,
+     "patientLift",
+     "patient"
+    ],
+    [
+     7199,
+     "patientSafe",
+     "patient"
+    ]
+   ]
+  },
+  {
+   "label": "missing both porters",
+   "ok": true,
+   "events": [
+    [
+     1,
+     "grainDown",
+     "oak"
+    ],
+    [
+     5542,
+     "toolDown",
+     "石榴"
+    ]
+   ]
+  },
+  {
+   "label": "patient already transferred",
+   "ok": true,
+   "events": [
+    [
+     5542,
+     "toolDown",
+     "石榴"
+    ]
+   ]
+  },
+  {
+   "label": "carry interrupted then resumed",
+   "ok": true,
+   "events": [
+    [
+     5542,
+     "toolDown",
+     "石榴"
+    ],
+    [
+     5544,
+     "hammer",
+     "小心钉子"
+    ],
+    [
+     5773,
+     "doorOff",
+     [
+      "man",
+      "oak"
+     ]
+    ],
+    [
+     6089,
+     "patientLift",
+     "patient"
+    ],
+    [
+     6129,
+     "hear",
+     {
+      "who": "man",
+      "what": "fixture-clatter",
+      "x": -6,
+      "z": 3
+     }
+    ],
+    [
+     6130,
+     "doorDown",
+     {
+      "x": -4.570920292520277,
+      "z": 4.816697020588928,
+      "onBoard": true
+     }
+    ],
+    [
+     6429,
+     "resume",
+     "man"
+    ],
+    [
+     6429,
+     "doorUp",
+     [
+      "man",
+      "oak"
+     ]
+    ],
+    [
+     6909,
+     "patientSafe",
+     "patient"
+    ]
+   ]
+  },
+  {
+   "label": "broken truck retains load and crew",
+   "ok": true,
+   "events": [
+    [
+     5542,
+     "toolDown",
+     "石榴"
+    ],
+    [
+     5544,
+     "hammer",
+     "小心钉子"
+    ],
+    [
+     5773,
+     "doorOff",
+     [
+      "man",
+      "oak"
+     ]
+    ],
+    [
+     6089,
+     "patientLift",
+     "patient"
+    ],
+    [
+     6581,
+     "patientSafe",
+     "patient"
+    ],
+    [
+     9720,
+     "ledger",
+     "回秤房"
+    ]
+   ]
+  }
+ ],
+ "senses": [
+  {
+   "label": "posted guard",
+   "ok": true,
+   "details": {
+    "origin": {
+     "x": -11,
+     "z": -11
+    },
+    "movement": 0,
+    "notice": 5,
+    "confirm": 29,
+    "firstShot": 55
+   },
+   "events": [
+    [
+     5,
+     "notice",
+     "guard"
+    ],
+    [
+     29,
+     "confirm",
+     "guard"
+    ],
+    [
+     55,
+     "shot",
+     {
+      "who": "guard",
+      "hit": true
+     }
+    ],
+    [
+     55,
+     "hurt",
+     {
+      "hp": 29,
+      "from": "guard"
+     }
+    ],
+    [
+     56,
+     "report",
+     {
+      "from": "guard",
+      "to": "driver",
+      "x": -20.888897660047014,
+      "z": -12.486507002713637
+     }
+    ],
+    [
+     56,
+     "report",
+     {
+      "from": "guard",
+      "to": "clerk",
+      "x": -20.888897660047014,
+      "z": -12.486507002713637
+     }
+    ],
+    [
+     69,
+     "notice",
+     "clerk"
+    ],
+    [
+     89,
+     "notice",
+     "oak"
+    ]
+   ]
+  },
+  {
+   "label": "returning guard",
+   "ok": true,
+   "details": {
+    "origin": {
+     "x": -2,
+     "z": -6
+    },
+    "movement": 0.19733333333333292,
+    "notice": 5,
+    "confirm": 28,
+    "firstShot": 55
+   },
+   "events": [
+    [
+     5,
+     "notice",
+     "guard"
+    ],
+    [
+     5,
+     "notice",
+     "clerk"
+    ],
+    [
+     28,
+     "confirm",
+     "clerk"
+    ],
+    [
+     29,
+     "confirm",
+     "guard"
+    ],
+    [
+     55,
+     "shot",
+     {
+      "who": "guard",
+      "hit": true
+     }
+    ],
+    [
+     55,
+     "hurt",
+     {
+      "hp": 29,
+      "from": "guard"
+     }
+    ],
+    [
+     56,
+     "report",
+     {
+      "from": "guard",
+      "to": "driver",
+      "x": 8,
+      "z": -6
+     }
+    ]
+   ]
+  },
+  {
+   "label": "peripheral vs frontal and blind side",
+   "ok": true,
+   "details": {
+    "front": 1.0045878136200717,
+    "peripheral": 0.5927068100358424,
+    "side": 0
+   },
+   "events": []
+  },
+  {
+   "label": "back turned",
+   "ok": true,
+   "details": {
+    "score": 0
+   },
+   "events": []
+  },
+  {
+   "label": "partial stone cover",
+   "ok": true,
+   "details": {
+    "head": "",
+    "chest": "stone",
+    "v": 0.8370639771671313
+   },
+   "events": []
+  },
+  {
+   "label": "solid wall",
+   "ok": true,
+   "details": {
+    "occluder": "wall"
+   },
+   "events": []
+  },
+  {
+   "label": "window sill blocks a prone body",
+   "ok": true,
+   "details": {
+    "up": 1.9544802867383513,
+    "lookingDown": 0.5313345646215475,
+    "low": 0,
+    "occluder": "scale-window"
+   },
+   "events": []
+  },
+  {
+   "label": "dusk contracts range",
+   "ok": true,
+   "details": {
+    "afternoon": 0.4683870967741936,
+    "twilight": 0
+   },
+   "events": []
+  },
+  {
+   "label": "noise interrupts work but supplies only a rough area",
+   "ok": true,
+   "details": {
+    "hint": {
+     "x": -3,
+     "z": 0,
+     "why": "hear",
+     "at": 0,
+     "until": 10
+    },
+    "loose": [
+     {
+      "x": -4.3,
+      "z": 0.7
+     }
+    ]
+   },
+   "events": [
+    [
+     0,
+     "hear",
+     {
+      "who": "oak",
+      "what": "fixture-clatter",
+      "x": -3,
+      "z": 0
+     }
+    ],
+    [
+     1,
+     "grainDown",
+     "oak"
+    ]
+   ]
+  },
+  {
+   "label": "lost contact after doorway: no tracking through back wall",
+   "ok": true,
+   "details": {
+    "before": {
+     "x": -12.75,
+     "z": 0,
+     "why": "see",
+     "at": 1.3333333333333333,
+     "until": 17.333333333333332
+    },
+    "after": {
+     "x": -12.75,
+     "z": 0,
+     "why": "see",
+     "at": 1.3333333333333333,
+     "until": 17.333333333333332
+    }
+   },
+   "events": [
+    [
+     3,
+     "notice",
+     "guard"
+    ],
+    [
+     17,
+     "confirm",
+     "guard"
+    ],
+    [
+     45,
+     "report",
+     {
+      "from": "guard",
+      "to": "driver",
+      "x": -12.75,
+      "z": 0
+     }
+    ],
+    [
+     45,
+     "report",
+     {
+      "from": "guard",
+      "to": "clerk",
+      "x": -12.75,
+      "z": 0
+     }
+    ],
+    [
+     53,
+     "lost",
+     {
+      "who": "guard",
+      "x": -12.75,
+      "z": 0
+     }
+    ]
+   ]
+  },
+  {
+   "label": "F vault hidden by offset doorway",
+   "ok": true,
+   "details": {
+    "before": {
+     "x": -20.67000000000004,
+     "z": 5.676237914047983e-16,
+     "fact": {
+      "x": -13.016000000000005,
+      "z": 9.895146137110614e-17,
+      "why": "see",
+      "at": 1.6333333333333333,
+      "until": 17.633333333333333
+     }
+    },
+    "started": true,
+    "after": [
+     -23.28,
+     6.419933333333332
+    ],
+    "last": {
+     "x": -13.016000000000005,
+     "z": 9.895146137110614e-17,
+     "why": "see",
+     "at": 1.6333333333333333,
+     "until": 17.633333333333333
+    },
+    "mode": "search",
+    "seen": 0
+   },
+   "events": [
+    [
+     5,
+     "notice",
+     "guard"
+    ],
+    [
+     29,
+     "confirm",
+     "guard"
+    ],
+    [
+     40,
+     "grainDown",
+     "oak"
+    ],
+    [
+     62,
+     "lost",
+     {
+      "who": "guard",
+      "x": -13.016000000000005,
+      "z": 9.895146137110614e-17
+     }
+    ]
+   ]
+  },
+  {
+   "label": "F vault seen through window by closer pursuer",
+   "ok": true,
+   "details": {
+    "before": {
+     "x": -20.504459999999973,
+     "z": 5.574873898482556e-16,
+     "fact": {
+      "x": -14.16054000000001,
+      "z": 1.6903432374591172e-16,
+      "why": "see",
+      "at": 1.8666666666666667,
+      "until": 17.866666666666667
+     }
+    },
+    "started": true,
+    "after": [
+     -23.28,
+     5.200146000000003
+    ],
+    "last": {
+     "x": -23.28,
+     "z": 1.307286,
+     "at": 4.766666666666667,
+     "until": 10.766666666666666,
+     "why": "glimpse"
+    },
+    "mode": "search",
+    "seen": 0
+   },
+   "events": [
+    [
+     5,
+     "notice",
+     "guard"
+    ],
+    [
+     27,
+     "confirm",
+     "guard"
+    ],
+    [
+     40,
+     "grainDown",
+     "oak"
+    ],
+    [
+     53,
+     "shot",
+     {
+      "who": "guard",
+      "hit": true
+     }
+    ],
+    [
+     53,
+     "hurt",
+     {
+      "hp": 29,
+      "from": "guard"
+     }
+    ],
+    [
+     69,
+     "lost",
+     {
+      "who": "guard",
+      "x": -14.16054000000001,
+      "z": 1.6903432374591172e-16
+     }
+    ],
+    [
+     135,
+     "notice",
+     "guard"
+    ]
+   ]
+  },
+  {
+   "label": "report delivered",
+   "ok": true,
+   "details": {
+    "pending": {
+     "sent": 0.9666666666666667,
+     "at": 1.8666666666666667,
+     "expire": 3.966666666666667,
+     "x": 8,
+     "z": -6
+    },
+    "actual": {
+     "x": 8,
+     "z": -6,
+     "why": "report",
+     "at": 1.9166666666666667,
+     "until": 14.916666666666666
+    },
+    "premature": false
+   },
+   "events": [
+    [
+     5,
+     "notice",
+     "guard"
+    ],
+    [
+     29,
+     "confirm",
+     "guard"
+    ],
+    [
+     58,
+     "report",
+     {
+      "from": "guard",
+      "to": "driver",
+      "x": 8,
+      "z": -6
+     }
+    ],
+    [
+     58,
+     "report",
+     {
+      "from": "guard",
+      "to": "clerk",
+      "x": 8,
+      "z": -6
+     }
+    ]
+   ]
+  },
+  {
+   "label": "report interrupted",
+   "ok": true,
+   "details": {
+    "pending": {
+     "sent": 0.9666666666666667,
+     "at": 1.8666666666666667,
+     "expire": 3.966666666666667,
+     "x": 8,
+     "z": -6
+    },
+    "premature": false
+   },
+   "events": [
+    [
+     5,
+     "notice",
+     "guard"
+    ],
+    [
+     29,
+     "confirm",
+     "guard"
+    ],
+    [
+     58,
+     "interrupted",
+     "guard"
+    ]
+   ]
+  },
+  {
+   "label": "report expired",
+   "ok": true,
+   "details": {
+    "pending": {
+     "sent": 0.9666666666666667,
+     "at": 1.8666666666666667,
+     "expire": 3.966666666666667,
+     "x": 8,
+     "z": -6
+    },
+    "premature": false
+   },
+   "events": [
+    [
+     5,
+     "notice",
+     "guard"
+    ],
+    [
+     29,
+     "confirm",
+     "guard"
+    ],
+    [
+     121,
+     "interrupted",
+     "guard"
+    ]
+   ]
+  },
+  {
+   "label": "friendly in muzzle line blocks fire",
+   "ok": true,
+   "details": {
+    "blocked": false,
+    "clear": true
+   },
+   "events": [
+    [
+     0,
+     "shot",
+     {
+      "who": "guard",
+      "hit": true
+     }
+    ],
+    [
+     0,
+     "hurt",
+     {
+      "hp": 29,
+      "from": "guard"
+     }
+    ]
+   ]
+  }
+ ],
+ "failures": []
+}

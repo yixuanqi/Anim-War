@@ -1,0 +1,58 @@
+body>*:not(#field):not(#sx):not(#loading){display:none!important}
+#field{display:block!important;position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#sx,#sx *{box-sizing:border-box;user-select:none;touch-action:none}
+#sx{position:fixed;inset:0;pointer-events:none;color:#fff7df;font:600 15px/1.6 "Microsoft YaHei",system-ui,sans-serif;text-shadow:0 2px 5px #21180499;z-index:55;--edge:clamp(14px,3.3vw,54px)}
+#sx [hidden]{display:none!important}
+#sx button{cursor:pointer;pointer-events:auto;color:inherit;text-shadow:inherit;border-radius:8px;padding:.6em 1.2em;background:#171f1eca;border:1px solid #fff3cf59;box-shadow:0 2px 8px #3522061c;letter-spacing:.05em;font:inherit;transition:background .18s}
+#sx button:hover,#sx button:focus-visible{background:#4c675a;outline:1px solid #ffefcc}
+#sx #sxPage{pointer-events:auto;position:absolute;inset:0;display:flex;align-items:center;padding:4vh 7vw;overflow:auto;touch-action:pan-y;background:linear-gradient(90deg,#102325ed 0%,#172922c9 23%,#1d2d204a 57%,transparent 79%),linear-gradient(0deg,#0c22184d,transparent 24%)}
+#sxPage>section{width:min(475px,93vw);margin-block:auto}
+#sxPage .sxOver{display:flex;align-items:center;gap:14px;color:#ffda8a;letter-spacing:.26em;font-size:13px}
+.sxOver:before{content:"";width:24px;height:2px;background:#ffdb90}
+#sxPage h1{font:900 clamp(60px,8vw,126px)/1 "STKaiti","KaiTi",serif;letter-spacing:.12em;margin:3vh 0 2vh -3px;color:#fff5d9;text-shadow:2px 5px #20382a54}
+#sxPage h2{font:700 clamp(23px,2.2vw,36px)/1.4 "SimSun",serif;letter-spacing:.12em;margin:0 0 2vh;color:#fff8e1}
+#sxPage p{font-size:clamp(14px,1.13vw,19px);font-weight:500;line-height:1.9;margin:1em 0;color:#fffbe9}
+#sxPage footer{display:flex;gap:10px;flex-wrap:wrap;margin-block:3vh 2vh}
+#sxPage footer button:first-child{background:#ffd780;color:#352a1d;border-color:#ffeabd;text-shadow:none;min-width:146px;letter-spacing:.12em}
+#sxPage footer button:first-child:hover{background:#ffecbf}
+#sxPage small{display:block;font-size:13px;color:#f2ecd9;line-height:2}
+#sxPage small b{color:#ffda8f}
+#sxPage aside{margin-top:3vh;font-size:11px;letter-spacing:.18em;color:#e6ddc3}
+#sxPage.sxPause{background:#10241ec9;backdrop-filter:blur(6px)}
+#sxPage.sxPause>section{width:min(580px,90vw);margin:auto}
+#sxPage.sxPause h2{margin-top:1.5vh}
+#sxPage .sxError{color:#ffcd8e}
+#sxV{position:absolute;inset:0;box-shadow:inset 0 0 95px #33140022}
+.sxbar{display:flex;justify-content:space-between;position:absolute;top:var(--edge);left:var(--edge);right:var(--edge);align-items:start}
+#sx .sxchip,#sxTime,#sxAmmo,#sxState{padding:8px 15px;border:1px solid #fff7d739;background:#16241fd9;border-radius:7px;font-size:14px;letter-spacing:.08em;box-shadow:0 2px 8px #35220613}
+#sxTime b{color:#ffdc90;margin-right:10px;font:700 16px Georgia}
+#sxState,#sxAmmo{position:absolute;bottom:var(--edge);left:var(--edge);min-width:162px}
+#sxAmmo{left:auto;right:var(--edge);min-width:0;letter-spacing:.13em;color:#ffdd94}
+#sxState i{display:block;width:100%;height:4px;border-radius:9px;overflow:hidden;margin:5px 0;background:#ede4cb44}
+#sxState em{display:block;background:#ef9574;height:100%}
+#sxState small{font-size:11px;color:#f8d995}
+#sxTip,#sxCmd,#sxSense{position:absolute;left:50%;transform:translateX(-50%);max-width:78vw;width:max-content;text-align:center;padding:6px 15px;border-radius:6px;letter-spacing:.06em;font-size:14px}
+#sxTip{bottom:21%;background:#16231ce6}
+#sxCmd{bottom:11%;background:#fff2cded;color:#41331d;text-shadow:none}
+#sxSense{top:13%;background:#722e1ece}
+#sxTip:empty,#sxCmd:empty,#sxSense:empty{display:none}
+#sxRet{position:absolute;left:50%;top:50%;width:7px;height:7px;transform:translate(-50%,-50%);background:#fff6d8;border:1px solid #24261e;border-radius:50%;box-shadow:0 0 4px #111}
+#sxRet.aim{box-shadow:-13px 0 0 -1px white,13px 0 0 -1px white,0 13px 0 -1px white,0 -13px 0 -1px white,0 0 5px black}
+#sxTouch,#sxPad{display:none}
+@media(pointer:coarse),(max-width:620px){
+ #sxPad{pointer-events:auto;display:grid;position:absolute;left:5%;bottom:9%;place-items:center;border:2px solid #fff6d28c;background:#182b224a;border-radius:50%;width:110px;height:110px}
+ #sxPad i{border-radius:50%;background:#fff3d4c9;width:42px;height:42px}
+ #sxTouch{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;position:absolute;right:3%;bottom:6%}
+ #sxTouch button{font-size:13px;padding:9px 6px;min-width:52px}
+ #sxState,#sxAmmo{bottom:auto;top:60px;font-size:11px;min-width:0;padding:4px 8px}
+ #sxTip,#sxCmd,#sxSense{font-size:12px;max-width:55vw}
+ #sxPage{background:#0d231bad!important}
+}
+@media(max-height:610px){
+ #sx #sxPage{padding:15px 5vw}
+ #sxPage h1{font-size:58px;margin:8px 0}
+ #sxPage p,#sxPage footer,#sxPage h2,#sxPage aside{margin:8px 0}
+ #sxPage small{font-size:12px;line-height:1.6}
+ #sxPage p{font-size:13px;line-height:1.6}
+ #sxSense{top:5%}
+}

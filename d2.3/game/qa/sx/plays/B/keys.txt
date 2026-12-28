@@ -1,0 +1,55 @@
+000 open
+001 start
+002 w:2300
+003 c w:2400
+004 m
+005 m ArrowLeft:510
+006 ArrowLeft:120 w:4700
+007 a:900 w:2500 ArrowRight:440
+008 q 350 x:500
+009 ArrowRight:58 ArrowUp:38 x:2000
+010 w:2300 x
+011 w+a:3600 x:350
+012 ArrowLeft:230 w+a:4400
+013 w:3700 ArrowRight:440
+014 a:3200 ArrowRight:130 2100
+015 w:1600 t 500
+016 5500
+017 4800
+018 ArrowRight:115 ArrowUp:52 x:400
+019 ArrowRight:35 ArrowUp:36
+020 ArrowUp:30 Space
+021 c a:1400
+022 x ArrowLeft:600 Shift+w:2300
+023 z Shift+a:2450
+024 z Shift+a:1200 Shift+w:2100
+025 w+d:1200 q ArrowRight:990 ArrowDown:120
+026 d:1600 ArrowLeft:380
+027 z Shift+w:1700 ArrowRight:620 q
+028 ArrowLeft:190 w:4600
+029 w:2000 ArrowRight:235
+030 w:1700 ArrowRight:240
+031 w:1200 ArrowRight:112
+032 z ArrowLeft:184 Shift+w:1100 f
+033 w+a:780 ArrowDown:300 f
+034 w:500 ArrowDown:200 f
+035 v ArrowLeft:870 ArrowUp:450 Shift+w:1950
+036 ArrowLeft:410 Shift+w:1900
+037 ArrowLeft:55 w:3600
+038 w+d:4700
+039 q f 1100
+040 w+d:4800 ArrowRight:1470
+041 s+a:5200 ArrowRight:340
+042 m
+043 m y 1800
+044 z ArrowLeft:945 Shift+w:3900
+045 w:1950 q 500 b 3000
+046 950 ArrowRight:1650
+047 10500
+048 Enter
+049 v ArrowLeft:1100 w:5100
+050 c ArrowRight:625 w:3600
+051 a:1560 w:5100
+052 w+d:2900 ArrowRight:330
+053 q w:4200 ArrowRight:210
+054 f 800
