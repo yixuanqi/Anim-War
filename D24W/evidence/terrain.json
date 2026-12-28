@@ -1,0 +1,749 @@
+{
+ "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+ "chrome": "159.0.8154.113",
+ "solids": "8a012277a05f345984f3aaf041968cee6730201c27c9516cb435d6072068a54f",
+ "measured": [
+  {
+   "name": "63.95,-37.7",
+   "kind": "crate",
+   "base": 1,
+   "samples": 180,
+   "gap": 0,
+   "where": [
+    63.195,
+    -38.7
+   ],
+   "above": 1.36,
+   "top": 1.36,
+   "bottom": 0,
+   "rayHoles": 0
+  },
+  {
+   "name": "70.14,-47.5",
+   "kind": "crate",
+   "base": 1,
+   "samples": 212,
+   "gap": 0,
+   "where": [
+    69.43,
+    -48.85
+   ],
+   "above": 1.52,
+   "top": 1.52,
+   "bottom": 0,
+   "rayHoles": 0
+  },
+  {
+   "name": "63.92,-54.3",
+   "kind": "crate",
+   "base": 1,
+   "samples": 170,
+   "gap": 0,
+   "where": [
+    63.18,
+    -55.2
+   ],
+   "above": 1.19,
+   "top": 1.19,
+   "bottom": 0,
+   "rayHoles": 0
+  },
+  {
+   "name": "-41.93,-63.28",
+   "kind": "stone",
+   "base": 1,
+   "samples": 192,
+   "gap": -0.05944,
+   "where": [
+    -42.161,
+    -61.65
+   ],
+   "above": 1.13362,
+   "top": 1.55127,
+   "bottom": -0.04223,
+   "rayHoles": 0
+  },
+  {
+   "name": "-52,-26.9",
+   "kind": "stone",
+   "base": 2,
+   "samples": 312,
+   "gap": -0.1402,
+   "where": [
+    -49.959,
+    -27.385
+   ],
+   "above": 0.76948,
+   "top": 3.05883,
+   "bottom": 1.14727,
+   "rayHoles": 0
+  },
+  {
+   "name": "-45.6,-28.9",
+   "kind": "stone",
+   "base": 1,
+   "samples": 148,
+   "gap": -0.04989,
+   "where": [
+    -44.679,
+    -29.385
+   ],
+   "above": 1.29078,
+   "top": 1.87349,
+   "bottom": 0.20999,
+   "rayHoles": 0
+  },
+  {
+   "name": "-40.5,-31",
+   "kind": "stone",
+   "base": 2,
+   "samples": 256,
+   "gap": -0.18109,
+   "where": [
+    -39.049,
+    -31.485
+   ],
+   "above": 1.09564,
+   "top": 1.14078,
+   "bottom": -0.17272,
+   "rayHoles": 0
+  },
+  {
+   "name": "-33,-21",
+   "kind": "stone",
+   "base": 4,
+   "samples": 544,
+   "gap": -0.06048,
+   "where": [
+    -29.759,
+    -20.515
+   ],
+   "above": 1.61139,
+   "top": 2.1658,
+   "bottom": 0.0023,
+   "rayHoles": 0
+  },
+  {
+   "name": "-17,-26",
+   "kind": "stone",
+   "base": 2,
+   "samples": 308,
+   "gap": -0.13982,
+   "where": [
+    -18.991,
+    -26.485
+   ],
+   "above": 1.22392,
+   "top": 2.46231,
+   "bottom": 0.64079,
+   "rayHoles": 0
+  },
+  {
+   "name": "5,-22",
+   "kind": "stone",
+   "base": 2,
+   "samples": 260,
+   "gap": -0.13211,
+   "where": [
+    3.509,
+    -22.485
+   ],
+   "above": 0.85745,
+   "top": 3.0405,
+   "bottom": 0.65274,
+   "rayHoles": 0
+  },
+  {
+   "name": "20,-28.2",
+   "kind": "stone",
+   "base": 3,
+   "samples": 360,
+   "gap": -0.16869,
+   "where": [
+    18.009,
+    -28.685
+   ],
+   "above": 1.09259,
+   "top": 1.17633,
+   "bottom": -0.14717,
+   "rayHoles": 0
+  },
+  {
+   "name": "34,-25",
+   "kind": "stone",
+   "base": 2,
+   "samples": 280,
+   "gap": -0.13864,
+   "where": [
+    32.309,
+    -25.485
+   ],
+   "above": 1.70163,
+   "top": 3.15327,
+   "bottom": 0.8294,
+   "rayHoles": 0
+  },
+  {
+   "name": "47,-29",
+   "kind": "stone",
+   "base": 4,
+   "samples": 488,
+   "gap": -0.0082,
+   "where": [
+    49.726,
+    -29.485
+   ],
+   "above": 1.17496,
+   "top": 1.90402,
+   "bottom": 0.30052,
+   "rayHoles": 0
+  },
+  {
+   "name": "57,-22",
+   "kind": "stone",
+   "base": 2,
+   "samples": 308,
+   "gap": -0.13969,
+   "where": [
+    55.009,
+    -22.485
+   ],
+   "above": 1.21002,
+   "top": 3.77089,
+   "bottom": 1.75705,
+   "rayHoles": 0
+  },
+  {
+   "name": "61,-28.6",
+   "kind": "stone",
+   "base": 3,
+   "samples": 372,
+   "gap": -0.03086,
+   "where": [
+    58.909,
+    -29.085
+   ],
+   "above": 1.44916,
+   "top": 2.19247,
+   "bottom": 0.34897,
+   "rayHoles": 0
+  },
+  {
+   "name": "70.56,-25.46",
+   "kind": "stone",
+   "base": 2,
+   "samples": 272,
+   "gap": -0.14038,
+   "where": [
+    68.939,
+    -25.945
+   ],
+   "above": 1.1922,
+   "top": 3.77595,
+   "bottom": 1.80374,
+   "rayHoles": 0
+  },
+  {
+   "name": "77,-24",
+   "kind": "stone",
+   "base": 2,
+   "samples": 260,
+   "gap": -0.13971,
+   "where": [
+    78.491,
+    -24.485
+   ],
+   "above": 1.83996,
+   "top": 5.24708,
+   "bottom": 2.74651,
+   "rayHoles": 0
+  },
+  {
+   "name": "-51.33,-63.7",
+   "kind": "stone",
+   "base": 2,
+   "samples": 288,
+   "gap": -0.12334,
+   "where": [
+    -49.539,
+    -63.215
+   ],
+   "above": 1.36022,
+   "top": 1.66012,
+   "bottom": 0.02662,
+   "rayHoles": 0
+  },
+  {
+   "name": "-37,-66.2",
+   "kind": "stone",
+   "base": 2,
+   "samples": 288,
+   "gap": -0.14161,
+   "where": [
+    -38.801,
+    -65.715
+   ],
+   "above": 0.85393,
+   "top": 2.24706,
+   "bottom": 0.54856,
+   "rayHoles": 0
+  },
+  {
+   "name": "-24,-69.7",
+   "kind": "stone",
+   "base": 2,
+   "samples": 268,
+   "gap": -0.14514,
+   "where": [
+    -22.409,
+    -70.185
+   ],
+   "above": 1.93091,
+   "top": 5.80732,
+   "bottom": 3.3335,
+   "rayHoles": 0
+  },
+  {
+   "name": "-9,-65.7",
+   "kind": "stone",
+   "base": 4,
+   "samples": 488,
+   "gap": -0.04035,
+   "where": [
+    -6.309,
+    -65.215
+   ],
+   "above": 1.02293,
+   "top": 2.00848,
+   "bottom": 0.54498,
+   "rayHoles": 0
+  },
+  {
+   "name": "12,-70",
+   "kind": "stone",
+   "base": 3,
+   "samples": 414,
+   "gap": -0.14134,
+   "where": [
+    9.509,
+    -69.515
+   ],
+   "above": 1.41943,
+   "top": 4.08267,
+   "bottom": 1.97587,
+   "rayHoles": 0
+  },
+  {
+   "name": "36,-65",
+   "kind": "stone",
+   "base": 3,
+   "samples": 390,
+   "gap": -0.1421,
+   "where": [
+    38.291,
+    -64.515
+   ],
+   "above": 0.76354,
+   "top": 1.95866,
+   "bottom": 0.4104,
+   "rayHoles": 0
+  },
+  {
+   "name": "51,-72.6",
+   "kind": "stone",
+   "base": 2,
+   "samples": 320,
+   "gap": -0.14164,
+   "where": [
+    48.909,
+    -72.115
+   ],
+   "above": 1.08756,
+   "top": 4.46022,
+   "bottom": 2.70003,
+   "rayHoles": 0
+  },
+  {
+   "name": "69,-64.8",
+   "kind": "stone",
+   "base": 2,
+   "samples": 288,
+   "gap": -0.08426,
+   "where": [
+    67.209,
+    -64.315
+   ],
+   "above": 1.59542,
+   "top": 2.19078,
+   "bottom": 0.28728,
+   "rayHoles": 0
+  },
+  {
+   "name": "-57,-7.4",
+   "kind": "stone",
+   "base": 2,
+   "samples": 260,
+   "gap": -0.14047,
+   "where": [
+    -55.509,
+    -7.885
+   ],
+   "above": 0.68728,
+   "top": 10.71756,
+   "bottom": 9.02221,
+   "rayHoles": 0
+  },
+  {
+   "name": "-53,6.9",
+   "kind": "stone",
+   "base": 3,
+   "samples": 396,
+   "gap": -0.14266,
+   "where": [
+    -50.649,
+    7.385
+   ],
+   "above": 0.56298,
+   "top": 8.6434,
+   "bottom": 6.08496,
+   "rayHoles": 0
+  },
+  {
+   "name": "-40,3",
+   "kind": "stone",
+   "base": 3,
+   "samples": 408,
+   "gap": -0.14463,
+   "where": [
+    -37.559,
+    3.485
+   ],
+   "above": 0.21881,
+   "top": 3.27684,
+   "bottom": 0.98907,
+   "rayHoles": 0
+  },
+  {
+   "name": "51,9.1",
+   "kind": "stone",
+   "base": 2,
+   "samples": 324,
+   "gap": -0.14244,
+   "where": [
+    48.859,
+    8.615
+   ],
+   "above": 1.02043,
+   "top": 2.46611,
+   "bottom": 0.47282,
+   "rayHoles": 0
+  },
+  {
+   "name": "44.7,-6",
+   "kind": "stone",
+   "base": 3,
+   "samples": 414,
+   "gap": -0.09091,
+   "where": [
+    42.209,
+    -6.485
+   ],
+   "above": 1.08856,
+   "top": 1.44831,
+   "bottom": -0.08519,
+   "rayHoles": 0
+  },
+  {
+   "name": "-41,-26",
+   "kind": "crate",
+   "base": 1,
+   "samples": 218,
+   "gap": -0.14227,
+   "where": [
+    -39.76,
+    -26.865
+   ],
+   "above": 1.76685,
+   "top": 2.6909,
+   "bottom": 0.21513,
+   "rayHoles": 0
+  },
+  {
+   "name": "-44.92,-62.3",
+   "kind": "crate",
+   "base": 1,
+   "samples": 142,
+   "gap": -0.14215,
+   "where": [
+    -44.27,
+    -61.59
+   ],
+   "above": 1.43289,
+   "top": 1.54866,
+   "bottom": -0.12986,
+   "rayHoles": 0
+  },
+  {
+   "name": "63,-24.53",
+   "kind": "crate",
+   "base": 1,
+   "samples": 186,
+   "gap": -0.13877,
+   "where": [
+    62,
+    -25.345
+   ],
+   "above": 1.03549,
+   "top": 3.62108,
+   "bottom": 1.58381,
+   "rayHoles": 0
+  },
+  {
+   "name": "61.4,-30.9",
+   "kind": "crate",
+   "base": 1,
+   "samples": 170,
+   "gap": -0.14054,
+   "where": [
+    60.69,
+    -31.835
+   ],
+   "above": 1.91502,
+   "top": 2.13354,
+   "bottom": -0.13857,
+   "rayHoles": 0
+  },
+  {
+   "name": "69.48,-30.25",
+   "kind": "crate",
+   "base": 1,
+   "samples": 172,
+   "gap": -0.14339,
+   "where": [
+    68.665,
+    -31.09
+   ],
+   "above": 1.65575,
+   "top": 2.11196,
+   "bottom": -0.08141,
+   "rayHoles": 0
+  },
+  {
+   "name": "72.93,-20",
+   "kind": "crate",
+   "base": 1,
+   "samples": 204,
+   "gap": -0.1346,
+   "where": [
+    71.93,
+    -21
+   ],
+   "above": 1.23957,
+   "top": 6.3565,
+   "bottom": 4.3928,
+   "rayHoles": 0
+  },
+  {
+   "name": "16,-28.16",
+   "kind": "crate",
+   "base": 1,
+   "samples": 222,
+   "gap": 0.00734,
+   "where": [
+    14.66,
+    -28.97
+   ],
+   "above": 1.34681,
+   "top": 1.37218,
+   "bottom": 0.01218,
+   "rayHoles": 0
+  },
+  {
+   "name": "78,-69",
+   "kind": "crate",
+   "base": 1,
+   "samples": 204,
+   "gap": -0.14175,
+   "where": [
+    79,
+    -68
+   ],
+   "above": 1.06618,
+   "top": 3.32682,
+   "bottom": 1.2889,
+   "rayHoles": 0
+  },
+  {
+   "name": "-40.96,-62.25",
+   "kind": "stone",
+   "base": 1,
+   "samples": 258,
+   "gap": -0.07978,
+   "where": [
+    -40.579,
+    -60.125
+   ],
+   "above": 1.17562,
+   "top": 1.49929,
+   "bottom": -0.14421,
+   "rayHoles": 0
+  },
+  {
+   "name": "-34.92,-68.12",
+   "kind": "stone",
+   "base": 1,
+   "samples": 336,
+   "gap": -0.14601,
+   "where": [
+    -35.451,
+    -65.355
+   ],
+   "above": 2.13621,
+   "top": 4.52599,
+   "bottom": 0.751,
+   "rayHoles": 0
+  },
+  {
+   "name": "69.4,-27.92",
+   "kind": "stone",
+   "base": 1,
+   "samples": 260,
+   "gap": -0.14454,
+   "where": [
+    68.974,
+    -30.035
+   ],
+   "above": 0.43318,
+   "top": 2.48499,
+   "bottom": 0.12106,
+   "rayHoles": 0
+  },
+  {
+   "name": "69.25,-33.76",
+   "kind": "stone",
+   "base": 1,
+   "samples": 178,
+   "gap": -0.1935,
+   "where": [
+    68.664,
+    -34.885
+   ],
+   "above": 1.35,
+   "top": 1.3435,
+   "bottom": -0.19,
+   "rayHoles": 0
+  },
+  {
+   "name": "-11.74,-21",
+   "kind": "stone",
+   "base": 4,
+   "samples": 560,
+   "gap": -0.14521,
+   "where": [
+    -15.181,
+    -20.515
+   ],
+   "above": 0.79242,
+   "top": 3.62983,
+   "bottom": 0.49231,
+   "rayHoles": 0
+  },
+  {
+   "name": "-21.45,-21.1",
+   "kind": "stone",
+   "base": 5,
+   "samples": 670,
+   "gap": 0.00098,
+   "where": [
+    -25.451,
+    -20.615
+   ],
+   "above": 1.25387,
+   "top": 1.87458,
+   "bottom": 0.07108,
+   "rayHoles": 0
+  },
+  {
+   "name": "12.85,-22.02",
+   "kind": "stone",
+   "base": 3,
+   "samples": 414,
+   "gap": -0.13552,
+   "where": [
+    10.359,
+    -22.505
+   ],
+   "above": 1.37531,
+   "top": 3.55147,
+   "bottom": 1.1559,
+   "rayHoles": 0
+  },
+  {
+   "name": "0.36,-21.06",
+   "kind": "stone",
+   "base": 2,
+   "samples": 292,
+   "gap": -0.15991,
+   "where": [
+    1.32222,
+    -20.575
+   ],
+   "above": 1.44076,
+   "top": 1.77141,
+   "bottom": -0.12209,
+   "rayHoles": 0
+  },
+  {
+   "name": "-39,-65.9",
+   "kind": "wall",
+   "base": 1,
+   "samples": 428,
+   "gap": -0.1423,
+   "where": [
+    -41.25,
+    -63.925
+   ],
+   "above": 2.40816,
+   "top": 3.87172,
+   "bottom": 0.10411,
+   "rayHoles": 0
+  },
+  {
+   "name": "76,-29.6",
+   "kind": "wall",
+   "base": 1,
+   "samples": 418,
+   "gap": -0.14696,
+   "where": [
+    78.065,
+    -31.65
+   ],
+   "above": 2.3053,
+   "top": 3.55113,
+   "bottom": -0.13041,
+   "rayHoles": 0
+  },
+  {
+   "name": "76,-64",
+   "kind": "well",
+   "base": 1,
+   "samples": 264,
+   "gap": -0.14532,
+   "where": [
+    76,
+    -62.44
+   ],
+   "above": 0.86456,
+   "top": 1.44349,
+   "bottom": -0.073,
+   "rayHoles": 0
+  }
+ ],
+ "threshold": {
+  "supported": true,
+  "peakGap": -0.15012,
+  "samples": 130
+ },
+ "fail": [],
+ "errors": []
+}

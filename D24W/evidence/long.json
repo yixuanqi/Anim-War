@@ -1,0 +1,69 @@
+{
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "chrome": "159.0.8154.113",
+  "errors": [],
+  "ticks": 9490,
+  "frames": 18980,
+  "wallCount": 60,
+  "observed": {
+    "guard": 18980,
+    "driver": 18980,
+    "man": 18980,
+    "oak": 18980,
+    "clerk": 18980,
+    "patient": 18980,
+    "west24": 18980,
+    "east24": 18980,
+    "check24": 18980,
+    "receive24": 18980,
+    "north24": 18980
+  },
+  "hits": {},
+  "patient": {
+    "tail": {
+      "minGround": 0.29358943380710517,
+      "belowGroundFrames": 0,
+      "point": [
+        -4.419616886485629,
+        0.29358943380710517,
+        5.061699543688251
+      ],
+      "frame": 4513,
+      "tick": 2257
+    },
+    "head": {
+      "minGround": 0.1643353772152345,
+      "belowGroundFrames": 0,
+      "point": [
+        -4.84249183765173,
+        0.1643353772152345,
+        3.8559586276013627
+      ],
+      "frame": 4513,
+      "tick": 2257
+    }
+  },
+  "nearPairs": {
+    "man/oak": {
+      "gap": 1.3099182278688943,
+      "tick": 2069,
+      "frame": 4138
+    },
+    "man/patient": {
+      "gap": 0.9213771752292311,
+      "tick": 6547,
+      "frame": 13093
+    },
+    "driver/oak": {
+      "gap": 1.1725413388657988,
+      "tick": 8655,
+      "frame": 17309
+    },
+    "oak/patient": {
+      "gap": 1.3032660438323902,
+      "tick": 6627,
+      "frame": 13253
+    }
+  },
+  "failures": []
+}

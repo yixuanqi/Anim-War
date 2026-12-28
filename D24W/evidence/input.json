@@ -1,0 +1,430 @@
+{
+ "file": "dist/river.html",
+ "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+ "test": "a1231d2f7cae42820ee2274556870988b9291eaec5693520c08f92e5723ac0d8",
+ "checks": [
+  {
+   "id": "native/entry",
+   "ok": true,
+   "data": {
+    "locked": true,
+    "menu": false,
+    "drag": false,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "native/browser-release",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": false,
+    "cursor": "grab",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "native/reclaim",
+   "ok": true,
+   "data": {
+    "locked": true,
+    "menu": false,
+    "drag": false,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "native/escape",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": false,
+    "cursor": "grab",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "native/resume",
+   "ok": true,
+   "data": {
+    "locked": true,
+    "menu": false,
+    "drag": false,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "native/synthetic-window-blur",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": true,
+    "cursor": "grab",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "native/resume-after-blur",
+   "ok": true,
+   "data": {
+    "locked": true,
+    "menu": false,
+    "drag": false,
+    "aim": true,
+    "cursor": "none",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "native/aim-cleared",
+   "ok": true,
+   "data": {
+    "locked": true,
+    "menu": false,
+    "drag": false,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "absent/entry",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 4,
+    "yaw": 3.291592653589793
+   }
+  },
+  {
+   "id": "absent/drag-turn-no-shot",
+   "ok": true,
+   "data": {
+    "before": {
+     "locked": false,
+     "menu": false,
+     "drag": true,
+     "aim": false,
+     "cursor": "none",
+     "ammo": 4,
+     "yaw": 3.291592653589793
+    },
+    "after": {
+     "locked": false,
+     "menu": false,
+     "drag": true,
+     "aim": false,
+     "cursor": "none",
+     "ammo": 4,
+     "yaw": 2.828092653589793
+    }
+   }
+  },
+  {
+   "id": "absent/single-sight",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": true,
+    "cursor": "none",
+    "ammo": 4,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "absent/fire-release",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "absent/escape",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": false,
+    "cursor": "grab",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "absent/resume",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "absent/synthetic-window-blur",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": true,
+    "cursor": "grabbing",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "absent/resume-after-blur",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": true,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "absent/aim-cleared",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "denied/entry",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 4,
+    "yaw": 3.291592653589793
+   }
+  },
+  {
+   "id": "denied/drag-turn-no-shot",
+   "ok": true,
+   "data": {
+    "before": {
+     "locked": false,
+     "menu": false,
+     "drag": true,
+     "aim": false,
+     "cursor": "none",
+     "ammo": 4,
+     "yaw": 3.291592653589793
+    },
+    "after": {
+     "locked": false,
+     "menu": false,
+     "drag": true,
+     "aim": false,
+     "cursor": "none",
+     "ammo": 4,
+     "yaw": 2.828092653589793
+    }
+   }
+  },
+  {
+   "id": "denied/single-sight",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": true,
+    "cursor": "none",
+    "ammo": 4,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "denied/fire-release",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "denied/escape",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": false,
+    "cursor": "grab",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "denied/resume",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "denied/synthetic-window-blur",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": true,
+    "cursor": "grabbing",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "denied/resume-after-blur",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": true,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "denied/aim-cleared",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": true,
+    "aim": false,
+    "cursor": "none",
+    "ammo": 3,
+    "yaw": 2.828092653589793
+   }
+  },
+  {
+   "id": "late/paused-before-grant",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": false,
+    "cursor": "grab",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "late/late-grant-released",
+   "ok": true,
+   "data": [
+    true,
+    false
+   ]
+  },
+  {
+   "id": "late/still-paused",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": false,
+    "cursor": "grab",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "touch/entry",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": false,
+    "aim": false,
+    "cursor": "grab",
+    "ammo": 4
+   }
+  },
+  {
+   "id": "touch/touch-fire",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": false,
+    "drag": false,
+    "aim": true,
+    "cursor": "grab",
+    "ammo": 3
+   }
+  },
+  {
+   "id": "touch/journal",
+   "ok": true,
+   "data": {
+    "locked": false,
+    "menu": true,
+    "drag": false,
+    "aim": true,
+    "cursor": "grab",
+    "ammo": 3
+   }
+  }
+ ],
+ "failures": [],
+ "errors": [],
+ "chrome": "159.0.8154.113"
+}

@@ -1,0 +1,81 @@
+{
+ "sha256": "4e1c47d80505c02b5547d858861faf42355bfa08838738a96c435603facabb39",
+ "visits": [
+  {
+   "name": "patrol",
+   "version": "new",
+   "at": 115
+  },
+  {
+   "name": "patrol",
+   "version": "old",
+   "at": 115
+  },
+  {
+   "name": "alert",
+   "version": "new",
+   "at": 56
+  },
+  {
+   "name": "alert",
+   "version": "old",
+   "at": 56
+  },
+  {
+   "name": "pass",
+   "version": "new",
+   "at": 81
+  },
+  {
+   "name": "pass",
+   "version": "old",
+   "at": 81
+  },
+  {
+   "name": "clerk",
+   "version": "new",
+   "at": 84
+  },
+  {
+   "name": "clerk",
+   "version": "old",
+   "at": 84
+  },
+  {
+   "name": "cot",
+   "version": "new",
+   "at": 54
+  },
+  {
+   "name": "cot",
+   "version": "old",
+   "at": 54
+  },
+  {
+   "name": "mill",
+   "version": "new"
+  },
+  {
+   "name": "mill",
+   "version": "old"
+  },
+  {
+   "name": "yard",
+   "version": "new"
+  },
+  {
+   "name": "yard",
+   "version": "old"
+  },
+  {
+   "name": "story",
+   "version": "new"
+  },
+  {
+   "name": "story",
+   "version": "old"
+  }
+ ],
+ "errors": [],
+ "external": []
+}
