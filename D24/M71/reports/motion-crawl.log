@@ -1,0 +1,19 @@
+crawl {
+  terrain: { frames: 2067, failed: 0 },
+  matrix: { frames: 77184, failed: 43279 },
+  world: { frames: 72750, failed: 46420 },
+  GSAP: { frames: 1326, failed: 45 },
+  input: { frames: 1200, failed: 3 },
+  stress: { frames: 5280, failed: 33 }
+} 12125 bad: 89780
+hand.snap 1974 1.409077 oak stack → bear 21 { hero: 444, guard: 113, driver: 285, man: 446, oak: 434, clerk: 252 }
+hip.outside 193 0.370634 hero hurt → vault 8 { hero: 193 }
+boot.buried 139606 0.472435 clerk gone → run 22 { guard: 29270, driver: 18995, man: 38327, oak: 35629, clerk: 17385 }
+arm.stretch 46004 0.401695 clerk gone → down 41 { guard: 19951, driver: 1538, man: 18622, oak: 4450, clerk: 1443 }
+hip.open 84120 0.247971 oak timeline 10799 { guard: 2460, driver: 16252, man: 23538, oak: 21632, patient: 20238 }
+tool 630 1 guard idle → hammer 21 { guard: 630 }
+skull.snap 288 2.075941 guard down → search 21 { guard: 40, driver: 20, man: 108, oak: 95, clerk: 20, patient: 5 }
+glove.missing 4956 1 driver idle → down 21 { driver: 1092, man: 1428, oak: 1428, clerk: 1008 }
+skull.buried 26 0.945761 oak turn → down 41 { driver: 13, oak: 13 }
+breathing 127 0.00231 patient lift → down 24 { patient: 127 }
+neck.snap 15 0.265271 hero partsclose/1/break 11 { hero: 15 }

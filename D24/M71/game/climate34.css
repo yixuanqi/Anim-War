@@ -1,0 +1,27 @@
+#timeButton .sky34{filter:drop-shadow(0 1px 0 #b8794f50)}
+#feeling34,#trialSky34{font-size:12px;line-height:1.5;background:#264851e8;color:#fff7dc;border:1px solid #ffdc8ba8;box-shadow:0 2px 3px #3a2c2166;padding:3px 11px;border-radius:14px;margin:5px auto 0;width:max-content;max-width:100%;font-weight:700;text-align:center}
+#feeling34[data-tone=hot]{background:#9b4428ed}
+#trialSky34{background:#fff1c9;color:#4f3821;pointer-events:auto;border:1px solid #553621}
+.core34{margin:12px 0 6px;background:#ecdfbf9e;border-radius:12px;padding:10px 14px 8px;box-shadow:inset 0 0 0 1px #d6bb8e}
+.core34>div:first-child{display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:4px;color:#526836}
+.core34[data-tone=hot] b{color:#b14222}.core34[data-tone=cold] b{color:#29647e}
+#paper .core34 p{font-size:13px;margin:3px 0}
+.tempBar34{height:7px;background:linear-gradient(90deg,#467c91,#a2d2d1 36%,#8ab36c 42%,#8ab36c 52%,#f5b65b 62%,#c85130 80%);border-radius:8px;position:relative;margin:9px 0}
+.tempBar34 i{position:absolute;transform:translate(-50%,-22%);background:#fff6da;border:2px solid #573722;width:9px;height:13px;border-radius:4px}
+.forecast34{display:grid;grid-template-columns:repeat(4,1fr);padding:8px 0;background:linear-gradient(175deg,#d8eadc,#f5e5b9);border:1px solid #c5b17d;border-radius:14px}
+.forecast34>div{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;gap:2px}
+.forecast34>div+div{border-left:1px dashed #b48a56}
+.forecast34 span,.forecast34 small{grid-column:1/-1;text-align:center;font-size:12px}
+#paper .forecast34 .sky34{width:30px;height:30px}
+.forecast34 b{font-size:15px}
+.fireside34,.trialGrid34{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:5px 0 6px}
+#paper .fireside34 button,#paper .trialGrid34 button{font-size:13px;padding:8px 10px;background:#ffe0a1;border:1px solid #996934}
+#paper .trialGrid34 [aria-pressed=true]{background:#336961;color:#fff9d9}
+@media(max-width:700px) and (orientation:portrait){
+ #feeling34,#trialSky34{font-size:11px;padding:1px 7px}
+ #status:has(#feeling34:not([hidden]))~#mission{top:calc(var(--top) + 118px)}
+ body.armedPlay:has(#feeling34:not([hidden])) #alert31{top:calc(var(--top) + 119px)}
+ body:not(.armedPlay):has(#feeling34:not([hidden])) #alert31{top:calc(var(--top) + 181px)}
+ body.weatherTrial34 #mission{display:none}
+ #paper .forecast34 .sky34{width:23px;height:23px}
+}

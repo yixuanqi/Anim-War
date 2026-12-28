@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "old": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee",
+  "build": "01c8a791b7fc1c69f1b50cbbdb5aa21900051275e77b5e27475520f1acd83be7",
+  "framesPerVersion": 159807,
+  "orderedTransitions": 1942,
+  "selfTransitions": 110,
+  "A": {
+    "terrain": {
+      "frames": 2067,
+      "failed": 1197
+    },
+    "matrix": {
+      "frames": 77184,
+      "failed": 43279
+    },
+    "world": {
+      "frames": 72750,
+      "failed": 46420
+    },
+    "GSAP": {
+      "frames": 1326,
+      "failed": 45
+    },
+    "input": {
+      "frames": 1200,
+      "failed": 3
+    },
+    "stress": {
+      "frames": 5280,
+      "failed": 3262
+    }
+  },
+  "B": {
+    "terrain": {
+      "frames": 2067,
+      "failed": 0
+    },
+    "matrix": {
+      "frames": 77184,
+      "failed": 0
+    },
+    "world": {
+      "frames": 72750,
+      "failed": 0
+    },
+    "GSAP": {
+      "frames": 1326,
+      "failed": 0
+    },
+    "input": {
+      "frames": 1200,
+      "failed": 0
+    },
+    "stress": {
+      "frames": 5280,
+      "failed": 0
+    }
+  },
+  "world": {
+    "m6-core": 60,
+    "details": 21,
+    "pose": 20,
+    "duty": 33,
+    "gaps": 6,
+    "goods": 23,
+    "start": 22,
+    "lines": 79,
+    "perch": 23,
+    "routes": 5,
+    "routes-careful": 5
+  },
+  "gsapAssertions": 220,
+  "injections": 13,
+  "station": 19,
+  "yard": 29,
+  "standalone": "9d6e6b6388221e98f3f27128ecc638edfba73a0f3c01250f56f1166c3749d909",
+  "workerFrames": 177408,
+  "motionSteps": {
+    "A": 94206,
+    "crawl": 89780,
+    "hero": 89255,
+    "B": 0
+  },
+  "geometry": 615,
+  "renderedTerrainClips": [
+    {
+      "name": "\u65ad\u6e20\u51fa\u53d1",
+      "max": -0.024365773571992655,
+      "at": 74,
+      "n": 242
+    },
+    {
+      "name": "\u8fce\u5761\u722c\u884c",
+      "max": -0.023233874990843173,
+      "at": 4,
+      "n": 160
+    },
+    {
+      "name": "\u4e0b\u5761\u8fd4\u56de",
+      "max": -0.02486586892272058,
+      "at": 128,
+      "n": 160
+    },
+    {
+      "name": "\u5411\u53f3\u6a2a\u5761",
+      "max": -0.02638419308167121,
+      "at": 142,
+      "n": 156
+    },
+    {
+      "name": "\u5411\u5de6\u6a2a\u5761",
+      "max": -0.029947269754932268,
+      "at": 15,
+      "n": 156
+    },
+    {
+      "name": "\u5761\u4e0a\u8f6c\u5411",
+      "max": -0.03729472528144975,
+      "at": 154,
+      "n": 192
+    },
+    {
+      "name": "\u6301\u67aa\u7784\u51c6",
+      "max": -0.025576821837574926,
+      "at": 21,
+      "n": 162
+    },
+    {
+      "name": "\u8d1f\u4f24\u5305\u624e",
+      "max": -0.05835425118518879,
+      "at": 8,
+      "n": 132
+    },
+    {
+      "name": "\u5761\u4e0a\u8d77\u4f0f",
+      "max": -0.03918489856013985,
+      "at": 93,
+      "n": 125
+    },
+    {
+      "name": "\u6025\u5367\u8fc7\u6e21",
+      "max": -0.033937303091479354,
+      "at": 20,
+      "n": 92
+    },
+    {
+      "name": "\u5e73\u5730\u57fa\u51c6",
+      "max": -0.06731142086127195,
+      "at": 45,
+      "n": 130
+    },
+    {
+      "name": "\u897f\u4fa7\u7f13\u5761",
+      "max": -0.022030992144800976,
+      "at": 88,
+      "n": 180
+    },
+    {
+      "name": "\u4e1c\u4fa7\u7f13\u5761",
+      "max": -0.02182976223811356,
+      "at": 144,
+      "n": 180
+    }
+  ],
+  "samples": 24325,
+  "sameWorldSwitches": 74,
+  "web": "159.0.8154.113",
+  "browserClips": 47
+}

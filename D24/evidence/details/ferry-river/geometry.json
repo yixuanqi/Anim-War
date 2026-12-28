@@ -1,0 +1,9327 @@
+{
+ "count": 615,
+ "errors": [],
+ "cases": [
+  {
+   "name": "coat south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     -21.26,
+     1.22,
+     4.7
+    ],
+    "b": [
+     -21.26,
+     1.22,
+     5.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "coat south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     -21.26,
+     2.31,
+     4.7
+    ],
+    "b": [
+     -21.26,
+     2.31,
+     5.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "coat south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     -20.44,
+     1.22,
+     4.7
+    ],
+    "b": [
+     -20.44,
+     1.22,
+     5.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "coat south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     -20.44,
+     2.31,
+     4.7
+    ],
+    "b": [
+     -20.44,
+     2.31,
+     5.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "coat south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     -19.62,
+     1.22,
+     4.7
+    ],
+    "b": [
+     -19.62,
+     1.22,
+     5.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "coat south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     -19.62,
+     2.31,
+     4.7
+    ],
+    "b": [
+     -19.62,
+     2.31,
+     5.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "coat south sill & top",
+   "pass": true,
+   "details": {
+    "a": [
+     -20.44,
+     0.91,
+     4.55
+    ],
+    "b": [
+     -20.44,
+     0.91,
+     5.45
+    ],
+    "hits": [
+     "barn"
+    ]
+   }
+  },
+  {
+   "name": "coat south sill & top",
+   "pass": true,
+   "details": {
+    "a": [
+     -20.44,
+     2.85,
+     4.55
+    ],
+    "b": [
+     -20.44,
+     2.85,
+     5.45
+    ],
+    "hits": [
+     "barn"
+    ]
+   }
+  },
+  {
+   "name": "desk south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     21.18,
+     1.22,
+     3.7
+    ],
+    "b": [
+     21.18,
+     1.22,
+     4.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "desk south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     21.18,
+     2.31,
+     3.7
+    ],
+    "b": [
+     21.18,
+     2.31,
+     4.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "desk south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     1.22,
+     3.7
+    ],
+    "b": [
+     22,
+     1.22,
+     4.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "desk south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.31,
+     3.7
+    ],
+    "b": [
+     22,
+     2.31,
+     4.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "desk south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     22.82,
+     1.22,
+     3.7
+    ],
+    "b": [
+     22.82,
+     1.22,
+     4.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "desk south opening",
+   "pass": true,
+   "details": {
+    "a": [
+     22.82,
+     2.31,
+     3.7
+    ],
+    "b": [
+     22.82,
+     2.31,
+     4.3
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "desk south sill & top",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     0.91,
+     3.55
+    ],
+    "b": [
+     22,
+     0.91,
+     4.45
+    ],
+    "hits": [
+     "house"
+    ]
+   }
+  },
+  {
+   "name": "desk south sill & top",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.85,
+     3.55
+    ],
+    "b": [
+     22,
+     2.85,
+     4.45
+    ],
+    "hits": [
+     "house"
+    ]
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     -1.75,
+     1,
+     15.67
+    ],
+    "b": [
+     -1.75,
+     1,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     -1.75,
+     2.3,
+     15.67
+    ],
+    "b": [
+     -1.75,
+     2.3,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     -1.75,
+     2.89,
+     15.67
+    ],
+    "b": [
+     -1.75,
+     2.89,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     -1.75,
+     0.27,
+     15.67
+    ],
+    "b": [
+     -1.75,
+     0.27,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     -1.75,
+     3.38,
+     15.67
+    ],
+    "b": [
+     -1.75,
+     3.38,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     0.5,
+     1,
+     15.67
+    ],
+    "b": [
+     0.5,
+     1,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     0.5,
+     2.3,
+     15.67
+    ],
+    "b": [
+     0.5,
+     2.3,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     0.5,
+     2.89,
+     15.67
+    ],
+    "b": [
+     0.5,
+     2.89,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     0.5,
+     0.27,
+     15.67
+    ],
+    "b": [
+     0.5,
+     0.27,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     0.5,
+     3.38,
+     15.67
+    ],
+    "b": [
+     0.5,
+     3.38,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     3,
+     1,
+     15.67
+    ],
+    "b": [
+     3,
+     1,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     3,
+     2.3,
+     15.67
+    ],
+    "b": [
+     3,
+     2.3,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     3,
+     2.89,
+     15.67
+    ],
+    "b": [
+     3,
+     2.89,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     3,
+     0.27,
+     15.67
+    ],
+    "b": [
+     3,
+     0.27,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     3,
+     3.38,
+     15.67
+    ],
+    "b": [
+     3,
+     3.38,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     4.7,
+     1,
+     15.67
+    ],
+    "b": [
+     4.7,
+     1,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     4.7,
+     2.3,
+     15.67
+    ],
+    "b": [
+     4.7,
+     2.3,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay sightline",
+   "pass": true,
+   "details": {
+    "a": [
+     4.7,
+     2.89,
+     15.67
+    ],
+    "b": [
+     4.7,
+     2.89,
+     16.31
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     4.7,
+     0.27,
+     15.67
+    ],
+    "b": [
+     4.7,
+     0.27,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "repair bay timber",
+   "pass": true,
+   "details": {
+    "a": [
+     4.7,
+     3.38,
+     15.67
+    ],
+    "b": [
+     4.7,
+     3.38,
+     16.31
+    ],
+    "hits": [
+     "garage"
+    ]
+   }
+  },
+  {
+   "name": "west window",
+   "pass": true,
+   "details": {
+    "a": [
+     -22.51,
+     1.15,
+     -1.23
+    ],
+    "b": [
+     -21.49,
+     1.15,
+     -1.23
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "west sill",
+   "pass": true,
+   "details": {
+    "a": [
+     -22.51,
+     0.51,
+     -1.23
+    ],
+    "b": [
+     -21.49,
+     0.51,
+     -1.23
+    ],
+    "hits": [
+     "barn"
+    ]
+   }
+  },
+  {
+   "name": "west window",
+   "pass": true,
+   "details": {
+    "a": [
+     -22.51,
+     1.15,
+     0
+    ],
+    "b": [
+     -21.49,
+     1.15,
+     0
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "west sill",
+   "pass": true,
+   "details": {
+    "a": [
+     -22.51,
+     0.51,
+     0
+    ],
+    "b": [
+     -21.49,
+     0.51,
+     0
+    ],
+    "hits": [
+     "barn"
+    ]
+   }
+  },
+  {
+   "name": "west window",
+   "pass": true,
+   "details": {
+    "a": [
+     -22.51,
+     1.15,
+     1.23
+    ],
+    "b": [
+     -21.49,
+     1.15,
+     1.23
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "west sill",
+   "pass": true,
+   "details": {
+    "a": [
+     -22.51,
+     0.51,
+     1.23
+    ],
+    "b": [
+     -21.49,
+     0.51,
+     1.23
+    ],
+    "hits": [
+     "barn"
+    ]
+   }
+  },
+  {
+   "name": "west window",
+   "pass": true,
+   "details": {
+    "a": [
+     13.49,
+     1.15,
+     -1.53
+    ],
+    "b": [
+     14.51,
+     1.15,
+     -1.53
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "west sill",
+   "pass": true,
+   "details": {
+    "a": [
+     13.49,
+     0.51,
+     -1.53
+    ],
+    "b": [
+     14.51,
+     0.51,
+     -1.53
+    ],
+    "hits": [
+     "house"
+    ]
+   }
+  },
+  {
+   "name": "west window",
+   "pass": true,
+   "details": {
+    "a": [
+     13.49,
+     1.15,
+     0
+    ],
+    "b": [
+     14.51,
+     1.15,
+     0
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "west sill",
+   "pass": true,
+   "details": {
+    "a": [
+     13.49,
+     0.51,
+     0
+    ],
+    "b": [
+     14.51,
+     0.51,
+     0
+    ],
+    "hits": [
+     "house"
+    ]
+   }
+  },
+  {
+   "name": "west window",
+   "pass": true,
+   "details": {
+    "a": [
+     13.49,
+     1.15,
+     1.53
+    ],
+    "b": [
+     14.51,
+     1.15,
+     1.53
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "west sill",
+   "pass": true,
+   "details": {
+    "a": [
+     13.49,
+     0.51,
+     1.53
+    ],
+    "b": [
+     14.51,
+     0.51,
+     1.53
+    ],
+    "hits": [
+     "house"
+    ]
+   }
+  },
+  {
+   "name": "no second blue door",
+   "pass": true,
+   "details": {
+    "a": [
+     -12.65,
+     1.17,
+     -1.09
+    ],
+    "b": [
+     -11.56,
+     1.17,
+     -1.09
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "no second blue door",
+   "pass": true,
+   "details": {
+    "a": [
+     -12.65,
+     1.17,
+     0
+    ],
+    "b": [
+     -11.56,
+     1.17,
+     0
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "no second blue door",
+   "pass": true,
+   "details": {
+    "a": [
+     -12.65,
+     1.17,
+     1.09
+    ],
+    "b": [
+     -11.56,
+     1.17,
+     1.09
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     4.934
+    ],
+    "b": [
+     14,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     5.174
+    ],
+    "b": [
+     14,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     14,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     14,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     14,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     14,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     14,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     14,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     14,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     14.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     14.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     14.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     14.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     14.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     14.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     14.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     14.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     14.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     14.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     14.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     14.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     14.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     14.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     14.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     14.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     14.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     14.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     14.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     14.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     14.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     14.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     14.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     14.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     14.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     14.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     14.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     14.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     4.934
+    ],
+    "b": [
+     15,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     5.174
+    ],
+    "b": [
+     15,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     15,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     15,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     15,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     15,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     15,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     15,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     15,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     15.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     15.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     15.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     15.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     15.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     15.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     15.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     15.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     15.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     15.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     15.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     15.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     15.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     15.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     15.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     15.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     15.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     15.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     15.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     15.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     15.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     15.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     15.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     15.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     15.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     15.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     15.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     15.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     4.934
+    ],
+    "b": [
+     16,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     5.174
+    ],
+    "b": [
+     16,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     16,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     16,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     16,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     16,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     16,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     16,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     16,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     16.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     16.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     16.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     16.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     16.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     16.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     16.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     16.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     16.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     16.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     16.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     16.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     16.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     16.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     16.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     16.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     16.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     16.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     16.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     16.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     16.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     16.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     16.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     16.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     16.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     16.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     16.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     16.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     4.934
+    ],
+    "b": [
+     17,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     5.174
+    ],
+    "b": [
+     17,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     17,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     17,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     17,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     17,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     17,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     17,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     17,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     17.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     17.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     17.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     17.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     17.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     17.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     17.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     17.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     17.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     17.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     17.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     17.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     17.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     17.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     17.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     17.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     17.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     17.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     17.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     17.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     17.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     17.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     17.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     17.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     17.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     17.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     17.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     17.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     4.934
+    ],
+    "b": [
+     18,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     5.174
+    ],
+    "b": [
+     18,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     18,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     18,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     18,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     18,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     18,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     18,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     18,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     18.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     18.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     18.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     18.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     18.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     18.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     18.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     18.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     18.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     18.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     18.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     18.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     18.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     18.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     18.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     18.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     18.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     18.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     18.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     18.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     18.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     18.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     18.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     18.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     18.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     18.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     18.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     18.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     4.934
+    ],
+    "b": [
+     19,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     5.174
+    ],
+    "b": [
+     19,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     19,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     19,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     19,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     19,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     19,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     19,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     19,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     19.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     19.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     19.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     19.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     19.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     19.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     19.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     19.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     19.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     19.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     19.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     19.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     19.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     19.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     19.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     19.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     19.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     19.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     19.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     19.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     19.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     19.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     19.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     19.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     19.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     19.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     19.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     19.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     4.934
+    ],
+    "b": [
+     20,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     5.174
+    ],
+    "b": [
+     20,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     20,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     20,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     20,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     20,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     20,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     20,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     20,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     20.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     20.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     20.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     20.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     20.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     20.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     20.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     20.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     20.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     20.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     20.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     20.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     20.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     20.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     20.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     20.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     20.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     20.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     20.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     20.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     20.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     20.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     20.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     20.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     20.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     20.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     20.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     20.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     4.934
+    ],
+    "b": [
+     21,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     5.174
+    ],
+    "b": [
+     21,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     21,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     21,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     21,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     21,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     21,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     21,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     21,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     21.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     21.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     21.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     21.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     21.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     21.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     21.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     21.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     21.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     21.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     21.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     21.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     21.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     21.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     21.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     21.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     21.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     21.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     21.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     21.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     21.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     21.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     21.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     21.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     21.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     21.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     21.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     21.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     4.934
+    ],
+    "b": [
+     22,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     5.174
+    ],
+    "b": [
+     22,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     22,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     22,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     22,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     22,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     22,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     22,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     22,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     22.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     22.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     22.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     22.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     22.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     22.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     22.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     22.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     22.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     22.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     22.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     22.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     22.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     22.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     22.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     22.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     22.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     22.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     22.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     22.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     22.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     22.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     22.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     22.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     22.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     22.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     22.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     22.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     4.934
+    ],
+    "b": [
+     23,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     5.174
+    ],
+    "b": [
+     23,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     23,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     23,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     23,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     23,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     23,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     23,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     23,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     4.934
+    ],
+    "b": [
+     23.25,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     5.174
+    ],
+    "b": [
+     23.25,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     23.25,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     23.25,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     23.25,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     23.25,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     23.25,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     23.25,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.25,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     23.25,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     4.934
+    ],
+    "b": [
+     23.5,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     5.174
+    ],
+    "b": [
+     23.5,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     23.5,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     23.5,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     23.5,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     23.5,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     23.5,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     23.5,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.5,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     23.5,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     4.934
+    ],
+    "b": [
+     23.75,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     5.174
+    ],
+    "b": [
+     23.75,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     23.75,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     23.75,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     23.75,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     23.75,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     23.75,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     23.75,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     23.75,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     23.75,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     4.934
+    ],
+    "b": [
+     24,
+     3.49,
+     4.934
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     5.174
+    ],
+    "b": [
+     24,
+     3.49,
+     5.174
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     5.414000000000001
+    ],
+    "b": [
+     24,
+     3.49,
+     5.414000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     5.654000000000001
+    ],
+    "b": [
+     24,
+     3.49,
+     5.654000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     5.894000000000001
+    ],
+    "b": [
+     24,
+     3.49,
+     5.894000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     6.134000000000001
+    ],
+    "b": [
+     24,
+     3.49,
+     6.134000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     6.374000000000001
+    ],
+    "b": [
+     24,
+     3.49,
+     6.374000000000001
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     6.614000000000002
+    ],
+    "b": [
+     24,
+     3.49,
+     6.614000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "departing lorry roof",
+   "pass": true,
+   "details": {
+    "a": [
+     24,
+     2.02,
+     6.854000000000002
+    ],
+    "b": [
+     24,
+     3.49,
+     6.854000000000002
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.15,
+     4.313
+    ],
+    "b": [
+     21.272,
+     0.15,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.15,
+     4.46
+    ],
+    "b": [
+     21.272,
+     0.15,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.15,
+     4.61
+    ],
+    "b": [
+     21.272,
+     0.15,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.15,
+     4.75
+    ],
+    "b": [
+     21.272,
+     0.15,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.15,
+     4.907
+    ],
+    "b": [
+     21.272,
+     0.15,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.29000000000000004,
+     4.313
+    ],
+    "b": [
+     21.272,
+     0.29000000000000004,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.29000000000000004,
+     4.46
+    ],
+    "b": [
+     21.272,
+     0.29000000000000004,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.29000000000000004,
+     4.61
+    ],
+    "b": [
+     21.272,
+     0.29000000000000004,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.29000000000000004,
+     4.75
+    ],
+    "b": [
+     21.272,
+     0.29000000000000004,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.29000000000000004,
+     4.907
+    ],
+    "b": [
+     21.272,
+     0.29000000000000004,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.43000000000000005,
+     4.313
+    ],
+    "b": [
+     21.272,
+     0.43000000000000005,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.43000000000000005,
+     4.46
+    ],
+    "b": [
+     21.272,
+     0.43000000000000005,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.43000000000000005,
+     4.61
+    ],
+    "b": [
+     21.272,
+     0.43000000000000005,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.43000000000000005,
+     4.75
+    ],
+    "b": [
+     21.272,
+     0.43000000000000005,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.43000000000000005,
+     4.907
+    ],
+    "b": [
+     21.272,
+     0.43000000000000005,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.5700000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     0.5700000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.5700000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     0.5700000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.5700000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     0.5700000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.5700000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     0.5700000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.5700000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     0.5700000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.7100000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     0.7100000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.7100000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     0.7100000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.7100000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     0.7100000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.7100000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     0.7100000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.7100000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     0.7100000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.8500000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     0.8500000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.8500000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     0.8500000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.8500000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     0.8500000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.8500000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     0.8500000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.8500000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     0.8500000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.9900000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     0.9900000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.9900000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     0.9900000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.9900000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     0.9900000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.9900000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     0.9900000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     0.9900000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     0.9900000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.1300000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     1.1300000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.1300000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     1.1300000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.1300000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     1.1300000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.1300000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     1.1300000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.1300000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     1.1300000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.27,
+     4.313
+    ],
+    "b": [
+     21.272,
+     1.27,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.27,
+     4.46
+    ],
+    "b": [
+     21.272,
+     1.27,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.27,
+     4.61
+    ],
+    "b": [
+     21.272,
+     1.27,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.27,
+     4.75
+    ],
+    "b": [
+     21.272,
+     1.27,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.27,
+     4.907
+    ],
+    "b": [
+     21.272,
+     1.27,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.4100000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     1.4100000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.4100000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     1.4100000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.4100000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     1.4100000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.4100000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     1.4100000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.4100000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     1.4100000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.5500000000000003,
+     4.313
+    ],
+    "b": [
+     21.272,
+     1.5500000000000003,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.5500000000000003,
+     4.46
+    ],
+    "b": [
+     21.272,
+     1.5500000000000003,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.5500000000000003,
+     4.61
+    ],
+    "b": [
+     21.272,
+     1.5500000000000003,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.5500000000000003,
+     4.75
+    ],
+    "b": [
+     21.272,
+     1.5500000000000003,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.5500000000000003,
+     4.907
+    ],
+    "b": [
+     21.272,
+     1.5500000000000003,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.6900000000000004,
+     4.313
+    ],
+    "b": [
+     21.272,
+     1.6900000000000004,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.6900000000000004,
+     4.46
+    ],
+    "b": [
+     21.272,
+     1.6900000000000004,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.6900000000000004,
+     4.61
+    ],
+    "b": [
+     21.272,
+     1.6900000000000004,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.6900000000000004,
+     4.75
+    ],
+    "b": [
+     21.272,
+     1.6900000000000004,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.6900000000000004,
+     4.907
+    ],
+    "b": [
+     21.272,
+     1.6900000000000004,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.8300000000000005,
+     4.313
+    ],
+    "b": [
+     21.272,
+     1.8300000000000005,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.8300000000000005,
+     4.46
+    ],
+    "b": [
+     21.272,
+     1.8300000000000005,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.8300000000000005,
+     4.61
+    ],
+    "b": [
+     21.272,
+     1.8300000000000005,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.8300000000000005,
+     4.75
+    ],
+    "b": [
+     21.272,
+     1.8300000000000005,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.8300000000000005,
+     4.907
+    ],
+    "b": [
+     21.272,
+     1.8300000000000005,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.9700000000000006,
+     4.313
+    ],
+    "b": [
+     21.272,
+     1.9700000000000006,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.9700000000000006,
+     4.46
+    ],
+    "b": [
+     21.272,
+     1.9700000000000006,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.9700000000000006,
+     4.61
+    ],
+    "b": [
+     21.272,
+     1.9700000000000006,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.9700000000000006,
+     4.75
+    ],
+    "b": [
+     21.272,
+     1.9700000000000006,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     1.9700000000000006,
+     4.907
+    ],
+    "b": [
+     21.272,
+     1.9700000000000006,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.1100000000000008,
+     4.313
+    ],
+    "b": [
+     21.272,
+     2.1100000000000008,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.1100000000000008,
+     4.46
+    ],
+    "b": [
+     21.272,
+     2.1100000000000008,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.1100000000000008,
+     4.61
+    ],
+    "b": [
+     21.272,
+     2.1100000000000008,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.1100000000000008,
+     4.75
+    ],
+    "b": [
+     21.272,
+     2.1100000000000008,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.1100000000000008,
+     4.907
+    ],
+    "b": [
+     21.272,
+     2.1100000000000008,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.250000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     2.250000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.250000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     2.250000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.250000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     2.250000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.250000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     2.250000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.250000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     2.250000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.390000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     2.390000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.390000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     2.390000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.390000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     2.390000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.390000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     2.390000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.390000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     2.390000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.530000000000001,
+     4.313
+    ],
+    "b": [
+     21.272,
+     2.530000000000001,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.530000000000001,
+     4.46
+    ],
+    "b": [
+     21.272,
+     2.530000000000001,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.530000000000001,
+     4.61
+    ],
+    "b": [
+     21.272,
+     2.530000000000001,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.530000000000001,
+     4.75
+    ],
+    "b": [
+     21.272,
+     2.530000000000001,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.530000000000001,
+     4.907
+    ],
+    "b": [
+     21.272,
+     2.530000000000001,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.6700000000000013,
+     4.313
+    ],
+    "b": [
+     21.272,
+     2.6700000000000013,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.6700000000000013,
+     4.46
+    ],
+    "b": [
+     21.272,
+     2.6700000000000013,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.6700000000000013,
+     4.61
+    ],
+    "b": [
+     21.272,
+     2.6700000000000013,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.6700000000000013,
+     4.75
+    ],
+    "b": [
+     21.272,
+     2.6700000000000013,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.6700000000000013,
+     4.907
+    ],
+    "b": [
+     21.272,
+     2.6700000000000013,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.8100000000000014,
+     4.313
+    ],
+    "b": [
+     21.272,
+     2.8100000000000014,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.8100000000000014,
+     4.46
+    ],
+    "b": [
+     21.272,
+     2.8100000000000014,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.8100000000000014,
+     4.61
+    ],
+    "b": [
+     21.272,
+     2.8100000000000014,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.8100000000000014,
+     4.75
+    ],
+    "b": [
+     21.272,
+     2.8100000000000014,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.8100000000000014,
+     4.907
+    ],
+    "b": [
+     21.272,
+     2.8100000000000014,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.9500000000000015,
+     4.313
+    ],
+    "b": [
+     21.272,
+     2.9500000000000015,
+     4.313
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.9500000000000015,
+     4.46
+    ],
+    "b": [
+     21.272,
+     2.9500000000000015,
+     4.46
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.9500000000000015,
+     4.61
+    ],
+    "b": [
+     21.272,
+     2.9500000000000015,
+     4.61
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.9500000000000015,
+     4.75
+    ],
+    "b": [
+     21.272,
+     2.9500000000000015,
+     4.75
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "both gate rails",
+   "pass": true,
+   "details": {
+    "a": [
+     14.728,
+     2.9500000000000015,
+     4.907
+    ],
+    "b": [
+     21.272,
+     2.9500000000000015,
+     4.907
+    ],
+    "hits": []
+   }
+  },
+  {
+   "name": "meds pivot",
+   "pass": true
+  },
+  {
+   "name": "parts pivot",
+   "pass": true
+  },
+  {
+   "name": "waybill pivot",
+   "pass": true
+  },
+  {
+   "name": "no M5 obstacle import",
+   "pass": true
+  },
+  {
+   "name": "drum ground contact",
+   "pass": true
+  },
+  {
+   "name": "tyres ground contact",
+   "pass": true
+  },
+  {
+   "name": "beam_scale ground contact",
+   "pass": true
+  },
+  {
+   "name": "supply_chest ground contact",
+   "pass": true
+  },
+  {
+   "name": "water_chest ground contact",
+   "pass": true
+  },
+  {
+   "name": "water_tower ground contact",
+   "pass": true
+  },
+  {
+   "name": "garage ground contact",
+   "pass": true
+  },
+  {
+   "name": "weigh_house ground contact",
+   "pass": true
+  },
+  {
+   "name": "timber_barn ground contact",
+   "pass": true
+  },
+  {
+   "name": "sign retires with barn",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  },
+  {
+   "name": "wall units meet ground or previous course within 6 mm",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+[
+  {
+    "label": "build-A",
+    "status": 0,
+    "seconds": 0.37
+  },
+  {
+    "label": "raw",
+    "status": 0,
+    "seconds": 4.89
+  },
+  {
+    "label": "sensitivity",
+    "status": 0,
+    "seconds": 0.05
+  },
+  {
+    "label": "station",
+    "status": 0,
+    "seconds": 0.75
+  },
+  {
+    "label": "bake",
+    "status": 0,
+    "seconds": 0.21
+  },
+  {
+    "label": "clearance",
+    "status": 0,
+    "seconds": 0.15
+  },
+  {
+    "label": "assemble",
+    "status": 0,
+    "seconds": 0.76
+  },
+  {
+    "label": "art-AB",
+    "status": 0,
+    "seconds": 0.1
+  },
+  {
+    "label": "art-B",
+    "status": 0,
+    "seconds": 0.1
+  },
+  {
+    "label": "inventory",
+    "status": 0,
+    "seconds": 0.7
+  },
+  {
+    "label": "injections",
+    "status": 0,
+    "seconds": 0.4
+  },
+  {
+    "label": "motion-A",
+    "status": 0,
+    "seconds": 7.18
+  },
+  {
+    "label": "motion-hero",
+    "status": 0,
+    "seconds": 7.78
+  },
+  {
+    "label": "motion-crawl",
+    "status": 0,
+    "seconds": 7.92
+  },
+  {
+    "label": "interaction-0",
+    "status": 0,
+    "seconds": 8.31
+  },
+  {
+    "label": "cuts",
+    "status": 0,
+    "seconds": 0.86
+  },
+  {
+    "label": "legacy",
+    "status": 0,
+    "seconds": 7.28
+  },
+  {
+    "label": "motion-B",
+    "status": 0,
+    "seconds": 8.42
+  },
+  {
+    "label": "interaction-1",
+    "status": 0,
+    "seconds": 8.5
+  },
+  {
+    "label": "workers",
+    "status": 0,
+    "seconds": 5.31
+  },
+  {
+    "label": "interaction-2",
+    "status": 0,
+    "seconds": 4.35
+  },
+  {
+    "label": "suites",
+    "status": 0,
+    "seconds": 12.56
+  },
+  {
+    "label": "live",
+    "status": 0,
+    "seconds": 2.62
+  },
+  {
+    "label": "visibility",
+    "status": 0,
+    "seconds": 5.58
+  },
+  {
+    "label": "yard-A",
+    "status": 0,
+    "seconds": 48.46
+  },
+  {
+    "label": "parity",
+    "status": 0,
+    "seconds": 38.77
+  },
+  {
+    "label": "yard-B",
+    "status": 0,
+    "seconds": 42.87
+  },
+  {
+    "label": "web",
+    "status": 0,
+    "seconds": 66.62
+  },
+  {
+    "label": "zones",
+    "status": 0,
+    "seconds": 6.75
+  },
+  {
+    "label": "core",
+    "status": 0,
+    "seconds": 2.01
+  },
+  {
+    "label": "gate",
+    "status": 0,
+    "seconds": 0.66
+  }
+]

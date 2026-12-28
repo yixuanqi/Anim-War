@@ -1,0 +1,7 @@
+.shoreMenu{display:flex;gap:1.25em;align-items:center;margin:1em 0 .6em;flex-wrap:wrap;font-size:clamp(13px,1.35vw,16px);letter-spacing:.07em}
+.shoreMenu a{color:#ffedc1;text-decoration:underline;text-underline-offset:.4em;cursor:pointer;padding:5px 0}
+.shoreMenu a:hover,.shoreMenu a:focus{color:white}
+.shoreMenu a.chosen{cursor:default;color:#f4c372;text-decoration:none;font-weight:bold}
+.shoreMenu a.chosen:before{content:"◆ ";font-size:.73em}
+.shoreInk{color:#fcce84}
+@media(max-height:560px){.shoreMenu{margin:.24em 0;font-size:12px}}

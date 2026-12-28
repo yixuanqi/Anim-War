@@ -1,0 +1,151 @@
+> python -B build3.py
+Built <test>\L10-fresh\dist\index.html (1487478 bytes, 76 game scripts)
+> python -B verify41.py
+P4.1-D1.5 OK 1487478 bytes 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d
+PASS guard variants, pause, cadence, cover, ally, death, capture, culvert {"fps":8,"reload":4.53125,"aimSec":1.25,"firstBurst":[[2.969,"dirt"],[3.188,"dirt"],[3.375,"air"],[3.594,"air"],[3.781,"dirt"]],"returns":[[-53,72],[10,72],[59,72]]}
+PASS guard variants, pause, cadence, cover, ally, death, capture, culvert {"fps":15,"reload":4.433333333333339,"aimSec":1.2,"firstBurst":[[2.967,"dirt"],[3.167,"dirt"],[3.367,"air"],[3.567,"air"],[3.767,"dirt"]],"returns":[[-53,72],[10,72],[59,72]]}
+PASS guard variants, pause, cadence, cover, ally, death, capture, culvert {"fps":30,"reload":4.433333333333339,"aimSec":1.167,"firstBurst":[[2.967,"dirt"],[3.167,"dirt"],[3.367,"air"],[3.567,"air"],[3.767,"dirt"]],"returns":[[-53,72],[10,72],[59,72]]}
+PASS guard variants, pause, cadence, cover, ally, death, capture, culvert {"fps":60,"reload":4.316666666666702,"aimSec":1.167,"firstBurst":[[2.95,"dirt"],[3.15,"dirt"],[3.35,"air"],[3.55,"air"],[3.75,"dirt"]],"returns":[[-53,54],[10,72],[59,72]]}
+matrix 216 {'won': 184, 'dead': 30, 'captured': 2} FPS differences []
+six-rifles 72 {'won': 58, 'dead': 12, 'captured': 2} FPS differences []
+matrix-detour 72 {'won': 62, 'dead': 10} FPS differences []
+matrix-shelf 14 {'dead': 4, 'won': 10} FPS differences []
+dress 12 {'won': 12} FPS differences []
+matrix-left 24 {'won': 16, 'dead': 8} FPS differences []
+Verified 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d 410 route trials
+> node ridge-keys.cjs
+0 120 dead 148 [ 35.75, -34.81, -139.91, 0 ]
+0 67 dead 149 [ 36.02, -34.86, -140.35, 0 ]
+0 33 dead 149 [ 36.05, -34.87, -140.35, 0 ]
+13 120 dead 148 [ 35.78, -34.81, -140.05, 0 ]
+13 67 dead 149 [ 36.05, -34.86, -140.35, 0 ]
+13 33 dead 149 [ 36.05, -34.87, -140.35, 0 ]
+26 120 captured 149 [ 37.61, -34.88, -140.34, 14.24 ]
+26 67 captured 149 [ 37.88, -34.88, -140.32, 14.23 ]
+26 33 captured 149 [ 37.92, -34.88, -140.33, 14.23 ]
+39 120 won 176 [ 41.92, -34.81, -167.19, 31.91 ]
+39 67 won 176 [ 42, -34.64, -167.16, 31.91 ]
+39 33 won 176 [ 42.04, -34.53, -167.05, 31.92 ]
+52 120 captured 149 [ 37.61, -34.87, -140.35, 14.24 ]
+52 67 captured 149 [ 37.88, -34.88, -140.33, 14.23 ]
+52 33 captured 149 [ 37.92, -34.88, -140.33, 14.23 ]
+65 120 dead 148 [ 35.78, -34.81, -140.05, 0 ]
+65 67 dead 149 [ 36.08, -34.88, -140.32, 0 ]
+65 33 dead 149 [ 36.12, -34.88, -140.32, 0 ]
+> node ridge-wound.cjs --release --file=dist/index.html
+PASS wound {"fps":8,"normal":{"start":[72,88,80,91,false,1],"hold":4.707,"sway":0.00242968},"injured":{"start":[34,73,55,65,false,1],"hold":4.005,"sway":0.00271678},"runMetres":49.5051,"warning":6.125,"bleed":10.125,"hpLostIn2s":0.1528,"bagHP":55.7732,"keyHP":55.926,"earlyHP":56}
+PASS wound {"fps":15,"normal":{"start":[72,88,80,91,false,1],"hold":4.707,"sway":0.00242968},"injured":{"start":[34,73,55,65,false,1],"hold":4.005,"sway":0.00271678},"runMetres":49.5074,"warning":6.0667,"bleed":10.0667,"hpLostIn2s":0.1528,"bagHP":55.7759,"keyHP":55.9287,"earlyHP":56}
+PASS wound {"fps":30,"normal":{"start":[72,88,80,91,false,1],"hold":4.707,"sway":0.00242968},"injured":{"start":[34,73,55,65,false,1],"hold":4.005,"sway":0.00271678},"runMetres":49.5074,"warning":6.0667,"bleed":10.0667,"hpLostIn2s":0.1528,"bagHP":55.7759,"keyHP":55.9287,"earlyHP":56}
+PASS wound {"fps":60,"normal":{"start":[72,88,80,91,false,1],"hold":4.707,"sway":0.00242968},"injured":{"start":[34,73,55,65,false,1],"hold":4.005,"sway":0.00271678},"runMetres":49.4888,"warning":6.0667,"bleed":10.0667,"hpLostIn2s":0.1528,"bagHP":55.7759,"keyHP":55.9274,"earlyHP":56}
+> node ridge-wound.cjs --release --file=dist/index.html --mobile --fps=30
+PASS wound {"fps":30,"normal":{"start":[72,88,80,91,false,1],"hold":4.707,"sway":0.00242968},"injured":{"start":[34,73,55,65,false,1],"hold":4.005,"sway":0.00271678},"runMetres":49.5074,"warning":6.0667,"bleed":10.0667,"hpLostIn2s":0.1528,"bagHP":55.7759,"keyHP":55.9287,"earlyHP":56}
+> node ridge-aid.cjs
+PASS aid boundaries 8
+PASS aid boundaries 15
+PASS aid boundaries 30
+PASS aid boundaries 60
+> node ridge-aidroute.cjs --release --file=dist/index.html
+15 72 donate 通信员已联络东侧接应 93.733s 72 HP 1 left 0 hits
+15 72 wait 已抵达蓝白旗 104.567s 72 HP 2 left 0 hits
+15 72 direct 已抵达蓝白旗 94.567s 72 HP 2 left 0 hits
+15 34 donate 通信员已联络东侧接应 96.267s 56 HP 0 left 0 hits
+15 34 wait 已抵达蓝白旗 107.1s 56 HP 1 left 0 hits
+15 34 direct 已抵达蓝白旗 97.1s 56 HP 1 left 0 hits
+30 72 donate 通信员已联络东侧接应 93.733s 72 HP 1 left 0 hits
+30 72 wait 已抵达蓝白旗 104.533s 72 HP 2 left 0 hits
+30 72 direct 已抵达蓝白旗 94.567s 72 HP 2 left 0 hits
+30 34 donate 通信员已联络东侧接应 96.233s 56 HP 0 left 0 hits
+30 34 wait 已抵达蓝白旗 107.033s 56 HP 1 left 0 hits
+30 34 direct 已抵达蓝白旗 97.067s 56 HP 1 left 0 hits
+60 72 donate 通信员已联络东侧接应 93.717s 54 HP 1 left 1 hits
+60 72 wait 已抵达蓝白旗 104.517s 36 HP 2 left 2 hits
+60 72 direct 已抵达蓝白旗 94.55s 72 HP 2 left 0 hits
+60 34 donate 通信员已联络东侧接应 96.217s 38 HP 0 left 1 hits
+60 34 wait 已抵达蓝白旗 107.017s 19.458 HP 1 left 2 hits
+60 34 direct 已抵达蓝白旗 97.05s 56 HP 1 left 0 hits
+> node ridge-holdout.cjs --old=baseline/P4.1-C.html --workers=3
+Saved <test>\L10-fresh\qa\411\holdout.json 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d
+┌─────────┬─────────┬─────────┬────┬─────┬───────┬──────┬──────────┬─────┬────────┬──────────┬──────┬────────────────┬──────────────┬────────────┬───────────┬───────────┬────────────────┐
+│ (index) │ version │ plan    │ n  │ won │ short │ dead │ captured │ hit │ hitWon │ noHitWon │ bled │ bledWithoutHit │ untouchedWon │ meanBullet │ meanBleed │ meanEndHp │ fpsDifferences │
+├─────────┼─────────┼─────────┼────┼─────┼───────┼──────┼──────────┼─────┼────────┼──────────┼──────┼────────────────┼──────────────┼────────────┼───────────┼───────────┼────────────────┤
+│ 0       │ 'C'     │ 'now'   │ 24 │ 12  │ 10    │ 2    │ 0        │ 14  │ 2      │ 10       │ 14   │ 0              │ 10           │ 11.812     │ 0.344     │ 21.844    │ 0              │
+│ 1       │ 'C'     │ 'wait'  │ 24 │ 12  │ 10    │ 2    │ 0        │ 14  │ 2      │ 10       │ 14   │ 0              │ 10           │ 11.809     │ 0.326     │ 21.865    │ 0              │
+│ 2       │ 'C'     │ 'dress' │ 24 │ 12  │ 12    │ 0    │ 0        │ 14  │ 2      │ 10       │ 2    │ 0              │ 10           │ 12         │ 0.052     │ 43.948    │ 0              │
+│ 3       │ 'D1.5'  │ 'now'   │ 24 │ 6   │ 12    │ 6    │ 0        │ 20  │ 4      │ 2        │ 24   │ 4              │ 0            │ 18.604     │ 1.991     │ 13.405    │ 0              │
+│ 4       │ 'D1.5'  │ 'wait'  │ 24 │ 6   │ 12    │ 6    │ 0        │ 20  │ 4      │ 2        │ 24   │ 4              │ 0            │ 18.609     │ 1.986     │ 13.405    │ 0              │
+│ 5       │ 'D1.5'  │ 'dress' │ 24 │ 12  │ 12    │ 0    │ 0        │ 20  │ 10     │ 2        │ 6    │ 0              │ 2            │ 19.5       │ 0.128     │ 36.372    │ 0              │
+└─────────┴─────────┴─────────┴────┴─────┴───────┴──────┴──────────┴─────┴────────┴──────────┴──────┴────────────────┴──────────────┴────────────┴───────────┴───────────┴────────────────┘
+> node ridge-matrix.cjs --release --file=dist/index.html --modes=C --hp=34 --pace --workers=3 --out=qa/411/pace.json
+P4.1 release 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d 36 cases · 3 workers
+18/36 4s
+36/36 9s
+Saved qa\411\pace.json { dead: 26, won: 8, captured: 2 } FPS splits 0/18
+┌─────────┬──────┬─────────┬───────┬─────────┬───────┬───────────┬───────────────┬─────────┬───────────────┬─────┬──────┬──────────┐
+│ (index) │ mode │ route   │ cases │ crossed │ clean │ meanShots │ meanHitFrames │ meanAim │ meanClearTime │ won │ dead │ captured │
+├─────────┼──────┼─────────┼───────┼─────────┼───────┼───────────┼───────────────┼─────────┼───────────────┼─────┼──────┼──────────┤
+│ 0       │ 'C'  │ 'road'  │ 12    │ 12      │ 0     │ 6.17      │ 2.67          │ 6.65    │ 46.77         │ 2   │ 10   │ 0        │
+│ 1       │ 'C'  │ 'west'  │ 12    │ 2       │ 0     │ 3         │ 2.67          │ 7.33    │ 49.47         │ 2   │ 8    │ 2        │
+│ 2       │ 'C'  │ 'drain' │ 12    │ 12      │ 0     │ 2.5       │ 2             │ 7.47    │ 92.23         │ 4   │ 8    │ 0        │
+└─────────┴──────┴─────────┴───────┴─────────┴───────┴───────────┴───────────────┴─────────┴───────────────┴─────┴──────┴──────────┘
+> node ridge-matrix.cjs --release --file=dist/index.html --modes=C --hp=34 --pace --workers=3 --out=qa/411/pace-shelf.json --phases=0 --shelf=0,4,8,12,16,20,24
+P4.1 release 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d 14 cases · 3 workers
+Saved qa\411\pace-shelf.json { won: 6, dead: 8 } FPS splits 0/7
+┌─────────┬──────┬─────────┬───────┬─────────┬───────┬───────────┬───────────────┬─────────┬───────────────┬─────┬──────┬──────────┐
+│ (index) │ mode │ route   │ cases │ crossed │ clean │ meanShots │ meanHitFrames │ meanAim │ meanClearTime │ won │ dead │ captured │
+├─────────┼──────┼─────────┼───────┼─────────┼───────┼───────────┼───────────────┼─────────┼───────────────┼─────┼──────┼──────────┤
+│ 0       │ 'C'  │ 'drain' │ 14    │ 14      │ 0     │ 2.29      │ 1.86          │ 6.23    │ 95.41         │ 6   │ 8    │ 0        │
+└─────────┴──────┴─────────┴───────┴─────────┴───────┴───────────┴───────────────┴─────────┴───────────────┴─────┴──────┴──────────┘
+PASS mechanics and evidence 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d
+640 route runs include 72 old-build controls. Balance, performance and player value need separate review.
+1 / 24   (30, 'road', 26)
+2 / 24   (30, 'road', 0)
+3 / 24   (30, 'road', 13)
+4 / 24   (30, 'road', 39)
+5 / 24   (30, 'road', 65)
+6 / 24   (30, 'road', 52)
+7 / 24   (30, 'drain', 13)
+8 / 24   (30, 'drain', 26)
+9 / 24   (30, 'drain', 0)
+10 / 24   (30, 'drain', 39)
+11 / 24   (30, 'drain', 52)
+12 / 24   (30, 'drain', 65)
+30 fps 8 decisions not completed
+13 / 24   (15, 'road', 0)
+14 / 24   (15, 'road', 13)
+15 / 24   (15, 'road', 26)
+16 / 24   (15, 'road', 39)
+17 / 24   (15, 'road', 52)
+18 / 24   (15, 'road', 65)
+19 / 24   (15, 'drain', 0)
+20 / 24   (15, 'drain', 13)
+21 / 24   (15, 'drain', 26)
+22 / 24   (15, 'drain', 39)
+23 / 24   (15, 'drain', 52)
+24 / 24   (15, 'drain', 65)
+15 fps 8 decisions not completed
+kit-choice 12 / 96
+kit-choice 24 / 96
+kit-choice 36 / 96
+kit-choice 48 / 96
+kit-choice 60 / 96
+kit-choice 72 / 96
+kit-choice 84 / 96
+kit-choice 96 / 96
+<test>\L10-fresh\qa\41d15\kit-choice\after.json 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d { won: 90, dead: 6, rescued: 24, picked: 51 } paired groups: 21 delay controls: 3
+759c6acc888b 30 plain 0 -1 1 4 / 5
+759c6acc888b 30 M 0 -1 1 4 / 5
+759c6acc888b 30 plain -1 0.9583333333333341 0 5 / 5
+759c6acc888b 30 M -1 0.9583333333333319 0 5 / 5
+759c6acc888b 30 plain 1 -1 1 4 / 5
+759c6acc888b 30 M 1 -1 1 4 / 5
+759c6acc888b 15 plain 0 -1 1 4 / 5
+759c6acc888b 15 M 0 -1 1 4 / 5
+759c6acc888b 15 plain -1 0.9166666666666663 0 5 / 5
+759c6acc888b 15 M -1 0.9166666666666674 0 5 / 5
+759c6acc888b 15 plain 1 -1 1 4 / 5
+759c6acc888b 15 M 1 -1 1 4 / 5
+PASS 759c6acc888b 12 cases, boundary misses []
+PASS mechanics and evidence 759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d
+640 route runs include 72 old-build controls. Balance, performance and player value need separate review.
+PASS 192 decision runs and 96 supply runs. D1-5 remains open.
+PASS 759c6acc888b 12 cases, boundary misses []

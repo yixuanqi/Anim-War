@@ -1,0 +1,51 @@
+{
+ "sha256": "9d6e6b6388221e98f3f27128ecc638edfba73a0f3c01250f56f1166c3749d909",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": [
+  {
+   "role": "guard",
+   "id": "guard",
+   "notice": 5,
+   "confirm": 29,
+   "shot": 55
+  },
+  {
+   "role": "guard",
+   "id": "extraWatch",
+   "notice": 5,
+   "confirm": 29,
+   "shot": null
+  },
+  {
+   "role": "porter",
+   "id": "guard",
+   "notice": 5,
+   "confirm": 29,
+   "shot": 55
+  },
+  {
+   "role": "porter",
+   "id": "extraWatch",
+   "notice": 5,
+   "confirm": 29,
+   "shot": null
+  }
+ ],
+ "failures": [
+  {
+   "role": "guard",
+   "id": "extraWatch",
+   "notice": 5,
+   "confirm": 29,
+   "shot": null
+  },
+  {
+   "role": "porter",
+   "id": "guard",
+   "notice": 5,
+   "confirm": 29,
+   "shot": 55
+  }
+ ]
+}
