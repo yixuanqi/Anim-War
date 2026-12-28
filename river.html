@@ -17,7 +17,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
---><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#65c4ef"><title>归途 · 归途 · 双溪河两岸 | D2.4-D1</title>
+--><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#65c4ef"><title>归途 · 归途 · 双溪河两岸 | D2.4-TPS</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#98ddfa;color:#543524;font:16px system-ui,'Microsoft YaHei',sans-serif;touch-action:none;--edge:clamp(18px,2.7vw,47px)}
@@ -1345,6 +1345,11 @@ body>*:not(#field):not(#sx):not(#loading){display:none!important}
 }
 @media(max-width:550px){#sxListen,#sxSense{top:16%;max-width:86%}#sxCmd{bottom:8%}#sxTip{bottom:29%;max-width:84%}#sx #sxPad{width:84px;height:84px;left:2%}}
 #sx #sxListen.atAim{top:58%;background:#482b1cde;font-size:12px;max-width:46vw}
+#sxRet.aim.blocked{background:#ffb341;box-shadow:-13px 0 0 -1px #ffc562,13px 0 0 -1px #ffc562,0 13px 0 -1px #ffc562,0 -13px 0 -1px #ffc562}
+#sxRet.aim.blocked:after{content:"";position:absolute;left:50%;top:50%;width:24px;height:3px;transform:translate(-50%,-50%) rotate(-45deg);border-radius:2px;background:#ffc562;box-shadow:0 0 0 1px #462219}
+#field.tps-play,#field.tps-play:active{cursor:none!important}
+#sxHud.tps-drag:after{content:"拖动或方向键转镜 · 按住右键瞄准 · 左键射击";position:absolute;right:var(--edge);top:calc(var(--edge) + 50px);background:#16241fd9;color:#fff2cd;border-radius:6px;padding:4px 10px;font-size:12px;animation:tps-hint 6s both}
+@keyframes tps-hint{0%,84%{opacity:1}100%{opacity:0}}
 
 
 .shoreMenu{display:flex;gap:1.25em;align-items:center;margin:1em 0 .6em;flex-wrap:wrap;font-size:clamp(13px,1.35vw,16px);letter-spacing:.07em}
@@ -2296,7 +2301,7 @@ function pose(dt,state){
   // a resting boot straight out to the long-stride landing position.
   if(dt&&state.move&&move&&!m.stepping&&move<.84)m.p=.25;
   m.stepping=!!state.move;
-  m.p=(m.p+dt*hz*move)%1;m.t+=dt;
+  m.p=state.gaitPhase??((m.p+dt*hz*move)%1);m.t+=dt;
   const advance=stride*dt*hz*move; m.advance=advance;
   m.x+=(sin(hero.rotation.y)*forward-cos(hero.rotation.y)*strafe)*advance;
   m.z+=(cos(hero.rotation.y)*forward+sin(hero.rotation.y)*strafe)*advance;
@@ -2304,7 +2309,8 @@ function pose(dt,state){
   // During cyclic studio shots close each secondary oscillator as well.
   // Gameplay keeps its natural frequencies and never resets at step zero.
   const wave=(rate,cycles=1)=>state.loopPhase==null?t*rate:state.loopPhase*cycles;
-  const breath=sin(wave(2.72)),plantSpan=stepSupport352(run);
+  const quiet=state.tps?(1-.66*(1-move)):1;
+  const breath=quiet*sin(wave(2.72)),plantSpan=stepSupport352(run);
   const armPhase=phase+TAU*(.26-.5*plantSpan),counterSwing=cos(armPhase);
   const shift=.02*move*beat,dip=cos(phase*2-.95);
   const standing=.466-.308*low;
@@ -2324,11 +2330,11 @@ function pose(dt,state){
   scarf.position.y=.829*H;
   head.rotation.order='YXZ';
   head.rotation.set(-.66*lean+.021*sin(wave(2.72)-.5)+aim*.088+.023*move*dip-.64*ready*elev+.204*loading-.044*kick,
-    .13*sin(wave(.96))*(1-move)*(1-aim)+.093*move*counterSwing+(kind===2?.387:.262)*aim+(carry?.063*armed:0)+.17*state.turn,
-    -.035*cos(wave(1.3))*(1-move)+.027*beat*move+.13*aim-.08*loading);
+    .13*quiet*sin(wave(.96))*(1-move)*(1-aim)+.093*move*counterSwing+(kind===2?.387:.262)*aim+(carry?.063*armed:0)+.17*state.turn,
+    -.035*quiet*cos(wave(1.3))*(1-move)+.027*beat*move+.13*aim-.08*loading);
   for(let i=0;i<2;i++){
     const s=i*2-1;
-    const flick=Math.pow(Math.max(0,cos(wave(1.73)+1.4*i+.77)),40)*sin(wave(22,9));
+    const flick=quiet*Math.pow(Math.max(0,cos(wave(1.73)+1.4*i+.77)),40)*sin(wave(22,9));
     ears[i].rotation.order='ZXY';
     ears[i].rotation.set(-.055-.039*breath-move*(.18+.47*run+.12*sin(phase*2-.8+i*.55))-.25*low+.11*flick-.19*kick-.059*cycling-.085*state.turn*s, .12*s,
        -s*(.346+.079*kick+.037*sin(wave(2.8)+i)+.06*flick+.035*move*beat));
@@ -2419,11 +2425,11 @@ function pose(dt,state){
    }
   }
   gun.visible=carry;gun.scale.setScalar(1);
-  const readyPos=pistol?V(-.065,.492,.517):V(-.229+.038*low,H*(.377+.11*low+.034*run),.472+.051*low);
+  const readyPos=pistol?(state.tps?V(-.087,.321-.086*run,.499):V(-.065,.492,.517)):V(-.229+.038*low,H*(.377+.11*low+.034*run),.472+.051*low);
   readyPos.y+=.012*move*dip;
   gun.position.set(-.575-.029*W,.178+.039*breath+move*(.053+.046*run),.101-.156*move*swing).lerp(readyPos,armed);
   gun.quaternion.copy(quat(pistol?.61:-.572-.12*swing*move,.16,-.16))
-    .slerp(quat(pistol?.12:(kind===2?-.058:-.262)-.054*move*swing-lean*.38+.083*low+.21*run,pistol?.578:1.283-.13*move-.84*low+.091*low*move,-.097),armed);
+    .slerp(quat(pistol?(state.tps?.38+.17*run:.12):(kind===2?-.058:-.262)-.054*move*swing-lean*.38+.083*low+.21*run,pistol?(state.tps?.12:.578):1.283-.13*move-.84*low+.091*low*move,-.097),armed);
   // Seat the scoped stock below the cheek. Tilting the barrel steeply
   // swings its butt outboard to stay clear of the oversized round head.
   const sight=torso.quaternion.clone().invert().multiply(quat(-elev,0,0));
@@ -17351,11 +17357,15 @@ function perchesSX(solid,F,drum,lump){
  for(let i=0;i<3;i++)F(x,h+.144+i*.27,z+.474,1.44,.229,.051,0xc78546,.008);
  for(let i of [-1,1])F(x+.603*i,h+.42,z+.502,.117,.91,.073,0x745033,.008);
  for(let i=0;i<12;i++)lump(stage,x+(i%4-1.5)*.313,h+.824+.052*sin(i),z+(Math.floor(i/4)-1)*.28,.326,.313,.334,i%3?0xc04b28:0xe48728,.008);
+ // Loose fruit is independently collectible. Bake its vertex colours in
+ // its own batch, since it is never part of the static landscape.
+ const fruit=new T.Group();
  looseApplesSX=group(scene);
  for(let i=0;i<5;i++){
   const a=13.21+.85*cos(i*1.55),b=17.72+.6*sin(i*.58);
-  lump(looseApplesSX,a,y(a,b)+.127,b,.262,.249,.273,i%2?0xd24b2b:0xf4a234,.009)
+  lump(fruit,a,y(a,b)+.127,b,.262,.249,.273,i%2?0xd24b2b:0xf4a234,.009)
  }
+ batch(fruit,looseApplesSX,true);
  contact(x,z,1.41,.94)
 }
 
@@ -17429,9 +17439,10 @@ function pullFromLeavesSX(a,dir){
 
 // Shared by rendering and witness checks. Evidence uses a settled lens at
 // the current simulation step, never a GPU frame from before a fast-forward.
-function shoulderArmSX(anchor,dir,side,p,intro,c){
- const dist=mix(5.25-1.18*p.prone,2.99,p.aim);
- const end=anchor.clone().addScaledVector(dir,-dist).addScaledVector(side,mix(.78+p.aim*.64,-1.09,intro));
+function shoulderArmSX(anchor,dir,side,p,intro,c,lens=null){
+ const sight=lens?.sight??p.aim;
+ const dist=mix(5.25-1.18*p.prone+(lens?.extend||0),2.99,sight);
+ const end=anchor.clone().addScaledVector(dir,-dist).addScaledVector(side,mix(.78+sight*.64-(lens?.center||0),-1.09,intro));
  end.y=Math.max(end.y,heightSX(end.x,end.z)+.29);
  const h=traceSX(anchor,end,.16);c.copy(anchor).lerp(end,Math.max(.005,h.f-.015));
  if(h.f<.8&&h.f>.09){
@@ -17775,6 +17786,7 @@ function waitReasonSX(p){
 }
 function edgeHintSX(p){
  const {x,z}=p;
+ if(z>14.6&&z<17.85&&x>-2.84&&x<5.25)return '修车棚只能隔窗观察 · 西边柴房的后窗可以翻越';
  if(z>4&&z<7.25&&x>19.65&&x<24.1)return '窗台太高 · 门在绷带木牌旁';
  if(z>5&&z<7.25&&x< -18.55&&x> -22.5)return '这面窗太窄 · 绕墙角有扇矮窗';
  if(Math.abs(z)<2.98&&x< -22&&x> -25.4)return '对准窗洞正中，再靠近一点';
@@ -18377,7 +18389,7 @@ function poseSX(dt,s){
  // Original stride, boot support, ear flicks, slide, magazine and recoil.
  // No legacy inventory, overworld movement, or input handlers run here.
  combat.elevation=pitch;combat.kick=recoil;
- pose(dt,{armed:aim,aim,carry,kit:true,turn,move:move*(1-p),run:run*(1-p),
+ pose(dt,{armed:carry?1:0,aim,carry,kit:true,tps:true,gaitPhase:s.gaitPhase,turn,move:move*(1-p),run:run*(1-p),
    low:Math.max(crouch,sm(0,.58,p)),strafe,forward,step});
  fieldKit.sling.visible=false;
  const q=(x,y=0,z=0)=>new T.Quaternion().setFromEuler(new T.Euler(x,y,z,'YXZ'));
@@ -18386,12 +18398,12 @@ function poseSX(dt,s){
  const a=sxAct.phase,stroke=cos(a)*drive,pull=sin(a)*drive;
  const rests=(1-move)*(1-aim)*(1-over),winded=fatigue*rests;
  const pant=sin(t*6.3-.5*sin(2.7*t))*fatigue;
- const shiver=cold*(.29+.71*sm(-.4,.84,cos(t*3.72)))*sin(35*t+.48*sin(9*t));
- const clutch=sm(-.75,.62,sin(t*1.9-.66));
- const wince=pain*(.36+.64*clutch);
+ const shiver=sm(.56,.94,cold)*sm(.32,.91,sin(t*1.34+.25*sin(t*.9)))*(.32+.68*(1-aim))*(.29+.71*sm(-.4,.84,cos(t*3.72)))*sin(35*t+.48*sin(9*t));
+ const clutch=sm(.62,.99,sin(t*.81-.66))*(1-aim)*(1-.82*move);
+ const wince=pain*(.24+.35*clutch);
  // Let the elbow drop between spasms so the outer stain remains legible
  // in the usual rear view. Active pressure overrides the recovery.
- const guard=Math.max(aid,pain*(1-aim)*(1-over)*(.98-.3*move)*(.16+.84*clutch));
+ const guard=Math.max(aid,(carry?0:pain)*(1-aim)*(1-over)*(.98-.3*move)*(.16+.84*clutch));
  const heave=.009*sin(t*2.65)+.023*pant;
  // Winded soldiers bear weight on bent knees. Cold draws both shoulders
  // in, a sore arm tilts one shoulder only. Neither injury changes stride.
@@ -18399,7 +18411,7 @@ function poseSX(dt,s){
  torso.rotation.z+=-.069*wince+.02*shiver-.23*over;
  torso.position.y+=.012*pant-.038*winded+.009*shiver;
  head.rotation.x+=.13*winded+.063*cold+.18*aid+.075*wince;
- head.rotation.y+=.48*wince*(1-aim)+.35*aid+.18*listen*(1-aim);
+ head.rotation.y+=.22*wince*(1-aim)+.35*aid+.18*listen*(1-aim);
  head.rotation.z+=-.159*wince+.015*shiver;
  gear.pack.position.y+=.048*pant+.011*shiver;
  gear.pack.rotation.x+=.077*pant;
@@ -18421,7 +18433,7 @@ function poseSX(dt,s){
  // The round jaw must clear the ground. Lift the chin for a sight picture,
  // keeping the helmet and ears below the low passage.
  const look=q(.035+.077*aid-.25*aim*pitch+.025*wince,
-   .11*sin(1.7*t)*(1-drive)*(1-aim)+.22*turn+.19*guard+.14*listen,
+   .045*sin(1.7*t)*(1-drive)*(1-aim)+.22*turn+.19*guard+.14*listen,
    -.104*guard+.017*shiver+.05*pull);
  const chin=V(.055*guard+.027*pull,.578+height(0,.46)+.086*aim+.55*heave,
    .44+.025*stroke);
@@ -18492,14 +18504,14 @@ function poseSX(dt,s){
    gun.quaternion.slerp(inv.clone().multiply(low),p);
    gun.quaternion.slerp(inv.clone().multiply(sight),aim)
   }
-  for(const i of [1,0]){
+  for(const i of (carry?[0,1]:[1,0])){
    const arm=arms[i],side=arm.side;
    const supporting=!i&&carry;
    const hand=arm.paw.position.clone(),base=arm.shoulder.clone();
    const shrug=cold*.048+.022*shiver;
    const pole=arm.elbow.clone().sub(base).normalize();
    base.y+=shrug-side*.045*wince;
-   if(!supporting){
+   if(!supporting&&!(carry&&i===1&&p<.01)){
     hand.lerp(V(side*.234,-.002,.253),winded);
     hand.lerp(V(side*.087,.422,.405),cold*(1-aim)*(1-over));
     hand.lerp(V(side*.449,.121,.374),over);
@@ -18537,6 +18549,12 @@ function poseSX(dt,s){
     const world=toHero(hand);
     world.y=Math.max(world.y,height(world.x,world.z)+.164);
     hand.copy(local(world))
+   }
+   // Both contacts share one rigid frame. The wounded arm lets go during
+   // a running carry and during bandaging, with no constraint on the muzzle.
+   if(carry&&i===1&&p<.98){
+    const contact=V(.158,-.106,.081).applyQuaternion(gun.quaternion).add(gun.position);
+    hand.lerp(contact,sm(.1,.88,motion.armed)*(1-p)*(1-motion.run));
    }
    solveArm352(arm,base,hand,pole);
    if(supporting)gun.position.copy(arm.paw.position).sub(grip.clone().applyQuaternion(gun.quaternion))
@@ -19367,7 +19385,7 @@ function shotSX(){
 }
 
 // A fixed simulation step is used by free play, waiting, replays and resume.
-const SX_STEP=1/30,SX_KEY='animwar.shuangxi.d24.d.'+(D24BANK?'banks.'+study24+'.':'yard.')+motionSavePrefixSX+SX_TRIAL,sxKeys=new Set(),sxTape=[],sxLog=[];
+const SX_STEP=1/30,SX_KEY='animwar.shuangxi.d24.tps.'+(D24BANK?'banks.'+study24+'.':'yard.')+motionSavePrefixSX+SX_TRIAL,sxKeys=new Set(),sxTape=[],sxLog=[];
 let sxHold=false,sx,sxPage='start',sxTip='',sxTipTime=0,sxText='',sxStamp=0,sxMute=false,sxAxis=[0,0],sxLoadError='',sxWait=0,sxAim=false,sxMouse=false;
 function freshSX(){
  let d={ver:24,sec:0,tick:0,time:940,seed:38293,story:[],bag:{coat:false,letter:true,food:false,road:false,water:1,roll:1},player:{
@@ -19503,7 +19521,7 @@ function useSX(){
  if(a==='window'){
   let x=p.x< -22?-20.76:-23.28;
   if(blockSX(x,0,2.46,.57)||sx.units.some(e=>idleAbleSX(e)&&Math.hypot(e.x-x,e.z)<1.1)){noteSX('窗外落脚处被挡住了');return}
-  p.vault=.001;p.srcX=p.x;p.srcZ=p.z;p.destX=x;p.yaw=x>p.x?PI/2:-PI/2;p.view=p.yaw;p.stance=1;noiseSX(p,9,'window');soundSX('boot');return
+  tpsBeginVault(p,x);p.vault=.001;p.srcX=p.x;p.srcZ=p.z;p.destX=x;p.yaw=x>p.x?PI/2:-PI/2;p.stance=1;noiseSX(p,9,'window');soundSX('boot');return
  }
  if(a==='patient'){sx.bag.readTag=true;noteSX('布条上写着「绒生」。有人给他盖了件军服。');rememberSX('狼军也有一名伤员，叫绒生。');return}
  if(a==='door'){noteSX('门轴钉死了。西墙的窗够宽。');noiseSX(p,7,'door');soundSX('hammer');return}
@@ -19603,7 +19621,7 @@ function hearWorkSX(){
 function stepSX(){
  if(sxPage||sxHold)return;
  const waiting=sxWait;
- const p=sx.player,dt=SX_STEP;sx.tick++;sx.sec=sx.tick/30;sx.time=940+sx.tick/90;
+ const p=sx.player,dt=SX_STEP;tpsSampleStep(p);sx.tick++;sx.sec=sx.tick/30;sx.time=940+sx.tick/90;
  if(D24BANK)westClock24(sx);
  const occupiedBefore=D24BANK&&sx.river.phase==='warning'&&occupiesBreach24(sx);
  function key(c){return Number(sxKeys.has(c))}
@@ -19620,13 +19638,14 @@ function stepSX(){
  // Reserve the whole prone footprint while lowering the shoulders. Otherwise a
  // simultaneous look turn can wedge the next frame between a desk and the wall.
  // Turning the camera is independent. No repositioning, no collision exemption.
- if(!p.tuck&&!bodyBlockedSX(p,p.x,p.z,p.prone,p.crouch,p.yaw+turn)&&
+ if(!p.vault&&!p.tuck&&!bodyBlockedSX(p,p.x,p.z,p.prone,p.crouch,p.yaw+turn)&&
     (p.stance!==2||p.prone>=1||!bodyBlockedSX(p,p.x,p.z,1,0,p.yaw+turn)))p.yaw+=turn;
  p.dive=Math.max(0,p.dive-dt);p.damage=Math.max(0,p.damage-dt*.95);
  p.recoil=Math.max(0,p.recoil-5*dt);p.cool=Math.max(0,p.cool-dt);
  let approach=(v,t,r)=>v+clamp(t-v,-r*dt,r*dt);
  p.prone=approach(p.prone,+(p.stance===2),p.dive?3.7:1.35);
  p.crouch=approach(p.crouch,+(p.stance===1),2.8);p.crouch=Math.min(p.crouch,1-p.prone);
+ if(m>.1&&p.stance===0&&p.energy>2&&(key('ShiftLeft')||key('ShiftRight')))tpsDropAim();
  p.aim=approach(p.aim,+((sxAim||sxMouse||p.recoil>.25)&&!p.wrap&&!p.press&&!p.dive&&!p.vault),6);
  let run=m>.1&&(key('ShiftLeft')||key('ShiftRight'))&&p.energy>2&&p.stance===0&&p.aim<.2;
  p.run=approach(p.run,+!!run,6);
@@ -19717,7 +19736,7 @@ function streakSX(a,b,hit){
 function panelSX(which){
  if(which&&which!=='pause')m6Clear();
  sxPage=which;sxFocus=false;sxWait=0;sxHold=false;sxKeys.clear();sxAxis=[0,0];sxMouse=sxAim=false;
- if(document.pointerLockElement)document.exitPointerLock();
+ tpsPanelInput(which);
  sxHud.hidden=!!which;sxPanel.hidden=!which;
  if(!which)return;
  let p=sx.player,b=sx.bag,start=which==='start',pause=which==='pause',death=which==='dead';
@@ -19733,13 +19752,13 @@ function panelSX(which){
  (which==='end'?'沿横路走下去，就是双溪河。':'你在谷底熬到了黄昏。')+'<br>河对岸的教堂还很远。这一段到院区为止。<br>手枪还剩 '+p.ammo+' 发　·　'+(b.road?'带着抄下的路单':sx.observedTruck?'记得粮车驶去的方向':'靠自己的记忆认路')+'　·　'+(b.roll?'绷带还在':'用掉了绷带');
  if(pause&&SX_GOODS)txt+='<br><span class="sxInk">'+encodeYardSX(goodsTextSX())+'</span>';
  if((which==='end'||which==='dusk')&&SX_GOODS)txt+='<br>'+encodeYardSX(goodsTextSX());
- const controls=sxTouch?'左摇杆走动，右侧划动转头，点按动作键。<br>等候时再点「等」可停下。':'<b>WASD</b> 移动　<b>拖动鼠标 / 方向键</b> 转头　<b>Shift</b> 跑<br><b>Z</b> 伏下或起身　<b>Q</b> 急卧　<b>C</b> 蹲　<b>F</b> 互动 / 翻窗<br><b>右键 / X</b> 瞄准　<b>空格</b> 射击　<b>T</b> 等候快进　<b>M</b> 手记';
+ const controls=sxTouch?'左摇杆走动，右侧划动转头，点按动作键。<br>等候时再点「等」可停下。':'<b>WASD</b> 移动　<b>鼠标 / 方向键</b> 转头　<b>Shift</b> 跑<br><b>Z</b> 伏下或起身　<b>Q</b> 急卧　<b>C</b> 蹲　<b>F</b> 互动 / 翻窗<br><b>右键 / X</b> 瞄准　<b>左键 / 空格</b> 射击　<b>T</b> 等候快进　<b>M</b> 手记';
  let menu=start?(rec?btn('load','继续 · '+timeSX(rec.d.time)):'')+btn('new',rec?'重新开始':'从断渠醒来　→'):pause?btn('back','继续行动')+btn('mute',sxMute?'打开声音':'静音')+btn('new','重新开始')+(canSpareSX()?btn('share','给绒生留一卷纱布'):''):(which==='end'?btn('back','回去看看'):'')+(rec?btn('load','本局 · 回到 '+timeSX(rec.d.time)):death&&sxOrigin24?btn('load','本局 · 回到起点'):'')+btn('new','从断渠重来')+(prev?btn('history','历史存档 · '+timeSX(prev.time)):'');
  sxPanel.innerHTML='<section><div class="sxOver">'+sub+'</div>'+(start?'<h1>归途</h1>':'')+'<h2>'+title+'</h2><p>'+txt+'</p>'+
  (pause?'<small>生命 '+Math.ceil(p.hp)+' / 76　健康 '+p.health+'　精力 '+Math.ceil(p.energy)+'　'+(p.bleed?'左臂出血':p.bound?'已经包扎':'旧伤暂稳')+'<br>手枪 '+p.ammo+' 发　绷带 '+b.roll+'　水 '+b.water+'　'+(b.coat?'旧外套':'')+(b.food&&!b.ate?'　冷饼':'')+'</small>':'')+
  '<footer>'+menu+'</footer>'+(pause?(sxTouch?'<footer>'+btn('press','压住伤口')+btn('drink','喝水')+btn('eat','吃饼')+'</footer>':'<small><b>B</b> 包扎　<b>R</b> 压住伤口　<b>Y</b> 喝水　<b>G</b> 吃饼　<b>V</b> 收枪</small>'):'')+
- (start||pause?'<small>'+controls+(SX_LOOK?(sxTouch?'　细看 · 再点退出':'<br><b>E</b> 细看 / 收回　 ·　无需拔枪'):'')+'</small>':'')+
- '<aside>'+(sxLoadError||(D24BANK?'D2.4-D1　·　西桥暮色':'D2.4-A　·　晒谷院')+'　 /　'+(pause?'安全时自动记录':D24BANK?'过河后仍可自由折返':'本段到院外横路为止'))+'</aside></section>';
+ (start||pause?'<small>'+controls+(SX_LOOK?(sxTouch?'　细看 · 再点退出':'<br><b>E</b> 细看 / 收回　 ·　Esc 暂停 · V 拔枪 / 收枪'):'')+'</small>':'')+
+ '<aside>'+(sxLoadError||(D24BANK?'D2.4-TPS　·　西桥暮色':'D2.4-A　·　晒谷院')+'　 /　'+(pause?'安全时自动记录':D24BANK?'过河后仍可自由折返':'本段到院外横路为止'))+'</aside></section>';
  if(D24BANK)riverPanel24(which)
 }
 function bearing24(dir){
@@ -19758,9 +19777,16 @@ function hudSX(dt,hintMuzzle){
  $('#sxTip').textContent=sxHold?(pursuedSX()?'已被注意 · 移动脱身':dangerSX()?'有人正在搜查 · 移动或按等候恢复':'脚步近了 · 移动或按等候恢复'):sxWait?'等候 25× · '+(sxTouch?'再点等':'T')+' 中断 · 余 '+Math.ceil((sxWait-sx.tick)/90)+' 分':p.wrap?'包扎 '+Math.round(p.wrap*100)+'%　移动取消':p.press?'按压 '+Math.round(p.press*100)+'%':sxTipTime>0?sxTip:'';
  if(SX_LOOK)listenHudSX(p);
  $('#sxListen').classList.toggle('atAim',p.aim>.6);
- if(p.aim>.6&&p.armed&&!p.vault){
+ // A recoil frame does not predict the next shot. When a new shot
+ // becomes available, show only the current obstruction on the sight.
+ let blocked=false;
+ if(p.aim>.6&&p.armed&&p.ammo&&!p.vault&&!p.cool){
   const ray=firePathSX(camera.position.clone(),camera.getWorldDirection(V()),hintMuzzle||muzzleSX());
-  if(ray.near)$('#sxListen').textContent=sxTipTime>0&&sxTip.includes('枪口受阻')?'':blockedMuzzleSX(ray.hit.id)
+  if(ray.near){
+   blocked=true;
+   if(['一人倒下了','对方负伤了','击中掩体','打空了'].includes($('#sxTip').textContent))$('#sxTip').textContent='';
+   $('#sxListen').textContent=sxTipTime>0&&sxTip.includes('枪口受阻')?'':blockedMuzzleSX(ray.hit.id)
+  }
  }
  let a=nearActionSX();
  $('#sxCmd').textContent=canSpareSX()?'家书里可以给绒生留一卷纱布':a?(a[0]==='out'&&pursuedSX()?'':(sxTouch?'查看':'F')+'　')+a[1]:p.x< -36.3||p.x>37.3||p.z>43.3?'院区边界 · 沿栅栏找缺口，去院外横路':SX_LOOK?edgeHintSX(p):'';
@@ -19786,9 +19812,13 @@ function hudSX(dt,hintMuzzle){
   const a=vAngle(p.view-p.struck);
   $('#sxSense').textContent=bearing24(a)+'来袭　·　寻找掩护'
  }
- $('#sxRet').hidden=p.aim<.1&&!p.armed;$('#sxRet').className=p.aim>.5?'aim':'';
+ $('#sxRet').hidden=p.aim<.1||!!p.vault||!!p.wrap||!!p.press;$('#sxRet').className=p.aim>.5?'aim':'';
+ $('#sxRet').classList.toggle('blocked',blocked);
  $('#sxV').style.boxShadow='inset 0 0 110px rgba('+(p.damage>.01?'174,30,11,'+p.damage:'32,75,93,'+(.09+p.cold*.32))+')';
- if(D24BANK)riverHud24(p)
+ if(D24BANK)riverHud24(p);
+ // The contextual window prompt can ask players to move closer while
+ // the muzzle is already against the wall. Restore it when the sights clear.
+ if(p.vault||blocked||(p.aim>.5&&p.cool))$('#sxCmd').textContent=''
 }
 function sxRender(dt){
  if(useMotionFix)prepareMotionSX(dt);
@@ -19803,9 +19833,14 @@ function sxRender(dt){
  player.x=p.x;player.z=p.z;player.heading=p.yaw;
  const y=D24BANK?riverFoot24(p):heightSX(p.x,p.z);
  hero.position.set(p.x,y+p.lift,p.z);hero.rotation.y=p.yaw;
- const hintMuzzle=poseSX(dt,{...p,urgency:p.dive/.68,pitch:-p.pitch,carry:p.armed||p.aim>.05,fatigue:1-sm(2,46,p.energy),floor:D24BANK?riverFloor24(p):heightSX});
+ tpsInterpolate(p,dt);
+ const gait=tpsLocomotion(p,dt);
+ tpsVaultFacing(p,dt);
+ const hintMuzzle=poseSX(dt,{...p,...gait,urgency:p.dive/.68,pitch:-p.pitch,carry:p.armed||p.aim>.05,fatigue:1-sm(2,46,p.energy),floor:D24BANK?riverFloor24(p):heightSX});
+ tpsFeet(p,dt);
  m6ArtView(sx,m6Job);m6Pose(p,m6Job);
  if(useMotionFix)finishHeroSX(p,m6Job,dt);
+ tpsVaultPose(p,dt);
  drawDutySX(sx,dt);if(SX_GOODS)drawGoodsSX();
  for(const e of sxEffects){e.life-=dt;if(e.life<=0){scene.remove(e.l);e.l.material.dispose();e.l.geometry.dispose()}}
  sxEffects=sxEffects.filter(e=>e.life>0);
@@ -19813,14 +19848,15 @@ function sxRender(dt){
  sun.intensity=.74-.31*dusk;sky.intensity=.56-.14*dusk;sun.color.setRGB(1,.91-dusk*.27,.75-dusk*.28);
  sun.target.position.set(p.x,0,p.z);sun.position.set(p.x-23,36-20*dusk,p.z+18);
  scene.fog.density=.0072+dusk*.005;
- const cover=sxPage==='start';const intro=cover?1:sx.tick<64&&!p.move&&!p.aim&&!p.recoil&&p.stance===2&&Math.abs(p.view-startYawSX())<.01?1-sm(.28,2.1,sx.sec):0;
+ const cover=sxPage==='start';const intro=cover?1:0;
  let yaw=mix(p.view,PI+1.01,intro),pitch=mix(p.pitch-p.recoil*.06+p.dive*.13,-.08,intro);
  const aim=p.aim,pr=p.prone,side=V(-cos(yaw),0,sin(yaw)),dir=V(sin(yaw)*cos(pitch),-sin(pitch),cos(yaw)*cos(pitch));
- let anchor=V(p.x,y+1.89-.38*p.crouch-.96*pr+.6*p.lift,p.z);
- const {dist,h,end}=shoulderArmSX(anchor,dir,side,p,intro,camera.position);
+ let anchor=V(hero.position.x,hero.position.y+1.89-.38*p.crouch-.96*pr-.4*p.lift,hero.position.z);
+ const lens=tpsLens(p,dt,intro);
+ const {dist,h,end}=shoulderArmSX(anchor,dir,side,p,intro,camera.position,lens);
  hero.visible=h.f*dist>mix(2.34,1.67,aim);
  if(SX_LOOK&&!cover&&!aim&&!sxFocus&&h.id==='trunk'&&h.f<.77)avoidTrunkSX(anchor,end,side,dir);
- camera.fov=(portrait?67:48)-aim*13;camera.far=350;camera.updateProjectionMatrix();
+ camera.fov=(portrait?67:48)-lens.sight*13+lens.wide;camera.far=350;camera.updateProjectionMatrix();
  camera.lookAt(camera.position.clone().add(dir));
  if(SX_LOOK){
   lookCameraSX(p,anchor,dir,side,intro,dt);
@@ -19836,6 +19872,8 @@ function sxRender(dt){
   }
  }
  if(D24BANK&&!cover)bankCamera24(p,anchor,dir,side);
+ tpsRecoverCamera(p,dt,anchor,intro);
+ tpsVaultCamera(p,dt,anchor,dir,side);
  for(let fn of moving)fn(clock,dt);
  if(D24BANK)breachView24(sx);
  if(motionObserverSX){
@@ -19844,6 +19882,376 @@ function sxRender(dt){
   motionObserverSX(dt)
  }
  renderer.render(scene,camera);hudSX(dt,hintMuzzle)
+}
+
+// Sample each completed simulation interval independently of the render rate.
+// Never feed an interpolated transform back into collision, AI, saves or shots.
+let tpsPrevious=null,tpsRig=null;
+function tpsSampleStep(p){
+ tpsPrevious={owner:sx,tick:sx.tick,x:p.x,z:p.z,layer:p.layer,
+  y:riverFoot24(p),skip:p.tuck||p.vault||p.dive};
+}
+function tpsInterpolate(p,dt){
+ const a=tpsPrevious;
+ if(!a||a.owner!==sx||a.tick+1!==sx.tick||sxPage||sxHold||a.skip||
+    p.vault||p.dive||p.tuck||a.layer!==p.layer||Math.hypot(a.x-p.x,a.z-p.z)>.26)return;
+ // No parallax lag when sighted. Keep the world crosshair on the ballistics ray.
+ const f=mix(clamp(sxAcc/SX_STEP,0,1),1,p.aim);
+ // Prone elbows and the torso use the exact collision floor on sloped banks.
+ const support=Math.max(p.prone,p.stance===2?1:0);
+ hero.position.set(mix(a.x,p.x,f),mix(a.y,hero.position.y,mix(f,1,support)),mix(a.z,p.z,f))
+}
+function tpsLens(p,dt,intro){
+ let r=tpsRig;
+ if(!r||r.owner!==sx||r.tick>sx.tick||Math.abs(r.tick-sx.tick)>5){
+  r=tpsRig={owner:sx,run:0,sight:p.aim,length:null,tick:sx.tick}
+ }
+ r.tick=sx.tick;
+ r.run=mix(r.run,p.run,1-Math.exp(-7*dt));
+ // Smooth the transition from free orbit to the shoulder, including a
+ // snap shot without holding aim. Full ADS retains the tested shoulder ray.
+ r.sight+=clamp(p.aim-r.sight,-dt*7,dt*7);
+ const sight=sm(0,1,r.sight);
+ const free=(1-intro)*(1-p.prone)*(1-.74*p.crouch)*(1-focusLensSX)*(1-sight);
+ return {sight,center:.28*free,extend:(.64+.46*r.run)*free,wide:(2+3*r.run)*free+3*sight}
+}
+function tpsRecoverCamera(p,dt,anchor,intro){
+ const r=tpsRig;
+ if(!dt||intro||sxPage||p.aim>0||sxFocus||p.vault||p.dive||m6Job||p.layer==='ford'){
+  r.length=null;return
+ }
+ // Shorten immediately against geometry, then damp only the release. The
+ // corrected point stays on the already tested arm, even on a fast orbit.
+ const length=camera.position.distanceTo(anchor);
+ if(r.length!=null&&r.length<length){
+  const actual=mix(r.length,length,1-Math.exp(-9*dt));
+  camera.position.lerp(anchor,1-actual/length);
+  if(actual<1.67)hero.visible=false;
+  r.length=actual
+ }else r.length=length
+}
+
+// Rendering only. The simulation owns p.yaw (including the prone footprint),
+// p.view, noise, speed and collision. The visible body has its own turn radius.
+let gaitTPS=null;
+function tpsLocomotion(p,dt){
+ if(!D24BANK)return {};
+ const pos=hero.position;
+ let g=gaitTPS;
+ if(!g||g.owner!==sx||sx.tick<g.tick||sx.tick-g.tick>Math.ceil(30*dt)+2||
+    Math.hypot(pos.x-g.x,pos.z-g.z)>1.4){
+  g=gaitTPS={owner:sx,tick:sx.tick,x:pos.x,z:pos.z,yaw:p.yaw,goal:p.yaw,
+    travel:p.yaw,phase:.25,feet:[],rest:1,active:false};
+  sxAct.yaw=p.yaw;sxAct.turn=0
+ }
+ const dx=pos.x-g.x,dz=pos.z-g.z,d=Math.hypot(dx,dz);
+ g.x=pos.x;g.z=pos.z;g.tick=sx.tick;
+ if(p.vault){
+  g.goal=g.yaw=Math.sign(p.destX-p.srcX)*PI/2;
+  g.active=false;g.rest=1;g.feet=[];g.landing=true;return {}
+ }
+ // The last centimetres to the sill are still part of the vault.
+ if(g.landing){g.landing=false;hero.rotation.y=g.yaw;return {}}
+ const before=g.yaw,low=p.prone>0||p.stance===2,job=m6Job&&!m6Job.npc;
+ if(d>.00001)g.travel=Math.atan2(dx,dz);
+ if(low||job)g.goal=p.yaw;
+ else if(p.aim>.001||p.recoil>0)g.goal=p.view;
+ else if(d>.00001)g.goal=g.travel;
+ else if(!p.move)g.goal=g.yaw;
+ // Always take the short arc. A moving aim should settle before the sights
+ // finish rising, with no residual yaw on the actual shot.
+ const step=dt*(p.aim>0?21:low?13:10.8);
+ g.yaw+=p.recoil>0||p.prone>.5||job?vAngle(g.goal-before):clamp(vAngle(g.goal-before),-step,step);
+ hero.rotation.y=g.yaw;
+ if(low||job){
+  g.active=false;g.rest=1;g.feet=[];return {}
+ }
+ const pivot=Math.abs(g.yaw-before);
+ // A rapid pivot needs a step. Small corrections to the sights should not
+ // lift either boot. Aim tracking itself stays exact on those frames.
+ if(d>.00001||pivot>Math.max(.024,.9*dt)){
+  if(!g.active){
+   g.phase=.25;g.active=true;g.start=0;
+   g.feet=legs.map(l=>({local:l.foot.position.clone(),q:l.foot.quaternion.clone()}))
+  }
+  g.rest=0
+ }else g.rest+=dt;
+ if(g.rest>.24){g.active=false;g.feet=[]}
+ if(!g.active)return {};
+ g.start+=dt;
+ const angle=vAngle(g.travel-g.yaw);
+ g.forward=cos(angle);g.strafe=-sin(angle);
+ g.stride=mix(1.34-.40*Math.abs(g.strafe),2.32,motion.run)*(1-.26*p.crouch);
+ g.phase=(g.phase+(d||.19*pivot)/g.stride)%1;
+ return {forward:g.forward,strafe:g.strafe,gaitPhase:g.phase}
+}
+
+function tpsFeet(p,dt){
+ const g=gaitTPS;
+ if(!D24BANK||!g?.active||p.vault)return;
+ const pos=hero.position,c=cos(g.yaw),s=sin(g.yaw),scale=hero.scale.y;
+ const floor=riverFloor24(p),span=stepSupport352(motion.run);
+ const side=Math.abs(g.strafe),stride=g.stride/scale;
+ const surface=(x,z)=>floor(pos.x+scale*(x*c+z*s),pos.z+scale*(z*c-x*s));
+ for(const [i,leg] of legs.entries()){
+  const sign=leg.side,foot=leg.foot,prev=g.feet[i];
+  const u=(g.phase+(sign===1?.5:0))%1,f=clamp((u-span)/(1-span),0,1);
+  const planted=u<span,lift=sin(PI*f);
+  const along=stride*(planted?span*.5-u:-.5*span*cos(PI*f));
+  // Stagger the boots when sidestepping so the trailing leg has clearance.
+  let x=sign*(.18+.053*side)-along*g.strafe,z=along*g.forward+sign*.19*side;
+  let toe=sign*.09-.25*g.strafe;
+  if(planted&&prev?.plant&&u>=prev.u){
+   // Invert the full world transform, not merely the ideal forward stride.
+   const dx=(prev.wx-pos.x)/scale,dz=(prev.wz-pos.z)/scale;
+   const ax=dx*c-dz*s,az=dx*s+dz*c;
+   if(Math.hypot(ax-sign*.17,az)<.365&&sign*ax>.155){
+    x=ax;z=az;toe=clamp(vAngle(prev.yaw-g.yaw),-.65,.65)
+   }
+  }
+  // Leave room for the .268-wide boot and its outline on diagonal cuts.
+  x=sign*Math.max(.155,sign*x);
+  const hip=V(sign*.169,0,0).applyQuaternion(torso.quaternion).add(torso.position);
+  const height=clamp((surface(x,z)-pos.y)/scale,-.36,.36);
+  const slope=Math.atan2(surface(x,z+.16)-surface(x,z-.16),.32*scale);
+  const roll=Math.atan2(surface(x+.11,z)-surface(x-.11,z),.22*scale);
+  // Keep the ankle below the hip as it passes the supporting leg. A higher
+  // heel at mid-stride reverses the bend pole of this short-legged rig.
+  const clearance=Math.max(0,hip.y-height-.323);
+  const tilt=Math.min(.17+.27*motion.run,clearance/.24)*lift*g.forward-slope;
+  const rise=soleHeight352(tilt)+(.083+.065*motion.run)*lift+.08*Math.abs(sin(roll));
+  const target=V(x,height+rise,z);
+  const q=new T.Quaternion().setFromEuler(new T.Euler(tilt,toe,roll,'YXZ'));
+  // Release the feet separately on braking. Bound only the transition into
+  // a new stride or turn, never pull the simulation towards an old footprint.
+  const stop=sm(.035+.045*i,.185+.045*i,g.rest);
+  target.lerp(foot.position,stop);q.slerp(foot.quaternion,stop);
+  target.y+=.053*sin(PI*stop);
+  if(prev){
+   const speed=mix(2.3,5+1.9*motion.run,sm(.055,.15,g.start));
+   target.sub(prev.local).clampLength(0,dt*speed).add(prev.local);
+   q.copy(prev.q.clone().rotateTowards(q,dt*12))
+  }
+  target.y=Math.min(target.y,Math.max(height+soleHeight352(tilt),hip.y-.112));
+  foot.position.copy(target);foot.quaternion.copy(q);
+  solveLeg352(leg,hip);
+  g.feet[i]={u,plant:planted,local:target,q,yaw:g.yaw+toe,
+    wx:pos.x+scale*(target.x*c+target.z*s),wz:pos.z+scale*(target.z*c-target.x*s)}
+ }
+}
+
+// 柴房翻窗只驱动骨架和镜头。起跳许可、计时、落点、噪声与碰撞仍由 useSX / stepSX 决定。
+let vaultTPS=null;
+function tpsBeginVault(p,destX){
+ const sill=solidsSX.find(b=>b.id==='sill'&&(p.x-b.x)*(destX-b.x)<0);
+ if(!sill){vaultTPS=null;return}
+ const facing=Math.abs(sin(p.view))>.35?sin(p.view):sill.x-camera.position.x;
+ vaultTPS={owner:sx,sill,sign:Math.sign(destX-p.x),start:hero.rotation.y,
+  normal:facing>=0?PI/2:-PI/2,hands:arms.map(a=>a.paw.position.clone()),
+  eye:camera.position.clone(),look:camera.quaternion.clone(),fov:camera.fov,release:0}
+}
+function tpsVaultFacing(p,dt){
+ const v=vaultTPS;
+ if(!p.vault||v?.owner!==sx)return;
+ // Fill the 30 Hz simulation interval from the existing analytic arc.
+ // No inputs, collision queries or saves see this sub-frame pose.
+ const t=v.time=Math.min(1,p.vault+clamp(sxAcc,0,SX_STEP)/.96);
+ hero.rotation.y=v.start+vAngle(v.sign*PI/2-v.start)*sm(0,.29,t);
+ // The trigger spans nearly two metres. Take a short preparation step
+ // before contact so both edge approaches clear the same aperture.
+ const align=sm(.04,.31,t),k=sm(0,1,t);
+ hero.position.x=mix(mix(p.srcX,v.sill.x-v.sign*1.28,align),p.destX,k);
+ hero.position.z=mix(p.srcZ,v.sill.z,1-(1-k)*(1-align));
+ v.lift=.96*sin(PI*k);
+ hero.position.y+=v.lift-p.lift
+}
+function tpsVaultPose(p,dt){
+ const v=vaultTPS;
+ if(!p.vault||v?.owner!==sx)return;
+ const {sill,sign,time:t}=v;
+ const pulse=(a,b,c,d)=>sm(a,b,t)*(1-sm(c,d,t));
+ const weight=pulse(0,.28,.83,.99),load=pulse(.12,.43,.57,.87);
+ const tuck=pulse(.04,.26,.65,.95),land=pulse(.71,.85,.86,.97);
+ const q=(x,y,z)=>new T.Quaternion().setFromEuler(new T.Euler(x,y,z,'YXZ'));
+ // Lift the hips while folding at the waist. Keep the helmet below the
+ // lintel and look through the opening independently of the torso pitch.
+ const hipY=sill.t-.389+.77*load-.102*land;
+ const lean=Math.acos(clamp((sill.t+.856-hipY)/1.15,.32,.83));
+ torso.position.lerp(V(-.074*load,hipY-hero.position.y,-.058+.044*land),weight);
+ torso.quaternion.slerp(q(lean,-.19*load,.15*load),weight);
+ const gaze=q(.18+.12*land,0,.064*load);
+ head.quaternion.slerp(torso.quaternion.clone().invert().multiply(gaze),weight);
+ for(let i=0;i<ears.length;i++){
+  const s=2*i-1;
+  ears[i].quaternion.slerp(q(-1.56,.09*s,-.48*s),tuck);
+  ears[i].position.lerp(V(s*.21,.36,-.14),tuck)
+ }
+ // Plant on the actual sill in world coordinates. The injured left arm
+ // unloads first. The elbow solver preserves both anatomical lengths.
+ torso.updateWorldMatrix(true,false);
+ for(const [i,a] of arms.entries()){
+  const s=a.side,w=s<0?pulse(.04,.28,.49,.69):pulse(.1,.33,.43,.61);
+  const point=V(sill.x+sign*(s<0?.081:-.043),sill.t+.132,sill.z-sign*s*.47);
+  const reach=V(s*.43,.57,.48).lerp(torso.worldToLocal(point),sm(.17,.31,t));
+  const goal=a.paw.position.clone().lerp(reach,w);
+  const prev=v.hands[i];
+  goal.sub(prev).clampLength(0,6.7*dt).add(prev);
+  const pole=a.elbow.clone().sub(a.shoulder).normalize().lerp(V(s,-.54,-.34),w);
+  solveArm352(a,a.shoulder,goal,pole);
+  prev.copy(a.paw.position)
+ }
+ dressWoundSX(p,p.pain);
+ // Lead with the left knee, then fold the trailing heel over the board.
+ // Only raise the sole when the boot actually overlaps the timber.
+ for(const {side:s,foot,thigh,calf} of legs){
+  const lead=s>0,up=lead?pulse(.12,.34,.55,.82):pulse(.22,.47,.68,.9);
+  const tilt=(lead?-.29:.68)*up;
+  const hip=V(.169*s,0,0).applyQuaternion(torso.quaternion).add(torso.position);
+  const z=hip.z+(lead?.267:-.289)*up;
+  const over=Math.abs(sign*(hero.position.x-sill.x)+z);
+  const floor=sill.t*(1-sm(.52,.78,over));
+  const rise=Math.max(floor,up*(lead?1.166:.878));
+  const target=V(hip.x+s*(.06+.08*up),rise+soleHeight352(tilt)-hero.position.y,z);
+  const len=.255*(1-.222*body.amount),span=2*sqrt(len*len-.0005);
+  const delta=foot.position.lerp(target,weight).sub(hip).clampLength(0,span+.19);
+  const d=delta.length();
+  foot.position.add(hip);
+  if(d>span)hip.lerp(foot.position,(d-span)/d);
+  foot.quaternion.slerp(q(tilt,.19*s,.082*s*up),weight);
+  const knee=bend(hip,foot.position,V(s*(.22+.8*up),.4*up-p.prone,1),len);
+  joint(thigh,hip,knee,.112);joint(calf,knee,foot.position,.081)
+ }
+}
+function tpsVaultCamera(p,dt,anchor,dir,side){
+ const v=vaultTPS;
+ if(!v)return;
+ if(v.owner!==sx||(!p.vault&&(p.aim>0||p.recoil>0))){vaultTPS=null;return}
+ if(!p.vault)v.release+=dt;
+ const w=p.vault?sm(0,.28,v.time):1-sm(0,.32,v.release);
+ const pivot=V(hero.position.x,v.sill.t+.46+.23*(p.vault?v.lift:0),hero.position.z);
+ let target;
+ if(w){
+  // Frame through the open bay instead of tracing from the top of the
+  // jump into the lintel. A shallow three-quarter view shows both legs.
+  const yaw=v.normal+clamp(vAngle(p.view-v.normal)-.32,-.39,.39);
+  const pitch=clamp(p.pitch+.07,-.06,.23);
+  const back=V(-sin(yaw)*cos(pitch),sin(pitch),-cos(yaw)*cos(pitch));
+  const shoulder=V(-cos(yaw),0,sin(yaw));
+  const eye=pivot.clone().addScaledVector(back,4.9);
+  const hit=traceSX(pivot,eye,.14);
+  if(hit.id)eye.lerpVectors(pivot,eye,Math.max(.01,hit.f-.02));
+  target=pivot.clone().addScaledVector(shoulder,.34);
+  camera.position.lerp(eye,w);
+  camera.fov=mix(camera.fov,portrait?68:51,w)
+ }
+ // Bound motion at both handoffs, including a reverse vault entered
+ // with the camera looking back into the room. Never write p.view.
+ const to=camera.position.clone();
+ if(v.release<.56&&(traceSX(v.eye,to,.13).id||traceSX(pivot,to,.34).id==='trunk')){
+  // Pass the opening in two segments so the interpolated boom also
+  // respects the jambs when a side-on view changes sides of the wall.
+  const x=v.eye.x-v.sill.x;
+  const gate=Math.abs(v.eye.z)>.94||v.eye.y>2.4||v.eye.y<1.12?Math.sign(x):Math.sign(to.x-v.sill.x);
+  to.set(v.sill.x+gate*.36,2.18,clamp(to.z,-.9,.9))
+ }
+ v.eye.add(to.sub(v.eye).clampLength(0,18*dt));
+ if(w){
+  const look=new T.Quaternion().setFromRotationMatrix(new T.Matrix4().lookAt(v.eye,target,Y));
+  camera.quaternion.slerp(look,w)
+ }
+ v.look.rotateTowards(camera.quaternion,5.2*dt);
+ v.fov+=clamp(camera.fov-v.fov,-80*dt,80*dt);
+ if(!w&&!p.vault&&camera.position.distanceTo(v.eye)<.001&&
+   camera.quaternion.angleTo(v.look)<.001&&Math.abs(camera.fov-v.fov)<.01){
+  vaultTPS=null;return
+ }
+ camera.position.copy(v.eye);camera.quaternion.copy(v.look);
+ camera.fov=v.fov;camera.updateProjectionMatrix();
+ if(p.vault)hero.visible=true
+}
+
+// Bank chapters only. The browser owns the lock. A menu can open while a
+// request is pending, and Esc can release the lock without sending keydown.
+let tpsMouseMode='free',tpsMouseRequest=0;
+function tpsDropAim(){
+ sxMouse=sxAim=false
+}
+function tpsLockFailed(request){
+ if(request!==tpsMouseRequest||tpsMouseMode!=='pending')return;
+ tpsMouseMode='drag';
+ sxHud.classList.add('tps-drag')
+}
+function tpsTakeMouse(){
+ if(sxPage||sxTouch||motionReviewSX||document.hidden||document.pointerLockElement||tpsMouseMode==='pending')return;
+ const request=++tpsMouseRequest;
+ tpsMouseMode='pending';
+ if(!canvas.requestPointerLock){tpsLockFailed(request);return}
+ try{
+  canvas.requestPointerLock()?.catch(()=>tpsLockFailed(request));
+  // Older implementations return void and may suppress pointerlockerror.
+  setTimeout(()=>tpsLockFailed(request),1800)
+ }catch{tpsLockFailed(request)}
+}
+function tpsReleaseDrag(){
+ const id=sxDrag?.id;
+ sxDrag=null;
+ if(id!=null&&canvas.hasPointerCapture?.(id))canvas.releasePointerCapture(id)
+}
+function tpsPanelInput(which){
+ tpsReleaseDrag();
+ if(sxPadId!=null){
+  sxPadId=null;
+  $('#sxPad i').style.transform=''
+ }
+ tpsMouseRequest++;
+ tpsMouseMode='free';
+ sxHud.classList.remove('tps-drag');
+ canvas.classList.toggle('tps-play',!which&&!sxTouch&&!motionReviewSX);
+ if(which||motionReviewSX||sxTouch){
+  if(document.pointerLockElement===canvas)document.exitPointerLock();
+  return
+ }
+ if(document.pointerLockElement===canvas)tpsMouseMode='look';
+ else if(navigator.userActivation?.isActive!==false)tpsTakeMouse()
+}
+function tpsRightMouse(down){
+ if(sxMouse===down)return;
+ if(down){
+  const p=sx.player;
+  if(p.vault||p.wrap||p.press||p.dive>.22)return;
+  if(m6Job&&!m6Job.npc)m6Cancel('动作中断');
+  sxHold=sxFocus=false;sxWait=0;p.armed=true
+ }
+ sxMouse=down;sxTape.push([sx.tick,'aim',down])
+}
+function tpsBindMouse(bind){
+ document.addEventListener('pointerlockerror',()=>tpsLockFailed(tpsMouseRequest));
+ document.addEventListener('pointerlockchange',()=>{
+  if(document.pointerLockElement===canvas){
+   if(sxPage||document.hidden||sxTouch||motionReviewSX||tpsMouseMode==='free'){
+    document.exitPointerLock();return
+   }
+   tpsMouseMode='look';sxHud.classList.remove('tps-drag');tpsReleaseDrag()
+  }else if(tpsMouseMode==='look'&&!sxPage)panelSX('pause')
+ });
+ bind('mousemove',e=>{
+  if(!sxPage&&document.pointerLockElement===canvas&&(e.movementX||e.movementY))
+   lookSX(e.movementX,e.movementY)
+ });
+ // Pointerdown/up report only the first/last button in a chord. Mouse
+ // events report each change, including a right release while left is held.
+ bind('mousedown',e=>{
+  if(sxPage||e.target!==canvas||e.sourceCapabilities?.firesTouchEvents)return;
+  if(e.button===2){tpsRightMouse(true);return}
+  if(e.button!==0)return;
+  if(document.pointerLockElement!==canvas&&!sxMouse&&!sxAim){
+   // An unlocked left drag turns the camera. A recapture click must not fire.
+   if(tpsMouseMode==='free')tpsTakeMouse();
+   return
+  }
+  if(!sxKeys.has('Space')){inputSX('Space');inputSX('Space',false)}
+ });
+ bind('mouseup',e=>{if(!sxPage&&e.button===2)tpsRightMouse(false)})
 }
 
 let sxDrag=null,sxLast=0,sxAcc=0,sxPadId=null;
@@ -19900,12 +20308,16 @@ function bindSX(){
  });
  bind('keyup',e=>{if(!motionReviewSX||e.code!=='KeyJ')inputSX(e.code,false)});
  bind('wheel',e=>{});bind('contextmenu',e=>e.preventDefault());
+ if(D24BANK)tpsBindMouse(bind);
  bind('pointerdown',e=>{
   const el=e.target.closest('button');
   if(sxPage)return;
   if(el){e.preventDefault();inputSX(el.dataset.act);inputSX(el.dataset.act,false);return}
   if(e.target.closest('#sxPad')){sxPadId=e.pointerId;e.target.setPointerCapture(e.pointerId);return}
-  if(e.button===2){sxHold=false;sxFocus=false;sxMouse=true;sx.player.armed=true;sxTape.push([sx.tick,'aim',true])}
+  if(D24BANK&&e.pointerType==='mouse'){
+   if(document.pointerLockElement===canvas||e.target!==canvas)return
+  }else if(D24BANK)e.preventDefault();
+  else if(e.button===2){sxHold=false;sxFocus=false;sxMouse=true;sx.player.armed=true;sxTape.push([sx.tick,'aim',true])}
   sxDrag={id:e.pointerId,x:e.clientX,y:e.clientY,at:performance.now(),travel:0};canvas.setPointerCapture(e.pointerId)
  });
  bind('pointermove',e=>{
@@ -19922,9 +20334,11 @@ function bindSX(){
  });
  function up(e){
   if(sxPadId===e.pointerId){sxPadId=null;sxAxis=[0,0];sxTape.push([sx.tick,'axis',0,0]);$('#sxPad i').style.transform='';return}
-  if(e.button===2){sxMouse=false;sxTape.push([sx.tick,'aim',false])}
+  if(D24BANK){
+   if(e.pointerType==='mouse'&&e.type==='pointercancel')tpsRightMouse(false)
+  }else if(e.button===2){sxMouse=false;sxTape.push([sx.tick,'aim',false])}
   if(sxDrag?.id===e.pointerId){
-   if(!sxPage&&sxDrag.travel<6&&e.button===0&&e.pointerType==='mouse'&&sx.player.aim>.6&&e.type==='pointerup'){inputSX('Space');inputSX('Space',false)}
+   if(!D24BANK&&!sxPage&&sxDrag.travel<6&&e.button===0&&e.pointerType==='mouse'&&sx.player.aim>.6&&e.type==='pointerup'){inputSX('Space');inputSX('Space',false)}
    sxDrag=null
   }
  }
