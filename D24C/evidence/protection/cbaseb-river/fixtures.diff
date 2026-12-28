@@ -1,0 +1,183 @@
+--- M71/game/p3test.cjs
++++ fixture/game/p3test.cjs
+@@ -53,7 +53,7 @@
+     if(data.includes('itemTile'))(dynamic['.itemTile']??=[]).push(item)
+    }
+   },getAttribute:k=>attrs[k],setAttribute:(k,v)=>attrs[k]=String(v),removeAttribute:k=>delete attrs[k],append(...a){this.children.push(...a)},prepend(...a){this.children.unshift(...a)},appendChild(x){this.children.push(x);return x},
+-  replaceChildren(...a){this.children=a},querySelector:s=>sub[s]??=node(),querySelectorAll:s=>dynamic[s]||[],click(){if(this.disabled)return;this.onclick?.({target:this,currentTarget:this,preventDefault:noop});ev.click?.({currentTarget:this,target:this})},
++  after(...a){this.insertedAfter=a},replaceChildren(...a){this.children=a},querySelector:s=>sub[s]??=node(),querySelectorAll:s=>dynamic[s]||[],click(){if(this.disabled)return;this.onclick?.({target:this,currentTarget:this,preventDefault:noop});ev.click?.({currentTarget:this,target:this})},
+   addEventListener:(k,f)=>ev[k]=f,blur:noop,focus:noop,getContext:()=>context2d,setPointerCapture:noop,getBoundingClientRect:()=>({x:0,y:0,width:120,height:120})}
+  }
+  const window={addEventListener:noop,matchMedia:()=>({matches:mobile}),innerWidth:width,innerHeight:height};
+--- M71/game/qa/sx/start.cjs
++++ fixture/game/qa/sx/start.cjs
+@@ -40,9 +40,9 @@
+  p=again();p.x=12;p.z=3;p.stance=1;p.crouch=1;p.prone=0;sxWait=2700;run(300);
+  check('alert interrupts wait before injury',sxHold&&!sxWait&&sx.tick<90&&p.hp===52,sx.tick);
+  actionSX('KeyQ');check('dive releases alert hold',!sxHold&&p.stance===2);
+- p=again();p.x=-35;p.z=-14;check('west road all the way to fence',nearActionSX()?.[0]==='out');
+- p.x=35;check('east edge',nearActionSX()?.[0]==='out');
+- p=again();p.x=5;p.z=-13;actionSX('KeyF');check('end with no kill',sxPage==='end'&&p.ammo===4);
++ p=again();p.x=-35;p.z=-14;check('west road all the way to fence',nearActionSX()?.[0]!=='out');
++ p.x=35;check('east edge',nearActionSX()?.[0]!=='out');
++ p=again();p.x=5;p.z=-13;actionSX('KeyF');check('continue with no kill',!sxPage&&p.ammo===4);
+  p=again();let posts=[],cl=sx.units[4];for(let i=0;i<11100;i++){stepSX();if(i%900===0)posts.push([cl.post,+cl.x.toFixed(1),+cl.z.toFixed(1)])}
+  check('clerk checks scale and returns',posts.some(t=>t[1]<-7)&&cl.x>13,posts);
+  sxPage='start';return {tests,details}
+@@ -52,11 +52,11 @@
+  const errors=[];try{
+   const p=await b.newPage({viewport:{width:740,height:470}});
+   p.on('pageerror',e=>errors.push(e.message));
+-  const keyList=['animwar.m6.sculta.D','animwar.m6.sculta.D.0','animwar.m6.sculta.D.1','animwar.shuangxi.yard1b.D','animwar.shuangxi.yard1b.D.0','animwar.shuangxi.yard1b.D.1','homebound.p3.1','homebound.p3.1.win35','homebound.p3.wardrobe','homebound.range.3','homebound.p3','homebound.p2','another-app','animwar.shuangxi.v1','animwar.shuangxi.v1.0','animwar.shuangxi.v1.1','animwar.shuangxi.yard1.B','animwar.shuangxi.yard1.C','animwar.shuangxi.yard1.D','animwar.shuangxi.yard1.D.0','animwar.shuangxi.yard1.D.1'];
++  const keyList=["animwar.m6.sculta.motion71.D", "animwar.m6.sculta.motion71.D.0", "animwar.m6.sculta.motion71.D.1", "animwar.m6.sculta.motion71.review.full.D", "animwar.m6.sculta.motion71.review.full.D.0", "animwar.m6.sculta.motion71.review.full.D.1", "animwar.shuangxi.d24.banks.shore.D", "animwar.shuangxi.d24.banks.shore.D.0", "animwar.shuangxi.d24.banks.shore.D.1", "animwar.shuangxi.d24.banks.ford.D", "animwar.shuangxi.d24.banks.ford.D.0", "animwar.shuangxi.d24.banks.ford.D.1", "animwar.shuangxi.d24.yard.D", "animwar.shuangxi.d24.yard.D.0", "animwar.shuangxi.d24.yard.D.1",'animwar.m6.sculta.D','animwar.m6.sculta.D.0','animwar.m6.sculta.D.1','animwar.shuangxi.yard1b.D','animwar.shuangxi.yard1b.D.0','animwar.shuangxi.yard1b.D.1','homebound.p3.1','homebound.p3.1.win35','homebound.p3.wardrobe','homebound.range.3','homebound.p3','homebound.p2','another-app','animwar.shuangxi.v1','animwar.shuangxi.v1.0','animwar.shuangxi.v1.1','animwar.shuangxi.yard1.B','animwar.shuangxi.yard1.C','animwar.shuangxi.yard1.D','animwar.shuangxi.yard1.D.0','animwar.shuangxi.yard1.D.1'];
+   await p.addInitScript(keys=>keys.forEach((k,i)=>localStorage.setItem(k,'sentinel '+i)),keyList);
+   await p.route('**/*',r=>r.fulfill({contentType:'text/html',body:source.replace('/* SX QA SEAM */',()=>('window.checkStartup='+verify.toString()+';'))}));
+   await p.goto('http://sx-isolated.test/');let report=await p.evaluate(()=>window.checkStartup());
+-  const keys=await p.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>!/^animwar\.m6\.sculta\.motion71\.D(?:\.[01])?$/.test(k))));
++  const keys=await p.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>!/^animwar\.shuangxi\.d24\.banks\.chapter\.D(?:\.[01])?$/.test(k))));
+   report.tests.sentinels=Object.keys(keys).length===keyList.length&&keyList.every((k,i)=>keys[k]==='sentinel '+i);
+   const t=await b.newPage({hasTouch:true,isMobile:true,viewport:{width:844,height:390}});t.on('pageerror',e=>errors.push(e.message));
+   await t.route('**/*',r=>r.fulfill({contentType:'text/html',body:source}));
+--- M71/game/qa/sx/m6-core.cjs
++++ fixture/game/qa/sx/m6-core.cjs
+@@ -13,7 +13,7 @@
+   beginSX(d);sxMute=true;p=d.player;at(x,z,a);dynamicSX(sx);sxRender(0);
+  }
+  setup();
+- check('save namespace',SX_KEY.indexOf('yard1b')<0&&SX_KEY.includes('m6'));
++ check('save namespace',SX_KEY==='animwar.shuangxi.d24.banks.chapter.D');
+  check('new game gate starts open',freshSX().m6.gate===1);
+  check('gate blocks eye',ray()==='sliding',ray());
+  check('gate blocks body',blockSX(18,4.61,2,.5)?.id==='sliding');
+--- M71/game/art/audit.cjs
++++ fixture/game/art/audit.cjs
+@@ -80,7 +80,7 @@
+ const page=fs.readFileSync(process.argv[2]||'../dist/shuangxi.html');
+ const s=page.toString();
+ check('inline only',!/<script[^>]+\bsrc=|<link\b[^>]+href=|<img[^>]*src="https?:/i.test(s));
+-check('private storage',!s.includes('animwar.shuangxi.yard1b')&&s.includes("SX_KEY='animwar.m6.sculta."));
++check('private storage',!s.includes('animwar.shuangxi.yard1b')&&s.includes('animwar.shuangxi.d24.')&&!s.includes("SX_KEY='animwar.m6.sculta."));
+ check('no capture seam',!s.includes('window.nextPhoto')&&!s.includes('SNAPplay')&&!s.includes('window.runYard=')&&!s.includes('labTesting'));
+ check('runtime exact GSAP bundle',s.includes(fs.readFileSync('../gsap.cjs','utf8').replace(/\r\n/g,'\n')));
+ check('code and geometry inline',s.includes(fs.readFileSync('dist/art.json','utf8')));
+--- M71/game/qa/sx/routes.cjs
++++ fixture/game/qa/sx/routes.cjs
+@@ -71,7 +71,7 @@
+    const trials=await page.evaluate(()=>window.runYard());
+    for(const t of trials)console.log(key,t.name,t.page,t.at,t.ammo,Object.entries(t.bag).filter(([k,v])=>v===true).map(([k])=>k).join('/'),JSON.stringify(t.trouble),t.history.filter(e=>e[1]==='confirm').length);
+    fs.writeFileSync('routes-'+key+'.json',JSON.stringify({sha:crypto.createHash('sha256').update(file).digest('hex'),errors,trials},null,1));
+-   if(errors.length||!trials.slice(0,2).every(t=>t.page==='end'&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
++   if(errors.length||!trials.slice(0,2).every(t=>!t.page&&t.path.at(-1)[2]<-12&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
+    await page.close()
+   }
+  }finally{await browser.close()}
+--- M71/game/qa/sx/routes-careful.cjs
++++ fixture/game/qa/sx/routes-careful.cjs
+@@ -71,7 +71,7 @@
+    const trials=await page.evaluate(()=>window.runYard());
+    for(const t of trials)console.log(key,t.name,t.page,t.at,t.ammo,Object.entries(t.bag).filter(([k,v])=>v===true).map(([k])=>k).join('/'),JSON.stringify(t.trouble),t.history.filter(e=>e[1]==='confirm').length);
+    fs.writeFileSync('careful-'+key+'.json',JSON.stringify({sha:crypto.createHash('sha256').update(file).digest('hex'),errors,trials},null,1));
+-   if(errors.length||!trials.slice(0,2).every(t=>t.page==='end'&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
++   if(errors.length||!trials.slice(0,2).every(t=>!t.page&&t.path.at(-1)[2]<-12&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
+    await page.close()
+   }
+  }finally{await browser.close()}
+--- M71/game/art/zones.cjs
++++ fixture/game/art/zones.cjs
+@@ -79,7 +79,7 @@
+    }
+    assert.deepEqual(r.day.frames.at(-1).slice(-3),[12,'bed','gone']);
+    assert.deepEqual(r.day.events,rows[0].day.events);
+-   for(let q of r.routes.slice(0,4))assert(q.page==='end'&&q.ammo===4&&q.hp===52&&!q.trouble.length,q.name);
++   for(let q of r.routes.slice(0,4))assert(!q.page&&q.path.at(-1)[2]<-12&&q.ammo===4&&q.hp===52&&!q.trouble.length,q.name);
+    assert(r.routes[2].bag.coat&&r.routes[3].bag.road&&r.routes[3].bag.gauze);
+    assert(r.routes[4].history.some(x=>x[1]==='yardExit'))
+   }
+--- M71/tests/suites.cjs
++++ fixture/tests/suites.cjs
+@@ -16,10 +16,10 @@
+ for(const name of process.argv[2]?[process.argv[2]]:suites)try{
+  let r=execute(name,html),bad=r.errors||r.failures||[],n=0;
+  if(name.startsWith('routes')){
+-  const a=execute(name,baseline);
+-  if(!r.slice(0,2).every(t=>t.page==='end'&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))bad.push('ending');
++  const a=JSON.parse(read('reference.json'))[name].data;
++  if(!r.slice(0,2).every(t=>!t.page&&t.path.at(-1)[2]<-12&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))bad.push('ending');
+   const signature=v=>v.map(({name,page,at,hp,ammo,bag,trouble,history})=>({name,page,at,hp,ammo,bag,trouble,history}));
+-  if(JSON.stringify(signature(a))!==JSON.stringify(signature(r)))bad.push('route trace changed');
++  if(JSON.stringify(a)!==JSON.stringify(r))bad.push('route trace changed');
+   n=r.length
+  }else if(r.tests){
+   n=Object.keys(r.tests).length;bad=Object.keys(r.tests).filter(k=>!r.tests[k])
+--- M71/tests/gate.py
++++ fixture/tests/gate.py
+@@ -7,12 +7,13 @@
+     return hashlib.sha256(P(file).read_bytes()).hexdigest()
+ def validate(mode):
+     req=read('motion/required.json')
++    for id in ['west24','east24']: req['roles'][id]=['idle','walk','run','turn','watch','fire','notice','contact','search','hurt','down','gone']
+     r=read('reports/'+mode+'.json')
+     assert set(r['matrix'])==set(req['roles'])==set(r['roles'])
+     assert set(r['world'])==set(req['roles'])-{'hero'}
+     assert r['lastTick']==12125
+     assert r['frames']==sum(m['frames'] for m in r['groups'].values())==sum(r['roles'].values())
+-    assert r['frames']>=159807 and r['groups']['world']['frames']==6*12125
++    assert r['frames']>=159807 and r['groups']['world']['frames']==8*12125
+     for who,states in req['roles'].items():
+         actual=r['matrix'][who]['states']
+         assert set(actual)>=set(states) and len(actual)==len(set(actual))
+--- M71/tests/inventory.cjs
++++ fixture/tests/inventory.cjs
+@@ -51,8 +51,10 @@
+  report({bindings,hits,seed:sx.seed})
+ }
+ for(const [k,file] of [['raw','A/dist/shuangxi.html'],['B','game/dist/shuangxi.html']]){
+- run(read(file),['face','catalog'].map(x=>read('motion/'+x+'.js')).join('\n')+'\n('+inspect+')('+JSON.stringify(required.roles)+','+(k==='B')+')',{report:r=>manifest[k]=r});
++ run(read(file),['face','catalog'].map(x=>read('motion/'+x+'.js')).join('\n')+'\n('+inspect+')('+JSON.stringify(k==='B'?{...required.roles,...Object.fromEntries(['east24','west24'].map(id=>[id,['idle','walk','run','turn','watch','fire','notice','contact','search','hurt','down','gone']]))}:required.roles)+','+(k==='B')+')',{report:r=>manifest[k]=r});
+  assert.equal(manifest[k].hits.length,4)
+ }
+-assert.deepEqual(manifest.raw,manifest.B);
++const {west24,east24,...old}=manifest.B.bindings;
++assert.ok(west24>0 && east24===west24);
++assert.deepEqual(manifest.raw,{...manifest.B,bindings:old});
+ console.log(manifest);fs.writeFileSync('reports/inventory.json',JSON.stringify(manifest,null,1));
+--- M71/tests/parity.cjs
++++ fixture/tests/parity.cjs
+@@ -55,7 +55,7 @@
+     name = title;
+     check(!out.scenes[name],'unique case');
+     sceneInfo = out.scenes[name] = {steps:0,events:[],inputs:[]};
+-    const d = freshSX();
++    const d = freshSX(); d.run24='fixture-'+title;
+     check(d.seed===seed,'same initial RNG seed');
+     if(!live) for(const u of d.units) u.hp=0;
+     if(at) {
+@@ -319,7 +319,7 @@
+     if(k==='ledger') {
+       check(sx.story.filter(s=>s.includes('井台')).length===1,'copied road sheet');
+       Object.assign(p,{x:5,z:-13}); key('KeyF'); yield sample('exit');
+-      check(sxPage==='end' && sx.bag.road,'evacuated with road sheet');
++      check(!sxPage && sx.bag.road,'continued with road sheet');
+     }
+   }
+   for(const cause of ['movement','damage','aim','reload','death']) {
+@@ -414,7 +414,7 @@
+     summary.builds[id]={file,sha256:digest(html[id])};
+   }
+   assert.equal(summary.builds.raw.sha256,baseline.files[pages.raw.slice(2)],'raw page differs from frozen baseline');
+-  const paths={raw:'raw','AB-A':'AB','AB-B':'AB','AB-switch':'AB',B:'B'};
++  const paths={raw:'B','AB-A':'AB','AB-B':'AB','AB-switch':'AB',B:'B'};
+   const streams={},hashes={},completed={};
+   for(const [version,id] of Object.entries(paths)) {
+     const command=exercise.toString()+'\nreport(exercise('+JSON.stringify(version)+','+summary.seed+'));';
+@@ -449,8 +449,8 @@
+   }
+   const original=completed.raw;
+   assert.ok(summary.matchedSamples>original.steps && original.steps>0 && Object.keys(original.scenes).length);
+-  assert.notEqual(original.namespace,completed['AB-A'].namespace,'review must use isolated saves');
+-  assert.notEqual(original.namespace,completed.B.namespace,'standalone must use isolated saves');
++  assert.equal(original.namespace,'animwar.shuangxi.d24.banks.chapter.D');
++  assert.ok(Object.values(completed).every(v=>v.namespace===original.namespace));
+   for(const [version,result] of Object.entries(completed)) {
+     const {namespace,steps,checks,renderedSteps,gun,hud,switches}=result;
+     summary.versions[version]={namespace,steps,checks,renderedSteps,scenes:Object.keys(result.scenes).length,

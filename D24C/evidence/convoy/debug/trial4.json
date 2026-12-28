@@ -1,0 +1,1409 @@
+{
+ "sha256": "c19cfeb69a3160d0f060d1c5cf518ec6c677b1942208cb92bb14dd47314ac5aa",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "tick": 32983,
+  "phase": "gone",
+  "steps": 32982,
+  "changes": [
+   [
+    1,
+    "15:40",
+    "parked ",
+    0,
+    0,
+    0,
+    0,
+    [
+     "relay24"
+    ]
+   ],
+   [
+    10800,
+    "17:40",
+    "depart ",
+    0,
+    0,
+    0,
+    12,
+    [
+     "driver",
+     "oak",
+     "relay24"
+    ]
+   ],
+   [
+    11136,
+    "17:43",
+    "approach ",
+    34.05,
+    6.2,
+    0,
+    12,
+    [
+     "driver",
+     "oak",
+     "relay24"
+    ]
+   ],
+   [
+    11940,
+    "17:52",
+    "queue ",
+    67,
+    -19,
+    0,
+    12,
+    [
+     "driver",
+     "oak",
+     "relay24"
+    ]
+   ],
+   [
+    12427,
+    "17:58",
+    "check ",
+    67,
+    -25.2,
+    0,
+    12,
+    [
+     "driver",
+     "oak",
+     "relay24"
+    ]
+   ],
+   [
+    13106,
+    "18:05",
+    "crossing ",
+    67,
+    -25.2,
+    0,
+    12,
+    [
+     "driver",
+     "oak",
+     "relay24"
+    ]
+   ],
+   [
+    14478,
+    "18:20",
+    "well ",
+    72.5,
+    -73.6,
+    0,
+    12,
+    [
+     "driver",
+     "oak",
+     "relay24"
+    ]
+   ],
+   [
+    28705,
+    "20:58",
+    "return ",
+    72.5,
+    -73.6,
+    12,
+    0,
+    [
+     "driver",
+     "oak",
+     "north24",
+     "relay24"
+    ]
+   ],
+   [
+    31199,
+    "21:26",
+    "yard ",
+    4,
+    6.2,
+    12,
+    0,
+    [
+     "driver",
+     "oak",
+     "north24",
+     "relay24"
+    ]
+   ],
+   [
+    32035,
+    "21:35",
+    "south ",
+    4,
+    6.2,
+    12,
+    0,
+    [
+     "driver",
+     "man",
+     "patient",
+     "north24",
+     "relay24"
+    ]
+   ],
+   [
+    32983,
+    "21:46",
+    "gone ",
+    -9.1,
+    54,
+    12,
+    0,
+    [
+     "driver",
+     "man",
+     "patient",
+     "north24",
+     "relay24"
+    ]
+   ]
+  ],
+  "page": ""
+ },
+ "failures": [],
+ "truck": {
+  "x": -9.1,
+  "z": 54,
+  "yaw": -1.5707963267948966,
+  "phase": "gone",
+  "loaded": 0,
+  "tool": false,
+  "toolTime": 3.63333333333333,
+  "broken": false,
+  "travel": 205.76666666665756,
+  "signal24": true,
+  "cleared24": true,
+  "id": "mill24",
+  "layer": "land",
+  "meters24": 373.2616411602623,
+  "blocked24": "",
+  "route24": true,
+  "leg24": "south",
+  "distance24": 58.062467228258114,
+  "speed24": 0,
+  "steer24": 0,
+  "queue24": 16.2333333333333
+ },
+ "units": [
+  {
+   "id": "guard",
+   "name": "警卫",
+   "role": "guard",
+   "x": 9.02998130012214,
+   "z": 3.148505437275367,
+   "yaw": -1.82,
+   "hp": 80,
+   "speed": 0,
+   "mode": "duty",
+   "job": "守院门",
+   "pose": "watch",
+   "wait": 2.500000000000001,
+   "post": 1,
+   "sack": false,
+   "riding": false,
+   "gone": false,
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "nav": null
+  },
+  {
+   "id": "driver",
+   "name": "石榴",
+   "role": "driver",
+   "x": -9.730479479724174,
+   "z": 55.270448708484416,
+   "yaw": 0,
+   "hp": 80,
+   "speed": 0,
+   "mode": "duty",
+   "job": "开车出院",
+   "pose": "idle",
+   "wait": 7.333333333333317,
+   "post": 3,
+   "sack": false,
+   "riding": true,
+   "gone": true,
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "nav": null,
+   "seatHeight24": 4.613878357594721,
+   "layer": "land"
+  },
+  {
+   "id": "man",
+   "name": "小满",
+   "role": "porter",
+   "x": -9.870309502904629,
+   "z": 50.690913994671334,
+   "yaw": -3.141592653589793,
+   "hp": 80,
+   "speed": 0,
+   "mode": "duty",
+   "job": "从后踏板上车",
+   "pose": "idle",
+   "wait": 0,
+   "post": 0,
+   "sack": false,
+   "riding": true,
+   "gone": true,
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "nav": null,
+   "sip": 6.033333333333322,
+   "gaveWater": true,
+   "seatHeight24": 3.1758556284286272,
+   "layer": "land"
+  },
+  {
+   "id": "oak",
+   "name": "大栎",
+   "role": "porter",
+   "x": 10.27839284824555,
+   "z": 5.948419555838455,
+   "yaw": 0.3,
+   "hp": 80,
+   "speed": 0,
+   "mode": "duty",
+   "job": "替班看守",
+   "pose": "watch",
+   "wait": 2.6000000000000005,
+   "post": 1,
+   "sack": false,
+   "riding": false,
+   "gone": false,
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "nav": null,
+   "layer": "land",
+   "relayBag": false
+  },
+  {
+   "id": "clerk",
+   "name": "记账员",
+   "role": "clerk",
+   "x": 15.978063763687716,
+   "z": 0.5386670958772346,
+   "yaw": 1.1466395380413572,
+   "hp": 80,
+   "speed": 1.48,
+   "mode": "duty",
+   "job": "回房对账",
+   "pose": "ledger",
+   "wait": 0,
+   "post": 1,
+   "sack": false,
+   "riding": false,
+   "gone": false,
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "nav": {
+    "x": 20.1,
+    "z": 2.4,
+    "path": [],
+    "next": 1099.6
+   },
+   "returning": true
+  },
+  {
+   "id": "patient",
+   "name": "绒生",
+   "role": "patient",
+   "x": -9.193598215534681,
+   "z": 52.30776844208181,
+   "yaw": 0,
+   "hp": 25,
+   "speed": 0,
+   "mode": "duty",
+   "job": "蓝门转运",
+   "pose": "idle",
+   "wait": 0,
+   "post": 0,
+   "sack": false,
+   "riding": true,
+   "gone": true,
+   "transferred": true
+  },
+  {
+   "id": "west24",
+   "name": "桥房观察员",
+   "x": -37.938705923975974,
+   "z": -62.74164214883597,
+   "yaw": 224.64219339454831,
+   "role": "guard",
+   "mode": "duty",
+   "job": "开窗望桥面",
+   "pose": "watch",
+   "hp": 80,
+   "speed": 1.69,
+   "wait": 0,
+   "post": 0,
+   "sack": false,
+   "riding": false,
+   "gone": false,
+   "watch24": true,
+   "homeX": -39.12,
+   "homeZ": -62.72,
+   "layer": "land",
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "flag24": false,
+   "nav": null
+  },
+  {
+   "id": "east24",
+   "name": "桥口警卫",
+   "x": 72.8,
+   "z": -29.24799999999997,
+   "yaw": -288.5565241302609,
+   "role": "guard",
+   "mode": "duty",
+   "job": "守住来路",
+   "pose": "watch",
+   "hp": 80,
+   "speed": 0,
+   "wait": 54,
+   "post": 1,
+   "sack": false,
+   "riding": false,
+   "gone": false,
+   "watch24": true,
+   "homeX": 72.8,
+   "homeZ": -30.6,
+   "layer": "land",
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "flag24": false,
+   "nav": null
+  },
+  {
+   "id": "check24",
+   "name": "查验兵",
+   "x": 74.62315084100123,
+   "z": -25.926824534686002,
+   "yaw": -198.42687575817345,
+   "role": "guard",
+   "mode": "duty",
+   "job": "回棚登记",
+   "pose": "tie",
+   "hp": 80,
+   "speed": 1.69,
+   "wait": 0,
+   "post": 0,
+   "sack": false,
+   "riding": false,
+   "gone": false,
+   "watch24": true,
+   "homeX": 74.66,
+   "homeZ": -26.7,
+   "layer": "land",
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "flag24": false,
+   "nav": {
+    "x": 74.66,
+    "z": -26.7,
+    "path": [
+     [
+      74.62843089862636,
+      -26.49322547764256
+     ],
+     [
+      74.62843089862636,
+      -26.01322547764256
+     ]
+    ],
+    "next": 33052
+   }
+  },
+  {
+   "id": "receive24",
+   "name": "接车员",
+   "x": 73.88291138149573,
+   "z": -67.48636186834709,
+   "yaw": -212.29830044410593,
+   "role": "clerk",
+   "mode": "duty",
+   "job": "清点井台空位",
+   "pose": "ledger",
+   "hp": 80,
+   "speed": 0,
+   "wait": 176,
+   "post": 0,
+   "sack": false,
+   "riding": false,
+   "gone": false,
+   "watch24": true,
+   "homeX": 73.82,
+   "homeZ": -67.5,
+   "layer": "land",
+   "flash": 0,
+   "cool": 0,
+   "heat": 0,
+   "flag24": false,
+   "nav": null
+  },
+  {
+   "id": "north24",
+   "name": "北坡伤兵",
+   "role": "patient",
+   "x": -8.651790729474943,
+   "z": 55.254582630529036,
+   "hp": 32,
+   "riding": true,
+   "layer": "land",
+   "mode": "duty",
+   "pose": "idle",
+   "speed": 0,
+   "wait": 0,
+   "yaw": 0,
+   "gone": true,
+   "post": 0,
+   "sack": false,
+   "job": "副座待送",
+   "seatHeight24": 4.664660713350114,
+   "nav": null
+  },
+  {
+   "id": "relay24",
+   "name": "雁口司机",
+   "role": "driver",
+   "x": 104.97133333333535,
+   "z": -78.46,
+   "hp": 80,
+   "riding": true,
+   "layer": "land",
+   "mode": "duty",
+   "pose": "idle",
+   "speed": 0,
+   "wait": 0,
+   "yaw": 1.5707963267948966,
+   "gone": true,
+   "post": 0,
+   "sack": false,
+   "job": "候粮"
+  }
+ ],
+ "haul": {
+  "v": 1,
+  "ledger": [
+   {
+    "tick": 5542,
+    "what": "toolDown",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 0,
+    "z": 0,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 6581,
+    "what": "patientSafe",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 0,
+    "z": 0,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 10800,
+    "what": "depart",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 0,
+    "z": 0,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 11136,
+    "what": "yardExit",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 34.051,
+    "z": 6.2,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 11940,
+    "what": "queue",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 67,
+    "z": -19,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 12427,
+    "what": "check",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 67,
+    "z": -25.2,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 13106,
+    "what": "clear",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 67,
+    "z": -25.2,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 13265,
+    "what": "ontoBridge",
+    "vehicle": "mill24",
+    "layer": "stone",
+    "x": 67,
+    "z": -32.035,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 13999,
+    "what": "tailClear",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 65.182,
+    "z": -63.451,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 14478,
+    "what": "well",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -73.6,
+    "loaded": 12,
+    "delivered": 0
+   },
+   {
+    "tick": 14583,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.6,
+    "loaded": 11,
+    "delivered": 0,
+    "bag": 12,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 14759,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 11,
+    "delivered": 1,
+    "bag": 12,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 14901,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.654,
+    "loaded": 10,
+    "delivered": 1,
+    "bag": 11,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 15076,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 10,
+    "delivered": 2,
+    "bag": 11,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 15218,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.664,
+    "loaded": 9,
+    "delivered": 2,
+    "bag": 10,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 15393,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 9,
+    "delivered": 3,
+    "bag": 10,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 15535,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.674,
+    "loaded": 8,
+    "delivered": 3,
+    "bag": 9,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 15710,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 8,
+    "delivered": 4,
+    "bag": 9,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 15853,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.632,
+    "loaded": 7,
+    "delivered": 4,
+    "bag": 8,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 16029,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 7,
+    "delivered": 5,
+    "bag": 8,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 16172,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.635,
+    "loaded": 6,
+    "delivered": 5,
+    "bag": 7,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 16348,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 6,
+    "delivered": 6,
+    "bag": 7,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 16491,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.637,
+    "loaded": 5,
+    "delivered": 6,
+    "bag": 6,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 16667,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 5,
+    "delivered": 7,
+    "bag": 6,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 16810,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.639,
+    "loaded": 4,
+    "delivered": 7,
+    "bag": 5,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 16986,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 4,
+    "delivered": 8,
+    "bag": 5,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 17129,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.642,
+    "loaded": 3,
+    "delivered": 8,
+    "bag": 4,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 17304,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 3,
+    "delivered": 9,
+    "bag": 4,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 17446,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.652,
+    "loaded": 2,
+    "delivered": 9,
+    "bag": 3,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 17621,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 2,
+    "delivered": 10,
+    "bag": 3,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 17763,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.662,
+    "loaded": 1,
+    "delivered": 10,
+    "bag": 2,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 17938,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 1,
+    "delivered": 11,
+    "bag": 2,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 18080,
+    "what": "take",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 68.32,
+    "z": -73.672,
+    "loaded": 0,
+    "delivered": 11,
+    "bag": 1,
+    "from": "mill24",
+    "to": "oak"
+   },
+   {
+    "tick": 18255,
+    "what": "received",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -79,
+    "loaded": 0,
+    "delivered": 12,
+    "bag": 1,
+    "from": "oak",
+    "to": "pass24"
+   },
+   {
+    "tick": 18255,
+    "what": "receipt",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -73.6,
+    "loaded": 0,
+    "delivered": 12,
+    "from": "mill24",
+    "to": "pass24",
+    "who": "receive24"
+   },
+   {
+    "tick": 18642,
+    "what": "passExit",
+    "vehicle": "pass24",
+    "layer": "land",
+    "x": 103.071,
+    "z": -79,
+    "loaded": 0,
+    "delivered": 12,
+    "destination": "雁口",
+    "driver": "relay24"
+   },
+   {
+    "tick": 18900,
+    "what": "support",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 78.3,
+    "z": -75.95,
+    "loaded": 0,
+    "delivered": 12,
+    "who": "oak",
+    "patient": "north24"
+   },
+   {
+    "tick": 19186,
+    "what": "northSeat",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -73.6,
+    "loaded": 0,
+    "delivered": 12,
+    "who": "north24",
+    "seat": "cab-right"
+   },
+   {
+    "tick": 28705,
+    "what": "return",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 72.5,
+    "z": -73.6,
+    "loaded": 0,
+    "delivered": 12,
+    "who": [
+     "driver",
+     "north24",
+     "oak"
+    ]
+   },
+   {
+    "tick": 29610,
+    "what": "returnBridge",
+    "vehicle": "mill24",
+    "layer": "stone",
+    "x": 66.05,
+    "z": -59.975,
+    "loaded": 0,
+    "delivered": 12
+   },
+   {
+    "tick": 30053,
+    "what": "returnClear",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 67,
+    "z": -28.549,
+    "loaded": 0,
+    "delivered": 12
+   },
+   {
+    "tick": 31199,
+    "what": "yard",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 4,
+    "z": 6.2,
+    "loaded": 0,
+    "delivered": 12
+   },
+   {
+    "tick": 31403,
+    "what": "bedUp",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 2.593,
+    "z": 11.593,
+    "loaded": 0,
+    "delivered": 12,
+    "hands": [
+     "man",
+     "oak"
+    ]
+   },
+   {
+    "tick": 31842,
+    "what": "loadedDoor",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 4,
+    "z": 6.2,
+    "loaded": 0,
+    "delivered": 12,
+    "who": "patient",
+    "from": "shed",
+    "to": "mill24"
+   },
+   {
+    "tick": 32035,
+    "what": "south",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": 4,
+    "z": 6.2,
+    "loaded": 0,
+    "delivered": 12,
+    "who": [
+     "driver",
+     "man",
+     "patient",
+     "north24"
+    ]
+   },
+   {
+    "tick": 32983,
+    "what": "gone",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": -9.1,
+    "z": 54,
+    "loaded": 0,
+    "delivered": 12
+   },
+   {
+    "tick": 32983,
+    "what": "southExit",
+    "vehicle": "mill24",
+    "layer": "land",
+    "x": -9.1,
+    "z": 54,
+    "loaded": 0,
+    "delivered": 12,
+    "destination": "南线",
+    "who": [
+     "driver",
+     "north24",
+     "man",
+     "patient"
+    ]
+   }
+  ],
+  "known": {
+   "engine": 32490
+  },
+  "delivered": 12,
+  "pack": null,
+  "work": 0,
+  "north": "away",
+  "bed": "aboard",
+  "relay": {
+   "id": "pass24",
+   "x": 103.07133333333535,
+   "z": -79,
+   "layer": "land",
+   "yaw": 0,
+   "travel": 12.899999999999965,
+   "loaded": 12,
+   "meters24": 30.571333333335346,
+   "phase": "gone"
+  },
+  "done": 18255,
+  "yardAt": 31199,
+  "baseX": 2.593026923209164,
+  "baseZ": 11.593403846278939,
+  "carry": 1,
+  "slide": 1
+ },
+ "door": {
+  "x": -9.193598215534681,
+  "z": 52.30776844208181,
+  "y": 3.7684292773829773,
+  "yaw": -3.141592653589793,
+  "tilt": 1.5707963267948966,
+  "phase": "aboard",
+  "hands": [
+   "man",
+   "oak"
+  ],
+  "onBoard": true,
+  "work": 7.666666666666649,
+  "lift": 1,
+  "stop": 0,
+  "needHelp": 0
+ },
+ "log": [
+  {
+   "tick": 81,
+   "time": 940.9,
+   "type": "grain",
+   "detail": 1
+  },
+  {
+   "tick": 290,
+   "time": 943.2222222222222,
+   "type": "grain",
+   "detail": 2
+  },
+  {
+   "tick": 555,
+   "time": 946.1666666666666,
+   "type": "grain",
+   "detail": 3
+  },
+  {
+   "tick": 682,
+   "time": 947.5777777777778,
+   "type": "grain",
+   "detail": 4
+  },
+  {
+   "tick": 1026,
+   "time": 951.4,
+   "type": "grain",
+   "detail": 5
+  },
+  {
+   "tick": 1486,
+   "time": 956.5111111111111,
+   "type": "grain",
+   "detail": 6
+  },
+  {
+   "tick": 1496,
+   "time": 956.6222222222223,
+   "type": "grain",
+   "detail": 7
+  },
+  {
+   "tick": 1876,
+   "time": 960.8444444444444,
+   "type": "grain",
+   "detail": 8
+  },
+  {
+   "tick": 1967,
+   "time": 961.8555555555556,
+   "type": "grain",
+   "detail": 9
+  },
+  {
+   "tick": 2133,
+   "time": 963.7,
+   "type": "foodGone",
+   "detail": "oak"
+  },
+  {
+   "tick": 2266,
+   "time": 965.1777777777778,
+   "type": "grain",
+   "detail": 10
+  },
+  {
+   "tick": 2438,
+   "time": 967.0888888888888,
+   "type": "grain",
+   "detail": 11
+  },
+  {
+   "tick": 2656,
+   "time": 969.5111111111111,
+   "type": "grain",
+   "detail": 12
+  },
+  {
+   "tick": 5542,
+   "time": 1001.5777777777778,
+   "type": "toolDown",
+   "detail": "石榴"
+  },
+  {
+   "tick": 5544,
+   "time": 1001.6,
+   "type": "hammer",
+   "detail": "小心钉子"
+  },
+  {
+   "tick": 5773,
+   "time": 1004.1444444444444,
+   "type": "doorOff",
+   "detail": [
+    "man",
+    "oak"
+   ]
+  },
+  {
+   "tick": 6089,
+   "time": 1007.6555555555556,
+   "type": "patientLift",
+   "detail": "patient"
+  },
+  {
+   "tick": 6581,
+   "time": 1013.1222222222223,
+   "type": "patientSafe",
+   "detail": "patient"
+  },
+  {
+   "tick": 10465,
+   "time": 1056.2777777777778,
+   "type": "ledger",
+   "detail": "回秤房"
+  },
+  {
+   "tick": 10800,
+   "time": 1060,
+   "type": "depart",
+   "detail": 12
+  },
+  {
+   "tick": 11136,
+   "time": 1063.7333333333333,
+   "type": "yardExit",
+   "detail": [
+    "driver",
+    "oak"
+   ]
+  },
+  {
+   "tick": 11940,
+   "time": 1072.6666666666667,
+   "type": "convoy24",
+   "detail": {
+    "step": "queue",
+    "phase": "queue",
+    "x": 67,
+    "z": -19,
+    "layer": "land"
+   }
+  },
+  {
+   "tick": 12155,
+   "time": 1075.0555555555557,
+   "type": "signal24",
+   "detail": "check24"
+  },
+  {
+   "tick": 12427,
+   "time": 1078.0777777777778,
+   "type": "convoy24",
+   "detail": {
+    "step": "check",
+    "phase": "check",
+    "x": 67,
+    "z": -25.2,
+    "layer": "land"
+   }
+  },
+  {
+   "tick": 12444,
+   "time": 1078.2666666666667,
+   "type": "inspect24",
+   "detail": "check24"
+  },
+  {
+   "tick": 13105,
+   "time": 1085.611111111111,
+   "type": "clear24",
+   "detail": "check24"
+  },
+  {
+   "tick": 13106,
+   "time": 1085.6222222222223,
+   "type": "convoy24",
+   "detail": {
+    "step": "clear",
+    "phase": "crossing",
+    "x": 67,
+    "z": -25.2,
+    "layer": "land"
+   }
+  },
+  {
+   "tick": 13265,
+   "time": 1087.388888888889,
+   "type": "convoy24",
+   "detail": {
+    "step": "ontoBridge",
+    "phase": "crossing",
+    "x": 67.00000000000001,
+    "z": -32.035266666666644,
+    "layer": "stone"
+   }
+  },
+  {
+   "tick": 13809,
+   "time": 1093.4333333333334,
+   "type": "wellSight24",
+   "detail": "receive24"
+  },
+  {
+   "tick": 13999,
+   "time": 1095.5444444444445,
+   "type": "convoy24",
+   "detail": {
+    "step": "tailClear",
+    "phase": "crossing",
+    "x": 65.18230565209075,
+    "z": -63.45077427956555,
+    "layer": "land"
+   }
+  },
+  {
+   "tick": 14478,
+   "time": 1100.8666666666668,
+   "type": "convoy24",
+   "detail": {
+    "step": "well",
+    "phase": "well",
+    "x": 72.5,
+    "z": -73.6,
+    "layer": "land"
+   }
+  },
+  {
+   "tick": 14544,
+   "time": 1101.6,
+   "type": "receiptReady24",
+   "detail": "receive24"
+  },
+  {
+   "tick": 29610,
+   "time": 1269,
+   "type": "convoy24",
+   "detail": {
+    "step": "returnBridge",
+    "phase": "return",
+    "x": 66.05011292953405,
+    "z": -59.97532695517818,
+    "layer": "stone"
+   }
+  },
+  {
+   "tick": 30053,
+   "time": 1273.9222222222222,
+   "type": "convoy24",
+   "detail": {
+    "step": "returnClear",
+    "phase": "return",
+    "x": 67,
+    "z": -28.5486632811745,
+    "layer": "land"
+   }
+  },
+  {
+   "tick": 31199,
+   "time": 1286.6555555555556,
+   "type": "convoy24",
+   "detail": {
+    "step": "yard",
+    "phase": "yard",
+    "x": 4,
+    "z": 6.2,
+    "layer": "land"
+   }
+  },
+  {
+   "tick": 32983,
+   "time": 1306.4777777777776,
+   "type": "convoy24",
+   "detail": {
+    "step": "gone",
+    "phase": "gone",
+    "x": -9.1,
+    "z": 54,
+    "layer": "land"
+   }
+  }
+ ]
+}

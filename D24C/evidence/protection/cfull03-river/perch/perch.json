@@ -1,0 +1,237 @@
+{
+ "sha": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "positions": [
+  {
+   "label": "west",
+   "at": [
+    -12.3,
+    0.03635657197130672,
+    19.4
+   ],
+   "yaw": 2.774827483418624,
+   "pitch": 0.058,
+   "eye": [
+    -12.272497655767614,
+    2.0874829686778344,
+    23.64218035195092
+   ],
+   "faces": [
+    "driver",
+    "man",
+    "oak",
+    "patient"
+   ],
+   "alarm": [],
+   "end": 1066,
+   "notes": [
+    "bag",
+    "clerk",
+    "drink",
+    "hinge",
+    "litter",
+    "departure"
+   ]
+  },
+  {
+   "label": "middle",
+   "at": [
+    4.53,
+    0.18392289511360838,
+    27.8
+   ],
+   "yaw": -2.938105289214358,
+   "pitch": 0.09,
+   "eye": [
+    4.006511668718166,
+    2.361316057313805,
+    31.931858312113828
+   ],
+   "faces": [
+    "driver",
+    "oak",
+    "patient"
+   ],
+   "alarm": [],
+   "end": 1066,
+   "notes": [
+    "bag",
+    "clerk",
+    "drink",
+    "hinge",
+    "litter",
+    "departure"
+   ]
+  },
+  {
+   "label": "east",
+   "at": [
+    13.86,
+    0.030047448733000436,
+    19.1
+   ],
+   "yaw": -2.848427237924654,
+   "pitch": 0.036,
+   "eye": [
+    16.483629318716172,
+    1.9942213881085906,
+    22.43852469756678
+   ],
+   "faces": [
+    "guard",
+    "driver"
+   ],
+   "alarm": [],
+   "end": 1066,
+   "notes": [
+    "clerk",
+    "gate",
+    "departure"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "name": "crawl up bank",
+   "ok": true,
+   "info": [
+    5.086613356648916,
+    25.177525261936207
+   ]
+  },
+  {
+   "name": "rise and walk",
+   "ok": true,
+   "info": [
+    4.4258975602723,
+    20.805838736021478
+   ]
+  },
+  {
+   "name": "window",
+   "ok": true
+  },
+  {
+   "name": "coat solid and opening",
+   "ok": true
+  },
+  {
+   "name": "desk solid and opening",
+   "ok": true
+  },
+  {
+   "name": "west free pose",
+   "ok": true
+  },
+  {
+   "name": "west rear -1",
+   "ok": true,
+   "info": [
+    -13.992000000000022,
+    20.947999999999972
+   ]
+  },
+  {
+   "name": "west rear 1",
+   "ok": true,
+   "info": [
+    -10.60799999999998,
+    20.947999999999972
+   ]
+  },
+  {
+   "name": "west shoulder clear",
+   "ok": true
+  },
+  {
+   "name": "west one visible",
+   "ok": true,
+   "info": [
+    "driver",
+    "man",
+    "oak",
+    "patient"
+   ]
+  },
+  {
+   "name": "west prone through departure",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "middle free pose",
+   "ok": true
+  },
+  {
+   "name": "middle rear -1",
+   "ok": true,
+   "info": [
+    0.9579999999999985,
+    29.440000000000015
+   ]
+  },
+  {
+   "name": "middle rear 1",
+   "ok": true,
+   "info": [
+    8.10199999999998,
+    29.440000000000015
+   ]
+  },
+  {
+   "name": "middle shoulder clear",
+   "ok": true
+  },
+  {
+   "name": "middle one visible",
+   "ok": true,
+   "info": [
+    "driver",
+    "oak",
+    "patient"
+   ]
+  },
+  {
+   "name": "middle prone through departure",
+   "ok": true,
+   "info": []
+  },
+  {
+   "name": "east free pose",
+   "ok": true
+  },
+  {
+   "name": "east rear -1",
+   "ok": true,
+   "info": [
+    12.167999999999978,
+    20.647999999999975
+   ]
+  },
+  {
+   "name": "east rear 1",
+   "ok": true,
+   "info": [
+    15.552000000000021,
+    20.647999999999975
+   ]
+  },
+  {
+   "name": "east shoulder clear",
+   "ok": true
+  },
+  {
+   "name": "east one visible",
+   "ok": true,
+   "info": [
+    "guard",
+    "driver"
+   ]
+  },
+  {
+   "name": "east prone through departure",
+   "ok": true,
+   "info": []
+  }
+ ],
+ "errors": []
+}

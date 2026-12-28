@@ -1,0 +1,211 @@
+{
+  "motion": {
+    "seed": 38293,
+    "hz": 30,
+    "versions": {
+      "raw": {
+        "namespace": "animwar.m6.sculta.D",
+        "steps": 24087,
+        "checks": 24416,
+        "renderedSteps": 7072,
+        "scenes": 55,
+        "traceSha256": "68ced3037397d7f65b42a9b309c225f1f2259a71e20d5cd0c4bb56a7e7bf9e63",
+        "gun": {
+          "shots": 6,
+          "visible": 6,
+          "flashFrames": 26,
+          "delay": []
+        },
+        "hud": {
+          "samples": 3600,
+          "warnings": 990
+        },
+        "toggles": 0
+      },
+      "AB-A": {
+        "namespace": "animwar.m6.sculta.motion71.review.full.D",
+        "steps": 24087,
+        "checks": 24416,
+        "renderedSteps": 7072,
+        "scenes": 55,
+        "traceSha256": "68ced3037397d7f65b42a9b309c225f1f2259a71e20d5cd0c4bb56a7e7bf9e63",
+        "gun": {
+          "shots": 6,
+          "visible": 6,
+          "flashFrames": 26,
+          "delay": []
+        },
+        "hud": {
+          "samples": 3600,
+          "warnings": 990
+        },
+        "toggles": 0
+      },
+      "AB-B": {
+        "namespace": "animwar.m6.sculta.motion71.review.full.D",
+        "steps": 24087,
+        "checks": 24416,
+        "renderedSteps": 7072,
+        "scenes": 55,
+        "traceSha256": "68ced3037397d7f65b42a9b309c225f1f2259a71e20d5cd0c4bb56a7e7bf9e63",
+        "gun": {
+          "shots": 6,
+          "visible": 6,
+          "flashFrames": 26,
+          "delay": []
+        },
+        "hud": {
+          "samples": 3600,
+          "warnings": 990
+        },
+        "toggles": 0
+      },
+      "AB-switch": {
+        "namespace": "animwar.m6.sculta.motion71.review.full.D",
+        "steps": 24087,
+        "checks": 24508,
+        "renderedSteps": 7072,
+        "scenes": 55,
+        "traceSha256": "68ced3037397d7f65b42a9b309c225f1f2259a71e20d5cd0c4bb56a7e7bf9e63",
+        "gun": {
+          "shots": 6,
+          "visible": 6,
+          "flashFrames": 26,
+          "delay": []
+        },
+        "hud": {
+          "samples": 3600,
+          "warnings": 990
+        },
+        "toggles": 74
+      },
+      "B": {
+        "namespace": "animwar.m6.sculta.motion71.D",
+        "steps": 24087,
+        "checks": 24416,
+        "renderedSteps": 7072,
+        "scenes": 55,
+        "traceSha256": "68ced3037397d7f65b42a9b309c225f1f2259a71e20d5cd0c4bb56a7e7bf9e63",
+        "gun": {
+          "shots": 6,
+          "visible": 6,
+          "flashFrames": 26,
+          "delay": []
+        },
+        "hud": {
+          "samples": 3600,
+          "warnings": 990
+        },
+        "toggles": 0
+      }
+    },
+    "matchedSamples": 24325,
+    "firstDifference": null,
+    "saveChecks": [
+      {
+        "label": "bank",
+        "tick": 204,
+        "slot": 0
+      },
+      {
+        "label": "water",
+        "tick": 212,
+        "slot": 1
+      },
+      {
+        "label": "meds stance 0",
+        "tick": 97,
+        "slot": 1
+      },
+      {
+        "label": "meds stance 1",
+        "tick": 97,
+        "slot": 0
+      },
+      {
+        "label": "parts stance 0",
+        "tick": 97,
+        "slot": 1
+      },
+      {
+        "label": "parts stance 1",
+        "tick": 97,
+        "slot": 0
+      },
+      {
+        "label": "ledger stance 0",
+        "tick": 52,
+        "slot": 1
+      },
+      {
+        "label": "ledger stance 1",
+        "tick": 52,
+        "slot": 1
+      },
+      {
+        "label": "ledger stance 2",
+        "tick": 52,
+        "slot": 1
+      },
+      {
+        "label": "pre-movement",
+        "tick": 0,
+        "slot": 1
+      },
+      {
+        "label": "pre-damage",
+        "tick": 0,
+        "slot": 0
+      },
+      {
+        "label": "pre-aim",
+        "tick": 0,
+        "slot": 1
+      },
+      {
+        "label": "pre-reload",
+        "tick": 0,
+        "slot": 0
+      },
+      {
+        "label": "pre-death",
+        "tick": 0,
+        "slot": 1
+      },
+      {
+        "label": "departed",
+        "tick": 11610,
+        "slot": 0
+      }
+    ]
+  },
+  "browser": {
+    "script": "726a11551e2c33d433a02dd893a1efc0b40230947d38f73d212b6440efae59f1",
+    "started": "2026-12-28T06:51:25.793Z",
+    "finished": "2026-12-28T06:52:32.350Z",
+    "node": "v24.15.0",
+    "browser": "159.0.8154.113",
+    "gl": {
+      "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 (0x00002D05) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "lost": false,
+      "error": 0,
+      "width": 1260,
+      "height": 748
+    },
+    "checks": [
+      "frame stepping, peak, 0.25× playback, zoom, angle, keyboard and clip changes",
+      "portrait and landscape controls",
+      "47 clips, 3 angles, 5 frames each at 0.5×",
+      "A new game, movement, aiming, J / button swaps, pause, resume, cross-version save",
+      "B new game, movement, aiming, J / button swaps, pause, resume, cross-version save",
+      "gate F action, mid-action swap and movement interrupt",
+      "meds open, pause, resume, search, interrupt close",
+      "parts open, pause, resume, search, interrupt close",
+      "save isolation",
+      "small screen switch and pause"
+    ],
+    "errors": [],
+    "warnings": []
+  }
+}

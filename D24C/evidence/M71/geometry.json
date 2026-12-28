@@ -1,0 +1,28 @@
+{
+ "sha256": "9d6e6b6388221e98f3f27128ecc638edfba73a0f3c01250f56f1166c3749d909",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "west": [
+   -37,
+   -19,
+   "out"
+  ],
+  "east": [
+   38,
+   -19,
+   "out"
+  ],
+  "ferry": [
+   18,
+   -19,
+   "out"
+  ],
+  "bridgeHeight": -3.4
+ },
+ "failures": [
+  "no passage west",
+  "no passage east",
+  "no walking deck"
+ ]
+}

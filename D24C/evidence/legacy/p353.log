@@ -1,0 +1,415 @@
+P3.5.3 OK 2101320 bytes 458d78453986ff6280474779d583fdb891634d6dda5b909692cf65e6dd01a0fe
+Built <test>\P353\dist\index.html (2101320 bytes, 66 game scripts)
+OK awareness353-test.cjs --source --mobile --fps=8
+lane false { near: 23.635383970212168, begin: 1.5, seen: 1.625, hot: 7 }
+lane true { near: 23.635383970212168, begin: 1.5, seen: 1.625, hot: 5.875 }
+stone while in sight chase false true
+PASS V1-V3 8 { '2': 0.5, '8': 1.375, '14': 1.75, '18': 2.625, '22': 4.75 } aim 2.125 side 1.5
+PASS rear, 30s cover, night, low profile, weather and brief exposures
+PASS new start, saved sound uncertainty, 10 paired searches, local help 0.625
+OK bodyfx-test.cjs --source --mobile --fps=8
+PASS independent wet cloth, rain, helmet grip, shake, shiver, breath and sweat
+PASS changing, kneeling at fire, folded garment and cloak
+PASS weapon, bandage and sketch priority
+PASS live change, weapon restoration, confiscation and blanket pickup
+OK bridge-test.cjs --source --mobile --fps=8
+PASS geometry, banks, walking surface and side rails on both bridges
+PASS both crossing directions, western camera view and distant cover
+OK camera-test.cjs --source --mobile --fps=8
+PASS intact foreground-facing side of the wheat field wall
+PASS camera inside and beside canopy, 27 sight lines
+PASS barn walls and orbit, aspect 0.46
+OK climate-test.cjs --source --mobile --fps=8
+PASS insulation, overheating, water, breath, separate body and coat wetness
+PASS weather succession, perception, wet ground and multi-day forecast after loading
+PASS storm extinguishes an exposed campfire and cuts the nap short
+PASS indoor shelter, rack persistence, fireplace warming, cooling soup, reheating and drinking
+PASS shelter, blanket, capture save and equipment recovery
+PASS both thermal deaths, save replacement and clean restart
+OK animation-test.cjs --source --mobile --fps=8
+PASS studio boot, clip selection, playback, frame stepping, angles and bones
+PASS 4 outfits × 33 actions, 10804 frames, cancellation and preview isolation
+PASS scrubbed loop seams, accumulated crouch slip and shin length controls
+PASS injected arm stretch, head collision, buried foot, missing letter, foot slide, broken gun grip, hand jump, frame links, live warnings and save isolation
+OK cover353-test.cjs --source --mobile --fps=8
+direct wall first contact z -125.70 separation 0.000 blocked false
+intermediate bags first contact z -125.69 separation 23.271 blocked true
+second row first contact z -139.03 separation 9.777 blocked true
+clear post first contact z -148.62 separation 0.000 blocked false
+chest first contact z -125.73 separation 6.025 blocked true
+head first contact z -131.42 separation 0.000 blocked false
+PASS W2 accurate silhouette samples 62
+PASS stacked crate coverage and 96 independent mesh comparisons
+PASS W3 preview and trigger 336 blocked 158 moving 112
+OK crossing-test.cjs --source --mobile --fps=8
+CROSSED road 14.0s 15:51 16:14 63m hp 51 damp 0 alerted [ 8, 7 ] enemy shots 1 seed 18594
+CROSSED west 20.0s 15:51 16:24 89m hp 51 damp 0 alerted [ 6 ] enemy shots 1 seed 20615
+CROSSED drain 73.6s 15:51 17:54 73m hp 72 damp 90 alerted [] enemy shots 0 seed 47520
+PASS 16:00 relief, actual movement away from post and return
+OK escape-test.cjs --source --mobile --fps=8
+PASS disarm, barn routes, hunger, iron scrap, movement/E interruption and timed exit
+PASS diversion, keyboard walk through real gate, interrupted withdrawal and unarmed escape
+PASS window noise, actual recapture, travel costs and no supply duplication
+PASS voluntary resistance interrupts surrender, combat death with no recovery save
+PASS P3.1.2 prisoner save migration
+OK death-test.cjs --source --mobile --fps=8
+PASS P3.2 injury, bandage, survival, terminal saves, cold restart, stale tabs and quota fallback
+OK fieldcraft-test.cjs --source --mobile --fps=8
+PASS observation, marking, time cost, cancellations and three distinct field sketches
+Arrival: -6.923488180371426e-14 6.896406159082127 3 2
+PASS directional correction, Polaris, walking two trails, arrival and save round trip
+PASS bypass, confiscation, replacement paper, original map, death and restart
+OK fieldpose-test.cjs --source --mobile --fps=8
+PASS changing outfits, shading eyes, holding map and true north during turns
+PASS kneeling, continuous wrist motion, pencil grip, tip and ink contact
+PASS interruption by a weapon, bandage or cancellation
+PASS gameplay camera keeps the raised paw legible and ears below the observation bracket
+PASS live survey, compass, sketch, map, weapon restoration and capture
+OK field31test.cjs --source --mobile --fps=8
+PASS daytime detection, night, camp light, crouch, pursuit, search, return and alert save
+PASS gunfire alerts patrol without revealing the player
+PASS unobstructed shot and farmhouse cover
+PASS moving patrol and isolated shooting range
+PASS enemy acquisition, incoming fire, injury and inventory pause
+PASS outgoing rifle hit, field ammunition and capture
+PASS captive reload, window exit, one-time recovery and safe withdrawal
+PASS recovered equipment and sentry health persisted on reload
+PASS guard incapacitation, one-time loot and patrol reset
+PASS P3.0 journey, ammunition and holstered weapon migrated to separate storage
+PASS P3.2 field integration
+OK fire353-test.cjs --source --mobile --fps=8
+F1 guard 0 shots 0 into cover 0 response 0 hp 72
+F1 guard 8 shots 4 into cover 0 response 0 hp 27
+F3 aligned shooter, ally and player 0 shots, player hp 72 ally hp 80
+PASS F2/F3 100 blocked releases and 100 ally intercepts, recovery, windup and sidestep, volley gap 0.375
+OK home-test.cjs --source --mobile --fps=8
+PASS camp, signal, binoculars, salute and soup cameras, hand contact, hats and gear restore 8 390 844
+OK impact-test.cjs --source --mobile --fps=8
+PASS no practice labels on startup, after challenge, holster or draw
+PASS head, sleeve, gap between boots and moving silhouettes 683 532
+PASS point blank with all three weapons, nearer guard interception
+PASS a visible target behind muzzle cover is protected
+PASS trigger-frame aim, moving guard, one damage event, simultaneous injury and miss feedback
+OK homebound-test.cjs --source --mobile --fps=8
+PASS westBridge west 279 0 album35
+OK intel-test.cjs --source --mobile --fps=8
+PASS opening letter, journal, hearsay, north/south sheets, destination and stamp
+PASS Q observation confirms all three approaches and flag without granting cartography experience
+PASS dated sightings, confiscation, retained clues, route recovery and death
+OK journey353-test.cjs --source --mobile --fps=8
+PASS V6 start, return, fresh journey, before/after controls
+PASS R3 no first-frame shot on load, no active clock in inventory
+PASS V4 clear/storm/mist seconds [ 1.375, 1.625, 1.625 ] wheat and impact-only clue
+PASS S2 40 searches, max idle 0.125 max step 0.24500000000001282
+OK kit-test.cjs --source --mobile --fps=8
+PASS shirt, preview isolation, search, wet garments, storage and drying lock
+PASS different houses, occupied bags, safe swaps, scarf colors and reload
+PASS confiscation, partial reclamation, legacy disarmed migration and death
+OK mouse-test.cjs --source --mobile --fps=8
+PASS first click, continuous edge motion, one press one shot, button chords and reload
+PASS independent wheel distance, rifle and scope magnification
+PASS Alt, pause, delayed lock, blur, map, inventory, outfit, holster, survey, cottage and allies
+PASS unsupported, rejected, thrown and asynchronous failures, fallback drag, edge rotation and cancellation
+OK north-test.cjs --source --mobile --fps=8
+PASS walking lanes, hunter supplies and four patrol corridors
+PASS exactly three gaps across the physical cordon, two at standing height
+PASS northern terrain, water bed and camera clearance
+PASS moving searchlight and crouched culvert crossing in both directions
+OK perception-test.cjs --source --mobile --fps=8
+PASS left/right peripheral sight, reaction time, night and crouch
+PASS stationary rear blind spot, silent approach, proximity, walk and sprint
+PASS audible shot, saved sound location, damage response and allied gunfire
+PASS low cover, farmhouse occlusion, muffled steps, no lock through cover and safe spawn
+OK posetest.cjs --source --mobile --fps=8
+PASS opposite-foot swing and consistent arm lengths through walk and sprint
+PASS fixed thighs and shins, slope, acceleration and braking at 15, 30, 60 fps
+PASS weapon contact during travel
+PASS bag to bandage transition, paw clearance and sleeve attachment
+PASS two-link reach, elbow continuity, clearance and item grips for forage, search, cooking and throw
+PASS stir, lift and clear the rim at 6 stoves
+PASS actual food mesh contacts at both paws and mouth for 11 items
+PASS early letter and flask, late pry bar and occluded stone negative controls
+OK p3test.cjs --source --mobile --fps=8
+P3 integration 390×844 8fps new save
+PASS centred framing, vertical flicks and pitch limits
+PASS keyboard, movement bounds, drag without firing, reticle tap
+PASS touch target centering
+PASS 手枪 stand/crouch, centre ray, score, partial reload 20
+PASS 步枪 stand/crouch, centre ray, score, partial reload 40
+PASS 狙击步枪 stand/crouch, centre ray, score, partial reload 60
+PASS empty magazine, no free rounds, isolated practice
+PASS ten shots, wrong target, scorecard, record 88
+PASS travel shot and return to existing character
+PASS farm storage, ammo boxes, cooking, night sleep and save
+PASS cold reload, farm isolation, empty chest and exit
+PASS all 1356 simulation frames
+OK return-test.cjs --source --mobile --fps=8
+PASS migrated life, contact points, farm letter and both outdoor notes
+PASS mark in barn, unarmed escape without chart, actual path recorded
+PASS sentry, film, survival paused, atomic save, replay, skip, reload
+PASS clean restart, read-only keepsake, later death still resets the new slot
+OK quality-test.cjs --source --mobile --fps=8
+PASS full rig, live rifle ↔ Q and pistol reload
+OK scope-test.cjs --source --mobile --fps=8
+PASS real patrol tracking without firing, range, wall and lost sight checks
+PASS scoped hit, active pursuit, practice isolation and safe withdrawal
+PASS two districts, actual reposition, estimate, recovery and survival penalties
+PASS reload and capture retain skills, death resets the next journey
+PASS fresh journey, 3 and X track then Space hits from spawn
+OK view-test.cjs --source --mobile --fps=8
+PASS farmhouse corners, threshold, props and close-ups 204 views 6216 rays 0 uncovered
+PASS unified camera check including gun, bridge, canopy, north post and barn 246 views 6384 rays
+OK wardens-test.cjs --source --mobile --fps=8
+PASS four-patrol migration, sentry reset preserves wounds and casualties
+PASS stationary sentry, patrol circuit, barn privacy and audible search
+PASS saved distraction, quiet gate exit, timed inspection and return
+PASS line of sight blocked by crates and close detection during diversion
+PASS quiet approach, unarmed pursuit, rearmed combat, perimeter and mercy window
+OK weatherfx-test.cjs --source --mobile --fps=8
+PASS cloud banks, showers, storm, mist and lingering road sheen
+PASS roof mask, rain on window view, dry interior
+PASS shared canopy/ink/shadow wind and glass, bridge and road hooks
+OK weapon-test.cjs --source --mobile --fps=8
+PASS actual switching, aim, recoil, bolt, magazine and slide through 844 frames
+PASS standing, crouched, moving, five elevations and twelve stride phases
+PASS injected eyepiece, chin, bolt, magazine and slide faults
+OK window-test.cjs --source --mobile --fps=8
+PASS 13 farm entrances, paired rear-window projections, parallax, outdoor patrols and scene restoration
+OK wolf-step-test.cjs --source --mobile --fps=8
+PASS barn window patrol, alternating soles, planted stance, inventory pause and interaction
+PASS farmhouse view during treatment, no double-tick in the window pass
+PASS pursuit, pivot, halt and distance-matched steps at 8 and 60 fps
+OK field31test.cjs --source --mobile --fps=8 --surrender
+PASS daytime detection, night, camp light, crouch, pursuit, search, return and alert save
+PASS gunfire alerts patrol without revealing the player
+PASS unobstructed shot and farmhouse cover
+PASS moving patrol and isolated shooting range
+PASS enemy acquisition, incoming fire, injury and inventory pause
+PASS voluntary surrender
+PASS outgoing rifle hit, field ammunition and capture
+PASS captive reload, window exit, one-time recovery and safe withdrawal
+PASS recovered equipment and sentry health persisted on reload
+PASS guard incapacitation, one-time loot and patrol reset
+PASS P3.0 journey, ammunition and holstered weapon migrated to separate storage
+PASS P3.2 field integration
+OK p3test.cjs --source --legacy --fps=30
+P3 integration 1366×768 30fps P2 migration
+PASS centred framing, vertical flicks and pitch limits
+PASS keyboard, movement bounds, drag without firing, reticle tap
+PASS touch target centering
+PASS 手枪 stand/crouch, centre ray, score, partial reload 20
+PASS 步枪 stand/crouch, centre ray, score, partial reload 40
+PASS 狙击步枪 stand/crouch, centre ray, score, partial reload 60
+PASS empty magazine, no free rounds, isolated practice
+PASS ten shots, wrong target, scorecard, record 87
+PASS travel shot and return to existing character
+PASS farm storage, ammo boxes, cooking, night sleep and save
+PASS cold reload, farm isolation, empty chest and exit
+PASS all 4870 simulation frames
+OK mouse-test.cjs --source --fps=60
+PASS first click, continuous edge motion, one press one shot, button chords and reload
+PASS independent wheel distance, rifle and scope magnification
+PASS Alt, pause, delayed lock, blur, map, inventory, outfit, holster, survey, cottage and allies
+PASS unsupported, rejected, thrown and asynchronous failures, fallback drag, edge rotation and cancellation
+OK escape-test.cjs --source --fps=60
+PASS disarm, barn routes, hunger, iron scrap, movement/E interruption and timed exit
+PASS diversion, keyboard walk through real gate, interrupted withdrawal and unarmed escape
+PASS window noise, actual recapture, travel costs and no supply duplication
+PASS voluntary resistance interrupts surrender, combat death with no recovery save
+PASS P3.1.2 prisoner save migration
+OK awareness353-test.cjs --release --file=dist/index.html --fps=15
+lane false {
+  near: 23.82362503874188,
+  begin: 1.4666666666666666,
+  seen: 1.5333333333333332,
+  hot: 6.933333333333334
+}
+lane true {
+  near: 23.82362503874188,
+  begin: 1.4666666666666666,
+  seen: 1.5333333333333332,
+  hot: 5.866666666666666
+}
+stone while in sight chase false true
+PASS V1-V3 15 {
+  '2': 0.4666666666666667,
+  '8': 1.4,
+  '14': 1.8,
+  '18': 2.533333333333333,
+  '22': 4.666666666666667
+} aim 2.0666666666666664 side 1.4666666666666666
+PASS rear, 30s cover, night, low profile, weather and brief exposures
+PASS new start, saved sound uncertainty, 10 paired searches, local help 0.6
+OK bodyfx-test.cjs --release --file=dist/index.html --fps=15
+PASS independent wet cloth, rain, helmet grip, shake, shiver, breath and sweat
+PASS changing, kneeling at fire, folded garment and cloak
+PASS weapon, bandage and sketch priority
+PASS live change, weapon restoration, confiscation and blanket pickup
+OK bridge-test.cjs --release --file=dist/index.html --fps=15
+PASS geometry, banks, walking surface and side rails on both bridges
+PASS both crossing directions, western camera view and distant cover
+OK camera-test.cjs --release --file=dist/index.html --fps=15
+PASS intact foreground-facing side of the wheat field wall
+PASS camera inside and beside canopy, 27 sight lines
+PASS barn walls and orbit, aspect 1.78
+OK animation-test.cjs --release --file=dist/index.html --fps=15
+PASS studio boot, clip selection, playback, frame stepping, angles and bones
+PASS 4 outfits × 33 actions, 10804 frames, cancellation and preview isolation
+PASS scrubbed loop seams, accumulated crouch slip and shin length controls
+PASS injected arm stretch, head collision, buried foot, missing letter, foot slide, broken gun grip, hand jump, frame links, live warnings and save isolation
+OK climate-test.cjs --release --file=dist/index.html --fps=15
+PASS insulation, overheating, water, breath, separate body and coat wetness
+PASS weather succession, perception, wet ground and multi-day forecast after loading
+PASS storm extinguishes an exposed campfire and cuts the nap short
+PASS indoor shelter, rack persistence, fireplace warming, cooling soup, reheating and drinking
+PASS shelter, blanket, capture save and equipment recovery
+PASS both thermal deaths, save replacement and clean restart
+OK cover353-test.cjs --release --file=dist/index.html --fps=15
+direct wall first contact z -125.70 separation 0.000 blocked false
+intermediate bags first contact z -125.69 separation 23.273 blocked true
+second row first contact z -139.03 separation 9.775 blocked true
+clear post first contact z -148.62 separation 0.000 blocked false
+chest first contact z -125.74 separation 6.016 blocked true
+head first contact z -131.42 separation 0.000 blocked false
+PASS W2 accurate silhouette samples 62
+PASS stacked crate coverage and 96 independent mesh comparisons
+PASS W3 preview and trigger 336 blocked 160 moving 112
+OK crossing-test.cjs --release --file=dist/index.html --fps=15
+CROSSED road 13.9s 15:51 16:14 63m hp 51 damp 0 alerted [ 8, 7 ] enemy shots 1 seed 18594
+CROSSED west 19.9s 15:51 16:24 89m hp 51 damp 0 alerted [ 6 ] enemy shots 2 seed 20615
+CROSSED drain 50.8s 15:51 17:16 73m hp 72 damp 21 alerted [ 9 ] enemy shots 0 seed 3022
+PASS 16:00 relief, actual movement away from post and return
+OK death-test.cjs --release --file=dist/index.html --fps=15
+PASS P3.2 injury, bandage, survival, terminal saves, cold restart, stale tabs and quota fallback
+OK escape-test.cjs --release --file=dist/index.html --fps=15
+PASS disarm, barn routes, hunger, iron scrap, movement/E interruption and timed exit
+PASS diversion, keyboard walk through real gate, interrupted withdrawal and unarmed escape
+PASS window noise, actual recapture, travel costs and no supply duplication
+PASS voluntary resistance interrupts surrender, combat death with no recovery save
+PASS P3.1.2 prisoner save migration
+OK fieldcraft-test.cjs --release --file=dist/index.html --fps=15
+PASS observation, marking, time cost, cancellations and three distinct field sketches
+Arrival: -6.835841451958863e-14 6.7876961234763415 3 2
+PASS directional correction, Polaris, walking two trails, arrival and save round trip
+PASS bypass, confiscation, replacement paper, original map, death and restart
+OK fieldpose-test.cjs --release --file=dist/index.html --fps=15
+PASS changing outfits, shading eyes, holding map and true north during turns
+PASS kneeling, continuous wrist motion, pencil grip, tip and ink contact
+PASS interruption by a weapon, bandage or cancellation
+PASS gameplay camera keeps the raised paw legible and ears below the observation bracket
+PASS live survey, compass, sketch, map, weapon restoration and capture
+OK field31test.cjs --release --file=dist/index.html --fps=15
+PASS daytime detection, night, camp light, crouch, pursuit, search, return and alert save
+PASS gunfire alerts patrol without revealing the player
+PASS unobstructed shot and farmhouse cover
+PASS moving patrol and isolated shooting range
+PASS enemy acquisition, incoming fire, injury and inventory pause
+PASS outgoing rifle hit, field ammunition and capture
+PASS captive reload, window exit, one-time recovery and safe withdrawal
+PASS recovered equipment and sentry health persisted on reload
+PASS guard incapacitation, one-time loot and patrol reset
+PASS P3.0 journey, ammunition and holstered weapon migrated to separate storage
+PASS P3.2 field integration
+OK fire353-test.cjs --release --file=dist/index.html --fps=15
+F1 guard 0 shots 0 into cover 0 response 0 hp 72
+F1 guard 8 shots 4 into cover 0 response 0 hp 41
+F3 aligned shooter, ally and player 0 shots, player hp 72 ally hp 80
+PASS F2/F3 100 blocked releases and 100 ally intercepts, recovery, windup and sidestep, volley gap 0.39999999999999997
+OK home-test.cjs --release --file=dist/index.html --fps=15
+PASS camp, signal, binoculars, salute and soup cameras, hand contact, hats and gear restore 15 1366 768
+OK impact-test.cjs --release --file=dist/index.html --fps=15
+PASS no practice labels on startup, after challenge, holster or draw
+PASS head, sleeve, gap between boots and moving silhouettes 684 531
+PASS point blank with all three weapons, nearer guard interception
+PASS a visible target behind muzzle cover is protected
+PASS trigger-frame aim, moving guard, one damage event, simultaneous injury and miss feedback
+OK homebound-test.cjs --release --file=dist/index.html --fps=15
+PASS westBridge west 278 0 album35
+OK intel-test.cjs --release --file=dist/index.html --fps=15
+PASS opening letter, journal, hearsay, north/south sheets, destination and stamp
+PASS Q observation confirms all three approaches and flag without granting cartography experience
+PASS dated sightings, confiscation, retained clues, route recovery and death
+OK journey353-test.cjs --release --file=dist/index.html --fps=15
+PASS V6 start, return, fresh journey, before/after controls
+PASS R3 no first-frame shot on load, no active clock in inventory
+PASS V4 clear/storm/mist seconds [ 1.4, 1.5333333333333332, 1.6 ] wheat and impact-only clue
+PASS S2 40 searches, max idle 0.06666666666666667 max step 0.13066666666667875
+OK kit-test.cjs --release --file=dist/index.html --fps=15
+PASS shirt, preview isolation, search, wet garments, storage and drying lock
+PASS different houses, occupied bags, safe swaps, scarf colors and reload
+PASS confiscation, partial reclamation, legacy disarmed migration and death
+OK mouse-test.cjs --release --file=dist/index.html --fps=15
+PASS first click, continuous edge motion, one press one shot, button chords and reload
+PASS independent wheel distance, rifle and scope magnification
+PASS Alt, pause, delayed lock, blur, map, inventory, outfit, holster, survey, cottage and allies
+PASS unsupported, rejected, thrown and asynchronous failures, fallback drag, edge rotation and cancellation
+OK north-test.cjs --release --file=dist/index.html --fps=15
+PASS walking lanes, hunter supplies and four patrol corridors
+PASS exactly three gaps across the physical cordon, two at standing height
+PASS northern terrain, water bed and camera clearance
+PASS moving searchlight and crouched culvert crossing in both directions
+OK perception-test.cjs --release --file=dist/index.html --fps=15
+PASS left/right peripheral sight, reaction time, night and crouch
+PASS stationary rear blind spot, silent approach, proximity, walk and sprint
+PASS audible shot, saved sound location, damage response and allied gunfire
+PASS low cover, farmhouse occlusion, muffled steps, no lock through cover and safe spawn
+OK posetest.cjs --release --file=dist/index.html --fps=15
+PASS opposite-foot swing and consistent arm lengths through walk and sprint
+PASS fixed thighs and shins, slope, acceleration and braking at 15, 30, 60 fps
+PASS weapon contact during travel
+PASS bag to bandage transition, paw clearance and sleeve attachment
+PASS two-link reach, elbow continuity, clearance and item grips for forage, search, cooking and throw
+PASS stir, lift and clear the rim at 6 stoves
+PASS actual food mesh contacts at both paws and mouth for 11 items
+PASS early letter and flask, late pry bar and occluded stone negative controls
+OK p3test.cjs --release --file=dist/index.html --fps=15
+P3 integration 1366×768 15fps new save
+PASS centred framing, vertical flicks and pitch limits
+PASS keyboard, movement bounds, drag without firing, reticle tap
+PASS touch target centering
+PASS 手枪 stand/crouch, centre ray, score, partial reload 20
+PASS 步枪 stand/crouch, centre ray, score, partial reload 40
+PASS 狙击步枪 stand/crouch, centre ray, score, partial reload 60
+PASS empty magazine, no free rounds, isolated practice
+PASS ten shots, wrong target, scorecard, record 87
+PASS travel shot and return to existing character
+PASS farm storage, ammo boxes, cooking, night sleep and save
+PASS cold reload, farm isolation, empty chest and exit
+PASS all 2495 simulation frames
+OK quality-test.cjs --release --file=dist/index.html --fps=15
+PASS full rig, live rifle ↔ Q and pistol reload
+OK return-test.cjs --release --file=dist/index.html --fps=15
+PASS migrated life, contact points, farm letter and both outdoor notes
+PASS mark in barn, unarmed escape without chart, actual path recorded
+PASS sentry, film, survival paused, atomic save, replay, skip, reload
+PASS clean restart, read-only keepsake, later death still resets the new slot
+OK scope-test.cjs --release --file=dist/index.html --fps=15
+PASS real patrol tracking without firing, range, wall and lost sight checks
+PASS scoped hit, active pursuit, practice isolation and safe withdrawal
+PASS two districts, actual reposition, estimate, recovery and survival penalties
+PASS reload and capture retain skills, death resets the next journey
+PASS fresh journey, 3 and X track then Space hits from spawn
+OK wardens-test.cjs --release --file=dist/index.html --fps=15
+PASS four-patrol migration, sentry reset preserves wounds and casualties
+PASS stationary sentry, patrol circuit, barn privacy and audible search
+PASS saved distraction, quiet gate exit, timed inspection and return
+PASS line of sight blocked by crates and close detection during diversion
+PASS quiet approach, unarmed pursuit, rearmed combat, perimeter and mercy window
+OK view-test.cjs --release --file=dist/index.html --fps=15
+PASS farmhouse corners, threshold, props and close-ups 204 views 6216 rays 0 uncovered
+PASS unified camera check including gun, bridge, canopy, north post and barn 246 views 6384 rays
+OK weatherfx-test.cjs --release --file=dist/index.html --fps=15
+PASS cloud banks, showers, storm, mist and lingering road sheen
+PASS roof mask, rain on window view, dry interior
+PASS shared canopy/ink/shadow wind and glass, bridge and road hooks
+OK weapon-test.cjs --release --file=dist/index.html --fps=15
+PASS actual switching, aim, recoil, bolt, magazine and slide through 844 frames
+PASS standing, crouched, moving, five elevations and twelve stride phases
+PASS injected eyepiece, chin, bolt, magazine and slide faults
+OK window-test.cjs --release --file=dist/index.html --fps=15
+PASS 13 farm entrances, paired rear-window projections, parallax, outdoor patrols and scene restoration
+OK wolf-step-test.cjs --release --file=dist/index.html --fps=15
+PASS barn window patrol, alternating soles, planted stance, inventory pause and interaction
+PASS farmhouse view during treatment, no double-tick in the window pass
+PASS pursuit, pivot, halt and distance-matched steps at 8 and 60 fps
+PASS 72 / 72

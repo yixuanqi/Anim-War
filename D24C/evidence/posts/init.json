@@ -1,0 +1,94 @@
+{
+ "sha256": "0d96591d934d9d675379bb51db9e7bdbe8d30b753e49581bdf5d6783273bd288",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": [
+  [
+   [
+    "guard",
+    9,
+    3,
+    "duty",
+    ""
+   ],
+   [
+    "driver",
+    2.2,
+    2.1,
+    "duty",
+    ""
+   ],
+   [
+    "man",
+    -5,
+    -6.25,
+    "duty",
+    ""
+   ],
+   [
+    "oak",
+    -4.3,
+    0.7,
+    "duty",
+    ""
+   ],
+   [
+    "clerk",
+    15,
+    0,
+    "duty",
+    ""
+   ],
+   [
+    "patient",
+    -4.8,
+    4.6,
+    "duty",
+    ""
+   ],
+   [
+    "west24",
+    -39.12,
+    -62.72,
+    "duty",
+    ""
+   ],
+   [
+    "east24",
+    72.8,
+    -30.6,
+    "duty",
+    ""
+   ],
+   [
+    "check24",
+    71.38,
+    -22.64,
+    "duty",
+    ""
+   ],
+   [
+    "receive24",
+    73.82,
+    -67.5,
+    "duty",
+    ""
+   ]
+  ],
+  true,
+  {
+   "x": 0,
+   "z": 0,
+   "yaw": 0,
+   "phase": "parked",
+   "loaded": 0,
+   "tool": true,
+   "toolTime": 0,
+   "broken": false,
+   "travel": 0,
+   "signal24": false,
+   "cleared24": false
+  }
+ ],
+ "failures": []
+}

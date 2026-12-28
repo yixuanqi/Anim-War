@@ -1,0 +1,41 @@
+interactions only [
+  [ 5544, 'hammer' ],
+  [ 5773, 'doorOff' ],
+  [ 6089, 'patientLift' ],
+  [ 6581, 'patientSafe' ],
+  [ 10800, 'depart' ],
+  [ 11136, 'yardExit' ]
+] [ '15:47', '16:01', '16:03', '16:03', '18:11' ] [ [ true, false ], [ true, false ], [ true, false ] ] []
+house [
+  [ 5544, 'hammer' ],
+  [ 5773, 'doorOff' ],
+  [ 6089, 'patientLift' ],
+  [ 6581, 'patientSafe' ],
+  [ 10800, 'depart' ],
+  [ 11136, 'yardExit' ]
+] [ '15:47', '16:01', '16:03', '16:03', '18:11' ] [ [ true, false ], [ true, false ], [ true, false ] ] []
+barn [
+  [ 5544, 'hammer' ],
+  [ 5773, 'doorOff' ],
+  [ 6089, 'patientLift' ],
+  [ 6581, 'patientSafe' ],
+  [ 10800, 'depart' ],
+  [ 11136, 'yardExit' ]
+] [ '15:47', '16:01', '16:03', '16:03', '18:11' ] [ [ true, false ], [ true, false ], [ true, false ] ] []
+garage [
+  [ 5544, 'hammer' ],
+  [ 5773, 'doorOff' ],
+  [ 6089, 'patientLift' ],
+  [ 6581, 'patientSafe' ],
+  [ 10800, 'depart' ],
+  [ 11136, 'yardExit' ]
+] [ '15:47', '16:01', '16:03', '16:03', '18:11' ] [ [ true, false ], [ true, false ], [ true, false ] ] []
+square [
+  [ 5544, 'hammer' ],
+  [ 5773, 'doorOff' ],
+  [ 6089, 'patientLift' ],
+  [ 6581, 'patientSafe' ],
+  [ 10800, 'depart' ],
+  [ 11136, 'yardExit' ]
+] [ '15:47', '16:01', '16:03', '16:03', '18:11' ] [ [ true, false ], [ true, false ], [ true, false ] ] []
+PASS 5 incremental builds

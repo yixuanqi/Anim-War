@@ -1,0 +1,518 @@
+{
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "frames": 15150,
+  "failed": 0,
+  "faults": []
+ },
+ "sample": {
+  "cross": {
+   "start": 13246,
+   "end": 14020,
+   "actualEnd": 14020,
+   "maxDoorGap": 0
+  },
+  "exit": {
+   "start": 14438,
+   "end": 14960,
+   "actualEnd": 14960,
+   "maxDoorGap": 0
+  },
+  "transfer": {
+   "start": 18199,
+   "end": 18655,
+   "actualEnd": 18655,
+   "maxDoorGap": 0
+  },
+  "north": {
+   "start": 18895,
+   "end": 19220,
+   "actualEnd": 19220,
+   "maxDoorGap": 0
+  },
+  "ride": {
+   "start": 28850,
+   "end": 29100,
+   "actualEnd": 29100,
+   "maxDoorGap": 0
+  },
+  "return": {
+   "start": 29930,
+   "end": 30420,
+   "actualEnd": 30420,
+   "maxDoorGap": 0
+  },
+  "pickup": {
+   "start": 31500,
+   "end": 32430,
+   "actualEnd": 32430,
+   "maxDoorGap": 0
+  },
+  "south": {
+   "start": 33200,
+   "end": 33360,
+   "actualEnd": 33360,
+   "maxDoorGap": 0
+  },
+  "alarm-oak": {
+   "start": 14680,
+   "end": 15130,
+   "actualEnd": 15130,
+   "maxDoorGap": 0
+  },
+  "alarm-man": {
+   "start": 31960,
+   "end": 32580,
+   "actualEnd": 32580,
+   "maxDoorGap": 0
+  }
+ },
+ "events": [
+  [
+   "cross",
+   13247,
+   "crossing/bed/waiting/shelter//waiting"
+  ],
+  [
+   "exit",
+   14439,
+   "crossing/bed/waiting/shelter//waiting"
+  ],
+  [
+   "exit",
+   14478,
+   "well/bed/waiting/shelter//waiting"
+  ],
+  [
+   "exit",
+   14583,
+   "well/bed/waiting/shelter/oak/waiting"
+  ],
+  [
+   "exit",
+   14759,
+   "well/bed/waiting/shelter//waiting"
+  ],
+  [
+   "exit",
+   14901,
+   "well/bed/waiting/shelter/oak/waiting"
+  ],
+  [
+   "transfer",
+   18200,
+   "well/bed/waiting/shelter/oak/waiting"
+  ],
+  [
+   "transfer",
+   18255,
+   "well/bed/waiting/shelter//depart"
+  ],
+  [
+   "transfer",
+   18642,
+   "well/bed/waiting/shelter//gone"
+  ],
+  [
+   "north",
+   18896,
+   "well/bed/waiting/shelter//gone"
+  ],
+  [
+   "north",
+   18900,
+   "well/bed/help/shelter//gone"
+  ],
+  [
+   "north",
+   19134,
+   "well/bed/board/shelter//gone"
+  ],
+  [
+   "north",
+   19186,
+   "well/bed/seated/shelter//gone"
+  ],
+  [
+   "ride",
+   28851,
+   "well/bed/seated/shelter//gone"
+  ],
+  [
+   "ride",
+   29040,
+   "return/bed/seated/shelter//gone"
+  ],
+  [
+   "return",
+   29931,
+   "return/bed/seated/shelter//gone"
+  ],
+  [
+   "pickup",
+   31501,
+   "return/bed/seated/shelter//gone"
+  ],
+  [
+   "pickup",
+   31534,
+   "yard/bed/seated/shelter//gone"
+  ],
+  [
+   "pickup",
+   31738,
+   "yard/returnCarry/seated/lift//gone"
+  ],
+  [
+   "pickup",
+   31781,
+   "yard/returnCarry/seated/load//gone"
+  ],
+  [
+   "pickup",
+   32177,
+   "yard/aboard/seated/aboard//gone"
+  ],
+  [
+   "pickup",
+   32370,
+   "south/aboard/seated/aboard//gone"
+  ],
+  [
+   "south",
+   33201,
+   "south/aboard/seated/aboard//gone"
+  ],
+  [
+   "south",
+   33318,
+   "gone/aboard/away/aboard//gone"
+  ],
+  [
+   "alarm-oak",
+   14681,
+   "well/bed/waiting/shelter/oak/waiting"
+  ],
+  [
+   "alarm-oak",
+   14684,
+   "well/bed/waiting/shelter/ground/waiting"
+  ],
+  [
+   "alarm-oak",
+   14782,
+   "well/bed/waiting/shelter/oak/waiting"
+  ],
+  [
+   "alarm-oak",
+   14858,
+   "well/bed/waiting/shelter//waiting"
+  ],
+  [
+   "alarm-oak",
+   15000,
+   "well/bed/waiting/shelter/oak/waiting"
+  ],
+  [
+   "alarm-man",
+   31961,
+   "yard/returnCarry/seated/load//gone"
+  ],
+  [
+   "alarm-man",
+   31964,
+   "yard/returnDown/seated/load//gone"
+  ],
+  [
+   "alarm-man",
+   32023,
+   "yard/returnCarry/seated/load//gone"
+  ],
+  [
+   "alarm-man",
+   32279,
+   "yard/aboard/seated/aboard//gone"
+  ],
+  [
+   "alarm-man",
+   32472,
+   "south/aboard/seated/aboard//gone"
+  ]
+ ],
+ "excerpts": [],
+ "resultQA": {
+  "frames": 15150,
+  "failed": 0,
+  "groups": {
+   "crew": {
+    "frames": 15150,
+    "failed": 0
+   }
+  },
+  "faults": {},
+  "ranges": {
+   "visibility": {
+    "value": 0,
+    "actor": "oak",
+    "group": "crew",
+    "clip": "cross",
+    "frame": 0
+   },
+   "skull.socket": {
+    "value": 0,
+    "actor": "oak",
+    "group": "crew",
+    "clip": "cross",
+    "frame": 0
+   },
+   "hip.open": {
+    "value": 0,
+    "actor": "patient",
+    "group": "crew",
+    "clip": "alarm-man",
+    "frame": 619
+   },
+   "ankle": {
+    "value": 0,
+    "actor": "patient",
+    "group": "crew",
+    "clip": "alarm-man",
+    "frame": 619
+   },
+   "shoulder.open": {
+    "value": 0,
+    "actor": "man",
+    "group": "crew",
+    "clip": "alarm-man",
+    "frame": 619
+   },
+   "elbow.open": {
+    "value": 0,
+    "actor": "patient",
+    "group": "crew",
+    "clip": "alarm-man",
+    "frame": 619
+   },
+   "arm.stretch": {
+    "value": 0,
+    "actor": "patient",
+    "group": "crew",
+    "clip": "alarm-man",
+    "frame": 619
+   },
+   "glove.missing": {
+    "value": 0,
+    "actor": "oak",
+    "group": "crew",
+    "clip": "cross",
+    "frame": 0
+   },
+   "glove": {
+    "value": 0,
+    "actor": "patient",
+    "group": "crew",
+    "clip": "alarm-man",
+    "frame": 619
+   },
+   "skull.buried": {
+    "value": -0.916821,
+    "actor": "oak",
+    "group": "crew",
+    "clip": "alarm-oak",
+    "frame": 102
+   },
+   "boot.buried": {
+    "value": 0,
+    "actor": "oak",
+    "group": "crew",
+    "clip": "alarm-oak",
+    "frame": 449
+   },
+   "skull.snap": {
+    "value": 0.212759,
+    "actor": "oak",
+    "group": "crew",
+    "clip": "north",
+    "frame": 290
+   },
+   "hand.snap": {
+    "value": 0.171,
+    "actor": "man",
+    "group": "crew",
+    "clip": "alarm-man",
+    "frame": 499
+   },
+   "rifle.delay": {
+    "value": 0,
+    "actor": "check24",
+    "group": "crew",
+    "clip": "cross",
+    "frame": 291
+   },
+   "rifle": {
+    "value": 0,
+    "actor": "west24",
+    "group": "crew",
+    "clip": "cross",
+    "frame": 773
+   },
+   "book": {
+    "value": 0.272984,
+    "actor": "receive24",
+    "group": "crew",
+    "clip": "exit",
+    "frame": 105
+   },
+   "tool": {
+    "value": 0,
+    "actor": "receive24",
+    "group": "crew",
+    "clip": "alarm-oak",
+    "frame": 449
+   },
+   "sack": {
+    "value": 0.455541,
+    "actor": "oak",
+    "group": "crew",
+    "clip": "alarm-oak",
+    "frame": 449
+   }
+  },
+  "roles": {
+   "oak": 4197,
+   "driver": 1424,
+   "west24": 774,
+   "check24": 774,
+   "receive24": 1428,
+   "relay24": 978,
+   "north24": 2155,
+   "man": 1710,
+   "patient": 1710
+  },
+  "matrix": {},
+  "cases": {
+   "crew": {
+    "oak/cross": {
+     "frames": 774,
+     "failed": 0
+    },
+    "driver/cross": {
+     "frames": 774,
+     "failed": 0
+    },
+    "west24/cross": {
+     "frames": 774,
+     "failed": 0
+    },
+    "check24/cross": {
+     "frames": 774,
+     "failed": 0
+    },
+    "oak/exit": {
+     "frames": 522,
+     "failed": 0
+    },
+    "receive24/exit": {
+     "frames": 522,
+     "failed": 0
+    },
+    "relay24/exit": {
+     "frames": 522,
+     "failed": 0
+    },
+    "oak/transfer": {
+     "frames": 456,
+     "failed": 0
+    },
+    "receive24/transfer": {
+     "frames": 456,
+     "failed": 0
+    },
+    "relay24/transfer": {
+     "frames": 456,
+     "failed": 0
+    },
+    "north24/north": {
+     "frames": 325,
+     "failed": 0
+    },
+    "oak/north": {
+     "frames": 325,
+     "failed": 0
+    },
+    "oak/ride": {
+     "frames": 250,
+     "failed": 0
+    },
+    "north24/ride": {
+     "frames": 250,
+     "failed": 0
+    },
+    "oak/return": {
+     "frames": 490,
+     "failed": 0
+    },
+    "north24/return": {
+     "frames": 490,
+     "failed": 0
+    },
+    "driver/return": {
+     "frames": 490,
+     "failed": 0
+    },
+    "oak/pickup": {
+     "frames": 930,
+     "failed": 0
+    },
+    "man/pickup": {
+     "frames": 930,
+     "failed": 0
+    },
+    "patient/pickup": {
+     "frames": 930,
+     "failed": 0
+    },
+    "north24/pickup": {
+     "frames": 930,
+     "failed": 0
+    },
+    "driver/south": {
+     "frames": 160,
+     "failed": 0
+    },
+    "man/south": {
+     "frames": 160,
+     "failed": 0
+    },
+    "north24/south": {
+     "frames": 160,
+     "failed": 0
+    },
+    "patient/south": {
+     "frames": 160,
+     "failed": 0
+    },
+    "oak/alarm-oak": {
+     "frames": 450,
+     "failed": 0
+    },
+    "receive24/alarm-oak": {
+     "frames": 450,
+     "failed": 0
+    },
+    "man/alarm-man": {
+     "frames": 620,
+     "failed": 0
+    },
+    "patient/alarm-man": {
+     "frames": 620,
+     "failed": 0
+    }
+   }
+  },
+  "checks": {}
+ },
+ "failures": []
+}

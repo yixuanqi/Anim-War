@@ -1,0 +1,32 @@
+{
+  "expected": [
+    "neck.gap",
+    "face.buried",
+    "arm.length",
+    "leg.length",
+    "hand.snap",
+    "pistol",
+    "rifle",
+    "hip.open",
+    "glove.missing",
+    "tool",
+    "skull.socket",
+    "boot.buried",
+    "arm.stretch"
+  ],
+  "seen": [
+    "neck.gap",
+    "face.buried",
+    "arm.length",
+    "leg.length",
+    "hand.snap",
+    "pistol",
+    "rifle",
+    "hip.open",
+    "glove.missing",
+    "tool",
+    "skull.socket",
+    "boot.buried",
+    "arm.stretch"
+  ]
+}

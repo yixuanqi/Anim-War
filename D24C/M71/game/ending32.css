@@ -1,0 +1,62 @@
+body.ended32{cursor:default!important}
+body.ended32>:not(#ending32):not(#loading){display:none!important}
+#ending32:not([hidden]){
+ position:fixed;inset:0;z-index:99;overflow:auto;display:flex;touch-action:pan-y;
+ padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom));
+ background:radial-gradient(ellipse at 28% 8%,#93603e 0%,#633f2d 42%,#39291f 88%);
+ color:#4a311f;line-height:1.4
+}
+#ending32 article{
+ display:grid;grid-template-columns:44% 56%;align-items:center;
+ width:min(860px,100%);margin:auto;position:relative;
+ background:linear-gradient(90deg,#f6e5ba 0%,#fff2ce 34%,#edd9ab 43.7%,#c0a571 44%,#f1dfb7 44.3%,#fff3d5 50%,#faebc5 100%);
+ border:2px solid #886339;border-radius:9px;box-shadow:0 4px #cfb580,0 6px #926238,0 10px #402519,0 30px 65px #24150385
+}
+#ending32 figure{position:relative;margin:6%;outline:1px solid #916e3c;outline-offset:4px;box-shadow:0 1px 5px #64452245}
+#trail32{display:block;width:100%;height:auto;background:#f2e2b2}
+#ending32 figcaption{position:absolute;left:4%;bottom:4%;font-weight:700;font-size:13px;background:#fff1c9e0;padding:5px 10px;border:1px solid #af8951}
+#ending32 figure svg{position:absolute;right:3%;top:3%;width:14%;height:auto;stroke-width:1.5px}
+#ending32 main{padding:clamp(24px,4.2vw,44px)}
+#ending32 header{display:flex;align-items:center;gap:12px;color:#93422a;font-weight:800;font-size:14px;letter-spacing:.15em}
+#ending32 header svg{width:50px;height:50px;transform:rotate(-9deg)}
+#endTitle32{font:800 clamp(32px,4vw,44px)/1.25 'STKaiti','Noto Serif CJK SC',serif;letter-spacing:.11em;margin:15px 0 12px;outline:none}
+#ending32 .last32{display:flex;gap:9px;align-items:center;flex-wrap:wrap;color:#775333;font-weight:600;font-size:14px;font-variant-numeric:tabular-nums}
+#endCause32{background:#9b422a;color:#fff5d9;border-radius:4px;padding:4px 9px}
+#ending32 dl{margin:23px 0 16px;border-block:1px solid #caaa70;display:grid;grid-template-columns:1fr 1fr;padding:16px 0;gap:12px}
+#ending32 dt{font-size:13px;color:#7a5735;letter-spacing:.12em}
+#ending32 dd{margin:2px 0 0;font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}
+#endNote32{font-size:14px;color:#745333;margin:0 0 20px;line-height:1.7}
+#newRun32{background:#60682f;border-radius:30px;color:#fff6da;border:2px solid #4e4323;padding:13px 28px;gap:16px;letter-spacing:.12em;box-shadow:inset 0 2px #8d974e,0 3px #493621}
+#newRun32:after{content:"";border-right:2px solid;border-top:2px solid;width:8px;height:8px;transform:rotate(45deg)}
+#newRun32:hover{background:#727c37}
+#ending32.stale32 article{display:block;background:#faebc5;max-width:480px}
+#ending32.stale32 :is(figure,dl,.last32){display:none}
+#ending32.stale32 h2{font-size:26px}
+@media(max-width:670px) and (orientation:portrait){
+ #ending32 article{display:block;max-width:460px;background:#faebc5}
+ #ending32 figure{margin:18px 18px 0;overflow:hidden}
+ #trail32{height:clamp(185px,37vh,350px);object-fit:contain}
+ #ending32 main{padding:22px}
+ #ending32 header{font-size:12px}
+ #ending32 header svg{width:34px;height:34px}
+ #endTitle32{font-size:30px;margin:8px 0}
+ #ending32 dl{margin:14px 0;padding:12px 0;gap:8px}
+ #ending32 dd{font-size:17px}
+ #ending32 .last32{font-size:12px}
+ #newRun32{width:100%}
+}
+@media(max-height:720px) and (orientation:portrait){
+ #ending32 header{display:none}
+ #ending32 main{padding:12px 20px 18px}
+}
+@media(max-height:560px) and (orientation:landscape){
+ #ending32 article{max-width:min(800px,161vh)}
+ #ending32 main{padding:14px 20px}
+ #ending32 header{display:none}
+ #endTitle32{font-size:26px;margin:0 0 7px}
+ #ending32 .last32,#endNote32{font-size:12px}
+ #ending32 dl{margin:10px 0;padding:8px 0;gap:6px}
+ #ending32 dd{font-size:16px}
+ #endNote32{margin-bottom:10px}
+ #newRun32{padding:8px 18px}
+}

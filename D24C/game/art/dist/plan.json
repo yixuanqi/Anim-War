@@ -1,0 +1,1464 @@
+{
+ "plan": [
+  {
+   "name": "timber_barn",
+   "x": -17,
+   "y": 0,
+   "z": 0.5,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "roof_sienna",
+   "x": -17,
+   "y": 4,
+   "z": 0.5,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "weigh_house",
+   "x": 19,
+   "y": 0,
+   "z": 0,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "roof_oxide",
+   "x": 19,
+   "y": 4,
+   "z": 0,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "roof_zinc",
+   "x": 3,
+   "y": 4.35,
+   "z": 12.5,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "portico",
+   "x": 18,
+   "y": 0,
+   "z": 4,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "gate_left",
+   "x": 17.2,
+   "y": 0,
+   "z": 4.61,
+   "yaw": 0,
+   "scale": 1,
+   "tag": "gate_left"
+  },
+  {
+   "name": "gate_right",
+   "x": 18.8,
+   "y": 0,
+   "z": 4.61,
+   "yaw": 0,
+   "scale": 1,
+   "tag": "gate_right"
+  },
+  {
+   "name": "chimney",
+   "x": 21.94,
+   "y": 4.04,
+   "z": -1.6,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "ridge_flag",
+   "x": 17,
+   "y": 5.66,
+   "z": 0,
+   "yaw": 12,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "garage",
+   "x": 3,
+   "y": 0,
+   "z": 12.5,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "tool_wall",
+   "x": 6.87,
+   "y": 0,
+   "z": 15.23,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "tyres",
+   "x": -1.98,
+   "y": 0,
+   "z": 14.87,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "supply_chest",
+   "x": 18,
+   "y": 0,
+   "z": -1.74,
+   "yaw": 0,
+   "scale": 1,
+   "tag": "meds"
+  },
+  {
+   "name": "dressings",
+   "x": 18,
+   "y": -0.065,
+   "z": -1.74,
+   "yaw": 0,
+   "scale": 1,
+   "tag": "meds_goods"
+  },
+  {
+   "name": "water_chest",
+   "x": 2.62,
+   "y": 0,
+   "z": 14.689,
+   "yaw": 180,
+   "scale": 1,
+   "tag": "parts"
+  },
+  {
+   "name": "canteens",
+   "x": 2.62,
+   "y": -0.065,
+   "z": 14.689,
+   "yaw": 180,
+   "scale": 1,
+   "tag": "parts_goods"
+  },
+  {
+   "name": "ledger_desk",
+   "x": 22,
+   "y": 0,
+   "z": 2.8,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "waybill",
+   "x": 22,
+   "y": 1.311,
+   "z": 2.8,
+   "yaw": 0,
+   "scale": 1,
+   "tag": "waybill"
+  },
+  {
+   "name": "stove",
+   "x": -20,
+   "y": 0,
+   "z": -3.19,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "firewood",
+   "x": -17.97,
+   "y": 0,
+   "z": 3.75,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "beam_scale",
+   "x": -8,
+   "y": 0,
+   "z": -7,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "grain",
+   "x": -6.23,
+   "y": 0,
+   "z": -8.43,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "grain",
+   "x": -5.007000000000001,
+   "y": 0,
+   "z": -8.43,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "grain",
+   "x": -3.7840000000000003,
+   "y": 0,
+   "z": -8.43,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "grain",
+   "x": -6.23,
+   "y": 0,
+   "z": -7.625,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "grain",
+   "x": -5.007000000000001,
+   "y": 0,
+   "z": -7.625,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "grain",
+   "x": -3.7840000000000003,
+   "y": 0,
+   "z": -7.625,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "grain",
+   "x": -8.06,
+   "y": 0.323,
+   "z": -7.13,
+   "yaw": 3,
+   "scale": 0.77,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -19.2915,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -19.2915,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -19.2915,
+   "y": 0.884,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -17.8745,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -17.8745,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -17.8745,
+   "y": 0.884,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -16.4575,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -16.4575,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -16.4575,
+   "y": 0.884,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -15.0405,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -15.0405,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -15.0405,
+   "y": 0.884,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -13.6235,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -13.6235,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -13.6235,
+   "y": 0.884,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -12.2065,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -12.2065,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -12.2065,
+   "y": 0.884,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -5.9415000000000004,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -5.9415000000000004,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -4.5245,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -4.5245,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -3.1075000000000004,
+   "y": 0,
+   "z": 16.81,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -3.1075000000000004,
+   "y": 0.442,
+   "z": 16.81,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 10.028500000000001,
+   "y": 0,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 10.028500000000001,
+   "y": 0.442,
+   "z": 15.942,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 10.028500000000001,
+   "y": 0.884,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 11.445500000000001,
+   "y": 0,
+   "z": 15.942,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 11.445500000000001,
+   "y": 0.442,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 11.445500000000001,
+   "y": 0.884,
+   "z": 15.942,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 12.8625,
+   "y": 0,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 12.8625,
+   "y": 0.442,
+   "z": 15.942,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 12.8625,
+   "y": 0.884,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 14.2795,
+   "y": 0,
+   "z": 15.942,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 14.2795,
+   "y": 0.442,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 14.2795,
+   "y": 0.884,
+   "z": 15.942,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 15.6965,
+   "y": 0,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 15.6965,
+   "y": 0.442,
+   "z": 15.942,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 15.6965,
+   "y": 0.884,
+   "z": 15.942,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 10.168500000000002,
+   "y": 0,
+   "z": -8.849,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 10.168500000000002,
+   "y": 0.442,
+   "z": -8.849,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 10.168500000000002,
+   "y": 0.884,
+   "z": -8.849,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 11.585500000000001,
+   "y": 0,
+   "z": -8.849,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 11.585500000000001,
+   "y": 0.442,
+   "z": -8.849,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 11.585500000000001,
+   "y": 0.884,
+   "z": -8.849,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 13.002500000000001,
+   "y": 0,
+   "z": -8.849,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 13.002500000000001,
+   "y": 0.442,
+   "z": -8.849,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 13.002500000000001,
+   "y": 0.884,
+   "z": -8.849,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 14.419500000000001,
+   "y": 0,
+   "z": -8.849,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 14.419500000000001,
+   "y": 0.442,
+   "z": -8.849,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 14.419500000000001,
+   "y": 0.884,
+   "z": -8.849,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -23.3615,
+   "y": 0,
+   "z": -7.95,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -23.3615,
+   "y": 0.442,
+   "z": -7.95,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -21.9445,
+   "y": 0,
+   "z": -7.95,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -21.9445,
+   "y": 0.442,
+   "z": -7.95,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -20.5275,
+   "y": 0,
+   "z": -7.95,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -20.5275,
+   "y": 0.442,
+   "z": -7.95,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -19.110500000000002,
+   "y": 0,
+   "z": -7.95,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -19.110500000000002,
+   "y": 0.442,
+   "z": -7.95,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -17.6935,
+   "y": 0,
+   "z": -7.95,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": -17.6935,
+   "y": 0.442,
+   "z": -7.95,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 26.6185,
+   "y": 0,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 26.6185,
+   "y": 0.442,
+   "z": 1.58,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 26.6185,
+   "y": 0.884,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 28.0355,
+   "y": 0,
+   "z": 1.58,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 28.0355,
+   "y": 0.442,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 28.0355,
+   "y": 0.884,
+   "z": 1.58,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 29.4525,
+   "y": 0,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 29.4525,
+   "y": 0.442,
+   "z": 1.58,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 29.4525,
+   "y": 0.884,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 30.869500000000002,
+   "y": 0,
+   "z": 1.58,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 30.869500000000002,
+   "y": 0.442,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 30.869500000000002,
+   "y": 0.884,
+   "z": 1.58,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 32.286500000000004,
+   "y": 0,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 32.286500000000004,
+   "y": 0.442,
+   "z": 1.58,
+   "yaw": 180,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "cut_stone",
+   "x": 32.286500000000004,
+   "y": 0.884,
+   "z": 1.58,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "water_tower",
+   "x": 12.2,
+   "y": 0,
+   "z": -5.96,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "hanging_board",
+   "x": -11.727,
+   "y": 3.529,
+   "z": 0,
+   "yaw": 90,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "floor_runner",
+   "x": 18,
+   "y": 0,
+   "z": 1.379,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "freight",
+   "x": 22.69,
+   "y": 0,
+   "z": -2.96,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "freight",
+   "x": 21.118,
+   "y": 0,
+   "z": -2.96,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "freight",
+   "x": 22.69,
+   "y": 1.188,
+   "z": -2.96,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  },
+  {
+   "name": "drum",
+   "x": 8.21,
+   "y": 0,
+   "z": 11.72,
+   "yaw": 0,
+   "scale": 1,
+   "tag": ""
+  }
+ ],
+ "extra": [
+  [
+   22.69,
+   0.594,
+   -2.96,
+   1.514,
+   1.188,
+   1.363,
+   "freight",
+   0
+  ],
+  [
+   21.118,
+   0.594,
+   -2.96,
+   1.514,
+   1.188,
+   1.363,
+   "freight",
+   0
+  ],
+  [
+   22.69,
+   1.782,
+   -2.96,
+   1.514,
+   1.188,
+   1.363,
+   "freight",
+   0
+  ],
+  [
+   8.21,
+   0.7055,
+   11.72,
+   1.051,
+   1.411,
+   1.051,
+   "drum",
+   0
+  ],
+  [
+   2.62,
+   0.485,
+   14.689,
+   2.021,
+   0.97,
+   1.25,
+   "chest",
+   0
+  ],
+  [
+   18,
+   0.485,
+   -1.74,
+   2.021,
+   0.97,
+   1.25,
+   "chest",
+   0
+  ],
+  [
+   11.205,
+   2.79,
+   -6.955,
+   0.255,
+   5.58,
+   0.255,
+   "pole",
+   0
+  ],
+  [
+   11.205,
+   2.79,
+   -4.965,
+   0.255,
+   5.58,
+   0.255,
+   "pole",
+   0
+  ],
+  [
+   13.194999999999999,
+   2.79,
+   -6.955,
+   0.255,
+   5.58,
+   0.255,
+   "pole",
+   0
+  ],
+  [
+   13.194999999999999,
+   2.79,
+   -4.965,
+   0.255,
+   5.58,
+   0.255,
+   "pole",
+   0
+  ]
+ ],
+ "stats": [
+  {
+   "name": "timber_barn",
+   "source": "ec33bce56938728b35f7c61134453f8dc8f51944e39ffb1557bc1a3c7f566019",
+   "glb": "1ed0fc51d317fa464fed20b1ce73340ef31972a150d9b437aefaa99e186573bd",
+   "parts": 203,
+   "tris": 2564,
+   "bytes": 91184,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "weigh_house",
+   "source": "c4f6ec57647de4f1cc09516a9f33c1ae5c157925c7b510ca56da815a1453749f",
+   "glb": "b371fbc86bd3df5dd558d40a1dbd5d2ce50cb67d896fcf611ff31b72c235ff6a",
+   "parts": 117,
+   "tris": 1596,
+   "bytes": 72588,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "roof_oxide",
+   "source": "006dfd3c853ea5fd724f317d36d872a695c58fb06f9a20e1b983adae67cd0515",
+   "glb": "ec089727705d1b9108b67e92c8ceea779a9b8afd8c78c415c4ccf4544bada641",
+   "parts": 119,
+   "tris": 2140,
+   "bytes": 92232,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "roof_sienna",
+   "source": "d85739449346d7a89ae28b2a92396bae31a3dd9cb2c1fc98cae3333e15572f09",
+   "glb": "5939ea2aa8653c5d8cc18ec86e498aae8ed7b36e1ba24d9b71a4cc676df3ad59",
+   "parts": 119,
+   "tris": 2140,
+   "bytes": 92504,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "roof_zinc",
+   "source": "1506870a8da731e3af773eddffb45fa0bc171d3de7351719c10002f34d2796f3",
+   "glb": "9892ae4087df56d8727a698bf85c411db54f320099b9426adb50def934e5be3a",
+   "parts": 101,
+   "tris": 1284,
+   "bytes": 56916,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "portico",
+   "source": "a937a0406b82fadd4149af9dea0d9997b1bfb9362d952f6816b99d96abc94c02",
+   "glb": "e1cb71f9ee09f1c4dd2920faf000709fde560353b4251ce30bcd2de654b415d5",
+   "parts": 69,
+   "tris": 1548,
+   "bytes": 68520,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "gate_left",
+   "source": "e2e27e84c96a5627fa0834d812b322bbf2f4cffb478290253532f8bff85c4b32",
+   "glb": "17fd7570a673dc5876e13abd1205bf9f4046ea7853e76b1670680de782b5223f",
+   "parts": 65,
+   "tris": 1228,
+   "bytes": 54380,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "gate_right",
+   "source": "5b58ac91987ed50a13552f106c3f1cec3885b2ceca811f62053aa4de077de65f",
+   "glb": "109572ec5934d140c9253a918715c58b771d1a569376c25eba0ffcda32b49429",
+   "parts": 65,
+   "tris": 1228,
+   "bytes": 54456,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "chimney",
+   "source": "57e7a6b32b61104fddd5f37f975b85fc6cb6c0e2bde80c01b92ee72ffd34ad83",
+   "glb": "565791285d3487c0c7ffa32252890605e34b3ce9c99c52cc9d3b57e5deefceb5",
+   "parts": 10,
+   "tris": 216,
+   "bytes": 24304,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "ridge_flag",
+   "source": "ada1c4ed9350fea0b9acd292b994b299eccbfd678111f8246c500a9b077674ba",
+   "glb": "c35488c2afd4d4729d8f94129b1cac60bbb649892d0de4a1387bfbc7eda17f22",
+   "parts": 16,
+   "tris": 240,
+   "bytes": 20640,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "garage",
+   "source": "ed622399dd2d5e91013f49d9a3bbb28c740778328a452dff00d13d9648ae97b3",
+   "glb": "3a7ce8d8dc35fd90bdb520f9bf4dd5c57d6adf3e41cc944438bb23d2f0442ccd",
+   "parts": 99,
+   "tris": 1460,
+   "bytes": 75768,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "tool_wall",
+   "source": "b1dd6e087efe87f0060ca449a405192b4f5829464253a4871d2c61d50c3cac6e",
+   "glb": "a582f95d9ff45309b9bca6b7b056bbc685d6f197b7f1c17da3c974209603a1c1",
+   "parts": 36,
+   "tris": 1020,
+   "bytes": 51844,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "tyres",
+   "source": "a9bdaf58fa6a1a20e5aaaea11e074d884583631741a52b40dbb31d139d64c48e",
+   "glb": "8aa993b3694a87c45a739429db728dfbe88e6ec2e00a1bb6ab26279c5759d391",
+   "parts": 33,
+   "tris": 744,
+   "bytes": 18504,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "freight",
+   "source": "bda0f99645ddc2ba0b9935d5ee6a1b3ac5d2206f08912b600ee08f87ddacef0f",
+   "glb": "b001eceeeca645efea46ad983fa7c4cc2789f42ce8fcc7daaf5808cc60ff4a08",
+   "parts": 28,
+   "tris": 336,
+   "bytes": 25668,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "drum",
+   "source": "0d01ed90deeb52c64eab0bd00b715d2ba510c3aea561d2d6311dec4290f9e908",
+   "glb": "4e4274e08a5d840c4d65148fd5f8f66b309828a27e542d6ce059a8c596d6b731",
+   "parts": 7,
+   "tris": 340,
+   "bytes": 18824,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "supply_chest",
+   "source": "a72ec2932ae1a1cb3ff0035eefebf29110c7208ebf3693527fe967ccd26a500a",
+   "glb": "75bda743b6504aaa940d0b31d83ec62622654498c9b73da56749b649b7771167",
+   "parts": 42,
+   "tris": 1004,
+   "bytes": 74836,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "water_chest",
+   "source": "90962fda9ac54cf09baceb4f403dede8bdc6ae4c41cbabdc07b3120fe914fa1d",
+   "glb": "cf1be3d1e4f77cba6a42142e639ce3f6ecf37c66d88bba5723661f91a901be33",
+   "parts": 44,
+   "tris": 1092,
+   "bytes": 88208,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "dressings",
+   "source": "9aec2a218128dc0644fd596167f1eb2a7536f79fa6a1c98ffd2b5073c009f362",
+   "glb": "6f1cec3bc475dba162867104d31676ac0046f87003ada5518af73beb165b469e",
+   "parts": 12,
+   "tris": 464,
+   "bytes": 20764,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "canteens",
+   "source": "07562a1afd0cada1fb55a57cfb2f2e70643439cbdbfffd121b8b4d1d9d7aaf5a",
+   "glb": "9da5d751af7af05f4a92473c8d2a00f19e15b6a081241e4f77c90bef24e50707",
+   "parts": 11,
+   "tris": 452,
+   "bytes": 39172,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "ledger_desk",
+   "source": "1a11646e4397ecc9f94801d98b2cfb22a72a81e7cc5f8aa36fbb01de6e95f14c",
+   "glb": "e5ef8750e8f0cb4e71e433ac425f08403d75628d3a5b6139df505d24d16eab95",
+   "parts": 22,
+   "tris": 552,
+   "bytes": 47228,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "waybill",
+   "source": "5cafaf460473c81c32a7950ace231e4e857ff53656969d50842db0fd9d2228ec",
+   "glb": "3253ac183664003cd9412a7da311a49ee8bd2f81bd933cccd64a6aa287c5a71a",
+   "parts": 10,
+   "tris": 120,
+   "bytes": 9192,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "stove",
+   "source": "2330492a9a6fddfc0b1506ea51c7efeddde71fe052e368c28c1ceaf83494a2ac",
+   "glb": "6aaf4224f0a3ae079e8aa4e606c737029b813d2f56f05666d147967c03174386",
+   "parts": 12,
+   "tris": 312,
+   "bytes": 32836,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "firewood",
+   "source": "25bcac59fdf6a0e953418ec9bdadc996fb8724f5a18533e111182c0ab5b724b6",
+   "glb": "928f5ce8d50f326e378b79778402f51f5e7989315be5e9dd8a4f8a1f014b1198",
+   "parts": 45,
+   "tris": 1380,
+   "bytes": 32240,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "beam_scale",
+   "source": "7c2ccec10f2226e9ad95000b0d1d2b843e45296842561ef538b47afe05e7fcd4",
+   "glb": "92ede97244e5abf312c61fbb3a72fbfe9a7b1fb3a8114eff616dd500c7acb275",
+   "parts": 19,
+   "tris": 452,
+   "bytes": 35136,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "grain",
+   "source": "fc77e608bd14526e2726e67f9a00d8da069da64eb3a1c7c735c6510a50834c91",
+   "glb": "7f9ec627e7c52f8ff1b6c752c33957ae47357bacd6c39c9f626bd47e4ec277d0",
+   "parts": 7,
+   "tris": 244,
+   "bytes": 26832,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "cut_stone",
+   "source": "c960add3c81b163e09d8973a83bb7bff13e7fb4da2e522ea2ea5422876f2cadf",
+   "glb": "8238bbd4c5d59aaf6aa11795fce12a4072fd2d00f9bb45a0679e61c6d11869ae",
+   "parts": 4,
+   "tris": 144,
+   "bytes": 24432,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "water_tower",
+   "source": "7990b641c415d16ad2b567741db685b7f1d97d327cc8a7cd656ad82904cf2c85",
+   "glb": "29e475e982f5a15020865773567d7a8cf2b1afdd5961994a4f4b384e15b8f07a",
+   "parts": 68,
+   "tris": 1304,
+   "bytes": 53892,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "hanging_board",
+   "source": "a6faba4b99559b7e0db4eeb9c2e16cadc10402bd3db5a17e46f4ec8ccf0c94fa",
+   "glb": "c42d26c48d7578dbdb37e2c8c4cb1dc5b5bc5e3b91466546924d817f02f6fda4",
+   "parts": 4,
+   "tris": 112,
+   "bytes": 13600,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "floor_runner",
+   "source": "2e3e808554e34c85e38102cc947df24b750735db897921f25481d48b79487154",
+   "glb": "f67ed7c5d9f316e55205e56a2943441e1b85d015f0d9bcbf56e367f536175a00",
+   "parts": 14,
+   "tris": 168,
+   "bytes": 11752,
+   "watertight": true,
+   "boundary": 0,
+   "nonmanifold": 0,
+   "degenerate": 0
+  }
+ ]
+}

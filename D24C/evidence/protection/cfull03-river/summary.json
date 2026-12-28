@@ -1,0 +1,993 @@
+{
+ "label": "cfull03-river",
+ "file": "dist/river.html",
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "node": "v24.15.0",
+ "python": "3.13.9",
+ "expectedKey": "animwar.shuangxi.d24.c.banks.chapter.D",
+ "full": true,
+ "banks": false,
+ "plan": [
+  "raw",
+  "suites",
+  "inventory",
+  "art",
+  "clearance",
+  "core",
+  "smoke",
+  "start",
+  "routes",
+  "routes-careful",
+  "pose",
+  "goods",
+  "details",
+  "gaps",
+  "perch",
+  "duty",
+  "lines",
+  "scene",
+  "body",
+  "zones",
+  "inject",
+  "live",
+  "workers",
+  "matrix",
+  "thresholds",
+  "parity",
+  "interaction-0",
+  "interaction-1",
+  "interaction-2"
+ ],
+ "results": {
+  "raw-world": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/suites.cjs"
+   ],
+   "seconds": 12.51,
+   "exit": 1,
+   "diagnosticOnly": true
+  },
+  "raw-art": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "audit.cjs",
+    "../dist/shuangxi.html",
+    "../../reports/raw-art.json"
+   ],
+   "seconds": 0.13,
+   "exit": 1,
+   "diagnosticOnly": true
+  },
+  "suites": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/suites.cjs"
+   ],
+   "seconds": 13.75,
+   "exit": 0
+  },
+  "inventory": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/inventory.cjs"
+   ],
+   "seconds": 0.87,
+   "exit": 0
+  },
+  "art": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "audit.cjs",
+    "../dist/shuangxi.html",
+    "../../reports/art.json"
+   ],
+   "seconds": 0.13,
+   "exit": 0
+  },
+  "clearance": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "clearance.cjs",
+    "dist",
+    "../../reports/geometry.json"
+   ],
+   "seconds": 0.17,
+   "exit": 0
+  },
+  "core": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-core.cjs",
+    "dist/shuangxi.html",
+    "../reports/core.json"
+   ],
+   "seconds": 4.88,
+   "exit": 0
+  },
+  "smoke": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/smoke.cjs"
+   ],
+   "seconds": 7.53,
+   "exit": 0
+  },
+  "start": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/start.cjs"
+   ],
+   "seconds": 9.56,
+   "exit": 0
+  },
+  "routes": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/routes.cjs",
+    "D"
+   ],
+   "seconds": 4.69,
+   "exit": 0
+  },
+  "routes-careful": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/routes-careful.cjs",
+    "D"
+   ],
+   "seconds": 4.58,
+   "exit": 0
+  },
+  "pose": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/pose.cjs"
+   ],
+   "seconds": 5.49,
+   "exit": 0
+  },
+  "goods": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/goods.cjs"
+   ],
+   "seconds": 5.2,
+   "exit": 0
+  },
+  "details": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/details.cjs"
+   ],
+   "seconds": 4.6,
+   "exit": 0
+  },
+  "gaps": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/gaps.cjs"
+   ],
+   "seconds": 3.84,
+   "exit": 0
+  },
+  "perch": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/perch.cjs"
+   ],
+   "seconds": 5.21,
+   "exit": 0
+  },
+  "duty": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/duty.cjs"
+   ],
+   "seconds": 7.64,
+   "exit": 0
+  },
+  "lines": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/lines.cjs"
+   ],
+   "seconds": 5.51,
+   "exit": 0
+  },
+  "scene": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/scene.cjs",
+    "<stage>\\A\\dist\\shuangxi.html"
+   ],
+   "seconds": 5.67,
+   "exit": 0
+  },
+  "body": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/body.cjs"
+   ],
+   "seconds": 8.78,
+   "exit": 0
+  },
+  "zones": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "zones.cjs",
+    "../dist/shuangxi.html",
+    "../../reports/zones"
+   ],
+   "seconds": 12.06,
+   "exit": 0
+  },
+  "inject": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/inject.cjs"
+   ],
+   "seconds": 0.57,
+   "exit": 0
+  },
+  "live": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/live.cjs"
+   ],
+   "seconds": 2.75,
+   "exit": 0
+  },
+  "workers": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/workers.cjs"
+   ],
+   "seconds": 6.74,
+   "exit": 0
+  },
+  "matrix": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/run.cjs",
+    "B"
+   ],
+   "seconds": 10.04,
+   "exit": 0
+  },
+  "thresholds": {
+   "cwd": ".",
+   "cmd": [
+    "E:\\0qyx\\res\\miniconda\\python.exe",
+    "-B",
+    "-c",
+    "import sys;sys.path.insert(0,'tests');import gate;r=gate.validate('B');print(r['frames']);assert r['sha256']=='410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4'"
+   ],
+   "seconds": 0.07,
+   "exit": 0
+  },
+  "parity": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/parity.cjs"
+   ],
+   "seconds": 39.41,
+   "exit": 0
+  },
+  "interaction-0": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-motion.cjs",
+    "dist/shuangxi.html",
+    "--stance=0",
+    "--video"
+   ],
+   "seconds": 7.83,
+   "exit": 0
+  },
+  "interaction-1": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-motion.cjs",
+    "dist/shuangxi.html",
+    "--stance=1",
+    "--video"
+   ],
+   "seconds": 8.09,
+   "exit": 0
+  },
+  "interaction-2": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-motion.cjs",
+    "dist/shuangxi.html",
+    "--stance=2",
+    "--video"
+   ],
+   "seconds": 5.5,
+   "exit": 0
+  }
+ },
+ "complete": true,
+ "raw-world": {
+  "m6-core": {
+   "n": 60,
+   "bad": [
+    {
+     "name": "save namespace",
+     "pass": false
+    },
+    {
+     "name": "departed",
+     "pass": false
+    }
+   ]
+  },
+  "details": {
+   "n": 21,
+   "bad": []
+  },
+  "pose": {
+   "n": 20,
+   "bad": []
+  },
+  "duty": {
+   "n": 33,
+   "bad": [
+    {
+     "key": "normal/normalSpeed vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10800,
+       "depart",
+       12
+      ],
+      [
+       11136,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "key": "normal/oneWait vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10800,
+       "depart",
+       12
+      ],
+      [
+       11136,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "key": "normal/segmented vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10800,
+       "depart",
+       12
+      ],
+      [
+       11136,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "key": "normal/resume vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5544,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       5773,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6089,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6581,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10800,
+       "depart",
+       12
+      ],
+      [
+       11136,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "key": "delayed/normalSpeed vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ],
+      [
+       11040,
+       "resume",
+       "oak"
+      ],
+      [
+       11040,
+       "depart",
+       12
+      ],
+      [
+       11376,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "key": "delayed/oneWait vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ],
+      [
+       11040,
+       "resume",
+       "oak"
+      ],
+      [
+       11040,
+       "depart",
+       12
+      ],
+      [
+       11376,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "key": "delayed/segmented vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ],
+      [
+       11040,
+       "resume",
+       "oak"
+      ],
+      [
+       11040,
+       "depart",
+       12
+      ],
+      [
+       11376,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    },
+    {
+     "key": "delayed/resume vehicle cannot leave early or without driver",
+     "evidence": [
+      [
+       2133,
+       "foodGone",
+       "oak"
+      ],
+      [
+       5370,
+       "hear",
+       {
+        "who": "man",
+        "what": "fixture-clatter",
+        "x": -6,
+        "z": 3
+       }
+      ],
+      [
+       5542,
+       "toolDown",
+       "石榴"
+      ],
+      [
+       5670,
+       "resume",
+       "man"
+      ],
+      [
+       5814,
+       "hammer",
+       "小心钉子"
+      ],
+      [
+       6043,
+       "doorOff",
+       [
+        "man",
+        "oak"
+       ]
+      ],
+      [
+       6359,
+       "patientLift",
+       "patient"
+      ],
+      [
+       6851,
+       "patientSafe",
+       "patient"
+      ],
+      [
+       10465,
+       "ledger",
+       "回秤房"
+      ],
+      [
+       10740,
+       "hear",
+       {
+        "who": "oak",
+        "what": "fixture-clatter",
+        "x": -3,
+        "z": 3
+       }
+      ],
+      [
+       11040,
+       "resume",
+       "oak"
+      ],
+      [
+       11040,
+       "depart",
+       12
+      ],
+      [
+       11376,
+       "yardExit",
+       [
+        "driver",
+        "oak"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  "gaps": {
+   "n": 6,
+   "bad": []
+  },
+  "goods": {
+   "n": 23,
+   "bad": []
+  },
+  "start": {
+   "n": 22,
+   "bad": [
+    "west road all the way to fence",
+    "east edge",
+    "end with no kill"
+   ]
+  },
+  "lines": {
+   "n": 79,
+   "bad": []
+  },
+  "perch": {
+   "n": 23,
+   "bad": [
+    {
+     "name": "west prone through departure",
+     "ok": false,
+     "info": []
+    },
+    {
+     "name": "middle prone through departure",
+     "ok": false,
+     "info": []
+    },
+    {
+     "name": "east prone through departure",
+     "ok": false,
+     "info": []
+    }
+   ]
+  },
+  "routes": {
+   "n": 5,
+   "bad": [
+    "ending",
+    "route trace changed"
+   ]
+  },
+  "routes-careful": {
+   "n": 5,
+   "bad": [
+    "ending",
+    "route trace changed"
+   ]
+  }
+ },
+ "sourceUnchangedSinceStart": true,
+ "failures": []
+}

@@ -1,0 +1,405 @@
+{
+  "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+  "frames": 328944,
+  "failed": 0,
+  "perHz": {
+    "20": {
+      "actors": {
+        "guard": {
+          "loops": 15,
+          "edges": 210,
+          "frames": 6300
+        },
+        "driver": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 4732
+        },
+        "man": {
+          "loops": 18,
+          "edges": 306,
+          "frames": 9072
+        },
+        "oak": {
+          "loops": 17,
+          "edges": 272,
+          "frames": 8092
+        },
+        "clerk": {
+          "loops": 12,
+          "edges": 132,
+          "frames": 4032
+        },
+        "patient": {
+          "loops": 7,
+          "edges": 42,
+          "frames": 1372
+        },
+        "west24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 4732
+        },
+        "east24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 4732
+        },
+        "check24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 4732
+        },
+        "receive24": {
+          "loops": 14,
+          "edges": 182,
+          "frames": 5488
+        },
+        "north24": {
+          "loops": 8,
+          "edges": 56,
+          "frames": 1792
+        },
+        "relay24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 4732
+        }
+      },
+      "frames": 59808,
+      "failed": 0,
+      "fire": 1512,
+      "down": 4368,
+      "hidden": 5096,
+      "freeze": 390,
+      "zero": 3908,
+      "max30Hz": {
+        "skull.snap": {
+          "value": 0.23536913505392318,
+          "limit": 0.31,
+          "id": "man",
+          "transition": "down -> contact",
+          "frame": 17
+        },
+        "hand.snap": {
+          "value": 0.17858337694231993,
+          "limit": 0.245,
+          "id": "man",
+          "transition": "stoop -> contact",
+          "frame": 14
+        }
+      }
+    },
+    "30": {
+      "actors": {
+        "guard": {
+          "loops": 15,
+          "edges": 210,
+          "frames": 9450
+        },
+        "driver": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 7098
+        },
+        "man": {
+          "loops": 18,
+          "edges": 306,
+          "frames": 13608
+        },
+        "oak": {
+          "loops": 17,
+          "edges": 272,
+          "frames": 12138
+        },
+        "clerk": {
+          "loops": 12,
+          "edges": 132,
+          "frames": 6048
+        },
+        "patient": {
+          "loops": 7,
+          "edges": 42,
+          "frames": 2058
+        },
+        "west24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 7098
+        },
+        "east24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 7098
+        },
+        "check24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 7098
+        },
+        "receive24": {
+          "loops": 14,
+          "edges": 182,
+          "frames": 8232
+        },
+        "north24": {
+          "loops": 8,
+          "edges": 56,
+          "frames": 2688
+        },
+        "relay24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 7098
+        }
+      },
+      "frames": 89712,
+      "failed": 0,
+      "fire": 2268,
+      "down": 6552,
+      "hidden": 7644,
+      "freeze": 600,
+      "zero": 3908,
+      "max30Hz": {
+        "skull.snap": {
+          "value": 0.23663033125822244,
+          "limit": 0.31,
+          "id": "oak",
+          "transition": "stoop -> hurt",
+          "frame": 21
+        },
+        "hand.snap": {
+          "value": 0.18030058768635443,
+          "limit": 0.245,
+          "id": "man",
+          "transition": "stoop -> hurt",
+          "frame": 21
+        }
+      }
+    },
+    "60": {
+      "actors": {
+        "guard": {
+          "loops": 15,
+          "edges": 210,
+          "frames": 18900
+        },
+        "driver": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 14196
+        },
+        "man": {
+          "loops": 18,
+          "edges": 306,
+          "frames": 27216
+        },
+        "oak": {
+          "loops": 17,
+          "edges": 272,
+          "frames": 24276
+        },
+        "clerk": {
+          "loops": 12,
+          "edges": 132,
+          "frames": 12096
+        },
+        "patient": {
+          "loops": 7,
+          "edges": 42,
+          "frames": 4116
+        },
+        "west24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 14196
+        },
+        "east24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 14196
+        },
+        "check24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 14196
+        },
+        "receive24": {
+          "loops": 14,
+          "edges": 182,
+          "frames": 16464
+        },
+        "north24": {
+          "loops": 8,
+          "edges": 56,
+          "frames": 5376
+        },
+        "relay24": {
+          "loops": 13,
+          "edges": 156,
+          "frames": 14196
+        }
+      },
+      "frames": 179424,
+      "failed": 0,
+      "fire": 4536,
+      "down": 13104,
+      "hidden": 15288,
+      "freeze": 1230,
+      "zero": 3908,
+      "max30Hz": {
+        "skull.snap": {
+          "value": 0.23758724344864807,
+          "limit": 0.31,
+          "id": "oak",
+          "transition": "stoop -> hurt",
+          "frame": 42
+        },
+        "hand.snap": {
+          "value": 0.214818194397685,
+          "limit": 0.245,
+          "id": "west24",
+          "transition": "tie -> hurt",
+          "frame": 42
+        }
+      }
+    }
+  },
+  "liveShots": [
+    {
+      "pose": "hammer",
+      "events": [
+        [
+          "notice",
+          2
+        ],
+        [
+          "confirm",
+          13
+        ],
+        [
+          "shot",
+          39
+        ]
+      ],
+      "rifle": true,
+      "flash": 0.15
+    },
+    {
+      "pose": "bear",
+      "events": [
+        [
+          "notice",
+          2
+        ],
+        [
+          "confirm",
+          13
+        ],
+        [
+          "shot",
+          39
+        ]
+      ],
+      "rifle": true,
+      "flash": 0.15
+    },
+    {
+      "pose": "tie",
+      "events": [
+        [
+          "notice",
+          2
+        ],
+        [
+          "confirm",
+          13
+        ],
+        [
+          "shot",
+          39
+        ]
+      ],
+      "rifle": true,
+      "flash": 0.15
+    }
+  ],
+  "switches": 12,
+  "rapid": [
+    {
+      "name": "fire-tie-run-walk",
+      "offset": 6,
+      "steps": [
+        [
+          "fire",
+          5
+        ],
+        [
+          "tie",
+          7
+        ],
+        [
+          "run",
+          1
+        ],
+        [
+          "walk",
+          2
+        ]
+      ],
+      "hz": 60,
+      "frames": 15,
+      "peak": 0.1710000000000002,
+      "frame": 8
+    },
+    {
+      "name": "hammer-bear-contact",
+      "offset": 0,
+      "steps": [
+        [
+          "hammer",
+          7
+        ],
+        [
+          "bear",
+          5
+        ],
+        [
+          "bear",
+          3
+        ],
+        [
+          "contact",
+          1
+        ]
+      ],
+      "hz": 60,
+      "frames": 16,
+      "peak": 0.2153767496073819,
+      "frame": 15
+    }
+  ],
+  "faults": {},
+  "groups": {
+    "20Hz": {
+      "frames": 59808,
+      "failed": 0
+    },
+    "30Hz": {
+      "frames": 89712,
+      "failed": 0
+    },
+    "60Hz": {
+      "frames": 179424,
+      "failed": 0
+    },
+    "rapid": {
+      "frames": 31,
+      "failed": 0
+    },
+    "live": {
+      "frames": 120,
+      "failed": 0
+    }
+  }
+}

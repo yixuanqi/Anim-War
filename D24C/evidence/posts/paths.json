@@ -1,0 +1,338 @@
+{
+ "sha256": "a9cfbe05ffbf3232171a47ab02358966ffe36bb5e6507b6d30ff293112b419b5",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": [
+  {
+   "omit": "",
+   "phase": "well",
+   "frames": [
+    [
+     "queue",
+     "17:58",
+     804
+    ],
+    [
+     "check",
+     "18:04",
+     1291
+    ],
+    [
+     "crossing",
+     "18:11",
+     1971
+    ],
+    [
+     "well",
+     "18:27",
+     3343
+    ]
+   ],
+   "officer": "check24",
+   "arrival": true,
+   "late": false,
+   "valid": false,
+   "check": 558,
+   "people": [
+    [
+     "west24",
+     -39.1,
+     -62.7,
+     "察看柳滩",
+     null
+    ],
+    [
+     "east24",
+     72.8,
+     -30.5,
+     "查看桥面",
+     null
+    ],
+    [
+     "check24",
+     74.7,
+     -26.7,
+     "回棚登记",
+     null
+    ],
+    [
+     "receive24",
+     72.2,
+     -70.9,
+     "逐袋核交",
+     null
+    ]
+   ]
+  },
+  {
+   "omit": "check24",
+   "phase": "well",
+   "frames": [
+    [
+     "queue",
+     "17:58",
+     804
+    ],
+    [
+     "check",
+     "18:04",
+     1304
+    ],
+    [
+     "crossing",
+     "18:12",
+     1984
+    ],
+    [
+     "well",
+     "18:27",
+     3356
+    ]
+   ],
+   "officer": "east24",
+   "arrival": true,
+   "late": false,
+   "valid": false,
+   "check": 558,
+   "people": [
+    [
+     "west24",
+     -39,
+     -62.7,
+     "离窗传话",
+     null
+    ],
+    [
+     "east24",
+     72.8,
+     -30.6,
+     "向岗亭交班",
+     null
+    ],
+    [
+     "check24",
+     74.7,
+     -26.7,
+     "离岗",
+     null
+    ],
+    [
+     "receive24",
+     72.2,
+     -70.9,
+     "逐袋核交",
+     null
+    ]
+   ]
+  },
+  {
+   "omit": "east24",
+   "phase": "well",
+   "frames": [
+    [
+     "queue",
+     "17:58",
+     804
+    ],
+    [
+     "check",
+     "18:04",
+     1291
+    ],
+    [
+     "crossing",
+     "18:11",
+     1971
+    ],
+    [
+     "well",
+     "18:27",
+     3343
+    ]
+   ],
+   "officer": "check24",
+   "arrival": true,
+   "late": false,
+   "valid": false,
+   "check": 558,
+   "people": [
+    [
+     "west24",
+     -39.1,
+     -62.7,
+     "察看柳滩",
+     null
+    ],
+    [
+     "east24",
+     72.8,
+     -30.6,
+     "离岗",
+     null
+    ],
+    [
+     "check24",
+     74.7,
+     -26.7,
+     "回棚登记",
+     null
+    ],
+    [
+     "receive24",
+     72.2,
+     -70.9,
+     "逐袋核交",
+     null
+    ]
+   ]
+  },
+  {
+   "omit": "both",
+   "phase": "queue",
+   "frames": [
+    [
+     "queue",
+     "17:58",
+     804
+    ]
+   ],
+   "officer": "check24",
+   "arrival": false,
+   "late": true,
+   "valid": false,
+   "check": 0,
+   "people": [
+    [
+     "west24",
+     -38.2,
+     -62.7,
+     "离窗传话",
+     null
+    ],
+    [
+     "east24",
+     72.8,
+     -30.6,
+     "离岗",
+     null
+    ],
+    [
+     "check24",
+     74.7,
+     -26.7,
+     "离岗",
+     null
+    ],
+    [
+     "receive24",
+     70.8,
+     -62.5,
+     "去北口核查误点",
+     null
+    ]
+   ]
+  },
+  {
+   "omit": "driver",
+   "phase": "approach",
+   "frames": [],
+   "officer": "check24",
+   "arrival": false,
+   "late": true,
+   "valid": false,
+   "check": 0,
+   "people": [
+    [
+     "west24",
+     -38.2,
+     -62.7,
+     "离窗传话",
+     null
+    ],
+    [
+     "east24",
+     72.8,
+     -29.2,
+     "回看桥头",
+     null
+    ],
+    [
+     "check24",
+     71.9,
+     -23.9,
+     "核看横路",
+     null
+    ],
+    [
+     "receive24",
+     70.8,
+     -62.5,
+     "去北口核查误点",
+     null
+    ]
+   ]
+  },
+  {
+   "omit": "receive24",
+   "phase": "well",
+   "frames": [
+    [
+     "queue",
+     "17:58",
+     804
+    ],
+    [
+     "check",
+     "18:04",
+     1291
+    ],
+    [
+     "crossing",
+     "18:11",
+     1971
+    ],
+    [
+     "well",
+     "18:27",
+     3343
+    ]
+   ],
+   "officer": "check24",
+   "arrival": false,
+   "late": false,
+   "valid": false,
+   "check": 558,
+   "people": [
+    [
+     "west24",
+     -38.2,
+     -62.7,
+     "离窗传话",
+     null
+    ],
+    [
+     "east24",
+     72.8,
+     -30.5,
+     "向岗亭交班",
+     null
+    ],
+    [
+     "check24",
+     73.9,
+     -24.4,
+     "等下一辆粮车",
+     1
+    ],
+    [
+     "receive24",
+     73.8,
+     -67.5,
+     "离岗",
+     null
+    ]
+   ]
+  }
+ ],
+ "failures": []
+}

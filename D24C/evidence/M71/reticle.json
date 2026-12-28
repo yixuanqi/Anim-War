@@ -1,0 +1,79 @@
+{
+ "sha256": "9d6e6b6388221e98f3f27128ecc638edfba73a0f3c01250f56f1166c3749d909",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": [
+  {
+   "layer": "land",
+   "stance": 0,
+   "actor": "guard",
+   "reticle": [
+    -10.3,
+    1.72,
+    -11.9
+   ],
+   "targetLocal": 1.7184299365020197,
+   "lineBlocked": "",
+   "muzzleBlocked": "",
+   "shot": {
+    "muzzle": [
+     -11.416235521103879,
+     1.047578004127723,
+     -7.868852135732764
+    ],
+    "aim": "bank",
+    "hit": "bank",
+    "near": false
+   },
+   "hpLoss": 0
+  },
+  {
+   "layer": "land",
+   "stance": 1,
+   "actor": "guard",
+   "reticle": [
+    -10.3,
+    1.34,
+    -11.9
+   ],
+   "targetLocal": 1.3384299365020196,
+   "lineBlocked": "",
+   "muzzleBlocked": "",
+   "shot": {
+    "muzzle": [
+     -11.358576050083713,
+     0.8521470650759397,
+     -7.937765781408186
+    ],
+    "aim": "bank",
+    "hit": "bank",
+    "near": false
+   },
+   "hpLoss": 0
+  },
+  {
+   "layer": "land",
+   "stance": 2,
+   "actor": "guard",
+   "reticle": [
+    -10.3,
+    0.76,
+    -11.9
+   ],
+   "targetLocal": 0.7584299365020188,
+   "lineBlocked": "",
+   "muzzleBlocked": "",
+   "shot": {
+    "muzzle": [
+     -10.97,
+     0.511777417557934,
+     -7.693885803283921
+    ],
+    "aim": "bank",
+    "hit": "bank",
+    "near": true
+   },
+   "hpLoss": 0
+  }
+ ]
+}
