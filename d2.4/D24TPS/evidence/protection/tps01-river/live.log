@@ -1,0 +1,93 @@
+A [
+  [
+    20,
+    24.033187534404945,
+    0.14006054732039175,
+    0.15542776546835457,
+    0,
+    -0.1750590044031457
+  ],
+  [
+    30,
+    24.033187534404945,
+    0.13974607857187493,
+    0.15580612688302997,
+    0,
+    -0.17480905733523489
+  ],
+  [
+    60,
+    24.033187534404945,
+    0.13976341745599896,
+    0.1563693587667897,
+    0,
+    -0.17504843490203736
+  ],
+  [
+    120,
+    24.033187534404945,
+    0.13977187356458032,
+    0.15655521663149397,
+    0,
+    -0.1750507822778824
+  ]
+] [ 'face.buried', 'neck.reserve', 'neck.gap' ]
+B [
+  [
+    20,
+    24.033187534404945,
+    0,
+    -0.024998225724360168,
+    0.08420070459623197,
+    0.14234083100880424
+  ],
+  [
+    30,
+    24.033187534404945,
+    0,
+    -0.024964255271385127,
+    0.07124113924666309,
+    0.14240603435326604
+  ],
+  [
+    60,
+    24.033187534404945,
+    0,
+    -0.0246028474416915,
+    0.0765377125662682,
+    0.1424231432913814
+  ],
+  [
+    120,
+    24.033187534404945,
+    0,
+    -0.024404354325800792,
+    0.07227886398877731,
+    0.14238428486454113
+  ]
+] []
+node:internal/assert/utils:77
+    throw err;
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(record.B.results.every(t=>t.peakGap<=.002&&t.peakBurial<=.012&&t.overlap>=.008&&t.drift<1e-6&&t.freeze===54))
+
+    at Object.<anonymous> (E:\0qyx\dev\0Idea\0Game\AnimWar\D24-track\tps01-river\tests\live.cjs:78:1)
+    at Module._compile (node:internal/modules/cjs/loader:1830:14)
+    at Object..js (node:internal/modules/cjs/loader:1961:10)
+    at Module.load (node:internal/modules/cjs/loader:1553:32)
+    at Module._load (node:internal/modules/cjs/loader:1355:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.15.0

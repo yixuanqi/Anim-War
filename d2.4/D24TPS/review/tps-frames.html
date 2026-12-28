@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归途 · 动作逐帧检查</title>
+<style>
+*{box-sizing:border-box}body{max-width:1640px;margin:auto;padding:3.5vh 4vw 5vh;font:15px/1.6 'Microsoft YaHei',sans-serif;background:#14231e;color:#f3efdf}header,nav,.row,section{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}h1{margin:0;font:700 clamp(23px,3vw,38px) KaiTi,serif;letter-spacing:.09em}nav{gap:6px;margin:24px 0 14px}button{font:inherit;color:inherit;border:1px solid #d6ddd142;padding:7px 14px;background:#24372d;cursor:pointer;border-radius:4px}button[aria-pressed=true]{background:#ffda91;color:#1c291e}button:hover{border-color:#ffda91}section{flex-wrap:nowrap}figure{margin:0;flex:1;min-width:0}img{display:block;width:100%;aspect-ratio:5/3;border-radius:5px}figcaption{display:flex;justify-content:space-between;font-size:16px;align-items:baseline;margin:5px 0;color:#ffdf9d}small{color:#bed0c6;font-size:13px}.row{flex-wrap:nowrap;margin:18px 0}input{flex:1;min-width:60px;accent-color:#ffda91}output{min-width:86px;text-align:center}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:6px 10px;border-bottom:1px solid #ffffff21;text-align:right}td:first-child,th:first-child{text-align:left}th{color:#ffdf9d}p{color:#c5d3c8;margin:14px 0 0;font-size:13px}@media(max-width:720px){body{font-size:13px}section{display:block}button{padding:5px 10px}nav{margin:12px 0}.row{margin:10px 0;gap:6px}td,th{padding:5px}small{font-size:11px}}
+</style><header><h1>归途　·　动作逐帧检查</h1><small>D2.4　 /　同一组输入　 /　30 Hz 画面采样</small></header>
+<nav></nav><section></section>
+<div class="row"><button id="prev" aria-label="上一帧">←</button><input type="range" min="0" value="0" aria-label="画面样本"><button id="next" aria-label="下一帧">→</button><output></output></div>
+<table><thead><tr><th>Animation Checker　/　采样项</th><th>D1</th><th>TPS</th></tr></thead><tbody></tbody></table>
+<p>画面取自隔离浏览器中的实际场景，隐藏了界面。翻窗每 5 个逻辑帧取样一次，其他组展示关键姿势。下方数据来自完整检查序列，数值并非单张截图的测量结果。操控和准星请在 compare.html 内体验。</p>
+<script>
+const builds=/*DATA*/;
+const clips=[
+ ['侧跑与后跑',['right','back','rest'],['向右跑','向后跑','静止']],
+ ['持枪与瞄准',['armed','side','front','aim','fire'],['待机','侧面','正面','举枪','开火']],
+ ['翻进柴房',['sill',...Array.from({length:6},(_,i)=>'in'+i)],['起跳前','第 5 帧','第 10 帧','第 15 帧','第 20 帧','第 25 帧','第 30 帧']],
+ ['原路翻出',Array.from({length:6},(_,i)=>'out'+i)]
+];
+const $=s=>document.querySelector(s),slider=$('input');
+for(const b of builds){
+ const f=document.createElement('figure');
+ f.innerHTML='<figcaption><b>'+b.name+'</b><small>检查通过 '+(b.total-b.failed)+' / '+b.total+'　·　'+b.sha.slice(0,8)+'</small></figcaption><img alt="'+b.name+' 游戏画面">';
+ $('section').append(f)
+}
+let group=0;
+function show(i){
+ const [,ids,captions]=clips[group];
+ slider.max=ids.length-1;slider.value=Math.min(ids.length-1,Math.max(0,i));const k=+slider.value;
+ $('output').textContent=captions?captions[k]:'第 '+(k+1)*5+' 帧';
+ document.querySelectorAll('img').forEach((img,j)=>img.src='data:image/jpeg;base64,'+builds[j].images[ids[k]])
+}
+for(const [k,[name]] of clips.entries()){
+ const el=document.createElement('button');el.textContent=name;
+ el.onclick=()=>{group=k;for(const b of $('nav').children)b.setAttribute('aria-pressed',b===el);show(k===2?3:k===3?2:0)};
+ $('nav').append(el)
+}
+$('nav').lastChild.click();$('#prev').onclick=()=>show(+slider.value-1);$('#next').onclick=()=>show(+slider.value+1);slider.oninput=()=>show(+slider.value);
+window.addEventListener('keydown',e=>{if(e.target!==slider&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(+slider.value+(e.key==='ArrowLeft'?-1:1))}});
+for(const [name,key,index,unit] of [
+ ['静止头部纵向振幅（720p 峰峰值）','idle/head-720p',null,' px'],
+ ['原地转镜约 77° 时角色跟转','camera/orbit',0,'°'],
+ ['向右冲刺朝向误差（60 Hz）','direction/60/D',0,'°'],
+ ['向后冲刺朝向误差（60 Hz）','direction/60/S',0,'°'],
+ ['翻出时最大单帧转角','vault/camera/out',1,'°'],
+ ['翻出时手掌靠近窗台的帧数','vault/support/out',0,' / 28']]){
+ const tr=$('tbody').insertRow();tr.insertCell().textContent=name;
+ for(const b of builds){let v=b.metrics[key];if(index!=null)v=v[index];tr.insertCell().textContent=(+v.toFixed(2))+unit}
+}
+</script></html>

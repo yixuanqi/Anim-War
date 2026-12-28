@@ -1,0 +1,181 @@
+{
+ "sha256": "16e6a2da05f79032a3254c24eabea303b24eecab3ac5366accad09088f571dfa",
+ "browser": "159.0.8154.113",
+ "errors": [],
+ "external": [],
+ "failures": [
+  "separate practice keys"
+ ],
+ "checks": [
+  {
+   "name": "sill-TPS/focus",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/version",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/first-F",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/return",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/restart",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/pause",
+   "ok": true
+  },
+  {
+   "name": "sill-D1/focus",
+   "ok": true
+  },
+  {
+   "name": "sill-D1/version",
+   "ok": true
+  },
+  {
+   "name": "sill-D1/first-F",
+   "ok": true
+  },
+  {
+   "name": "sill-D1/return",
+   "ok": true
+  },
+  {
+   "name": "sill-D1/restart",
+   "ok": true
+  },
+  {
+   "name": "sill-D1/pause",
+   "ok": true
+  },
+  {
+   "name": "yard-TPS/focus",
+   "ok": true
+  },
+  {
+   "name": "yard-TPS/version",
+   "ok": true
+  },
+  {
+   "name": "yard-TPS/fire",
+   "ok": true
+  },
+  {
+   "name": "yard-TPS/pause",
+   "ok": true
+  },
+  {
+   "name": "yard-D1/focus",
+   "ok": true
+  },
+  {
+   "name": "yard-D1/version",
+   "ok": true
+  },
+  {
+   "name": "yard-D1/fire",
+   "ok": true
+  },
+  {
+   "name": "yard-D1/pause",
+   "ok": true
+  },
+  {
+   "name": "river-TPS/focus",
+   "ok": true
+  },
+  {
+   "name": "river-TPS/version",
+   "ok": true
+  },
+  {
+   "name": "river-TPS/entry",
+   "ok": true,
+   "value": "15:40断渠"
+  },
+  {
+   "name": "river-TPS/pause",
+   "ok": true
+  },
+  {
+   "name": "river-D1/focus",
+   "ok": true
+  },
+  {
+   "name": "river-D1/version",
+   "ok": true
+  },
+  {
+   "name": "river-D1/entry",
+   "ok": true,
+   "value": "15:40断渠"
+  },
+  {
+   "name": "river-D1/pause",
+   "ok": true
+  },
+  {
+   "name": "bridge-TPS/focus",
+   "ok": true
+  },
+  {
+   "name": "bridge-TPS/version",
+   "ok": true
+  },
+  {
+   "name": "bridge-TPS/entry",
+   "ok": true,
+   "value": "19:07西木桥"
+  },
+  {
+   "name": "bridge-TPS/pause",
+   "ok": true
+  },
+  {
+   "name": "bridge-D1/focus",
+   "ok": true
+  },
+  {
+   "name": "bridge-D1/version",
+   "ok": true
+  },
+  {
+   "name": "bridge-D1/entry",
+   "ok": true,
+   "value": "19:07西木桥"
+  },
+  {
+   "name": "bridge-D1/pause",
+   "ok": true
+  },
+  {
+   "name": "separate practice keys",
+   "ok": false,
+   "value": [
+    "animwar.shuangxi.d24.trial.sill.tps.banks.chapter.D.0",
+    "animwar.shuangxi.d24.trial.sill.d.banks.chapter.D",
+    "animwar.shuangxi.d24.tps.banks.chapter.D",
+    "animwar.shuangxi.d24.trial.sill.d.banks.chapter.D.1",
+    "animwar.shuangxi.d24.trial.sill.tps.banks.chapter.D.1",
+    "animwar.shuangxi.d24.trial.sill.tps.banks.chapter.D.history",
+    "animwar.shuangxi.d24.d.banks.chapter.D",
+    "animwar.shuangxi.d24.trial.sill.d.banks.chapter.D.0",
+    "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+    "animwar.shuangxi.d24.trial.sill.d.banks.chapter.D.history",
+    "animwar.shuangxi.d24.d.preview.banks.chapter.D.0",
+    "animwar.shuangxi.d24.d.banks.chapter.D.0",
+    "animwar.shuangxi.d24.tps.preview.banks.chapter.D.0",
+    "animwar.shuangxi.d24.d.preview.banks.chapter.D",
+    "animwar.shuangxi.d24.trial.sill.tps.banks.chapter.D",
+    "animwar.shuangxi.d24.tps.preview.banks.chapter.D"
+   ]
+  }
+ ]
+}

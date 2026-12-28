@@ -6,15 +6,19 @@
 
 选「岸边观望」，约 10 秒后会看到炮击。选「桥上进退」，按 W 前进、S 折返或 T 等候。桥上有人时，桥板会等人上岸才落下。之后可以沿布桩涉水，也可以绕到东桥。按 M 重选片段。片段和正常剧情分别存档。
 
-[完整工程](d2.4/) · [构建与操作](d2.4/D24D/README.md) · [验收报告](d2.4/D24D/QA.md) · [历史基线](d2.4/D24/) · [C 版](d2.4/D24C/) · [分模块提交](https://github.com/yixuanqi/Anim-War/commits/d2.4-d1/)
+[完整工程](d2.4/) · [构建与操作](d2.4/D24D/README.md) · [验收报告](d2.4/D24D/QA.md) · [历史基线](d2.4/D24/) · [C 版](d2.4/D24C/) · [D1 分模块提交](https://github.com/yixuanqi/Anim-War/commits/d2.4-d1/) · [TPS 分模块提交](https://github.com/yixuanqi/Anim-War/commits/d2.4-tps/)
 
-`d2.4/` 保存 10 笔提交截至 `d249122` 的完整游戏快照，含源码、离线单页、测试和证据。独立美术仓 M8 未纳入。根清单中 95 条 M8 记录仅供双仓复核，游戏可独立运行。
+`d2.4/` 保存 20 笔提交截至 `6a57b6e` 的完整游戏快照，含 D2.4-D1 与 D2.4-TPS 的源码、离线单页、测试和证据。独立美术仓 M8 未纳入。根清单中 95 条 M8 记录仅供双仓复核，游戏可独立运行。
+
+### D2.4-TPS 本地候选（源码已同步，线上仍为 D1）
+
+`d2.4/D24TPS/` 为基于 D2.4-D1 独立开发的 TPS 动作与镜头候选（T0–T7），本地离线对照页为 `d2.4/D24TPS/dist/compare.html`，逐帧检查页为 `d2.4/D24TPS/dist/checker.html`。独立提交历史见 [`d2.4-tps`](https://github.com/yixuanqi/Anim-War/tree/d2.4-tps) 分支，验收记录见 `d2.4/D24TPS/QA.md`。GitHub Pages 仍为 D2.4-D1，未随本轮更新。
 
 ### 恢复与换行保护
 
-需要以工程根目录继续开发时，可单独检出 `d2.4-d1` 分支。冻结快照中的内层属性会影响首次入库。克隆后在本地 Git 仓库中复核 `.git/info/attributes`，合并已有规则时注意作用范围。仅在独立分支的专用工作副本使用 `* -text`，在主分支的工作副本中只对 `d2.4/** -text` 生效，避免影响其他版本。不要重新规范化冻结文件。
+需要以工程根目录继续开发时，可单独检出 `d2.4-d1` 或 `d2.4-tps` 分支（后者包含 TPS 候选及前 10 笔 D1 提交）。冻结快照中的内层属性会影响首次入库。克隆后在本地 Git 仓库中复核 `.git/info/attributes`，合并已有规则时注意作用范围。仅在独立分支的专用工作副本使用 `* -text`，在主分支的工作副本中只对 `d2.4/** -text` 生效，避免影响其他版本。不要重新规范化冻结文件。
 
-从 `d2.4/` 或独立分支根目录运行 `py -3 -I -B -X utf8 tools/m9_verify.py` 复核历史游戏原件。分别进入 `D24C` 执行 `py -3 -I -B -X utf8 qa/package.py --verify`，进入 `D24D` 执行 `py -3 -I -B -X utf8 qa/verify_d1.py`。
+从 `d2.4/` 或独立分支根目录运行 `py -3 -I -B -X utf8 tools/m9_verify.py` 复核历史游戏原件。分别进入 `D24C` 执行 `py -3 -I -B -X utf8 qa/package.py --verify`，进入 `D24D` 执行 `py -3 -I -B -X utf8 qa/verify_d1.py`，进入 `D24TPS` 执行 `py -3 -I -B -X utf8 qa/verify_tps.py`。
 
 ## 晒谷院 · M7.1 动作校验与角色修复
 

@@ -1,0 +1,27 @@
+/* A small illuminated sight strip keeps the centre clear for the target. */
+#scopeData33{position:absolute;inset:0;z-index:1;pointer-events:none;--dial33:#f8d685;color:#fff4d5}
+#scopeData33[hidden],#scopeEstimate33[hidden]{display:none}
+#scopeData33 svg{position:absolute;inset:0;width:100%;height:100%;stroke:#272418db;stroke-width:1.5;fill:none}
+#scopeData33:not([data-rank="3"]) #scopeRuler33{display:none}
+#combatHUD.sight33 #lens :is(i,b),
+#combatHUD.sight33 #windBar{display:none}
+#combatHUD.sight33 #lens em{top:7%;z-index:1;bottom:auto;left:50%;transform:translateX(-50%);background:#2d291bdd;color:#fff2ce;border-radius:9px;padding:1px 7px 2px;font:700 clamp(11px,1.7vmin,15px) Georgia,serif;letter-spacing:.05em}
+#scopeData33[data-tone=low]{--dial33:#ff9f76}
+#scopeData33[data-tone=track],#scopeData33[data-tone=calm]{--dial33:#bddc95}
+#scopeState33,#scopeEstimate33{position:absolute;display:block;background:#282719df;left:50%;transform:translateX(-50%);font-weight:650;font-size:clamp(11px,1.65vmin,14px);line-height:1.4;text-align:center;white-space:nowrap;border-radius:13px;text-shadow:0 1px 1px #2d291b;box-shadow:0 0 0 1px #ffe6ae70}
+#scopeEstimate33{top:53%;left:69%;color:#ffecb7;letter-spacing:.05em;padding:2px 8px}
+#scopeState33{bottom:10%;padding:4px 15px 7px;min-width:clamp(113px,18vmin,164px)}
+#scopeState33>div{position:relative;height:4px;margin:4px 4px 0;border-radius:2px;background:#17170eaa;box-shadow:0 0 0 1px #ffdca942}
+#scopeState33>div>span{display:block;width:var(--full33);height:100%;background:var(--dial33);border-radius:inherit}
+#scopeState33>div:before,#scopeState33>div:after{content:'';position:absolute;top:-2px;border:solid transparent;border-width:4px 3px}
+#scopeState33>div:before{right:calc(99% + var(--open33));border-left-color:var(--dial33)}
+#scopeState33>div:after{left:calc(99% + var(--open33));border-right-color:var(--dial33)}
+#scopeData33[data-rank="0"] #scopeState33>div:before,#scopeData33[data-rank="0"] #scopeState33>div:after{display:none}
+@media(max-height:505px),(orientation:portrait) and (max-width:520px){
+ #scopeState33{bottom:13%;padding:3px 13px 6px}
+ #scopeState33>div{height:3px;margin-top:3px}
+}
+@media(orientation:landscape) and (max-height:430px){
+ #scopeState33{bottom:15%;padding:1px 8px 4px;min-width:95px}
+ #scopeState33>div{margin:2px 8px 0}
+}

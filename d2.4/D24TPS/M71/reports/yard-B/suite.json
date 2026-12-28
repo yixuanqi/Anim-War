@@ -1,0 +1,18 @@
+{
+ "sha": "9d6e6b6388221e98f3f27128ecc638edfba73a0f3c01250f56f1166c3749d909",
+ "exit": {
+  "smoke": 0,
+  "start": 0,
+  "routes": 0,
+  "routes-careful": 0,
+  "pose": 0,
+  "goods": 0,
+  "details": 0,
+  "gaps": 0,
+  "perch": 0,
+  "duty": 0,
+  "lines": 0,
+  "scene": 0,
+  "body": 0
+ }
+}

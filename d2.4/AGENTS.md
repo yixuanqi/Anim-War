@@ -4,13 +4,14 @@
 
 1. 先读本文件、`PROGRESS.md` 和 `ROADMAP.md`，再看 `git --no-optional-locks status -sb`。若有更新的工作副本，按进度记录核对，保留未提交改动。
 2. `Anim-War-Next.md` 是原交接资料。其第七节和 `NEW-CHAT.txt` 中的历史开工指令不代表本轮授权。以当前用户指令和本地进度为准。
-3. 本仓根是 `AnimWar`。当前候选为 D2.4-D1，先读 D24D/AGENTS.md、PROGRESS.md、QA.md、PLAYTEST.md。打开 D24D/QA.html 对照，dist/bridge.html 直接试玩，dist/river.html 选「从断渠醒来」。D24C 为旧 C，所有历史版本保留。`D24/dist/yard.html` 是 A 院落对照。`D24/M71/` 是冻结的 M7.1，旧动作 A/B 与本轮阶段名无关。
+3. 本仓根是 `AnimWar`。本地候选为 D2.4-TPS。先读 D24TPS/AGENTS.md、PROGRESS.md、QA.md、PLAYTEST.md 与 README.md。D2 暂停。D24TPS/dist/compare.html 直接试玩，checker.html 逐帧查看。D24D 为冻结对照 D1，线上仍是 D1。D24C 为旧 C，所有历史版本保留。`D24/dist/yard.html` 是 A 院落对照。`D24/M71/` 是冻结的 M7.1，旧动作 A/B 与本轮阶段名无关。
 4. 美术仓在 `M8/`，有自己的 Git、AGENTS、进度与路线图。在该目录单独开启美术会话。游戏仓忽略整个目录，不能把它作为 gitlink、子模块或游戏运行依赖。只在明确进行美术交接或双仓复核时读取。两个仓各自保存、各自恢复，单独克隆游戏不会带回美术仓。
 
 ## 基线与构建
 
 - 保留完整 `D24` 作为对照。D24C 已建立并独立构建，不要用原 B 覆盖。后续先读进度并核对来源。改源码在 `game/`、`motion/`，测试在 `qa/`、`tests/` 和 `review/`。禁止用 `compose.py` 重置、编辑交付单页或从远端覆盖本地候选。
 - 测试会改写同名截图和报告。以下 PowerShell 在游戏仓根运行，创建独立复测目录。只跑构建需 Python 3。浏览器测试需 Node、Chrome 和 playwright-core。已有环境可设置当前进程的 `PLAYWRIGHT_PATH`、`CHROME_PATH`、`FFMPEG_PATH`，无需全局安装。
+- TPS 在 D24TPS 内先只读运行 py -3 -I -B -X utf8 qa/verify_tps.py。复测按 D24TPS/README.md 新建隔离副本。正常章使用 d24.tps.banks、断桥片段用 d24.tps.preview.banks、练习用 d24.trial。
 - 脚本在对应游戏副本内运行。复测 D1 先在 D24D 内运行 py -3 -I -B -X utf8 qa/verify_d1.py，再按该目录 README.md 在隔离副本执行。复测 C 先核验 D24C 快照，再按 D24C/README.md 在隔离副本执行。下面的 D24 示例仅复测历史 A/B。保护套件、打包工具会使用它的同级目录，不能在游戏仓根直接摊开 D24 内容。
 
 ~~~powershell

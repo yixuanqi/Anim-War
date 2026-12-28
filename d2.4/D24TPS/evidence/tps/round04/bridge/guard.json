@@ -1,0 +1,235 @@
+{
+ "sha256": "a362f92f1491ca2e55e12e3936c17956f5fcc23e85c4c1030a957e372e9137d3",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "tests": [
+  {
+   "name": "slot fight",
+   "pass": true
+  },
+  {
+   "name": "slot approach",
+   "pass": true
+  },
+  {
+   "name": "slot bank",
+   "pass": true
+  },
+  {
+   "name": "slot gap",
+   "pass": true
+  },
+  {
+   "name": "slot view",
+   "pass": true
+  },
+  {
+   "name": "slot wide",
+   "pass": true
+  },
+  {
+   "name": "slot on",
+   "pass": true
+  },
+  {
+   "name": "slot warn",
+   "pass": true
+  },
+  {
+   "name": "slot hold",
+   "pass": true
+  },
+  {
+   "name": "reject future warning",
+   "pass": true
+  },
+  {
+   "name": "reject retroactive warning",
+   "pass": true
+  },
+  {
+   "name": "reject unmarked hit",
+   "pass": true
+  },
+  {
+   "name": "reject shot before battle",
+   "pass": true
+  },
+  {
+   "name": "reject early fall",
+   "pass": true
+  },
+  {
+   "name": "reject future fall",
+   "pass": true
+  },
+  {
+   "name": "reject lost closure",
+   "pass": true
+  },
+  {
+   "name": "reject replayed fight",
+   "pass": true
+  },
+  {
+   "name": "reject wrong shutter",
+   "pass": true
+  },
+  {
+   "name": "reject old state",
+   "pass": true
+  },
+  {
+   "name": "under span wakes -1",
+   "pass": true,
+   "detail": "头顶在掉木屑！沿浅水离开桥底"
+  },
+  {
+   "name": "hold while wet -1",
+   "pass": true
+  },
+  {
+   "name": "ford escape -1",
+   "pass": true,
+   "detail": {
+    "z": -51.37600000000026,
+    "hp": 52
+   }
+  },
+  {
+   "name": "no ford entry until safe -1",
+   "pass": true,
+   "detail": -41.679200000000016
+  },
+  {
+   "name": "accessible after -1",
+   "pass": true,
+   "detail": -43.983200000000046
+  },
+  {
+   "name": "under span wakes 1",
+   "pass": true,
+   "detail": "头顶在掉木屑！沿浅水离开桥底"
+  },
+  {
+   "name": "hold while wet 1",
+   "pass": true
+  },
+  {
+   "name": "ford escape 1",
+   "pass": true,
+   "detail": {
+    "z": -40.62399999999974,
+    "hp": 52
+   }
+  },
+  {
+   "name": "no ford entry until safe 1",
+   "pass": true,
+   "detail": -50.320799999999984
+  },
+  {
+   "name": "accessible after 1",
+   "pass": true,
+   "detail": -48.016799999999954
+  },
+  {
+   "name": "occupant watcher",
+   "pass": true
+  },
+  {
+   "name": "clear watcher",
+   "pass": true
+  },
+  {
+   "name": "occupant ford",
+   "pass": true
+  },
+  {
+   "name": "clear ford",
+   "pass": true
+  },
+  {
+   "name": "occupant head",
+   "pass": true
+  },
+  {
+   "name": "clear head",
+   "pass": true
+  },
+  {
+   "name": "occupant bearer-1",
+   "pass": true
+  },
+  {
+   "name": "clear bearer-1",
+   "pass": true
+  },
+  {
+   "name": "occupant bearer-2",
+   "pass": true
+  },
+  {
+   "name": "clear bearer-2",
+   "pass": true
+  },
+  {
+   "name": "house missing sentry",
+   "pass": true
+  },
+  {
+   "name": "house remote",
+   "pass": true
+  },
+  {
+   "name": "house no repeat",
+   "pass": true
+  },
+  {
+   "name": "north missing sentry",
+   "pass": true
+  },
+  {
+   "name": "north remote",
+   "pass": true
+  },
+  {
+   "name": "north no repeat",
+   "pass": true
+  },
+  {
+   "name": "south missing sentry",
+   "pass": true
+  },
+  {
+   "name": "south remote",
+   "pass": true
+  },
+  {
+   "name": "south no repeat",
+   "pass": true
+  },
+  {
+   "name": "nearby wake not accelerated",
+   "pass": true
+  },
+  {
+   "name": "hit and transfer",
+   "pass": true,
+   "detail": {
+    "shut": 15582,
+    "north": "help"
+   }
+  },
+  {
+   "name": "old sentinels",
+   "pass": true,
+   "detail": 40
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "tests": 51,
+  "failures": 0
+ }
+}
