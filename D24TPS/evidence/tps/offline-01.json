@@ -1,0 +1,27 @@
+{
+ "sha256": "16e6a2da05f79032a3254c24eabea303b24eecab3ac5366accad09088f571dfa",
+ "browser": "159.0.8154.113",
+ "errors": [
+  "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('iframe').contentFrame().locator('#sxHud') to be visible\u001b[22m\n\u001b[2m    27 × locator resolved to hidden <div id=\"sxHud\">…</div>\u001b[22m\n"
+ ],
+ "external": [],
+ "failures": [],
+ "checks": [
+  {
+   "name": "sill-TPS/focus",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/version",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/first-F",
+   "ok": true
+  },
+  {
+   "name": "sill-TPS/return",
+   "ok": true
+  }
+ ]
+}

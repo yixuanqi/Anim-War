@@ -1,0 +1,12 @@
+2026-12-28T13:23:03.142Z c,357,367 c,194,558 t,600 s,shed
+2026-12-28T13:23:06.669Z s,shed2
+2026-12-28T13:23:09.990Z k,f t,1300 s,inside
+2026-12-28T13:23:15.225Z k,f t,1300 s,out k,m t,240 s,pause c,1171,21 t,1080 s,old
+2026-12-28T13:23:23.477Z k,f t,1400 s,oldin k,f t,1400 s,oldout c,41,20 t,200 c,146,362 c,425,556 t,1080 s,oldyard
+2026-12-28T13:23:33.710Z k,v kd,x t,440 s,oldaim k,Space t,130 s,oldfire ku,x k,m t,200 c,1164,24 t,1300 s,yard
+2026-12-28T13:23:42.408Z c,1236,27 t,1000 k,v m,636,367 d,right t,440 s,aim d,left t,80 u,left t,100 s,fire u,right k,m t,220 s,pausetps
+2026-12-28T13:23:52.056Z c,50,20 t,160 c,383,363 c,201,564 t,1100 kd,d t,580 ku,d kd,w t,640 ku,w k,v kd,x t,430 s,wall
+2026-12-28T13:24:02.474Z kd,d t,890 ku,d kd,w t,900 ku,w t,180 s,close k,Space t,90 s,shot
+2026-12-28T13:24:11.506Z ku,x
+2026-12-28T13:24:11.785Z s,state
+2026-12-28T13:24:32.301Z end

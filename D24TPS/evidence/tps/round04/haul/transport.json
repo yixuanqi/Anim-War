@@ -1,0 +1,1284 @@
+{
+ "sha256": "a362f92f1491ca2e55e12e3936c17956f5fcc23e85c4c1030a957e372e9137d3",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "matrix": 12,
+  "checks": 41,
+  "failed": 0
+ },
+ "matrix": [
+  {
+   "plan": "normal",
+   "mode": "walk",
+   "startedWaits": 0,
+   "cancelled": 0,
+   "waitSteps": 0,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 96,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     10800,
+     "depart"
+    ],
+    [
+     11136,
+     "yardExit"
+    ],
+    [
+     11940,
+     "queue"
+    ],
+    [
+     12427,
+     "check"
+    ],
+    [
+     13106,
+     "clear"
+    ],
+    [
+     13265,
+     "ontoBridge"
+    ],
+    [
+     13999,
+     "tailClear"
+    ],
+    [
+     14478,
+     "well"
+    ],
+    [
+     18255,
+     "receipt"
+    ],
+    [
+     18642,
+     "passExit"
+    ],
+    [
+     18900,
+     "support"
+    ],
+    [
+     19186,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "normal",
+   "mode": "wait",
+   "startedWaits": 15,
+   "cancelled": 0,
+   "waitSteps": 35983,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 96,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     10800,
+     "depart"
+    ],
+    [
+     11136,
+     "yardExit"
+    ],
+    [
+     11940,
+     "queue"
+    ],
+    [
+     12427,
+     "check"
+    ],
+    [
+     13106,
+     "clear"
+    ],
+    [
+     13265,
+     "ontoBridge"
+    ],
+    [
+     13999,
+     "tailClear"
+    ],
+    [
+     14478,
+     "well"
+    ],
+    [
+     18255,
+     "receipt"
+    ],
+    [
+     18642,
+     "passExit"
+    ],
+    [
+     18900,
+     "support"
+    ],
+    [
+     19186,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "normal",
+   "mode": "split",
+   "startedWaits": 83,
+   "cancelled": 81,
+   "waitSteps": 31030,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 96,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     10800,
+     "depart"
+    ],
+    [
+     11136,
+     "yardExit"
+    ],
+    [
+     11940,
+     "queue"
+    ],
+    [
+     12427,
+     "check"
+    ],
+    [
+     13106,
+     "clear"
+    ],
+    [
+     13265,
+     "ontoBridge"
+    ],
+    [
+     13999,
+     "tailClear"
+    ],
+    [
+     14478,
+     "well"
+    ],
+    [
+     18255,
+     "receipt"
+    ],
+    [
+     18642,
+     "passExit"
+    ],
+    [
+     18900,
+     "support"
+    ],
+    [
+     19186,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "normal",
+   "mode": "resume",
+   "startedWaits": 0,
+   "cancelled": 0,
+   "waitSteps": 0,
+   "saves": [
+    {
+     "id": "before",
+     "tick": 7200,
+     "ok": true
+    },
+    {
+     "id": "crossing",
+     "tick": 13265,
+     "ok": true
+    },
+    {
+     "id": "pack",
+     "tick": 14583,
+     "ok": true
+    },
+    {
+     "id": "help",
+     "tick": 18900,
+     "ok": true
+    },
+    {
+     "id": "return",
+     "tick": 29945,
+     "ok": true
+    },
+    {
+     "id": "bed",
+     "tick": 31878,
+     "ok": true
+    },
+    {
+     "id": "slide",
+     "tick": 32101,
+     "ok": true
+    },
+    {
+     "id": "after",
+     "tick": 35100,
+     "ok": true
+    }
+   ],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 96,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     10800,
+     "depart"
+    ],
+    [
+     11136,
+     "yardExit"
+    ],
+    [
+     11940,
+     "queue"
+    ],
+    [
+     12427,
+     "check"
+    ],
+    [
+     13106,
+     "clear"
+    ],
+    [
+     13265,
+     "ontoBridge"
+    ],
+    [
+     13999,
+     "tailClear"
+    ],
+    [
+     14478,
+     "well"
+    ],
+    [
+     18255,
+     "receipt"
+    ],
+    [
+     18642,
+     "passExit"
+    ],
+    [
+     18900,
+     "support"
+    ],
+    [
+     19186,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "delayed",
+   "mode": "walk",
+   "startedWaits": 0,
+   "cancelled": 0,
+   "waitSteps": 0,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 97,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     11881,
+     "depart"
+    ],
+    [
+     12217,
+     "yardExit"
+    ],
+    [
+     13021,
+     "queue"
+    ],
+    [
+     13508,
+     "check"
+    ],
+    [
+     14187,
+     "clear"
+    ],
+    [
+     14346,
+     "ontoBridge"
+    ],
+    [
+     15080,
+     "tailClear"
+    ],
+    [
+     15559,
+     "well"
+    ],
+    [
+     19336,
+     "receipt"
+    ],
+    [
+     19616,
+     "support"
+    ],
+    [
+     19723,
+     "passExit"
+    ],
+    [
+     19902,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "delayed",
+   "mode": "wait",
+   "startedWaits": 15,
+   "cancelled": 0,
+   "waitSteps": 35983,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 97,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     11881,
+     "depart"
+    ],
+    [
+     12217,
+     "yardExit"
+    ],
+    [
+     13021,
+     "queue"
+    ],
+    [
+     13508,
+     "check"
+    ],
+    [
+     14187,
+     "clear"
+    ],
+    [
+     14346,
+     "ontoBridge"
+    ],
+    [
+     15080,
+     "tailClear"
+    ],
+    [
+     15559,
+     "well"
+    ],
+    [
+     19336,
+     "receipt"
+    ],
+    [
+     19616,
+     "support"
+    ],
+    [
+     19723,
+     "passExit"
+    ],
+    [
+     19902,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "delayed",
+   "mode": "split",
+   "startedWaits": 83,
+   "cancelled": 81,
+   "waitSteps": 31030,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 97,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     11881,
+     "depart"
+    ],
+    [
+     12217,
+     "yardExit"
+    ],
+    [
+     13021,
+     "queue"
+    ],
+    [
+     13508,
+     "check"
+    ],
+    [
+     14187,
+     "clear"
+    ],
+    [
+     14346,
+     "ontoBridge"
+    ],
+    [
+     15080,
+     "tailClear"
+    ],
+    [
+     15559,
+     "well"
+    ],
+    [
+     19336,
+     "receipt"
+    ],
+    [
+     19616,
+     "support"
+    ],
+    [
+     19723,
+     "passExit"
+    ],
+    [
+     19902,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "delayed",
+   "mode": "resume",
+   "startedWaits": 0,
+   "cancelled": 0,
+   "waitSteps": 0,
+   "saves": [
+    {
+     "id": "before",
+     "tick": 7200,
+     "ok": true
+    },
+    {
+     "id": "crossing",
+     "tick": 14346,
+     "ok": true
+    },
+    {
+     "id": "pack",
+     "tick": 15664,
+     "ok": true
+    },
+    {
+     "id": "help",
+     "tick": 19616,
+     "ok": true
+    },
+    {
+     "id": "return",
+     "tick": 29945,
+     "ok": true
+    },
+    {
+     "id": "bed",
+     "tick": 31878,
+     "ok": true
+    },
+    {
+     "id": "slide",
+     "tick": 32101,
+     "ok": true
+    },
+    {
+     "id": "after",
+     "tick": 35100,
+     "ok": true
+    }
+   ],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 97,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "gone",
+   "delivered": 12,
+   "outcome": [
+    [
+     5542,
+     "toolDown"
+    ],
+    [
+     6581,
+     "patientSafe"
+    ],
+    [
+     11881,
+     "depart"
+    ],
+    [
+     12217,
+     "yardExit"
+    ],
+    [
+     13021,
+     "queue"
+    ],
+    [
+     13508,
+     "check"
+    ],
+    [
+     14187,
+     "clear"
+    ],
+    [
+     14346,
+     "ontoBridge"
+    ],
+    [
+     15080,
+     "tailClear"
+    ],
+    [
+     15559,
+     "well"
+    ],
+    [
+     19336,
+     "receipt"
+    ],
+    [
+     19616,
+     "support"
+    ],
+    [
+     19723,
+     "passExit"
+    ],
+    [
+     19902,
+     "northSeat"
+    ],
+    [
+     29040,
+     "return"
+    ],
+    [
+     29945,
+     "returnBridge"
+    ],
+    [
+     30388,
+     "returnClear"
+    ],
+    [
+     31534,
+     "yard"
+    ],
+    [
+     31738,
+     "bedUp"
+    ],
+    [
+     32177,
+     "loadedDoor"
+    ],
+    [
+     32370,
+     "south"
+    ],
+    [
+     33318,
+     "gone"
+    ],
+    [
+     33318,
+     "southExit"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "noDriver",
+   "mode": "walk",
+   "startedWaits": 0,
+   "cancelled": 0,
+   "waitSteps": 0,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 80,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "parked",
+   "delivered": 0,
+   "outcome": [
+    [
+     6581,
+     "patientSafe"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "noDriver",
+   "mode": "wait",
+   "startedWaits": 14,
+   "cancelled": 0,
+   "waitSteps": 36000,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 80,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "parked",
+   "delivered": 0,
+   "outcome": [
+    [
+     6581,
+     "patientSafe"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "noDriver",
+   "mode": "split",
+   "startedWaits": 83,
+   "cancelled": 82,
+   "waitSteps": 30998,
+   "saves": [],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 80,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "parked",
+   "delivered": 0,
+   "outcome": [
+    [
+     6581,
+     "patientSafe"
+    ]
+   ],
+   "hp": 52
+  },
+  {
+   "plan": "noDriver",
+   "mode": "resume",
+   "startedWaits": 0,
+   "cancelled": 0,
+   "waitSteps": 0,
+   "saves": [
+    {
+     "id": "before",
+     "tick": 7200,
+     "ok": true
+    },
+    {
+     "id": "after",
+     "tick": 35100,
+     "ok": true
+    }
+   ],
+   "missed": [],
+   "last": null,
+   "tick": 36000,
+   "points": 80,
+   "unequal": 0,
+   "maxDist": 0,
+   "phase": "parked",
+   "delivered": 0,
+   "outcome": [
+    [
+     6581,
+     "patientSafe"
+    ]
+   ],
+   "hp": 52
+  }
+ ],
+ "checks": [
+  {
+   "name": "normal walk",
+   "ok": true
+  },
+  {
+   "name": "normal wait",
+   "ok": true
+  },
+  {
+   "name": "normal split",
+   "ok": true
+  },
+  {
+   "name": "normal resume",
+   "ok": true
+  },
+  {
+   "name": "delayed walk",
+   "ok": true
+  },
+  {
+   "name": "delayed wait",
+   "ok": true
+  },
+  {
+   "name": "delayed split",
+   "ok": true
+  },
+  {
+   "name": "delayed resume",
+   "ok": true
+  },
+  {
+   "name": "noDriver walk",
+   "ok": true
+  },
+  {
+   "name": "noDriver wait",
+   "ok": true
+  },
+  {
+   "name": "noDriver split",
+   "ok": true
+  },
+  {
+   "name": "noDriver resume",
+   "ok": true
+  },
+  {
+   "name": "no receiver, no exchange",
+   "ok": true
+  },
+  {
+   "name": "receiver resumes and signs once",
+   "ok": true
+  },
+  {
+   "name": "porter absent",
+   "ok": true
+  },
+  {
+   "name": "bag put down at carrier",
+   "ok": true,
+   "details": {
+    "id": 12,
+    "by": "ground",
+    "x": 68.32,
+    "z": -73.6
+   }
+  },
+  {
+   "name": "resume at ground",
+   "ok": true
+  },
+  {
+   "name": "no extra sack after alarm",
+   "ok": true
+  },
+  {
+   "name": "receiver interrupted",
+   "ok": true
+  },
+  {
+   "name": "receiver back after alarm",
+   "ok": true
+  },
+  {
+   "name": "relief actually checks",
+   "ok": true
+  },
+  {
+   "name": "broken on deck",
+   "ok": true
+  },
+  {
+   "name": "repair and finish bridge",
+   "ok": true
+  },
+  {
+   "name": "player stops bridge crossing",
+   "ok": true,
+   "details": [
+    -32.035266666666644,
+    -32.035266666666644
+   ]
+  },
+  {
+   "name": "clears when player moves",
+   "ok": true
+  },
+  {
+   "name": "prior evacuation never respawns",
+   "ok": true
+  },
+  {
+   "name": "missing second bearer",
+   "ok": true
+  },
+  {
+   "name": "bed interrupted",
+   "ok": true,
+   "details": {
+    "distance": 0,
+    "patient": 0,
+    "phase": "returnDown",
+    "threat": true,
+    "legal": true
+   }
+  },
+  {
+   "name": "bed safe resumption",
+   "ok": true
+  },
+  {
+   "name": "bed restored",
+   "ok": true
+  },
+  {
+   "name": "slide interrupted",
+   "ok": true,
+   "details": {
+    "distance": 0,
+    "patient": 0,
+    "phase": "returnDown",
+    "threat": false,
+    "legal": true
+   }
+  },
+  {
+   "name": "slide restored",
+   "ok": true
+  },
+  {
+   "name": "midnight",
+   "ok": true,
+   "details": {
+    "at": "00:10",
+    "tick": 45900
+   }
+  },
+  {
+   "name": "second night",
+   "ok": true,
+   "details": {
+    "at": "21:20",
+    "tick": 160200
+   }
+  },
+  {
+   "name": "reject duplicate receipt",
+   "ok": true
+  },
+  {
+   "name": "reject wrong layer",
+   "ok": true
+  },
+  {
+   "name": "reject second owner",
+   "ok": true
+  },
+  {
+   "name": "reject lost pack",
+   "ok": true
+  },
+  {
+   "name": "reject repeated bag",
+   "ok": true
+  },
+  {
+   "name": "reject wrong passenger",
+   "ok": true
+  },
+  {
+   "name": "reject wrong vehicle",
+   "ok": true
+  }
+ ],
+ "failures": []
+}

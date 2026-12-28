@@ -1,0 +1,1013 @@
+{
+ "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+ "browser": "159.0.8154.113",
+ "errors": [],
+ "checks": [
+  {
+   "name": "four identified posts",
+   "pass": true,
+   "detail": [
+    [
+     "west24",
+     "交班",
+     "duty",
+     "watch",
+     -39.12,
+     -62.72,
+     -0.34
+    ],
+    [
+     "east24",
+     "交班",
+     "duty",
+     "watch",
+     72.8,
+     -30.6,
+     1.8
+    ],
+    [
+     "check24",
+     "交班",
+     "duty",
+     "watch",
+     74.66,
+     -26.7,
+     2.73
+    ],
+    [
+     "receive24",
+     "交班",
+     "duty",
+     "watch",
+     73.82,
+     -67.5,
+     1.33
+    ]
+   ]
+  },
+  {
+   "name": "neither casualty nor rider observes",
+   "pass": true
+  },
+  {
+   "name": "west24 posted",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "shot": 55,
+    "role": "guard"
+   }
+  },
+  {
+   "name": "west24 return",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "shot": 55,
+    "role": "guard"
+   }
+  },
+  {
+   "name": "east24 posted",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "shot": 55,
+    "role": "guard"
+   }
+  },
+  {
+   "name": "east24 return",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "shot": 55,
+    "role": "guard"
+   }
+  },
+  {
+   "name": "check24 posted",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "shot": 55,
+    "role": "guard"
+   }
+  },
+  {
+   "name": "check24 return",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "shot": 55,
+    "role": "guard"
+   }
+  },
+  {
+   "name": "receive24 posted",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "role": "clerk"
+   }
+  },
+  {
+   "name": "receive24 return",
+   "pass": true,
+   "detail": {
+    "notice": 5,
+    "confirm": 29,
+    "role": "clerk"
+   }
+  },
+  {
+   "name": "friendly fire withheld",
+   "pass": true
+  },
+  {
+   "name": "no rear sight",
+   "pass": true
+  },
+  {
+   "name": "wall occludes both rays",
+   "pass": true
+  },
+  {
+   "name": "timber / ford split",
+   "pass": true
+  },
+  {
+   "name": "ford / timber split",
+   "pass": true
+  },
+  {
+   "name": "dusk range is shorter",
+   "pass": true,
+   "detail": {
+    "bright": 0.5945519713261649,
+    "dark": 0
+   }
+  },
+  {
+   "name": "heard is not confirmed",
+   "pass": true,
+   "detail": {
+    "x": 72,
+    "z": -30,
+    "why": "hear",
+    "at": 0,
+    "until": 10
+   }
+  },
+  {
+   "name": "report",
+   "pass": true,
+   "detail": {
+    "sender": "check24",
+    "mode": "search",
+    "fact": {
+     "x": 71,
+     "z": -20,
+     "why": "report",
+     "at": 1,
+     "until": 14
+    }
+   }
+  },
+  {
+   "name": "interrupted",
+   "pass": true,
+   "detail": {
+    "sender": "check24",
+    "mode": "duty"
+   }
+  },
+  {
+   "name": "expired",
+   "pass": true,
+   "detail": {
+    "sender": "check24",
+    "mode": "duty"
+   }
+  },
+  {
+   "name": "no remote awareness",
+   "pass": true,
+   "detail": {
+    "sender": "west24",
+    "mode": "duty"
+   }
+  },
+  {
+   "name": "west leaves the window and returns",
+   "pass": true,
+   "detail": [
+    {
+     "tick": 1,
+     "job": "开窗望桥面",
+     "x": -39.12,
+     "z": -62.72
+    },
+    {
+     "tick": 139,
+     "job": "察看柳滩",
+     "x": -39.12,
+     "z": -62.72
+    },
+    {
+     "tick": 257,
+     "job": "离窗传话",
+     "x": -39.06366666666666,
+     "z": -62.72
+    },
+    {
+     "tick": 346,
+     "job": "到侧门传话",
+     "x": -36.13302566110315,
+     "z": -62.77631815371426
+    },
+    {
+     "tick": 762,
+     "job": "回桥房",
+     "x": -36.08070123615226,
+     "z": -64.97271097168057
+    },
+    {
+     "tick": 856,
+     "job": "开窗望桥面",
+     "x": -36.13634121808522,
+     "z": -62.77467888017692
+    },
+    {
+     "tick": 1057,
+     "job": "察看柳滩",
+     "x": -39.06518277201468,
+     "z": -62.72100458693829
+    }
+   ]
+  },
+  {
+   "name": "queue, signal, physical check, clear, receiver",
+   "pass": true,
+   "detail": {
+    "tick": 14544,
+    "phase": "well",
+    "clear": 13105,
+    "ready": true
+   }
+  },
+  {
+   "name": "absence check24",
+   "pass": true,
+   "detail": {
+    "officer": "east24",
+    "phase": "check",
+    "q": {
+     "officer": "east24",
+     "signal": 318,
+     "inspect": 558,
+     "unavailable": 0,
+     "ready": false,
+     "late": false,
+     "seen": false,
+     "cleared": 13105
+    }
+   }
+  },
+  {
+   "name": "absence east24",
+   "pass": true,
+   "detail": {
+    "officer": "check24",
+    "phase": "check",
+    "q": {
+     "officer": "check24",
+     "signal": 367,
+     "inspect": 558,
+     "unavailable": 0,
+     "ready": false,
+     "late": false,
+     "seen": false,
+     "cleared": 13105
+    }
+   }
+  },
+  {
+   "name": "absence both",
+   "pass": true,
+   "detail": {
+    "officer": "check24",
+    "phase": "queue",
+    "q": {
+     "officer": "check24",
+     "signal": 0,
+     "inspect": 0,
+     "unavailable": 1590,
+     "ready": false,
+     "late": false,
+     "seen": false,
+     "cleared": 0
+    }
+   }
+  },
+  {
+   "name": "checkpoint pauses under alarm",
+   "pass": true
+  },
+  {
+   "name": "checkpoint resumes after return",
+   "pass": true
+  },
+  {
+   "name": "receipt blocked under alarm",
+   "pass": true
+  },
+  {
+   "name": "receipt resumes in person",
+   "pass": true,
+   "detail": {
+    "x": 72.23654910702653,
+    "z": -70.82555276814573,
+    "delivered": 1
+   }
+  },
+  {
+   "name": "arrival alone cannot transfer cargo",
+   "pass": true
+  },
+  {
+   "name": "late check only after due time",
+   "pass": true,
+   "detail": {
+    "late": 15750,
+    "x": 70.82380154632848,
+    "z": -62.46934746273477
+   }
+  },
+  {
+   "name": "same position, different real inspection window",
+   "pass": true,
+   "detail": [
+    {
+     "key": "seal",
+     "initial": {
+      "tick": 12445,
+      "player": [
+       66.25,
+       -21.25,
+       1,
+       2.78
+      ],
+      "truck": [
+       67,
+       -25.2,
+       1.5707963267948966
+      ],
+      "stationary": true,
+      "posts": [
+       [
+        "west24",
+        "到侧门传话",
+        "duty",
+        "tie",
+        -36.081,
+        -65.029,
+        86.395
+       ],
+       [
+        "east24",
+        "留守来路与队尾",
+        "duty",
+        "watch",
+        72.8,
+        -26.938,
+        -105.722
+       ],
+       [
+        "check24",
+        "到车旁看封条",
+        "duty",
+        "tie",
+        69.284,
+        -23.639,
+        -71.048
+       ],
+       [
+        "receive24",
+        "等车靠井台",
+        "duty",
+        "watch",
+        73.875,
+        -67.488,
+        -89.095
+       ]
+      ]
+     },
+     "end": [
+      64.63659084502893,
+      -20.522118897994943,
+      52
+     ],
+     "responses": []
+    },
+    {
+     "key": "count",
+     "initial": {
+      "tick": 12751,
+      "player": [
+       66.25,
+       -21.25,
+       1,
+       2.78
+      ],
+      "truck": [
+       67,
+       -25.2,
+       1.5707963267948966
+      ],
+      "stationary": true,
+      "posts": [
+       [
+        "west24",
+        "回桥房",
+        "duty",
+        "watch",
+        -36.08,
+        -62.776,
+        87.965
+       ],
+       [
+        "east24",
+        "留守来路与队尾",
+        "duty",
+        "watch",
+        72.8,
+        -26.938,
+        -106.308
+       ],
+       [
+        "check24",
+        "绕到车尾点袋",
+        "duty",
+        "watch",
+        69.222,
+        -22.175,
+        -71.455
+       ],
+       [
+        "receive24",
+        "等车靠井台",
+        "duty",
+        "watch",
+        73.875,
+        -67.488,
+        -89.095
+       ]
+      ]
+     },
+     "end": [
+      64.9431385844737,
+      -20.660416307375904,
+      8.745666666666647
+     ],
+     "responses": [
+      {
+       "tick": 12757,
+       "time": 1081.7444444444445,
+       "type": "notice",
+       "detail": "check24"
+      },
+      {
+       "tick": 12774,
+       "time": 1081.9333333333334,
+       "type": "confirm",
+       "detail": "check24"
+      },
+      {
+       "tick": 12800,
+       "time": 1082.2222222222222,
+       "type": "shot",
+       "detail": {
+        "who": "check24",
+        "hit": true
+       }
+      },
+      {
+       "tick": 12800,
+       "time": 1082.2222222222222,
+       "type": "hurt",
+       "detail": {
+        "hp": 29,
+        "from": "check24"
+       }
+      },
+      {
+       "tick": 12847,
+       "time": 1082.7444444444445,
+       "type": "shot",
+       "detail": {
+        "who": "check24",
+        "hit": true
+       }
+      },
+      {
+       "tick": 12847,
+       "time": 1082.7444444444445,
+       "type": "hurt",
+       "detail": {
+        "hp": 9.169666666666654,
+        "from": "check24"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "failures": [],
+ "stages": [
+  {
+   "phase": "parked",
+   "tick": 1,
+   "time": "15:40",
+   "posts": [
+    [
+     "west24",
+     "开窗望桥面",
+     "duty",
+     "watch",
+     -39.12,
+     -62.72,
+     -0.37
+    ],
+    [
+     "east24",
+     "查看桥面",
+     "duty",
+     "watch",
+     72.8,
+     -30.6,
+     1.707
+    ],
+    [
+     "check24",
+     "回棚登记",
+     "duty",
+     "tie",
+     74.66,
+     -26.7,
+     2.73
+    ],
+    [
+     "receive24",
+     "清点井台空位",
+     "duty",
+     "ledger",
+     73.82,
+     -67.5,
+     1.33
+    ]
+   ]
+  },
+  {
+   "phase": "depart",
+   "tick": 10800,
+   "time": "17:40",
+   "posts": [
+    [
+     "west24",
+     "到侧门传话",
+     "duty",
+     "tie",
+     -36.081,
+     -65.029,
+     73.828
+    ],
+    [
+     "east24",
+     "向岗亭交班",
+     "duty",
+     "watch",
+     72.8,
+     -30.544,
+     -98.901
+    ],
+    [
+     "check24",
+     "交还路单",
+     "duty",
+     "tie",
+     73.56,
+     -24.192,
+     -67.875
+    ],
+    [
+     "receive24",
+     "等车靠井台",
+     "duty",
+     "watch",
+     73.875,
+     -67.488,
+     -86.728
+    ]
+   ]
+  },
+  {
+   "phase": "approach",
+   "tick": 11136,
+   "time": "17:43",
+   "posts": [
+    [
+     "west24",
+     "开窗望桥面",
+     "duty",
+     "watch",
+     -39.065,
+     -62.721,
+     75.028
+    ],
+    [
+     "east24",
+     "守住来路",
+     "duty",
+     "watch",
+     72.8,
+     -29.642,
+     -100.531
+    ],
+    [
+     "check24",
+     "回棚登记",
+     "duty",
+     "tie",
+     74.655,
+     -26.657,
+     -66.385
+    ],
+    [
+     "receive24",
+     "等车靠井台",
+     "duty",
+     "watch",
+     73.875,
+     -67.488,
+     -89.095
+    ]
+   ]
+  },
+  {
+   "phase": "queue",
+   "tick": 11940,
+   "time": "17:52",
+   "posts": [
+    [
+     "west24",
+     "开窗望桥面",
+     "duty",
+     "watch",
+     -39.065,
+     -62.721,
+     81.311
+    ],
+    [
+     "east24",
+     "留守来路与队尾",
+     "duty",
+     "watch",
+     72.8,
+     -29.192,
+     -106.437
+    ],
+    [
+     "check24",
+     "示意车头向前",
+     "duty",
+     "tie",
+     74.609,
+     -26.625,
+     -72.575
+    ],
+    [
+     "receive24",
+     "等车靠井台",
+     "duty",
+     "watch",
+     73.875,
+     -67.488,
+     -89.095
+    ]
+   ]
+  },
+  {
+   "phase": "check",
+   "tick": 12427,
+   "time": "17:58",
+   "posts": [
+    [
+     "west24",
+     "到侧门传话",
+     "duty",
+     "tie",
+     -36.081,
+     -65.029,
+     86.395
+    ],
+    [
+     "east24",
+     "留守来路与队尾",
+     "duty",
+     "watch",
+     72.8,
+     -26.938,
+     -105.93
+    ],
+    [
+     "check24",
+     "到车旁看封条",
+     "duty",
+     "tie",
+     70.171,
+     -23.482,
+     -69.898
+    ],
+    [
+     "receive24",
+     "等车靠井台",
+     "duty",
+     "watch",
+     73.875,
+     -67.488,
+     -89.095
+    ]
+   ]
+  },
+  {
+   "phase": "crossing",
+   "tick": 13106,
+   "time": "18:05",
+   "posts": [
+    [
+     "west24",
+     "离窗传话",
+     "duty",
+     "watch",
+     -38.446,
+     -62.721,
+     87.731
+    ],
+    [
+     "east24",
+     "守住来路",
+     "duty",
+     "watch",
+     72.8,
+     -26.995,
+     -106.135
+    ],
+    [
+     "check24",
+     "回棚登记",
+     "duty",
+     "tie",
+     70.999,
+     -22.099,
+     -71.458
+    ],
+    [
+     "receive24",
+     "等车靠井台",
+     "duty",
+     "watch",
+     73.875,
+     -67.488,
+     -89.095
+    ]
+   ]
+  },
+  {
+   "phase": "well",
+   "tick": 14478,
+   "time": "18:20",
+   "posts": [
+    [
+     "west24",
+     "到侧门传话",
+     "duty",
+     "tie",
+     -36.081,
+     -65.029,
+     98.961
+    ],
+    [
+     "east24",
+     "守住来路",
+     "duty",
+     "watch",
+     72.8,
+     -29.248,
+     -118.911
+    ],
+    [
+     "check24",
+     "回棚登记",
+     "duty",
+     "tie",
+     74.656,
+     -26.66,
+     -78.951
+    ],
+    [
+     "receive24",
+     "逐袋核交",
+     "duty",
+     "watch",
+     73.85,
+     -67.539,
+     -89.188
+    ]
+   ]
+  }
+ ],
+ "pair": [
+  {
+   "key": "seal",
+   "initial": {
+    "tick": 12445,
+    "player": [
+     66.25,
+     -21.25,
+     1,
+     2.78
+    ],
+    "truck": [
+     67,
+     -25.2,
+     1.5707963267948966
+    ],
+    "stationary": true,
+    "posts": [
+     [
+      "west24",
+      "到侧门传话",
+      "duty",
+      "tie",
+      -36.081,
+      -65.029,
+      86.395
+     ],
+     [
+      "east24",
+      "留守来路与队尾",
+      "duty",
+      "watch",
+      72.8,
+      -26.938,
+      -105.722
+     ],
+     [
+      "check24",
+      "到车旁看封条",
+      "duty",
+      "tie",
+      69.284,
+      -23.639,
+      -71.048
+     ],
+     [
+      "receive24",
+      "等车靠井台",
+      "duty",
+      "watch",
+      73.875,
+      -67.488,
+      -89.095
+     ]
+    ]
+   },
+   "end": [
+    64.63659084502893,
+    -20.522118897994943,
+    52
+   ],
+   "responses": []
+  },
+  {
+   "key": "count",
+   "initial": {
+    "tick": 12751,
+    "player": [
+     66.25,
+     -21.25,
+     1,
+     2.78
+    ],
+    "truck": [
+     67,
+     -25.2,
+     1.5707963267948966
+    ],
+    "stationary": true,
+    "posts": [
+     [
+      "west24",
+      "回桥房",
+      "duty",
+      "watch",
+      -36.08,
+      -62.776,
+      87.965
+     ],
+     [
+      "east24",
+      "留守来路与队尾",
+      "duty",
+      "watch",
+      72.8,
+      -26.938,
+      -106.308
+     ],
+     [
+      "check24",
+      "绕到车尾点袋",
+      "duty",
+      "watch",
+      69.222,
+      -22.175,
+      -71.455
+     ],
+     [
+      "receive24",
+      "等车靠井台",
+      "duty",
+      "watch",
+      73.875,
+      -67.488,
+      -89.095
+     ]
+    ]
+   },
+   "end": [
+    64.9431385844737,
+    -20.660416307375904,
+    8.745666666666647
+   ],
+   "responses": [
+    {
+     "tick": 12757,
+     "time": 1081.7444444444445,
+     "type": "notice",
+     "detail": "check24"
+    },
+    {
+     "tick": 12774,
+     "time": 1081.9333333333334,
+     "type": "confirm",
+     "detail": "check24"
+    },
+    {
+     "tick": 12800,
+     "time": 1082.2222222222222,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 12800,
+     "time": 1082.2222222222222,
+     "type": "hurt",
+     "detail": {
+      "hp": 29,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 12847,
+     "time": 1082.7444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 12847,
+     "time": 1082.7444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    }
+   ]
+  }
+ ]
+}

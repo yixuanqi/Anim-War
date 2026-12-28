@@ -1,0 +1,9 @@
+B {
+  terrain: { frames: 2067, failed: 0 },
+  matrix: { frames: 118512, failed: 0 },
+  world: { frames: 145500, failed: 0 },
+  GSAP: { frames: 1326, failed: 0 },
+  input: { frames: 1200, failed: 17 },
+  stress: { frames: 5280, failed: 0 }
+} 12125 bad: 17
+hand.snap 23 0.453266 hero 往返翻窗 134 { hero: 23 }

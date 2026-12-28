@@ -1,0 +1,60 @@
+{
+ "sha256": "9601e1175bc34a65d6cc820796e380c65f061159c61dc6c62ec6ecf67e626bc2",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": 7,
+ "checks": [
+  {
+   "name": "workshop is observation only",
+   "ok": false,
+   "value": ""
+  },
+  {
+   "name": "fruit vertex colors",
+   "ok": false,
+   "value": []
+  },
+  {
+   "name": "fruit still collected",
+   "ok": true
+  },
+  {
+   "name": "real crate blocks",
+   "ok": true,
+   "value": [
+    "「过河，到白石教堂。」……这是最后的口令。",
+    "枪口受阻 · 离果箱太近了"
+   ]
+  },
+  {
+   "name": "no next-shot prediction in cooldown",
+   "ok": false,
+   "value": [
+    "一人倒下了",
+    "枪口受阻 · 离果箱太近了"
+   ]
+  },
+  {
+   "name": "next shot clearly distinguished",
+   "ok": false,
+   "value": [
+    "一人倒下了",
+    "枪口受阻 · 离果箱太近了"
+   ]
+  },
+  {
+   "name": "blocked outcome only once",
+   "ok": true,
+   "value": [
+    "枪口受阻 · 离果箱太近了",
+    ""
+   ]
+  }
+ ],
+ "failures": [
+  "workshop is observation only",
+  "fruit vertex colors",
+  "no next-shot prediction in cooldown",
+  "next shot clearly distinguished"
+ ]
+}

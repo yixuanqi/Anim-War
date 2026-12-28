@@ -1,0 +1,379 @@
+{
+ "sha256": "a362f92f1491ca2e55e12e3936c17956f5fcc23e85c4c1030a957e372e9137d3",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": [
+  [
+   "ten restarts",
+   true
+  ],
+  [
+   "crest optical lines to both standards and spire",
+   true
+  ],
+  [
+   "no offer without identity",
+   true
+  ],
+  [
+   "real offer",
+   true
+  ],
+  [
+   "give once",
+   true
+  ],
+  [
+   "saw cup",
+   true
+  ],
+  [
+   "memory belongs to witness",
+   true
+  ],
+  [
+   "no memory for bypass",
+   true
+  ],
+  [
+   "1200 simulation seconds",
+   true
+  ],
+  [
+   "late save",
+   true
+  ],
+  [
+   "corrupt newest recovers same run",
+   true
+  ],
+  [
+   "both corrupt never wipe originals",
+   true
+  ],
+  [
+   "after midnight record",
+   true
+  ],
+  [
+   "resume after midnight",
+   true
+  ]
+ ],
+ "rows": [
+  {
+   "name": "ten restarts",
+   "ok": true,
+   "detail": [
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ],
+    [
+     60,
+     400,
+     22,
+     12,
+     101,
+     551,
+     61
+    ]
+   ]
+  },
+  {
+   "name": "crest optical lines to both standards and spire",
+   "ok": true,
+   "detail": [
+    {
+     "x": -55,
+     "z": -11,
+     "occlusion": [
+      "post",
+      "post",
+      ""
+     ]
+    },
+    {
+     "x": -52,
+     "z": -11,
+     "occlusion": [
+      "board",
+      "post",
+      ""
+     ]
+    },
+    {
+     "x": -58,
+     "z": -8,
+     "occlusion": [
+      "post",
+      "post",
+      ""
+     ]
+    },
+    {
+     "x": -56,
+     "z": -13,
+     "occlusion": [
+      "post",
+      "post",
+      ""
+     ]
+    },
+    {
+     "x": -50,
+     "z": -14,
+     "occlusion": [
+      "post",
+      "post",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "no offer without identity",
+   "ok": true
+  },
+  {
+   "name": "real offer",
+   "ok": true
+  },
+  {
+   "name": "give once",
+   "ok": true
+  },
+  {
+   "name": "saw cup",
+   "ok": true
+  },
+  {
+   "name": "memory belongs to witness",
+   "ok": true,
+   "detail": "水壶碰在腰上。我又想起那个喂水的狼兵。"
+  },
+  {
+   "name": "no memory for bypass",
+   "ok": true
+  },
+  {
+   "name": "1200 simulation seconds",
+   "ok": true,
+   "detail": [
+    [
+     3600,
+     402,
+     22,
+     12,
+     101,
+     551,
+     50,
+     52,
+     980
+    ],
+    [
+     7200,
+     403,
+     22,
+     12,
+     101,
+     551,
+     49,
+     52,
+     1020
+    ],
+    [
+     10800,
+     405,
+     22,
+     12,
+     101,
+     551,
+     49,
+     52,
+     1060
+    ],
+    [
+     14400,
+     405,
+     22,
+     12,
+     101,
+     551,
+     49,
+     52,
+     1100
+    ],
+    [
+     18000,
+     406,
+     22,
+     12,
+     102,
+     551,
+     49,
+     52,
+     1140
+    ],
+    [
+     21600,
+     407,
+     22,
+     12,
+     102,
+     551,
+     30,
+     52,
+     1180
+    ],
+    [
+     25200,
+     407,
+     22,
+     12,
+     102,
+     551,
+     30,
+     52,
+     1220
+    ],
+    [
+     28800,
+     407,
+     22,
+     12,
+     102,
+     551,
+     30,
+     52,
+     1260
+    ],
+    [
+     32400,
+     411,
+     22,
+     12,
+     102,
+     551,
+     30,
+     52,
+     1300
+    ],
+    [
+     36000,
+     411,
+     22,
+     12,
+     102,
+     551,
+     22,
+     52,
+     1340
+    ]
+   ]
+  },
+  {
+   "name": "late save",
+   "ok": true
+  },
+  {
+   "name": "corrupt newest recovers same run",
+   "ok": true,
+   "detail": 35640
+  },
+  {
+   "name": "both corrupt never wipe originals",
+   "ok": true
+  },
+  {
+   "name": "after midnight record",
+   "ok": true,
+   "detail": {
+    "at": "00:12",
+    "tick": 46100
+   }
+  },
+  {
+   "name": "resume after midnight",
+   "ok": true
+  }
+ ],
+ "failures": []
+}

@@ -1,0 +1,38 @@
+early bank 1481 15:56 -43.7 -37.86 52 72.09 false open  false
+early north 2730 16:10 1.95 -73.94 52 59.13 false open  false
+early church 2730 16:10 1.95 -73.94 52 59.13 false open pause false
+early back 20264 19:25 -43.69 -55.14 52 91.75 false broken  false
+early blocked 20433 19:27 -43.69 -50.17 52 91.74 false broken  true
+early retreat 20826 19:31 -43.3 -64.84 52 87.42 false broken  false
+replan bank 28248 20:53 -43.7 -37.86 39.9 95.76 false broken  false
+replan blocked 28391 20:55 -43.7 -41.85 39.9 96.05 false broken  true
+replan retreat 28869 21:00 -48.9 -28.94 39.9 92.92 false broken  false
+replan cross 29163 21:04 -44 -45.89 39.9 71.67 true broken  false
+replan north 29563 21:08 -43.09 -67.96 19.89 46.91 true broken  false
+replan cover 29881 21:12 -30.12 -71.7 16.5 47.62 true broken  false
+replan church 30231 21:15 1.91 -73.9 16.5 42.83 true broken pause false
+ford fromBank 27925 20:50 -48.92 -28.95 39.9 99.99 false broken  false
+ford choice 28160 20:52 -48.92 -28.95 39.9 99.97 false broken  false
+ford cross 28453 20:56 -44 -45.89 39.9 78.51 true broken  false
+ford north 28842 21:00 -43.11 -67.95 39.9 53.89 true broken  false
+ford church 29348 21:06 1.94 -73.94 39.9 46.97 true broken pause false
+wetEast fromBank 27925 20:50 -48.92 -28.95 39.9 99.99 false broken  false
+wetEast choice 28160 20:52 -49 -29.12 39.9 98.5 true broken  false
+wetEast east 29988 21:13 65.97 -31.15 39.9 69.99 false broken  false
+wetEast yield 30273 21:16 64.23 -40.8 39.9 66.85 false broken  false
+wetEast cross 30408 21:17 64.12 -45.84 39.9 65.37 false broken  false
+wetEast north 30772 21:21 66 -67.9 39.9 64.96 false broken  false
+wetEast church 31458 21:29 2.1 -73.93 39.9 67.24 false broken pause false
+wetFord fromBank 27925 20:50 -48.92 -28.95 39.9 99.99 false broken  false
+wetFord choice 28160 20:52 -49 -29.12 39.9 98.5 true broken  false
+wetFord cross 28452 20:56 -44 -45.89 39.9 75.51 true broken  false
+wetFord north 28841 21:00 -43.11 -67.95 39.9 50.89 true broken  false
+wetFord church 29347 21:06 1.94 -73.94 39.9 43.97 true broken pause false
+east fromBank 27925 20:50 -48.92 -28.95 39.9 99.99 false broken  false
+east choice 28160 20:52 -48.92 -28.95 39.9 99.97 false broken  false
+east east 29986 21:13 65.98 -31.15 39.9 91.05 false broken  false
+east yield 30270 21:16 64.23 -40.81 39.9 87.93 false broken  false
+east cross 30405 21:17 64.12 -45.85 39.9 86.44 false broken  false
+east north 30769 21:21 66 -67.91 39.9 86.2 false broken  false
+east church 31455 21:29 2.1 -73.93 39.9 88.48 false broken pause false
+[]

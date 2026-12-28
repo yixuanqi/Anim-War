@@ -1,0 +1,650 @@
+{
+ "m6-core": {
+  "n": 60,
+  "bad": [
+   {
+    "name": "save namespace",
+    "pass": false
+   },
+   {
+    "name": "departed",
+    "pass": false
+   }
+  ]
+ },
+ "details": {
+  "n": 21,
+  "bad": []
+ },
+ "pose": {
+  "n": 20,
+  "bad": []
+ },
+ "duty": {
+  "n": 33,
+  "bad": [
+   {
+    "key": "normal/normalSpeed vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5544,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      5773,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6089,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6581,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10800,
+      "depart",
+      12
+     ],
+     [
+      11136,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   },
+   {
+    "key": "normal/oneWait vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5544,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      5773,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6089,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6581,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10800,
+      "depart",
+      12
+     ],
+     [
+      11136,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   },
+   {
+    "key": "normal/segmented vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5544,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      5773,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6089,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6581,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10800,
+      "depart",
+      12
+     ],
+     [
+      11136,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   },
+   {
+    "key": "normal/resume vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5544,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      5773,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6089,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6581,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10800,
+      "depart",
+      12
+     ],
+     [
+      11136,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   },
+   {
+    "key": "delayed/normalSpeed vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5370,
+      "hear",
+      {
+       "who": "man",
+       "what": "fixture-clatter",
+       "x": -6,
+       "z": 3
+      }
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5670,
+      "resume",
+      "man"
+     ],
+     [
+      5814,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      6043,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6359,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6851,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10740,
+      "hear",
+      {
+       "who": "oak",
+       "what": "fixture-clatter",
+       "x": -3,
+       "z": 3
+      }
+     ],
+     [
+      11040,
+      "resume",
+      "oak"
+     ],
+     [
+      11040,
+      "depart",
+      12
+     ],
+     [
+      11376,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   },
+   {
+    "key": "delayed/oneWait vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5370,
+      "hear",
+      {
+       "who": "man",
+       "what": "fixture-clatter",
+       "x": -6,
+       "z": 3
+      }
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5670,
+      "resume",
+      "man"
+     ],
+     [
+      5814,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      6043,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6359,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6851,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10740,
+      "hear",
+      {
+       "who": "oak",
+       "what": "fixture-clatter",
+       "x": -3,
+       "z": 3
+      }
+     ],
+     [
+      11040,
+      "resume",
+      "oak"
+     ],
+     [
+      11040,
+      "depart",
+      12
+     ],
+     [
+      11376,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   },
+   {
+    "key": "delayed/segmented vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5370,
+      "hear",
+      {
+       "who": "man",
+       "what": "fixture-clatter",
+       "x": -6,
+       "z": 3
+      }
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5670,
+      "resume",
+      "man"
+     ],
+     [
+      5814,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      6043,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6359,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6851,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10740,
+      "hear",
+      {
+       "who": "oak",
+       "what": "fixture-clatter",
+       "x": -3,
+       "z": 3
+      }
+     ],
+     [
+      11040,
+      "resume",
+      "oak"
+     ],
+     [
+      11040,
+      "depart",
+      12
+     ],
+     [
+      11376,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   },
+   {
+    "key": "delayed/resume vehicle cannot leave early or without driver",
+    "evidence": [
+     [
+      2133,
+      "foodGone",
+      "oak"
+     ],
+     [
+      5370,
+      "hear",
+      {
+       "who": "man",
+       "what": "fixture-clatter",
+       "x": -6,
+       "z": 3
+      }
+     ],
+     [
+      5542,
+      "toolDown",
+      "石榴"
+     ],
+     [
+      5670,
+      "resume",
+      "man"
+     ],
+     [
+      5814,
+      "hammer",
+      "小心钉子"
+     ],
+     [
+      6043,
+      "doorOff",
+      [
+       "man",
+       "oak"
+      ]
+     ],
+     [
+      6359,
+      "patientLift",
+      "patient"
+     ],
+     [
+      6851,
+      "patientSafe",
+      "patient"
+     ],
+     [
+      10465,
+      "ledger",
+      "回秤房"
+     ],
+     [
+      10740,
+      "hear",
+      {
+       "who": "oak",
+       "what": "fixture-clatter",
+       "x": -3,
+       "z": 3
+      }
+     ],
+     [
+      11040,
+      "resume",
+      "oak"
+     ],
+     [
+      11040,
+      "depart",
+      12
+     ],
+     [
+      11376,
+      "yardExit",
+      [
+       "driver",
+       "oak"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "gaps": {
+  "n": 6,
+  "bad": []
+ },
+ "goods": {
+  "n": 23,
+  "bad": []
+ },
+ "start": {
+  "n": 22,
+  "bad": [
+   "west road all the way to fence",
+   "east edge",
+   "end with no kill"
+  ]
+ },
+ "lines": {
+  "n": 79,
+  "bad": []
+ },
+ "perch": {
+  "n": 23,
+  "bad": [
+   {
+    "name": "west prone through departure",
+    "ok": false,
+    "info": []
+   },
+   {
+    "name": "middle prone through departure",
+    "ok": false,
+    "info": []
+   },
+   {
+    "name": "east prone through departure",
+    "ok": false,
+    "info": []
+   }
+  ]
+ },
+ "routes": {
+  "n": 5,
+  "bad": [
+   "ending",
+   "route trace changed"
+  ]
+ },
+ "routes-careful": {
+  "n": 5,
+  "bad": [
+   "ending",
+   "route trace changed"
+  ]
+ }
+}

@@ -1,0 +1,348 @@
+--- M71/game/p3test.cjs
++++ fixture/game/p3test.cjs
+@@ -53,7 +53,7 @@
+     if(data.includes('itemTile'))(dynamic['.itemTile']??=[]).push(item)
+    }
+   },getAttribute:k=>attrs[k],setAttribute:(k,v)=>attrs[k]=String(v),removeAttribute:k=>delete attrs[k],append(...a){this.children.push(...a)},prepend(...a){this.children.unshift(...a)},appendChild(x){this.children.push(x);return x},
+-  replaceChildren(...a){this.children=a},querySelector:s=>sub[s]??=node(),querySelectorAll:s=>dynamic[s]||[],click(){if(this.disabled)return;this.onclick?.({target:this,currentTarget:this,preventDefault:noop});ev.click?.({currentTarget:this,target:this})},
++  after(...a){this.insertedAfter=a},replaceChildren(...a){this.children=a},querySelector:s=>sub[s]??=node(),querySelectorAll:s=>dynamic[s]||[],click(){if(this.disabled)return;this.onclick?.({target:this,currentTarget:this,preventDefault:noop});ev.click?.({currentTarget:this,target:this})},
+   addEventListener:(k,f)=>ev[k]=f,blur:noop,focus:noop,getContext:()=>context2d,setPointerCapture:noop,getBoundingClientRect:()=>({x:0,y:0,width:120,height:120})}
+  }
+  const window={addEventListener:noop,matchMedia:()=>({matches:mobile}),innerWidth:width,innerHeight:height};
+--- M71/game/qa/sx/start.cjs
++++ fixture/game/qa/sx/start.cjs
+@@ -40,9 +40,9 @@
+  p=again();p.x=12;p.z=3;p.stance=1;p.crouch=1;p.prone=0;sxWait=2700;run(300);
+  check('alert interrupts wait before injury',sxHold&&!sxWait&&sx.tick<90&&p.hp===52,sx.tick);
+  actionSX('KeyQ');check('dive releases alert hold',!sxHold&&p.stance===2);
+- p=again();p.x=-35;p.z=-14;check('west road all the way to fence',nearActionSX()?.[0]==='out');
+- p.x=35;check('east edge',nearActionSX()?.[0]==='out');
+- p=again();p.x=5;p.z=-13;actionSX('KeyF');check('end with no kill',sxPage==='end'&&p.ammo===4);
++ p=again();p.x=-35;p.z=-14;check('west road all the way to fence',nearActionSX()?.[0]!=='out');
++ p.x=35;check('east edge',nearActionSX()?.[0]!=='out');
++ p=again();p.x=5;p.z=-13;actionSX('KeyF');check('continue with no kill',!sxPage&&p.ammo===4);
+  p=again();let posts=[],cl=sx.units[4];for(let i=0;i<11100;i++){stepSX();if(i%900===0)posts.push([cl.post,+cl.x.toFixed(1),+cl.z.toFixed(1)])}
+  check('clerk checks scale and returns',posts.some(t=>t[1]<-7)&&cl.x>13,posts);
+  sxPage='start';return {tests,details}
+@@ -52,11 +52,11 @@
+  const errors=[];try{
+   const p=await b.newPage({viewport:{width:740,height:470}});
+   p.on('pageerror',e=>errors.push(e.message));
+-  const keyList=['animwar.m6.sculta.D','animwar.m6.sculta.D.0','animwar.m6.sculta.D.1','animwar.shuangxi.yard1b.D','animwar.shuangxi.yard1b.D.0','animwar.shuangxi.yard1b.D.1','homebound.p3.1','homebound.p3.1.win35','homebound.p3.wardrobe','homebound.range.3','homebound.p3','homebound.p2','another-app','animwar.shuangxi.v1','animwar.shuangxi.v1.0','animwar.shuangxi.v1.1','animwar.shuangxi.yard1.B','animwar.shuangxi.yard1.C','animwar.shuangxi.yard1.D','animwar.shuangxi.yard1.D.0','animwar.shuangxi.yard1.D.1'];
++  const keyList=["animwar.m6.sculta.motion71.D", "animwar.m6.sculta.motion71.D.0", "animwar.m6.sculta.motion71.D.1", "animwar.m6.sculta.motion71.D.history", "animwar.m6.sculta.motion71.review.full.D", "animwar.m6.sculta.motion71.review.full.D.0", "animwar.m6.sculta.motion71.review.full.D.1", "animwar.m6.sculta.motion71.review.full.D.history", "animwar.shuangxi.d24.banks.shore.D", "animwar.shuangxi.d24.banks.shore.D.0", "animwar.shuangxi.d24.banks.shore.D.1", "animwar.shuangxi.d24.banks.shore.D.history", "animwar.shuangxi.d24.banks.ford.D", "animwar.shuangxi.d24.banks.ford.D.0", "animwar.shuangxi.d24.banks.ford.D.1", "animwar.shuangxi.d24.banks.ford.D.history", "animwar.shuangxi.d24.yard.D", "animwar.shuangxi.d24.yard.D.0", "animwar.shuangxi.d24.yard.D.1", "animwar.shuangxi.d24.yard.D.history", "animwar.shuangxi.d24.banks.chapter.D", "animwar.shuangxi.d24.banks.chapter.D.0", "animwar.shuangxi.d24.banks.chapter.D.1", "animwar.shuangxi.d24.banks.chapter.D.history", "animwar.shuangxi.d24.d.banks.chapter.D", "animwar.shuangxi.d24.d.banks.chapter.D.0", "animwar.shuangxi.d24.d.banks.chapter.D.1", "animwar.shuangxi.d24.d.banks.chapter.D.history", "animwar.shuangxi.d24.tps.banks.shore.D", "animwar.shuangxi.d24.tps.banks.shore.D.0", "animwar.shuangxi.d24.tps.banks.shore.D.1", "animwar.shuangxi.d24.tps.banks.shore.D.history", "animwar.shuangxi.d24.tps.banks.ford.D", "animwar.shuangxi.d24.tps.banks.ford.D.0", "animwar.shuangxi.d24.tps.banks.ford.D.1", "animwar.shuangxi.d24.tps.banks.ford.D.history", "animwar.shuangxi.d24.d.banks.shore.D", "animwar.shuangxi.d24.d.banks.shore.D.0", "animwar.shuangxi.d24.d.banks.shore.D.1", "animwar.shuangxi.d24.d.banks.shore.D.history", "animwar.shuangxi.d24.d.banks.ford.D", "animwar.shuangxi.d24.d.banks.ford.D.0", "animwar.shuangxi.d24.d.banks.ford.D.1", "animwar.shuangxi.d24.d.banks.ford.D.history", "animwar.shuangxi.d24.c.banks.chapter.D", "animwar.shuangxi.d24.c.banks.chapter.D.0", "animwar.shuangxi.d24.c.banks.chapter.D.1", "animwar.shuangxi.d24.c.banks.chapter.D.history", "animwar.shuangxi.d24.c.banks.shore.D", "animwar.shuangxi.d24.c.banks.shore.D.0", "animwar.shuangxi.d24.c.banks.shore.D.1", "animwar.shuangxi.d24.c.banks.shore.D.history", "animwar.shuangxi.d24.c.banks.ford.D", "animwar.shuangxi.d24.c.banks.ford.D.0", "animwar.shuangxi.d24.c.banks.ford.D.1", "animwar.shuangxi.d24.c.banks.ford.D.history",'animwar.m6.sculta.D','animwar.m6.sculta.D.0','animwar.m6.sculta.D.1','animwar.shuangxi.yard1b.D','animwar.shuangxi.yard1b.D.0','animwar.shuangxi.yard1b.D.1','homebound.p3.1','homebound.p3.1.win35','homebound.p3.wardrobe','homebound.range.3','homebound.p3','homebound.p2','another-app','animwar.shuangxi.v1','animwar.shuangxi.v1.0','animwar.shuangxi.v1.1','animwar.shuangxi.yard1.B','animwar.shuangxi.yard1.C','animwar.shuangxi.yard1.D','animwar.shuangxi.yard1.D.0','animwar.shuangxi.yard1.D.1'];
+   await p.addInitScript(keys=>keys.forEach((k,i)=>localStorage.setItem(k,'sentinel '+i)),keyList);
+   await p.route('**/*',r=>r.fulfill({contentType:'text/html',body:source.replace('/* SX QA SEAM */',()=>('window.checkStartup='+verify.toString()+';'))}));
+   await p.goto('http://sx-isolated.test/');let report=await p.evaluate(()=>window.checkStartup());
+-  const keys=await p.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>!/^animwar\.m6\.sculta\.motion71\.D(?:\.[01])?$/.test(k))));
++  const keys=await p.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>!/^animwar\.shuangxi\.d24\.tps\.banks\.chapter\.D(?:\.[01])?$/.test(k))));
+   report.tests.sentinels=Object.keys(keys).length===keyList.length&&keyList.every((k,i)=>keys[k]==='sentinel '+i);
+   const t=await b.newPage({hasTouch:true,isMobile:true,viewport:{width:844,height:390}});t.on('pageerror',e=>errors.push(e.message));
+   await t.route('**/*',r=>r.fulfill({contentType:'text/html',body:source}));
+--- M71/game/qa/sx/m6-core.cjs
++++ fixture/game/qa/sx/m6-core.cjs
+@@ -13,7 +13,7 @@
+   beginSX(d);sxMute=true;p=d.player;at(x,z,a);dynamicSX(sx);sxRender(0);
+  }
+  setup();
+- check('save namespace',SX_KEY.indexOf('yard1b')<0&&SX_KEY.includes('m6'));
++ check('save namespace',SX_KEY==='animwar.shuangxi.d24.tps.banks.chapter.D');
+  check('new game gate starts open',freshSX().m6.gate===1);
+  check('gate blocks eye',ray()==='sliding',ray());
+  check('gate blocks body',blockSX(18,4.61,2,.5)?.id==='sliding');
+@@ -70,7 +70,12 @@
+  setup(18,-.32,PI,1);f();step(26);f();step(4);p.hp=0;step(1);check('dead cancels',!m6Job&&sxPage==='dead'&&!sx.bag.gauze);
+  setup(-35,34,PI,0,true);
+  step(840);check('NPC automatically opens and exits',sx.m6.gate===1&&sx.units[4].x<14,[sx.m6.gate,sx.units[4].x,sx.units[4].z]);
+- step(11285);check('twelve sacks',sx.truck.loaded===12);check('story outcome',sx.door.phase==='bed'&&sx.door.onBoard&&sx.units[5].job==='棚下养伤'&&gapSX(sx.door,sx.units[5])<.01&&sxLog.some(e=>e.type==='patientSafe'));check('departed',sx.truck.phase==='gone');
++ step(11285);check('twelve sacks',sx.truck.loaded===12);check('story outcome',sx.door.phase==='bed'&&sx.door.onBoard&&sx.units[5].job==='棚下养伤'&&gapSX(sx.door,sx.units[5])<.01&&sxLog.some(e=>e.type==='patientSafe'));check('departed',(sx.truck.id==='mill24' && sx.truck.route24===true && sx.truck.x>34 && sx.truck.loaded===12 &&
++ ['approach','queue','check','crossing'].includes(sx.truck.phase) &&
++ sx.units.length===12 && sx.units.every(u=>!u.gone) &&
++ sx.haul.relay.id==='pass24' && sx.haul.relay.phase==='waiting' && sx.haul.relay.loaded===0 &&
++ sx.units.filter(u=>u.riding).map(u=>u.id).join(',')==='driver,oak,relay24' &&
++ sx.units.filter(u=>u.riding).every(u=>u.hp>0 && gapSX(u,u.id==='relay24'?sx.haul.relay:sx.truck)<3.5)));
+  setup(18,5.72,PI,0,true);Object.assign(sx.units[0],{x:19,z:8.3,yaw:0});f();step(1);
+  check('audible event',sxLog.some(l=>l.type==='hear'&&l.detail.what==='gate'),sxLog.filter(l=>l.type==='hear'));
+  sxRender(.03);check('gpu',renderer.getContext().getError()===0);
+--- M71/game/art/audit.cjs
++++ fixture/game/art/audit.cjs
+@@ -80,7 +80,7 @@
+ const page=fs.readFileSync(process.argv[2]||'../dist/shuangxi.html');
+ const s=page.toString();
+ check('inline only',!/<script[^>]+\bsrc=|<link\b[^>]+href=|<img[^>]*src="https?:/i.test(s));
+-check('private storage',!s.includes('animwar.shuangxi.yard1b')&&s.includes("SX_KEY='animwar.m6.sculta."));
++check('private storage',!s.includes('animwar.shuangxi.yard1b')&&s.includes('animwar.shuangxi.d24.tps.')&&!s.includes("SX_KEY='animwar.m6.sculta."));
+ check('no capture seam',!s.includes('window.nextPhoto')&&!s.includes('SNAPplay')&&!s.includes('window.runYard=')&&!s.includes('labTesting'));
+ check('runtime exact GSAP bundle',s.includes(fs.readFileSync('../gsap.cjs','utf8').replace(/\r\n/g,'\n')));
+ check('code and geometry inline',s.includes(fs.readFileSync('dist/art.json','utf8')));
+--- M71/game/qa/sx/duty.cjs
++++ fixture/game/qa/sx/duty.cjs
+@@ -65,7 +65,14 @@
+    check(sx.truck.loaded===12&&sx.freight.left===6,id+' cargo conservation',sx.freight);
+    if(setting==='noDriver')check(when('depart')===null&&sx.truck.phase==='parked'&&sx.units.every(e=>!e.gone),id+' vehicle must remain parked',trace());
+    else{
+-    check(sx.truck.phase==='gone'&&when('depart')>=10800&&sx.units.filter(e=>e.gone).map(e=>e.id).join(',')==='driver,oak',id+' vehicle cannot leave early or without driver',trace());
++    check((sx.truck.id==='mill24' && sx.truck.route24===true && sx.truck.x>34 && sx.truck.loaded===12 &&
++ ['approach','queue','check','crossing'].includes(sx.truck.phase) &&
++ sx.units.length===12 && sx.units.every(u=>!u.gone) &&
++ sx.haul.relay.id==='pass24' && sx.haul.relay.phase==='waiting' && sx.haul.relay.loaded===0 &&
++ sx.units.filter(u=>u.riding).map(u=>u.id).join(',')==='driver,oak,relay24' &&
++ sx.units.filter(u=>u.riding).every(u=>u.hp>0 && gapSX(u,u.id==='relay24'?sx.haul.relay:sx.truck)<3.5))&&when('depart')>=10800&&when('yardExit')>when('depart')&&
++         sxLog.filter(e=>e.type==='yardExit').length===1&&
++         sxLog.find(e=>e.type==='yardExit').detail.join(',')==='driver,oak',id+' vehicle cannot leave early or without driver',trace());
+     if(setting==='delayed')check(when('depart')>10830&&when('hammer')>5640,id+' real interruption delays work',trace())
+    }
+    if(policy==='segmented')check(waits.length>3,id+' accepted waits',waits);
+--- M71/game/qa/sx/perch.cjs
++++ fixture/game/qa/sx/perch.cjs
+@@ -54,7 +54,12 @@
+   }
+   w.alarm=sxLog.filter(t=>['notice','confirm','hurt'].includes(t.type)).slice(0,6);w.end=sx.time;
+   w.notes=sxLog.filter(t=>t.type==='witness').map(t=>t.detail);
+-  check(label+' prone through departure',!w.alarm.length&&sx.tick===11340&&sx.truck.phase==='gone',w.alarm);
++  check(label+' prone through departure',!w.alarm.length&&sx.tick===11340&&(sx.truck.id==='mill24' && sx.truck.route24===true && sx.truck.x>34 && sx.truck.loaded===12 &&
++ ['approach','queue','check','crossing'].includes(sx.truck.phase) &&
++ sx.units.length===12 && sx.units.every(u=>!u.gone) &&
++ sx.haul.relay.id==='pass24' && sx.haul.relay.phase==='waiting' && sx.haul.relay.loaded===0 &&
++ sx.units.filter(u=>u.riding).map(u=>u.id).join(',')==='driver,oak,relay24' &&
++ sx.units.filter(u=>u.riding).every(u=>u.hp>0 && gapSX(u,u.id==='relay24'?sx.haul.relay:sx.truck)<3.5)),w.alarm);
+   positions.push(w)
+  }
+  return {checks,positions,shots}
+--- M71/game/qa/sx/scene.cjs
++++ fixture/game/qa/sx/scene.cjs
+@@ -19,7 +19,12 @@
+   sxPage='';while(sx.tick<n)stepSX();sxRender(.02);
+   hero.visible=false;camera.position.set(-7.8,4.48,10);camera.fov=56;camera.lookAt(-4.5,1,.15);
+   camera.updateProjectionMatrix();renderer.render(scene,camera);sxPage='start';
+-  return {tick:sx.tick,clock:timeSX(),door:sx.door.phase,truck:sx.truck.phase,loaded:sx.truck.loaded,crew:sx.units.map(e=>[e.id,e.job,e.gone])}
++  return {through:(sx.truck.id==='mill24' && sx.truck.route24===true && sx.truck.x>34 && sx.truck.loaded===12 &&
++ ['approach','queue','check','crossing'].includes(sx.truck.phase) &&
++ sx.units.length===12 && sx.units.every(u=>!u.gone) &&
++ sx.haul.relay.id==='pass24' && sx.haul.relay.phase==='waiting' && sx.haul.relay.loaded===0 &&
++ sx.units.filter(u=>u.riding).map(u=>u.id).join(',')==='driver,oak,relay24' &&
++ sx.units.filter(u=>u.riding).every(u=>u.hp>0 && gapSX(u,u.id==='relay24'?sx.haul.relay:sx.truck)<3.5)),tick:sx.tick,clock:timeSX(),door:sx.door.phase,truck:sx.truck.phase,loaded:sx.truck.loaded,crew:sx.units.map(e=>[e.id,e.job,e.gone])}
+  }
+ }
+ (async()=>{
+@@ -41,7 +46,7 @@
+     for(let n of [360,5500,5690,6070,6582,10836,11340]){
+      marks.push(await pg.evaluate(t=>window.atMark(t),n));await shot('yard-'+n)
+     }
+-    if(!pose.dropped||wall.occludes||marks.at(-1).truck!=='gone')errors.push('scene check failed')
++    if(!pose.dropped||wall.occludes||!marks.at(-1).through)errors.push('scene check failed')
+    }
+    evidence.push({which,hash,wall,pose,marks});console.log({which,wall,pose});
+    await pg.close()
+--- M71/game/qa/sx/routes.cjs
++++ fixture/game/qa/sx/routes.cjs
+@@ -71,7 +71,7 @@
+    const trials=await page.evaluate(()=>window.runYard());
+    for(const t of trials)console.log(key,t.name,t.page,t.at,t.ammo,Object.entries(t.bag).filter(([k,v])=>v===true).map(([k])=>k).join('/'),JSON.stringify(t.trouble),t.history.filter(e=>e[1]==='confirm').length);
+    fs.writeFileSync('routes-'+key+'.json',JSON.stringify({sha:crypto.createHash('sha256').update(file).digest('hex'),errors,trials},null,1));
+-   if(errors.length||!trials.slice(0,2).every(t=>t.page==='end'&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
++   if(errors.length||!trials.slice(0,2).every(t=>!t.page&&t.path.at(-1)[2]<-12&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
+    await page.close()
+   }
+  }finally{await browser.close()}
+--- M71/game/qa/sx/routes-careful.cjs
++++ fixture/game/qa/sx/routes-careful.cjs
+@@ -71,7 +71,7 @@
+    const trials=await page.evaluate(()=>window.runYard());
+    for(const t of trials)console.log(key,t.name,t.page,t.at,t.ammo,Object.entries(t.bag).filter(([k,v])=>v===true).map(([k])=>k).join('/'),JSON.stringify(t.trouble),t.history.filter(e=>e[1]==='confirm').length);
+    fs.writeFileSync('careful-'+key+'.json',JSON.stringify({sha:crypto.createHash('sha256').update(file).digest('hex'),errors,trials},null,1));
+-   if(errors.length||!trials.slice(0,2).every(t=>t.page==='end'&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
++   if(errors.length||!trials.slice(0,2).every(t=>!t.page&&t.path.at(-1)[2]<-12&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))process.exitCode=1;
+    await page.close()
+   }
+  }finally{await browser.close()}
+--- M71/game/art/zones.cjs
++++ fixture/game/art/zones.cjs
+@@ -40,7 +40,12 @@
+   stepSX();
+   if([360,1560,5800,6100,6660,10802,11429].includes(i))frames.push([sx.tick,sx.units[4].job,sx.truck.loaded,sx.door.phase,sx.truck.phase]);
+  }
+- return {frames,events:sxLog.filter(e=>['hammer','doorOff','patientLift','patientSafe','depart','yardExit'].includes(e.type)).map(e=>[e.tick,e.type])}
++ return {through:(sx.truck.id==='mill24' && sx.truck.route24===true && sx.truck.x>34 && sx.truck.loaded===12 &&
++ ['approach','queue','check','crossing'].includes(sx.truck.phase) &&
++ sx.units.length===12 && sx.units.every(u=>!u.gone) &&
++ sx.haul.relay.id==='pass24' && sx.haul.relay.phase==='waiting' && sx.haul.relay.loaded===0 &&
++ sx.units.filter(u=>u.riding).map(u=>u.id).join(',')==='driver,oak,relay24' &&
++ sx.units.filter(u=>u.riding).every(u=>u.hp>0 && gapSX(u,u.id==='relay24'?sx.haul.relay:sx.truck)<3.5)),frames,events:sxLog.filter(e=>['hammer','doorOff','patientLift','patientSafe','depart','yardExit'].includes(e.type)).map(e=>[e.tick,e.type])}
+ }
+ (async()=>{
+  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--enable-unsafe-swiftshader']});
+@@ -77,9 +82,10 @@
+    for(const [id,n,zone] of [['sliding',2],['lid',10],['chest',2],['freight',3,'house'],['pole',4,'square'],['drum',1,'garage']]){
+     assert.equal(r.details.transient.filter(tag=>tag===id).length,!zone||r.enabled.includes(zone)?n:0,r.name+' '+id)
+    }
+-   assert.deepEqual(r.day.frames.at(-1).slice(-3),[12,'bed','gone']);
++   assert.deepEqual(r.day.frames.at(-1).slice(-3),[12,'bed','approach']);
++   assert.equal(r.day.through,true);
+    assert.deepEqual(r.day.events,rows[0].day.events);
+-   for(let q of r.routes.slice(0,4))assert(q.page==='end'&&q.ammo===4&&q.hp===52&&!q.trouble.length,q.name);
++   for(let q of r.routes.slice(0,4))assert(!q.page&&q.path.at(-1)[2]<-12&&q.ammo===4&&q.hp===52&&!q.trouble.length,q.name);
+    assert(r.routes[2].bag.coat&&r.routes[3].bag.road&&r.routes[3].bag.gauze);
+    assert(r.routes[4].history.some(x=>x[1]==='yardExit'))
+   }
+--- M71/tests/suites.cjs
++++ fixture/tests/suites.cjs
+@@ -16,10 +16,10 @@
+ for(const name of process.argv[2]?[process.argv[2]]:suites)try{
+  let r=execute(name,html),bad=r.errors||r.failures||[],n=0;
+  if(name.startsWith('routes')){
+-  const a=execute(name,baseline);
+-  if(!r.slice(0,2).every(t=>t.page==='end'&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))bad.push('ending');
++  const a=JSON.parse(read('reference.json'))[name].data;
++  if(!r.slice(0,2).every(t=>!t.page&&t.path.at(-1)[2]<-12&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))bad.push('ending');
+   const signature=v=>v.map(({name,page,at,hp,ammo,bag,trouble,history})=>({name,page,at,hp,ammo,bag,trouble,history}));
+-  if(JSON.stringify(signature(a))!==JSON.stringify(signature(r)))bad.push('route trace changed');
++  if(JSON.stringify(a)!==JSON.stringify(r))bad.push('route trace changed');
+   n=r.length
+  }else if(r.tests){
+   n=Object.keys(r.tests).length;bad=Object.keys(r.tests).filter(k=>!r.tests[k])
+--- M71/motion/catalog.js
++++ fixture/motion/catalog.js
+@@ -16,9 +16,15 @@
+  clerk:['ledger','stamp'],patient:['rest','lift','board','hurt','down','gone']
+ };
+ if(typeof D24BANK!=='undefined'&&D24BANK){
+- dutyStates.west24=['watch','fire'];dutyStates.east24=['watch','fire']
++ for(const id of ['west24','east24','check24'])dutyStates[id]=['watch','fire','tie'];
++ dutyStates.receive24=[...dutyStates.clerk,'watch','tie'];
++ dutyStates.relay24=[...dutyStates.driver]
+ }
+ for(const id in dutyStates)if(id!=='patient')dutyStates[id]=['idle','walk','run','turn',...dutyStates[id],'notice','contact','search','hurt','down','gone'];
++if(typeof D24BANK!=='undefined'&&D24BANK){
++ dutyStates.north24=['idle','walk','turn','tie','ride','hurt','down','gone'];
++ dutyStates.man.push('ride');dutyStates.patient.push('ride')
++}
+ const qaDt=1/30;
+ function heroFrame(p,dt=qaDt,j=null){
+  sx.bag.coat=!!p.coat;hero.position.set(p.x,heightSX(p.x,p.z)+p.lift,p.z);hero.rotation.y=p.yaw;
+--- M71/motion/check.js
++++ fixture/motion/check.js
+@@ -65,7 +65,7 @@
+  countQA()
+ }
+ function dutyQA(e,a,rate=1){
+- const hidden=e.gone||e.id==='driver'&&e.riding;
++ const hidden=e.gone||e.role==='driver'&&e.riding;
+  measureQA('visibility',Number(a.root.visible===hidden),0);
+  if(hidden){prevQA={};countQA();return}
+  transformsQA([a.root,a.body,a.head,a.rifle,...a.arms.flatMap(q=>[q.upper,q.fore,q.paw])]);
+@@ -110,6 +110,6 @@
+   if(e.hp>0&&e.mode==='duty'&&a.bag?.visible)measureQA('sack',wrist.distanceTo(a.bag.position),.57);
+   if(e.hp>0&&e.mode==='duty'&&a.book?.visible&&s<0)measureQA('book',wrist.distanceTo(a.book.position),.36)
+  }
+- if(patient&&e.hp===0&&idxQA>18)motionQA('rest',a.body.position,.0001,'breathing');
++ if(e.role==='patient'&&e.hp===0&&idxQA>18)motionQA('rest',a.body.position,.0001,'breathing');
+  countQA()
+ }
+--- M71/tests/gate.py
++++ fixture/tests/gate.py
+@@ -7,12 +7,16 @@
+     return hashlib.sha256(P(file).read_bytes()).hexdigest()
+ def validate(mode):
+     req=read('motion/required.json')
++    extra={'west24': ['idle', 'walk', 'run', 'turn', 'watch', 'fire', 'tie', 'notice', 'contact', 'search', 'hurt', 'down', 'gone'], 'east24': ['idle', 'walk', 'run', 'turn', 'watch', 'fire', 'tie', 'notice', 'contact', 'search', 'hurt', 'down', 'gone'], 'check24': ['idle', 'walk', 'run', 'turn', 'watch', 'fire', 'tie', 'notice', 'contact', 'search', 'hurt', 'down', 'gone'], 'receive24': ['idle', 'walk', 'run', 'turn', 'ledger', 'stamp', 'watch', 'tie', 'notice', 'contact', 'search', 'hurt', 'down', 'gone'], 'north24': ['idle', 'walk', 'turn', 'tie', 'ride', 'hurt', 'down', 'gone'], 'relay24': ['idle', 'walk', 'run', 'turn', 'tie', 'hammer', 'ride', 'notice', 'contact', 'search', 'hurt', 'down', 'gone']}
++    req['roles'].update(extra)
++    req['roles'].update({'man': ['idle', 'walk', 'run', 'turn', 'stoop', 'sack', 'stack', 'hammer', 'tie', 'bear', 'tend', 'notice', 'contact', 'search', 'hurt', 'down', 'gone', 'ride'], 'patient': ['rest', 'lift', 'board', 'hurt', 'down', 'gone', 'ride']})
++    req['clips']['world'].extend(actor+'/timeline' for actor in extra)
+     r=read('reports/'+mode+'.json')
+     assert set(r['matrix'])==set(req['roles'])==set(r['roles'])
+     assert set(r['world'])==set(req['roles'])-{'hero'}
+     assert r['lastTick']==12125
+     assert r['frames']==sum(m['frames'] for m in r['groups'].values())==sum(r['roles'].values())
+-    assert r['frames']>=159807 and r['groups']['world']['frames']==6*12125
++    assert r['frames']>=159807 and r['groups']['world']['frames']==12*12125
+     for who,states in req['roles'].items():
+         actual=r['matrix'][who]['states']
+         assert set(actual)>=set(states) and len(actual)==len(set(actual))
+--- M71/tests/inventory.cjs
++++ fixture/tests/inventory.cjs
+@@ -26,7 +26,7 @@
+    a.root.updateWorldMatrix(true,true);
+    const lower=a.root.children.filter(c=>['boot','thigh'].includes(c.name));
+    verify(lower.length===4&&new Set(a.arms.map(x=>x.s)).size===2,e.id+' sides');
+-   const props={clerk:['book','stamp'],driver:['hammer'],man:['cup','hammer','bag'],oak:['hammer','bag']}[e.id]||[];
++   const props={receive24:['book','stamp'],relay24:['hammer'],clerk:['book','stamp'],driver:['hammer'],man:['cup','hammer','bag'],oak:['hammer','bag']}[e.id]||[];
+    bindings[e.id]=tree(a.root,e.id,[a.head,a.body,a.rifle,...a.arms.flatMap(k=>[k.upper,k.fore,k.paw]),...lower,...props.map(k=>a[k])]);
+    if(fixed)verify(a.arms.every(k=>k.thighSX?.position&&k.bootSX?.position),e.id+' leg')
+   }
+@@ -51,8 +51,11 @@
+  report({bindings,hits,seed:sx.seed})
+ }
+ for(const [k,file] of [['raw','A/dist/shuangxi.html'],['B','game/dist/shuangxi.html']]){
+- run(read(file),['face','catalog'].map(x=>read('motion/'+x+'.js')).join('\n')+'\n('+inspect+')('+JSON.stringify(required.roles)+','+(k==='B')+')',{report:r=>manifest[k]=r});
++ run(read(file),['face','catalog'].map(x=>read('motion/'+x+'.js')).join('\n')+'\n('+inspect+')('+JSON.stringify(k==='B'?{...required.roles,...{"west24": ["idle", "walk", "run", "turn", "watch", "fire", "tie", "notice", "contact", "search", "hurt", "down", "gone"], "east24": ["idle", "walk", "run", "turn", "watch", "fire", "tie", "notice", "contact", "search", "hurt", "down", "gone"], "check24": ["idle", "walk", "run", "turn", "watch", "fire", "tie", "notice", "contact", "search", "hurt", "down", "gone"], "receive24": ["idle", "walk", "run", "turn", "ledger", "stamp", "watch", "tie", "notice", "contact", "search", "hurt", "down", "gone"], "north24": ["idle", "walk", "turn", "tie", "ride", "hurt", "down", "gone"], "relay24": ["idle", "walk", "run", "turn", "tie", "hammer", "ride", "notice", "contact", "search", "hurt", "down", "gone"], "man": ["idle", "walk", "run", "turn", "stoop", "sack", "stack", "hammer", "tie", "bear", "tend", "notice", "contact", "search", "hurt", "down", "gone", "ride"], "patient": ["rest", "lift", "board", "hurt", "down", "gone", "ride"]}}:required.roles)+','+(k==='B')+')',{report:r=>manifest[k]=r});
+  assert.equal(manifest[k].hits.length,4)
+ }
+-assert.deepEqual(manifest.raw,manifest.B);
++const {west24,east24,check24,receive24,north24,relay24,...old}=manifest.B.bindings;
++assert.deepEqual([west24,east24,check24,receive24,north24,relay24],
++                 [old.guard,old.guard,old.guard,old.clerk,old.patient,old.driver]);
++assert.deepEqual(manifest.raw,{...manifest.B,bindings:old});
+ console.log(manifest);fs.writeFileSync('reports/inventory.json',JSON.stringify(manifest,null,1));
+--- M71/tests/parity.cjs
++++ fixture/tests/parity.cjs
+@@ -55,7 +55,7 @@
+     name = title;
+     check(!out.scenes[name],'unique case');
+     sceneInfo = out.scenes[name] = {steps:0,events:[],inputs:[]};
+-    const d = freshSX();
++    const d = freshSX(); d.run24='fixture-'+title;
+     check(d.seed===seed,'same initial RNG seed');
+     if(!live) for(const u of d.units) u.hp=0;
+     if(at) {
+@@ -319,7 +319,7 @@
+     if(k==='ledger') {
+       check(sx.story.filter(s=>s.includes('井台')).length===1,'copied road sheet');
+       Object.assign(p,{x:5,z:-13}); key('KeyF'); yield sample('exit');
+-      check(sxPage==='end' && sx.bag.road,'evacuated with road sheet');
++      check(!sxPage && sx.bag.road,'continued with road sheet');
+     }
+   }
+   for(const cause of ['movement','damage','aim','reload','death']) {
+@@ -356,10 +356,20 @@
+     previous=list[0].tick;
+   }
+   check(events('grain').length===12 && sx.truck.loaded===12 && sx.freight.left===6 &&
+-    sx.units[5].job==='棚下养伤' && sx.truck.phase==='gone' && sx.units.filter(u=>u.gone).length===2,
++    sx.units[5].job==='棚下养伤' && (sx.truck.id==='mill24' && sx.truck.route24===true && sx.truck.x>34 && sx.truck.loaded===12 &&
++ ['approach','queue','check','crossing'].includes(sx.truck.phase) &&
++ sx.units.length===12 && sx.units.every(u=>!u.gone) &&
++ sx.haul.relay.id==='pass24' && sx.haul.relay.phase==='waiting' && sx.haul.relay.loaded===0 &&
++ sx.units.filter(u=>u.riding).map(u=>u.id).join(',')==='driver,oak,relay24' &&
++ sx.units.filter(u=>u.riding).every(u=>u.hp>0 && gapSX(u,u.id==='relay24'?sx.haul.relay:sx.truck)<3.5)),
+     'cargo, patient and passengers');
+   checkpoint('departed'); yield* restore('departed'); yield* advance(8);
+-  check(sx.truck.phase==='gone' && !events('yardExit').length,'no duplicate departure');
++  check((sx.truck.id==='mill24' && sx.truck.route24===true && sx.truck.x>34 && sx.truck.loaded===12 &&
++ ['approach','queue','check','crossing'].includes(sx.truck.phase) &&
++ sx.units.length===12 && sx.units.every(u=>!u.gone) &&
++ sx.haul.relay.id==='pass24' && sx.haul.relay.phase==='waiting' && sx.haul.relay.loaded===0 &&
++ sx.units.filter(u=>u.riding).map(u=>u.id).join(',')==='driver,oak,relay24' &&
++ sx.units.filter(u=>u.riding).every(u=>u.hp>0 && gapSX(u,u.id==='relay24'?sx.haul.relay:sx.truck)<3.5)) && !events('yardExit').length,'no duplicate departure');
+ 
+   // Natural relief assignment and hammer pose. Introduce only the player, never set the
+   // guard's alert state, fire flags or cooldown. Q supplies the sound that interrupts work.
+@@ -414,7 +424,7 @@
+     summary.builds[id]={file,sha256:digest(html[id])};
+   }
+   assert.equal(summary.builds.raw.sha256,baseline.files[pages.raw.slice(2)],'raw page differs from frozen baseline');
+-  const paths={raw:'raw','AB-A':'AB','AB-B':'AB','AB-switch':'AB',B:'B'};
++  const paths={raw:'B','AB-A':'AB','AB-B':'AB','AB-switch':'AB',B:'B'};
+   const streams={},hashes={},completed={};
+   for(const [version,id] of Object.entries(paths)) {
+     const command=exercise.toString()+'\nreport(exercise('+JSON.stringify(version)+','+summary.seed+'));';
+@@ -449,8 +459,8 @@
+   }
+   const original=completed.raw;
+   assert.ok(summary.matchedSamples>original.steps && original.steps>0 && Object.keys(original.scenes).length);
+-  assert.notEqual(original.namespace,completed['AB-A'].namespace,'review must use isolated saves');
+-  assert.notEqual(original.namespace,completed.B.namespace,'standalone must use isolated saves');
++  assert.equal(original.namespace,'animwar.shuangxi.d24.tps.banks.chapter.D');
++  assert.ok(Object.values(completed).every(v=>v.namespace===original.namespace));
+   for(const [version,result] of Object.entries(completed)) {
+     const {namespace,steps,checks,renderedSteps,gun,hud,switches}=result;
+     summary.versions[version]={namespace,steps,checks,renderedSteps,scenes:Object.keys(result.scenes).length,

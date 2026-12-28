@@ -1,0 +1,27 @@
+{
+ "label": "tps02-river",
+ "file": "dist/river.html",
+ "sha256": "1d65b14c394c71551a0e2db452e77903fe21aacbb45d1de08e83aec17f632bb1",
+ "node": "v24.15.0",
+ "python": "3.13.9",
+ "expectedKey": "animwar.shuangxi.d24.tps.banks.chapter.D",
+ "full": false,
+ "banks": false,
+ "plan": [
+  "live"
+ ],
+ "results": {
+  "live": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/live.cjs"
+   ],
+   "seconds": 2.36,
+   "exit": 0
+  }
+ },
+ "complete": true,
+ "sourceUnchangedSinceStart": true,
+ "failures": []
+}

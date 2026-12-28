@@ -1,0 +1,18 @@
+2026-12-28T13:16:39.603Z click,131,304 wait,480 snap,01
+2026-12-28T13:16:43.847Z z w,1500 wait,180 snap,02
+2026-12-28T13:16:49.043Z e wait,350 snap,03
+2026-12-28T13:16:53.019Z e Shift+w,2600 wait,180 snap,04
+2026-12-28T13:16:59.974Z down,right wait,220 snap,05
+2026-12-28T13:17:03.654Z click,131,304 wait,250 snap,06
+2026-12-28T13:17:08.937Z move,140,278 wait,180 Space wait,190 snap,07
+2026-12-28T13:17:13.606Z up,right a,470 f wait,430 snap,08
+2026-12-28T13:17:19.069Z z r,1200 snap,09
+2026-12-28T13:17:26.110Z click,233,302 wait,320 z Shift+w,2100 w,450 snap,10
+2026-12-28T13:17:35.838Z w,1190 wait,180 snap,11 f wait,700 snap,12
+2026-12-28T13:17:44.177Z w,1220 snap,13 f wait,820 snap,14
+2026-12-28T13:17:50.847Z wait,120 snap,15
+2026-12-28T13:17:56.437Z click,231,307 wait,300 z Shift+w+d,1750 c w,1570 snap,16
+2026-12-28T13:18:04.688Z w+d,1200 w,1300 snap,17 f wait,300 snap,18
+2026-12-28T13:18:23.747Z w,1750 wait,80 snap,19 f wait,350 snap,20
+2026-12-28T13:18:44.213Z click,237,302 wait,250 z ArrowRight,610 snap,21 move,556,327 wait,260 snap,22 ArrowLeft,640 v wait,310 snap,23
+2026-12-28T13:18:55.667Z x,460 snap,24 wait,350 v wait,440 snap,25

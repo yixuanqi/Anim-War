@@ -1,0 +1,11 @@
+m6-core 60 failed 2 [{"name":"save namespace","pass":false},{"name":"departed","pass":false}]
+details 21 failed 0 []
+pose 20 failed 0 []
+duty 33 failed 8 [{"key":"normal/normalSpeed vehicle cannot leave early or without driver","evidence":[[2133,"foodGone","oak"],[5542,"toolDown","石榴"],[5544,"hammer","小心钉子"],[5773,"doorOff",["man","oak"]],[6089,"patientLift","patient"],[6581,"patie
+gaps 6 failed 0 []
+goods 23 failed 0 []
+start 22 failed 3 ["west road all the way to fence","east edge","end with no kill"]
+lines 79 failed 0 []
+perch 23 failed 3 [{"name":"west prone through departure","ok":false,"info":[]},{"name":"middle prone through departure","ok":false,"info":[]},{"name":"east prone through departure","ok":false,"info":[]}]
+routes 5 failed 2 ["ending","route trace changed"]
+routes-careful 5 failed 2 ["ending","route trace changed"]

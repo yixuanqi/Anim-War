@@ -1,0 +1,2613 @@
+{
+ "sha256": "9601e1175bc34a65d6cc820796e380c65f061159c61dc6c62ec6ecf67e626bc2",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "Q08_07": {
+   "pass": 12,
+   "total": 12
+  },
+  "crossings": {
+   "pass": 12,
+   "total": 12
+  },
+  "clearance": {
+   "pass": 10,
+   "total": 10
+  },
+  "layers": {
+   "pass": 19,
+   "total": 19
+  },
+  "walls": {
+   "pass": 6,
+   "total": 6
+  },
+  "saves": {
+   "pass": 8,
+   "total": 8
+  },
+  "badSaves": {
+   "pass": 8,
+   "total": 8
+  },
+  "muzzle": {
+   "pass": 9,
+   "total": 9
+  },
+  "animation": {
+   "pass": 22,
+   "total": 22
+  },
+  "reticle": {
+   "pass": 14,
+   "total": 14
+  },
+  "animationFrames": 1560,
+  "animationFailed": 0
+ },
+ "groups": {
+  "Q08_07": [
+   {
+    "name": "open/north/free",
+    "pass": true,
+    "before": "open",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -60.2,
+    "pullBack": false,
+    "phase": "open",
+    "reentry": true,
+    "secondStop": -31.8,
+    "recovered": true,
+    "journey": [
+     {
+      "by": "timber",
+      "to": "north",
+      "tick": 331,
+      "hp": 52,
+      "wet": false
+     },
+     {
+      "by": "timber",
+      "to": "south",
+      "tick": 666,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "open/north/occupied",
+    "pass": true,
+    "before": "open",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -60.2,
+    "pullBack": false,
+    "phase": "open",
+    "reentry": true,
+    "secondStop": -31.8,
+    "recovered": true,
+    "journey": [
+     {
+      "by": "timber",
+      "to": "north",
+      "tick": 332,
+      "hp": 52,
+      "wet": false
+     },
+     {
+      "by": "timber",
+      "to": "south",
+      "tick": 667,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "open/south/free",
+    "pass": true,
+    "before": "open",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -31.8,
+    "pullBack": false,
+    "phase": "open",
+    "reentry": true,
+    "secondStop": -60.2,
+    "recovered": true,
+    "journey": [
+     {
+      "by": "timber",
+      "to": "south",
+      "tick": 331,
+      "hp": 52,
+      "wet": false
+     },
+     {
+      "by": "timber",
+      "to": "north",
+      "tick": 666,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "open/south/occupied",
+    "pass": true,
+    "before": "open",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -31.8,
+    "pullBack": false,
+    "phase": "open",
+    "reentry": true,
+    "secondStop": -60.2,
+    "recovered": true,
+    "journey": [
+     {
+      "by": "timber",
+      "to": "south",
+      "tick": 332,
+      "hp": 52,
+      "wet": false
+     },
+     {
+      "by": "timber",
+      "to": "north",
+      "tick": 667,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "warning/north/free",
+    "pass": true,
+    "before": "warning",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": false,
+    "stopZ": -31.97,
+    "pullBack": false,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -42.425,
+    "recovered": true,
+    "journey": []
+   },
+   {
+    "name": "warning/north/occupied",
+    "pass": true,
+    "before": "warning",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -60.2,
+    "pullBack": false,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -49.575,
+    "recovered": true,
+    "journey": [
+     {
+      "by": "timber",
+      "to": "north",
+      "tick": 19064,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "warning/south/free",
+    "pass": true,
+    "before": "warning",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": false,
+    "stopZ": -60.03,
+    "pullBack": false,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -49.575,
+    "recovered": true,
+    "journey": []
+   },
+   {
+    "name": "warning/south/occupied",
+    "pass": true,
+    "before": "warning",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -31.8,
+    "pullBack": false,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -42.425,
+    "recovered": true,
+    "journey": [
+     {
+      "by": "timber",
+      "to": "south",
+      "tick": 19064,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "broken/north/free",
+    "pass": true,
+    "before": "broken",
+    "wasSolid": false,
+    "warningDenies": true,
+    "reached": false,
+    "stopZ": -42.425,
+    "pullBack": false,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -42.425,
+    "recovered": true,
+    "journey": []
+   },
+   {
+    "name": "broken/north/occupied",
+    "pass": true,
+    "before": "warning",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -31.8,
+    "pullBack": true,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -42.425,
+    "recovered": true,
+    "journey": []
+   },
+   {
+    "name": "broken/south/free",
+    "pass": true,
+    "before": "broken",
+    "wasSolid": false,
+    "warningDenies": true,
+    "reached": false,
+    "stopZ": -49.575,
+    "pullBack": false,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -49.575,
+    "recovered": true,
+    "journey": []
+   },
+   {
+    "name": "broken/south/occupied",
+    "pass": true,
+    "before": "warning",
+    "wasSolid": true,
+    "warningDenies": true,
+    "reached": true,
+    "stopZ": -60.2,
+    "pullBack": true,
+    "phase": "broken",
+    "reentry": false,
+    "secondStop": -49.575,
+    "recovered": true,
+    "journey": []
+   }
+  ],
+  "crossings": [
+   {
+    "name": "09/north",
+    "pass": true,
+    "journey": [
+     {
+      "by": "stone",
+      "to": "north",
+      "tick": 331,
+      "hp": 52,
+      "wet": false
+     },
+     {
+      "by": "stone",
+      "to": "south",
+      "tick": 666,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "07/ford/open/north/shirt",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -40.54906,
+      "energy": 64.256,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -40.55,
+      "energy": 53.141,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -45.99961,
+      "energy": 40.973,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -51.44961,
+      "energy": 28.805,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -51.45,
+      "energy": 17.69,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -60.2,
+      "energy": 12.852,
+      "wet": true,
+      "footY": 0
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "north",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "07/ford/open/north/coat",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -40.54906,
+      "energy": 66.272,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -40.55,
+      "energy": 61.142,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -45.99961,
+      "energy": 55.526,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -51.44961,
+      "energy": 49.91,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -51.45,
+      "energy": 44.78,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -60.2,
+      "energy": 43.214,
+      "wet": true,
+      "footY": 0
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "north",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "07/ford/broken/north/shirt",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -40.54906,
+      "energy": 64.256,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -40.55,
+      "energy": 53.141,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -45.99961,
+      "energy": 40.973,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -51.44961,
+      "energy": 28.805,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -51.45,
+      "energy": 17.69,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -60.2,
+      "energy": 12.852,
+      "wet": true,
+      "footY": 0
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "north",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "07/ford/broken/north/coat",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -40.54906,
+      "energy": 66.272,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -40.55,
+      "energy": 61.142,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -45.99961,
+      "energy": 55.526,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -51.44961,
+      "energy": 49.91,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -51.45,
+      "energy": 44.78,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -60.2,
+      "energy": 43.214,
+      "wet": true,
+      "footY": 0
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "north",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "08/north",
+    "pass": true,
+    "hint": "ferry24",
+    "story": [
+     "船被拖走了。朝教堂看，左手是木桥，右手是运粮的大桥。"
+    ],
+    "bypass": 0,
+    "stopZ": -31.8
+   },
+   {
+    "name": "09/south",
+    "pass": true,
+    "journey": [
+     {
+      "by": "stone",
+      "to": "south",
+      "tick": 331,
+      "hp": 52,
+      "wet": false
+     },
+     {
+      "by": "stone",
+      "to": "north",
+      "tick": 666,
+      "hp": 52,
+      "wet": false
+     }
+    ]
+   },
+   {
+    "name": "07/ford/open/south/shirt",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -51.45094,
+      "energy": 64.256,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -51.45,
+      "energy": 53.141,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -46.00039,
+      "energy": 40.973,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -40.55039,
+      "energy": 28.805,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -40.55,
+      "energy": 17.69,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -31.8,
+      "energy": 12.852,
+      "wet": true,
+      "footY": 0.00241
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "south",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "07/ford/open/south/coat",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -51.45094,
+      "energy": 66.272,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -51.45,
+      "energy": 61.142,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -46.00039,
+      "energy": 55.526,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -40.55039,
+      "energy": 49.91,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -40.55,
+      "energy": 44.78,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -31.8,
+      "energy": 43.214,
+      "wet": true,
+      "footY": 0.00241
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "south",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "07/ford/broken/south/shirt",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -51.45094,
+      "energy": 64.256,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -51.45,
+      "energy": 53.141,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -46.00039,
+      "energy": 40.973,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -40.55039,
+      "energy": 28.805,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -40.55,
+      "energy": 17.69,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -31.8,
+      "energy": 12.852,
+      "wet": true,
+      "footY": 0.00241
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "south",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "07/ford/broken/south/coat",
+    "pass": true,
+    "points": [
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -49,
+      "z": -51.45094,
+      "energy": 66.272,
+      "wet": true,
+      "footY": -3.41496
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44.00083,
+      "z": -51.45,
+      "energy": 61.142,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -46.00039,
+      "energy": 55.526,
+      "wet": true,
+      "footY": -3.44
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -44,
+      "z": -40.55039,
+      "energy": 49.91,
+      "wet": true,
+      "footY": -3.4151
+     },
+     {
+      "ok": true,
+      "layer": "ford",
+      "x": -48.99917,
+      "z": -40.55,
+      "energy": 44.78,
+      "wet": true,
+      "footY": -3.41506
+     },
+     {
+      "ok": true,
+      "layer": "land",
+      "x": -49,
+      "z": -31.8,
+      "energy": 43.214,
+      "wet": true,
+      "footY": 0.00241
+     }
+    ],
+    "cold": 0.79,
+    "journey": [
+     {
+      "by": "ford",
+      "to": "south",
+      "tick": 625,
+      "hp": 52,
+      "wet": true
+     }
+    ]
+   },
+   {
+    "name": "08/south",
+    "pass": true,
+    "story": [],
+    "bypass": 0,
+    "stopZ": -60.2
+   }
+  ],
+  "clearance": [
+   {
+    "name": "09/vehicle/north",
+    "pass": true,
+    "x": 67,
+    "samples": 569,
+    "step": 0.05,
+    "parts": 8,
+    "minSideMargin": 0.325,
+    "centerlineMargin": 0.325,
+    "blocked": []
+   },
+   {
+    "name": "09/stretcher/north",
+    "pass": true,
+    "x": 67,
+    "samples": 569,
+    "step": 0.05,
+    "parts": 1,
+    "minSideMargin": 0.855,
+    "centerlineMargin": 0.855,
+    "blocked": []
+   },
+   {
+    "name": "07/stretcher/north",
+    "pass": true,
+    "x": -43.2,
+    "samples": 569,
+    "step": 0.05,
+    "parts": 1,
+    "minSideMargin": 0.23,
+    "centerlineMargin": -0.53,
+    "blocked": []
+   },
+   {
+    "name": "09/vehicle/south",
+    "pass": true,
+    "x": 67,
+    "samples": 569,
+    "step": 0.05,
+    "parts": 8,
+    "minSideMargin": 0.325,
+    "centerlineMargin": 0.325,
+    "blocked": []
+   },
+   {
+    "name": "09/stretcher/south",
+    "pass": true,
+    "x": 67,
+    "samples": 569,
+    "step": 0.05,
+    "parts": 1,
+    "minSideMargin": 0.855,
+    "centerlineMargin": 0.855,
+    "blocked": []
+   },
+   {
+    "name": "07/stretcher/south",
+    "pass": true,
+    "x": -43.2,
+    "samples": 569,
+    "step": 0.05,
+    "parts": 1,
+    "minSideMargin": 0.23,
+    "centerlineMargin": -0.53,
+    "blocked": []
+   },
+   {
+    "name": "07/reject/vehicle/north",
+    "pass": true,
+    "allowsFord": "",
+    "allowsMid": "",
+    "allowsDeck": ""
+   },
+   {
+    "name": "07/reject/stretcher/north",
+    "pass": true,
+    "allowsFord": "",
+    "allowsMid": "",
+    "allowsDeck": "timber"
+   },
+   {
+    "name": "07/reject/vehicle/south",
+    "pass": true,
+    "allowsFord": "",
+    "allowsMid": "",
+    "allowsDeck": ""
+   },
+   {
+    "name": "07/reject/stretcher/south",
+    "pass": true,
+    "allowsFord": "",
+    "allowsMid": "",
+    "allowsDeck": "timber"
+   }
+  ],
+  "layers": [
+   {
+    "name": "open/mesh",
+    "pass": true,
+    "gap": "slab",
+    "adjacent": [
+     "slab",
+     "slab"
+    ],
+    "visible": [
+     true
+    ],
+    "braces": 11
+   },
+   {
+    "name": "open/07/down",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     -44,
+     -0.04,
+     -45.54683
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "open/07/up",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     -44,
+     -0.48,
+     -46.07855
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "open/09/down",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     67,
+     -0.04,
+     -45.54683
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "open/09/up",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     67,
+     -0.48,
+     -46.07855
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "warning/mesh",
+    "pass": true,
+    "gap": "slab",
+    "adjacent": [
+     "slab",
+     "slab"
+    ],
+    "visible": [
+     true
+    ],
+    "braces": 11
+   },
+   {
+    "name": "warning/07/down",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     -44,
+     -0.04,
+     -45.54683
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "warning/07/up",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     -44,
+     -0.48,
+     -46.07855
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "warning/09/down",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     67,
+     -0.04,
+     -45.54683
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "warning/09/up",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     67,
+     -0.48,
+     -46.07855
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "broken/mesh",
+    "pass": true,
+    "gap": "",
+    "adjacent": [
+     "slab",
+     "slab"
+    ],
+    "visible": [
+     false
+    ],
+    "braces": 0
+   },
+   {
+    "name": "broken/07/down",
+    "pass": true,
+    "hit": "",
+    "point": [
+     -44,
+     -2.07,
+     -48
+    ],
+    "camera": ""
+   },
+   {
+    "name": "broken/07/up",
+    "pass": true,
+    "hit": "",
+    "point": [
+     -44,
+     1.24,
+     -44
+    ],
+    "camera": ""
+   },
+   {
+    "name": "broken/09/down",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     67,
+     -0.04,
+     -45.54683
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "broken/09/up",
+    "pass": true,
+    "hit": "slab",
+    "point": [
+     67,
+     -0.48,
+     -46.07855
+    ],
+    "camera": "slab"
+   },
+   {
+    "name": "watch/ford→ford",
+    "pass": true,
+    "eye": [
+     -44,
+     -1.74,
+     -44.05
+    ],
+    "barrel": [
+     -44,
+     -2.2,
+     -44.47
+    ],
+    "los": 1.94035,
+    "hit": "",
+    "fired": true,
+    "hpLoss": 23
+   },
+   {
+    "name": "watch/ford→timber",
+    "pass": true,
+    "eye": [
+     -44,
+     -1.74,
+     -44.05
+    ],
+    "barrel": [
+     -44,
+     -2.2,
+     -44.47
+    ],
+    "los": 0,
+    "hit": "slab",
+    "fired": false,
+    "hpLoss": 0
+   },
+   {
+    "name": "watch/timber→timber",
+    "pass": true,
+    "eye": [
+     -44,
+     1.7,
+     -44.05
+    ],
+    "barrel": [
+     -44,
+     1.24,
+     -44.47
+    ],
+    "los": 1.94035,
+    "hit": "",
+    "fired": true,
+    "hpLoss": 23
+   },
+   {
+    "name": "watch/timber→ford",
+    "pass": true,
+    "eye": [
+     -44,
+     1.7,
+     -44.05
+    ],
+    "barrel": [
+     -44,
+     1.24,
+     -44.47
+    ],
+    "los": 0,
+    "hit": "slab",
+    "fired": false,
+    "hpLoss": 0
+   }
+  ],
+  "walls": [
+   {
+    "name": "bank/both above",
+    "pass": true,
+    "top": 1.91052,
+    "aim": "bank",
+    "hit": "",
+    "near": false,
+    "source": [
+     47,
+     2.13052,
+     -27.85
+    ]
+   },
+   {
+    "name": "bank/aim into stone",
+    "pass": true,
+    "top": 1.91052,
+    "aim": "stone",
+    "hit": "",
+    "near": false,
+    "source": [
+     47,
+     1.67052,
+     -27.85
+    ]
+   },
+   {
+    "name": "bank/muzzle below",
+    "pass": true,
+    "top": 1.91052,
+    "aim": "bank",
+    "hit": "stone",
+    "near": true,
+    "source": [
+     47,
+     1.40052,
+     -27.85
+    ]
+   },
+   {
+    "name": "parapet/both above",
+    "pass": true,
+    "top": 1.08,
+    "aim": "",
+    "hit": "",
+    "near": false,
+    "source": [
+     63.395,
+     1.3,
+     -44
+    ]
+   },
+   {
+    "name": "parapet/aim into stone",
+    "pass": true,
+    "top": 1.08,
+    "aim": "stone",
+    "hit": "",
+    "near": false,
+    "source": [
+     63.395,
+     0.84,
+     -44
+    ]
+   },
+   {
+    "name": "parapet/muzzle below",
+    "pass": true,
+    "top": 1.08,
+    "aim": "",
+    "hit": "stone",
+    "near": true,
+    "source": [
+     63.395,
+     0.57,
+     -44
+    ]
+   }
+  ],
+  "saves": [
+   {
+    "name": "timber/open",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "open",
+    "saved": true,
+    "wet": false
+   },
+   {
+    "name": "stone/open",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "open",
+    "saved": true,
+    "wet": false
+   },
+   {
+    "name": "ford/open",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "open",
+    "saved": true,
+    "wet": true
+   },
+   {
+    "name": "timber/warning",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "warning",
+    "saved": true,
+    "wet": false
+   },
+   {
+    "name": "ford/warning",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "warning",
+    "saved": true,
+    "wet": true
+   },
+   {
+    "name": "ford/broken",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "broken",
+    "saved": true,
+    "wet": true
+   },
+   {
+    "name": "timber/broken",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "broken",
+    "saved": true,
+    "wet": false
+   },
+   {
+    "name": "stone/broken",
+    "pass": true,
+    "equal": true,
+    "visual": true,
+    "physical": true,
+    "supports": true,
+    "resumed": "broken",
+    "saved": true,
+    "wet": false
+   }
+  ],
+  "badSaves": [
+   {
+    "name": "air",
+    "pass": true,
+    "x": 2,
+    "z": -81,
+    "layer": "timber",
+    "phase": "open"
+   },
+   {
+    "name": "hole",
+    "pass": true,
+    "x": -44,
+    "z": -46,
+    "layer": "timber",
+    "phase": "broken"
+   },
+   {
+    "name": "edge",
+    "pass": true,
+    "x": -44,
+    "z": -42.58,
+    "layer": "timber",
+    "phase": "broken"
+   },
+   {
+    "name": "water",
+    "pass": true,
+    "x": 18,
+    "z": -46,
+    "layer": "land",
+    "phase": "open"
+   },
+   {
+    "name": "outside timber",
+    "pass": true,
+    "x": -46.19,
+    "z": -46,
+    "layer": "timber",
+    "phase": "open"
+   },
+   {
+    "name": "outside stone",
+    "pass": true,
+    "x": 62.5,
+    "z": -46,
+    "layer": "stone",
+    "phase": "open"
+   },
+   {
+    "name": "current",
+    "pass": true,
+    "x": 46,
+    "z": -46,
+    "layer": "ford",
+    "phase": "open"
+   },
+   {
+    "name": "unknown layer",
+    "pass": true,
+    "x": -44,
+    "z": -46,
+    "layer": "pit",
+    "phase": "open"
+   }
+  ],
+  "muzzle": [
+   {
+    "name": "timber/stand",
+    "pass": true,
+    "floor": 0,
+    "root": 0,
+    "guardFoot": 0,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 1.61,
+    "rig": 1.002,
+    "gunY": 1.002,
+    "cameraY": 1.89,
+    "hud": "",
+    "shot": {
+     "muzzle": [
+      -43.62456374180936,
+      1.0019976871486076,
+      -46.68977666956644
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": false
+    }
+   },
+   {
+    "name": "timber/crouch",
+    "pass": true,
+    "floor": 0,
+    "root": 0,
+    "guardFoot": 0,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 1.31,
+    "rig": 0.93695,
+    "gunY": 0.93695,
+    "cameraY": 1.51,
+    "hud": "枪口受阻 · 离近处掩体太近了",
+    "shot": {
+     "muzzle": [
+      -43.678566763031675,
+      0.936949347774656,
+      -46.77480012763033
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": true
+    }
+   },
+   {
+    "name": "timber/prone",
+    "pass": true,
+    "floor": 0,
+    "root": 0,
+    "guardFoot": 0,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 0.56,
+    "rig": 0.513,
+    "gunY": 0.513,
+    "cameraY": 0.93,
+    "hud": "",
+    "shot": {
+     "muzzle": [
+      -43.27,
+      0.5129999999999999,
+      -46.687000000000005
+     ],
+     "aim": "bank",
+     "hit": "bank",
+     "near": false
+    }
+   },
+   {
+    "name": "stone/stand",
+    "pass": true,
+    "floor": 0,
+    "root": 0,
+    "guardFoot": 0,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 1.61,
+    "rig": 0.95469,
+    "gunY": 0.95469,
+    "cameraY": 1.89,
+    "hud": "",
+    "shot": {
+     "muzzle": [
+      67.2966132909151,
+      0.9546884884595046,
+      -46.85969363539588
+     ],
+     "aim": "stone",
+     "hit": "east24",
+     "near": false
+    }
+   },
+   {
+    "name": "stone/crouch",
+    "pass": true,
+    "floor": 0,
+    "root": 0,
+    "guardFoot": 0,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 1.31,
+    "rig": 0.88914,
+    "gunY": 0.88914,
+    "cameraY": 1.51,
+    "hud": "",
+    "shot": {
+     "muzzle": [
+      67.3145147315619,
+      0.8891363686659863,
+      -46.871136230963614
+     ],
+     "aim": "stone",
+     "hit": "east24",
+     "near": false
+    }
+   },
+   {
+    "name": "stone/prone",
+    "pass": true,
+    "floor": 0,
+    "root": 0,
+    "guardFoot": 0,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 0.56,
+    "rig": 0.513,
+    "gunY": 0.513,
+    "cameraY": 0.93,
+    "hud": "",
+    "shot": {
+     "muzzle": [
+      67.73,
+      0.5130000000000001,
+      -46.687000000000005
+     ],
+     "aim": "stone",
+     "hit": "stone",
+     "near": false
+    }
+   },
+   {
+    "name": "ford/stand",
+    "pass": true,
+    "floor": -3.44,
+    "root": -3.44,
+    "guardFoot": -3.44,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 1.61,
+    "rig": 0.91766,
+    "gunY": 0.91766,
+    "cameraY": 1.89,
+    "hud": "枪口受阻 · 离近处掩体太近了",
+    "shot": {
+     "muzzle": [
+      -43.69629880819246,
+      -2.5223384495084935,
+      -46.896429105970675
+     ],
+     "aim": "bank",
+     "hit": "bank",
+     "near": true
+    }
+   },
+   {
+    "name": "ford/crouch",
+    "pass": true,
+    "floor": -3.44,
+    "root": -3.44,
+    "guardFoot": -3.44,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 1.31,
+    "rig": 0.85851,
+    "gunY": 0.85851,
+    "cameraY": 1.51,
+    "hud": "",
+    "shot": {
+     "muzzle": [
+      -43.67739868133175,
+      -2.581488222953903,
+      -46.893865988255435
+     ],
+     "aim": "bank",
+     "hit": "bank",
+     "near": false
+    }
+   },
+   {
+    "name": "ford/prone",
+    "pass": true,
+    "floor": -3.44,
+    "root": -3.44,
+    "guardFoot": -3.44,
+    "eye": 1.7,
+    "barrelY": 1.24,
+    "target": 0.56,
+    "rig": 0.513,
+    "gunY": 0.513,
+    "cameraY": 0.93,
+    "hud": "枪口受阻 · 离近处掩体太近了",
+    "shot": {
+     "muzzle": [
+      -43.27,
+      -2.927,
+      -46.687000000000005
+     ],
+     "aim": "bank",
+     "hit": "bank",
+     "near": true
+    }
+   }
+  ],
+  "animation": [
+   {
+    "name": "timber-N",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -44,
+    "endZ": -46.47984,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "timber-S",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -48,
+    "endZ": -45.52016,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "stone-N",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -44,
+    "endZ": -46.47984,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "stone-S",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -48,
+    "endZ": -45.52016,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "ford-N",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -44,
+    "endZ": -45.5871,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "ford-S",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -48,
+    "endZ": -46.4129,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "south-down",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -34,
+    "endZ": -36.47984,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "south-up",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -39,
+    "endZ": -36.56576,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "north-down",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -58,
+    "endZ": -55.52016,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "north-up",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -53,
+    "endZ": -55.43424,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "ridge-N",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -70,
+    "endZ": -72.47984,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "ridge-S",
+    "pass": true,
+    "poses": [
+     "crouch",
+     "prone",
+     "stand"
+    ],
+    "maxDrift": 0,
+    "startZ": -75,
+    "endZ": -72.52016,
+    "samples": 90,
+    "failed": 0
+   },
+   {
+    "name": "west24/timber/-44/-46",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0.016,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "west24/stone/67/-46",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0.016,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "west24/ford/-44/-46",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0.016,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "west24/ford/-49/-36.2",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "west24/land/38/-24",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "east24/timber/-44/-46",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0.016,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "east24/stone/67/-46",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0.016,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "east24/ford/-44/-46",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0.016,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "east24/ford/-49/-36.2",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0,
+    "samples": 48,
+    "failed": 0
+   },
+   {
+    "name": "east24/land/38/-24",
+    "pass": true,
+    "maxDrift": 0,
+    "minBoot": 0,
+    "samples": 48,
+    "failed": 0
+   }
+  ],
+  "reticle": [
+   {
+    "name": "timber/stand",
+    "pass": true,
+    "x": -44.7,
+    "z": -44,
+    "reticle": [
+     -44.08251,
+     1.71843,
+     -48.9
+    ],
+    "localY": 1.71843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -44.425432490023574,
+      1.0328031574422356,
+      -44.824714051717756
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "timber/crouch",
+    "pass": true,
+    "x": -44.7,
+    "z": -44,
+    "reticle": [
+     -43.90657,
+     1.33843,
+     -48.9
+    ],
+    "localY": 1.33843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -44.38264193086057,
+      0.8624882877018245,
+      -44.89394104188781
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "timber/prone",
+    "pass": true,
+    "x": -44.7,
+    "z": -44,
+    "reticle": [
+     -43.84475,
+     0.75843,
+     -48.9
+    ],
+    "localY": 0.75843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -43.970000000000006,
+      0.5117733819032788,
+      -44.69300588479657
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "stone/stand",
+    "pass": true,
+    "x": 66.3,
+    "z": -44,
+    "reticle": [
+     66.91749,
+     1.71843,
+     -48.9
+    ],
+    "localY": 1.71843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      66.6097022631197,
+      0.9428103707356519,
+      -44.93232776321395
+     ],
+     "aim": "stone",
+     "hit": "east24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "stone/crouch",
+    "pass": true,
+    "x": 66.3,
+    "z": -44,
+    "reticle": [
+     67.09343,
+     1.33843,
+     -48.9
+    ],
+    "localY": 1.33843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      66.65234093828491,
+      0.8136790113790955,
+      -44.92547044640116
+     ],
+     "aim": "stone",
+     "hit": "east24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "stone/prone",
+    "pass": true,
+    "x": 66.3,
+    "z": -44,
+    "reticle": [
+     67.15525,
+     0.75843,
+     -48.9
+    ],
+    "localY": 0.75843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      67.03,
+      0.511773381903279,
+      -44.69300588479657
+     ],
+     "aim": "bank",
+     "hit": "east24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "ford/stand",
+    "pass": true,
+    "x": -44.7,
+    "z": -44,
+    "reticle": [
+     -44.08251,
+     -1.72157,
+     -48.9
+    ],
+    "localY": 1.71843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -44.38200302094189,
+      -2.5077521312069844,
+      -44.936776426342995
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "ford/crouch",
+    "pass": true,
+    "x": -44.7,
+    "z": -44,
+    "reticle": [
+     -43.90657,
+     -2.10157,
+     -48.9
+    ],
+    "localY": 1.33843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -44.343500484060804,
+      -2.632111661353431,
+      -44.92683180225865
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "ford/prone",
+    "pass": true,
+    "x": -44.7,
+    "z": -44,
+    "reticle": [
+     -43.84475,
+     -2.68157,
+     -48.9
+    ],
+    "localY": 0.75843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -43.970000000000006,
+      -2.928226618096721,
+      -44.69300588479657
+     ],
+     "aim": "bank",
+     "hit": "west24",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "land/stand",
+    "pass": true,
+    "x": -11.7,
+    "z": -7,
+    "reticle": [
+     -11.08251,
+     1.71843,
+     -11.9
+    ],
+    "localY": 1.71843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -11.381081708652983,
+      0.930601807806001,
+      -7.936961483306175
+     ],
+     "aim": "bank",
+     "hit": "guard",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "land/crouch",
+    "pass": true,
+    "x": -11.7,
+    "z": -7,
+    "reticle": [
+     -10.90657,
+     1.33843,
+     -11.9
+    ],
+    "localY": 1.33843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -11.343075829010747,
+      0.8071134643747655,
+      -7.9268730514401495
+     ],
+     "aim": "bank",
+     "hit": "guard",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "land/prone",
+    "pass": true,
+    "x": -11.7,
+    "z": -7,
+    "reticle": [
+     -10.84475,
+     0.75843,
+     -11.9
+    ],
+    "localY": 0.75843,
+    "aimBlock": "",
+    "muzzleBlock": "",
+    "shot": {
+     "muzzle": [
+      -10.969999999999999,
+      0.5117733819032789,
+      -7.693005884796564
+     ],
+     "aim": "bank",
+     "hit": "guard",
+     "near": false
+    },
+    "hpLoss": 53,
+    "hud": ""
+   },
+   {
+    "name": "crate/muzzle",
+    "pass": true,
+    "reticle": [
+     64.48251,
+     1.71843,
+     -34.95
+    ],
+    "aimBlock": "",
+    "muzzleBlock": "crate",
+    "shot": {
+     "muzzle": [
+      64.78117092572747,
+      0.9311198741623562,
+      -38.912888518958624
+     ],
+     "aim": "bank",
+     "hit": "crate",
+     "near": true
+    },
+    "hpLoss": 0,
+    "hud": "枪口受阻 · 离果箱太近了"
+   },
+   {
+    "name": "crate/hidden",
+    "pass": true,
+    "reticle": [
+     64.24475,
+     0.75843,
+     -34.95
+    ],
+    "aimBlock": "crate",
+    "muzzleBlock": "crate",
+    "shot": {
+     "muzzle": [
+      64.36999999999999,
+      0.511773381903279,
+      -39.15699411520343
+     ],
+     "aim": "crate",
+     "hit": "crate",
+     "near": false
+    },
+    "hpLoss": 0,
+    "hud": ""
+   }
+  ]
+ },
+ "animation": {
+  "frames": 1560,
+  "failed": 0,
+  "groups": {
+   "riverHero": {
+    "frames": 1080,
+    "failed": 0
+   },
+   "riverGuard": {
+    "frames": 480,
+    "failed": 0
+   }
+  },
+  "faults": {},
+  "ranges": {
+   "neck.gap": {
+    "value": 0,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "timber-N",
+    "frame": 0
+   },
+   "neck.reserve": {
+    "value": -0.090966,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "north-up",
+    "frame": 73
+   },
+   "face.buried": {
+    "value": -0.021115,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "south-up",
+    "frame": 41
+   },
+   "neck.snap": {
+    "value": 0.038241,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "north-down",
+    "frame": 34
+   },
+   "arm.length": {
+    "value": 0,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "ridge-S",
+    "frame": 89
+   },
+   "wrist": {
+    "value": 0,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "ridge-S",
+    "frame": 89
+   },
+   "hip.outside": {
+    "value": 0.059782,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "ridge-N",
+    "frame": 44
+   },
+   "leg.length": {
+    "value": 0,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "ridge-S",
+    "frame": 89
+   },
+   "hand.snap": {
+    "value": 0.229,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "ridge-S",
+    "frame": 19
+   },
+   "boot.snap": {
+    "value": 0.20633,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "south-down",
+    "frame": 17
+   },
+   "pistol": {
+    "value": 0,
+    "actor": "hero",
+    "group": "riverHero",
+    "clip": "ridge-S",
+    "frame": 75
+   },
+   "visibility": {
+    "value": 0,
+    "actor": "west24",
+    "group": "riverGuard",
+    "clip": "timber/-44/-46",
+    "frame": 0
+   },
+   "rifle.delay": {
+    "value": 0,
+    "actor": "west24",
+    "group": "riverGuard",
+    "clip": "timber/-44/-46",
+    "frame": 0
+   },
+   "skull.socket": {
+    "value": 0,
+    "actor": "west24",
+    "group": "riverGuard",
+    "clip": "timber/-44/-46",
+    "frame": 0
+   },
+   "skull.buried": {
+    "value": -1.337856,
+    "actor": "west24",
+    "group": "riverGuard",
+    "clip": "ford/-49/-36.2",
+    "frame": 30
+   },
+   "hip.open": {
+    "value": 0,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "land/38/-24",
+    "frame": 47
+   },
+   "ankle": {
+    "value": 0,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "land/38/-24",
+    "frame": 47
+   },
+   "shoulder.open": {
+    "value": 0,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "land/38/-24",
+    "frame": 47
+   },
+   "elbow.open": {
+    "value": 0,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "land/38/-24",
+    "frame": 47
+   },
+   "arm.stretch": {
+    "value": 0,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "land/38/-24",
+    "frame": 47
+   },
+   "boot.buried": {
+    "value": 0,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "land/38/-24",
+    "frame": 47
+   },
+   "rifle": {
+    "value": 0,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "land/38/-24",
+    "frame": 47
+   },
+   "skull.snap": {
+    "value": 0.034012,
+    "actor": "east24",
+    "group": "riverGuard",
+    "clip": "ford/-44/-46",
+    "frame": 29
+   }
+  },
+  "roles": {
+   "hero": 1080,
+   "west24": 240,
+   "east24": 240
+  },
+  "matrix": {},
+  "cases": {
+   "riverHero": {
+    "hero/timber-N": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/timber-S": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/stone-N": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/stone-S": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/ford-N": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/ford-S": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/south-down": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/south-up": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/north-down": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/north-up": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/ridge-N": {
+     "frames": 90,
+     "failed": 0
+    },
+    "hero/ridge-S": {
+     "frames": 90,
+     "failed": 0
+    }
+   },
+   "riverGuard": {
+    "west24/timber/-44/-46": {
+     "frames": 48,
+     "failed": 0
+    },
+    "west24/stone/67/-46": {
+     "frames": 48,
+     "failed": 0
+    },
+    "west24/ford/-44/-46": {
+     "frames": 48,
+     "failed": 0
+    },
+    "west24/ford/-49/-36.2": {
+     "frames": 48,
+     "failed": 0
+    },
+    "west24/land/38/-24": {
+     "frames": 48,
+     "failed": 0
+    },
+    "east24/timber/-44/-46": {
+     "frames": 48,
+     "failed": 0
+    },
+    "east24/stone/67/-46": {
+     "frames": 48,
+     "failed": 0
+    },
+    "east24/ford/-44/-46": {
+     "frames": 48,
+     "failed": 0
+    },
+    "east24/ford/-49/-36.2": {
+     "frames": 48,
+     "failed": 0
+    },
+    "east24/land/38/-24": {
+     "frames": 48,
+     "failed": 0
+    }
+   }
+  },
+  "checks": {}
+ },
+ "failures": []
+}

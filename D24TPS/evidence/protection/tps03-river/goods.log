@@ -1,0 +1,56 @@
+{
+  trial: 'D',
+  tests: {
+    'initial mesh': true,
+    'spare flask once': true,
+    'drink one': true,
+    'two sips only': true,
+    'cannot reach through wall': true,
+    'sterile roll once': true,
+    'cancel clean wrap': true,
+    'pressure leaves clean gauze': true,
+    'clean wrap': true,
+    'second ordinary wrap': true,
+    'one road copy': true,
+    'wear dry coat': true,
+    'eat once': true,
+    'props gone': true,
+    checkpoint: true,
+    restart: true,
+    restored: true,
+    'warm while crawling': true,
+    'longer run with food': true,
+    'no automatic heal or damage': true,
+    'porter takes one late ration': true,
+    'without porter ration stays': true,
+    'cannot double claim': true
+  },
+  values: {
+    low: {
+      sprint: 39.99999999999986,
+      recovery: 2.1984800000001954,
+      crawl: -0.6600000000001671,
+      cold: 0.40600000000000264,
+      hp: 52
+    },
+    dry: {
+      sprint: 39.99999999999986,
+      recovery: 4.100000000000108,
+      crawl: 1.559999999999775,
+      cold: 0.23800000000000116,
+      hp: 52
+    },
+    fed: {
+      sprint: 45,
+      recovery: 4.598480000000187,
+      crawl: 0.4599999999999227,
+      cold: 0.40600000000000264,
+      hp: 52
+    },
+    live: { tick: 2133, count: 1, gone: true, onScale: false },
+    lost: { tick: undefined, count: 0, gone: false, onScale: true },
+    taken: { tick: undefined, count: 0, gone: false, onScale: false }
+  },
+  sha256: '9601e1175bc34a65d6cc820796e380c65f061159c61dc6c62ec6ecf67e626bc2',
+  errors: []
+}

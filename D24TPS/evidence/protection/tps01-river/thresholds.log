@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys;sys.path.insert(0,'tests');import gate;r=gate.validate('B');print(r['frames']);assert r['sha256']=='7b38edd244aaed3f2222c7e9aefde32f4e1b7cb1f468cc44ca111ac0b6604ffe'
+                                                        ~~~~~~~~~~~~~^^^^^
+  File "E:\0qyx\dev\0Idea\0Game\AnimWar\D24-track\tps01-river\tests\gate.py", line 43, in validate
+    assert not r['faults'] and not r['failed']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

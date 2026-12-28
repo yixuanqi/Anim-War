@@ -1,0 +1,7 @@
+{
+  sha256: '7b38edd244aaed3f2222c7e9aefde32f4e1b7cb1f468cc44ca111ac0b6604ffe',
+  motions: 12,
+  care: 8,
+  failures: [],
+  errors: []
+}
