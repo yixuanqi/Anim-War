@@ -1,0 +1,11 @@
+{
+ "html": "98444e35386733a66b1ffd710ba14551ed7dcf360b36d09366c06364d16a71c2",
+ "test": "f3601b8f094c546df8eed4801fed412631f725fba82e3f2a025f4beb45f3c72f",
+ "video": false,
+ "errors": [
+  "M6 pose/camera not installed",
+  "M6 pose/camera not installed"
+ ],
+ "failures": [],
+ "trials": []
+}

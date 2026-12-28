@@ -1,0 +1,135 @@
+{
+ "unchanged": 163,
+ "changed": {
+  "buildsx.py": {
+   "A": "b1fe9584f554276a780cc41af012dea20f36e1008b33cc3d92c89d28b1847265",
+   "B": "243a9bfadc24be2a1ffe255a806fd4ede863b1490600ea17efbae8849287c830"
+  },
+  "dist/shuangxi.html": {
+   "A": "98444e35386733a66b1ffd710ba14551ed7dcf360b36d09366c06364d16a71c2",
+   "B": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee"
+  },
+  "qa/sx/details.cjs": {
+   "A": "1d587c7a3ec849183ce77e618403788d7494f6e61d96743b56219fae4ae2a91b",
+   "B": "e0491919e647784ad7c31d9bab2f2d181afb841d15dfc541750b4fb10e6689b1"
+  },
+  "qa/sx/goods.cjs": {
+   "A": "e36f9bb400b725f3cd293bba832a214a1ec1d4f193f6a4b0a6d7a5764feed076",
+   "B": "fd1b9ffc9b5d3b1a518d4030cf51752eb8f88c9bdc9eb09a62c46a3673e684a6"
+  },
+  "qa/sx/routes-careful.cjs": {
+   "A": "47bb1defc77116ee9c302c28ec811916a768914728c5e8412e1c1eb415169ce2",
+   "B": "88f97c2fd22bf63823f5c17bdacc31f0fc552b4746b1f447585caf1d36af5524"
+  },
+  "qa/sx/routes.cjs": {
+   "A": "60346c324fbfea2b7f654d027f9fc705d859cc735644cc30f37f4b0be5213615",
+   "B": "da50b8b488e95333cb085657c8a00fcd7b9ddf61c0f7f8afc8a7f591cb97bb80"
+  },
+  "qa/sx/start.cjs": {
+   "A": "a9c36d07e32c1afd56142a20af5cca268878c21efb86681851cc31abc8efa23b",
+   "B": "f322f486d2ca2959d3d2d34052cacb3379f364fd2eb662bd789241ca7aeaeef4"
+  },
+  "sx-input.js": {
+   "A": "6fc92fbf74b9de327f91a9bb5d58f9a82d7f4878984126fc83089e09aab06e47",
+   "B": "99973259ee38b1162804199351e24396281fabd47e40d0fa3b447618cba85f52"
+  },
+  "sx-land.js": {
+   "A": "0f788e4013a986d8cb6cc6c472f321cbd965ee8a6df9bece9dca6a91c1ad5ed3",
+   "B": "dbbf0312593ae5e6b030ee54f09374ad0c419a3e18b937b46faaa0e955e8bae8"
+  },
+  "sx-play.js": {
+   "A": "dc6827154f19a0af8e22c57c2b6ba6499877adaf99be7fdbb5bb40f77440e099",
+   "B": "bf7cee680dabebce609d1cd1b73a98bc4dab16cdba46332de8acc839625737fb"
+  },
+  "sx-rations.js": {
+   "A": "b885a95e0602fb7ba0dd5a2e2e3273882cd05e2410f0159de2b0ca2b29a21d7d",
+   "B": "d40486ee85cb608d03fe3b8b42f197e60afa6ec7541dfe502518831fefdabab5"
+  },
+  "sx-space.js": {
+   "A": "01ec8db24873fb1087d41a46f37ecad6e2479b0bdacf7481e92d5834d4403201",
+   "B": "2010d982408a61f27c64cf3c841a3e06aa497c76986aad6132a2c8ecc403b06f"
+  },
+  "sx-view.js": {
+   "A": "5209e43a589bc4d3768b6f5d9ac95052b25cdc9476be2d51b166d0b3f0a0b22d",
+   "B": "fe09624d42211927a927705cab5f4b83168cc047f06479309dbcb6d55e3e78bc"
+  }
+ },
+ "added": {
+  "art/audit.cjs": "4f601f17943a039635aa3591b8b5c60b352e3fe7d59f2f8dec982343e7cda102",
+  "art/bake.cjs": "7e552765f408f1b509f32e6ba09f1e0eabff66477b80055dbfc5c8981ed7db21",
+  "art/clearance.cjs": "16507c1cac1050e75d6b62673511c7e19282d8394a16dc6f4a460413ec53bee1",
+  "art/dist/art.json": "fdf0427e102cffaf0f59356669ddb966940c22f3db75d9a758de169ecf5bcb07",
+  "art/dist/plan.json": "9157df3da2d6e44b080a3d522661be48cd57ec3647ad62c0e5e66b08b74855f7",
+  "art/dist/qa.json": "5384b48d28706f6b480730b21505aecd0933afcf242845ac84d3bdfa873d56fd",
+  "art/install-tools.py": "7a8430e08f5c4b11dd04fe7ca9ae13033a7ade3f2b4737c2f6f3187ee40d187a",
+  "art/model.mjs": "6cb95ba751439e0b1a00f7230ea88fc43d5377a9a2f143e9d53a45d47c3cdf61",
+  "art/models/beam_scale.glb": "92ede97244e5abf312c61fbb3a72fbfe9a7b1fb3a8114eff616dd500c7acb275",
+  "art/models/beam_scale.sculta": "7c2ccec10f2226e9ad95000b0d1d2b843e45296842561ef538b47afe05e7fcd4",
+  "art/models/canteens.glb": "9da5d751af7af05f4a92473c8d2a00f19e15b6a081241e4f77c90bef24e50707",
+  "art/models/canteens.sculta": "07562a1afd0cada1fb55a57cfb2f2e70643439cbdbfffd121b8b4d1d9d7aaf5a",
+  "art/models/chimney.glb": "565791285d3487c0c7ffa32252890605e34b3ce9c99c52cc9d3b57e5deefceb5",
+  "art/models/chimney.sculta": "57e7a6b32b61104fddd5f37f975b85fc6cb6c0e2bde80c01b92ee72ffd34ad83",
+  "art/models/cut_stone.glb": "8238bbd4c5d59aaf6aa11795fce12a4072fd2d00f9bb45a0679e61c6d11869ae",
+  "art/models/cut_stone.sculta": "c960add3c81b163e09d8973a83bb7bff13e7fb4da2e522ea2ea5422876f2cadf",
+  "art/models/dressings.glb": "6f1cec3bc475dba162867104d31676ac0046f87003ada5518af73beb165b469e",
+  "art/models/dressings.sculta": "9aec2a218128dc0644fd596167f1eb2a7536f79fa6a1c98ffd2b5073c009f362",
+  "art/models/drum.glb": "4e4274e08a5d840c4d65148fd5f8f66b309828a27e542d6ce059a8c596d6b731",
+  "art/models/drum.sculta": "0d01ed90deeb52c64eab0bd00b715d2ba510c3aea561d2d6311dec4290f9e908",
+  "art/models/firewood.glb": "928f5ce8d50f326e378b79778402f51f5e7989315be5e9dd8a4f8a1f014b1198",
+  "art/models/firewood.sculta": "25bcac59fdf6a0e953418ec9bdadc996fb8724f5a18533e111182c0ab5b724b6",
+  "art/models/floor_runner.glb": "f67ed7c5d9f316e55205e56a2943441e1b85d015f0d9bcbf56e367f536175a00",
+  "art/models/floor_runner.sculta": "2e3e808554e34c85e38102cc947df24b750735db897921f25481d48b79487154",
+  "art/models/freight.glb": "b001eceeeca645efea46ad983fa7c4cc2789f42ce8fcc7daaf5808cc60ff4a08",
+  "art/models/freight.sculta": "bda0f99645ddc2ba0b9935d5ee6a1b3ac5d2206f08912b600ee08f87ddacef0f",
+  "art/models/garage.glb": "3a7ce8d8dc35fd90bdb520f9bf4dd5c57d6adf3e41cc944438bb23d2f0442ccd",
+  "art/models/garage.sculta": "ed622399dd2d5e91013f49d9a3bbb28c740778328a452dff00d13d9648ae97b3",
+  "art/models/gate_left.glb": "17fd7570a673dc5876e13abd1205bf9f4046ea7853e76b1670680de782b5223f",
+  "art/models/gate_left.sculta": "e2e27e84c96a5627fa0834d812b322bbf2f4cffb478290253532f8bff85c4b32",
+  "art/models/gate_right.glb": "109572ec5934d140c9253a918715c58b771d1a569376c25eba0ffcda32b49429",
+  "art/models/gate_right.sculta": "5b58ac91987ed50a13552f106c3f1cec3885b2ceca811f62053aa4de077de65f",
+  "art/models/grain.glb": "7f9ec627e7c52f8ff1b6c752c33957ae47357bacd6c39c9f626bd47e4ec277d0",
+  "art/models/grain.sculta": "fc77e608bd14526e2726e67f9a00d8da069da64eb3a1c7c735c6510a50834c91",
+  "art/models/hanging_board.glb": "c42d26c48d7578dbdb37e2c8c4cb1dc5b5bc5e3b91466546924d817f02f6fda4",
+  "art/models/hanging_board.sculta": "a6faba4b99559b7e0db4eeb9c2e16cadc10402bd3db5a17e46f4ec8ccf0c94fa",
+  "art/models/ledger_desk.glb": "e5ef8750e8f0cb4e71e433ac425f08403d75628d3a5b6139df505d24d16eab95",
+  "art/models/ledger_desk.sculta": "1a11646e4397ecc9f94801d98b2cfb22a72a81e7cc5f8aa36fbb01de6e95f14c",
+  "art/models/portico.glb": "e1cb71f9ee09f1c4dd2920faf000709fde560353b4251ce30bcd2de654b415d5",
+  "art/models/portico.sculta": "a937a0406b82fadd4149af9dea0d9997b1bfb9362d952f6816b99d96abc94c02",
+  "art/models/ridge_flag.glb": "c35488c2afd4d4729d8f94129b1cac60bbb649892d0de4a1387bfbc7eda17f22",
+  "art/models/ridge_flag.sculta": "ada1c4ed9350fea0b9acd292b994b299eccbfd678111f8246c500a9b077674ba",
+  "art/models/roof_oxide.glb": "ec089727705d1b9108b67e92c8ceea779a9b8afd8c78c415c4ccf4544bada641",
+  "art/models/roof_oxide.sculta": "006dfd3c853ea5fd724f317d36d872a695c58fb06f9a20e1b983adae67cd0515",
+  "art/models/roof_sienna.glb": "5939ea2aa8653c5d8cc18ec86e498aae8ed7b36e1ba24d9b71a4cc676df3ad59",
+  "art/models/roof_sienna.sculta": "d85739449346d7a89ae28b2a92396bae31a3dd9cb2c1fc98cae3333e15572f09",
+  "art/models/roof_zinc.glb": "9892ae4087df56d8727a698bf85c411db54f320099b9426adb50def934e5be3a",
+  "art/models/roof_zinc.sculta": "1506870a8da731e3af773eddffb45fa0bc171d3de7351719c10002f34d2796f3",
+  "art/models/stove.glb": "6aaf4224f0a3ae079e8aa4e606c737029b813d2f56f05666d147967c03174386",
+  "art/models/stove.sculta": "2330492a9a6fddfc0b1506ea51c7efeddde71fe052e368c28c1ceaf83494a2ac",
+  "art/models/supply_chest.glb": "75bda743b6504aaa940d0b31d83ec62622654498c9b73da56749b649b7771167",
+  "art/models/supply_chest.sculta": "a72ec2932ae1a1cb3ff0035eefebf29110c7208ebf3693527fe967ccd26a500a",
+  "art/models/timber_barn.glb": "1ed0fc51d317fa464fed20b1ce73340ef31972a150d9b437aefaa99e186573bd",
+  "art/models/timber_barn.sculta": "ec33bce56938728b35f7c61134453f8dc8f51944e39ffb1557bc1a3c7f566019",
+  "art/models/tool_wall.glb": "a582f95d9ff45309b9bca6b7b056bbc685d6f197b7f1c17da3c974209603a1c1",
+  "art/models/tool_wall.sculta": "b1dd6e087efe87f0060ca449a405192b4f5829464253a4871d2c61d50c3cac6e",
+  "art/models/tyres.glb": "8aa993b3694a87c45a739429db728dfbe88e6ec2e00a1bb6ab26279c5759d391",
+  "art/models/tyres.sculta": "a9bdaf58fa6a1a20e5aaaea11e074d884583631741a52b40dbb31d139d64c48e",
+  "art/models/water_chest.glb": "cf1be3d1e4f77cba6a42142e639ce3f6ecf37c66d88bba5723661f91a901be33",
+  "art/models/water_chest.sculta": "90962fda9ac54cf09baceb4f403dede8bdc6ae4c41cbabdc07b3120fe914fa1d",
+  "art/models/water_tower.glb": "29e475e982f5a15020865773567d7a8cf2b1afdd5961994a4f4b384e15b8f07a",
+  "art/models/water_tower.sculta": "7990b641c415d16ad2b567741db685b7f1d97d327cc8a7cd656ad82904cf2c85",
+  "art/models/waybill.glb": "3253ac183664003cd9412a7da311a49ee8bd2f81bd933cccd64a6aa287c5a71a",
+  "art/models/waybill.sculta": "5cafaf460473c81c32a7950ace231e4e857ff53656969d50842db0fd9d2228ec",
+  "art/models/weigh_house.glb": "b371fbc86bd3df5dd558d40a1dbd5d2ce50cb67d896fcf611ff31b72c235ff6a",
+  "art/models/weigh_house.sculta": "c4f6ec57647de4f1cc09516a9f33c1ae5c157925c7b510ca56da815a1453749f",
+  "art/profiles.cjs": "b2fa0073abf5e20085ed7ca649bc4793398bddfa4dfaee7b5a24937943b18ee5",
+  "art/README.md": "f1452b387182fc1dbe8648051d024ed5e8e19037c8205c17a6ff4fd59b1c4f05",
+  "art/zones.cjs": "e885085b096af26b3e2d10ec29dc6e913baec332117a2c37067e81de878ac784",
+  "gsap.cjs": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+  "m6-actions.js": "32b07845771677ebff381a8db1dd716cda35a7b15450c9e3188d11612e859c82",
+  "m6-art.js": "6bb9e09fa4770a2f3ebe2875a92c8e0917bff85f26e8b8ca596efc217c164a17",
+  "m6-pose.js": "dd3ac33a7b029746c1598f5ee922dce31ea815cd41cc689fb873bb6b2682b4b1",
+  "qa/sx/m6-core.cjs": "2264ceccfdb8a63e616045feacab07521d11b9aef11d7f8dfe9115b1390e1db5",
+  "qa/sx/m6-motion.cjs": "2be85cd8fdd666ebc1d50af2b27d8637ef92ff34bd1844576086854b1d49ed3c"
+ },
+ "removed": []
+}

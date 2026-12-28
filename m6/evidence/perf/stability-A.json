@@ -1,0 +1,1726 @@
+{
+ "k": "A",
+ "sha256": "98444e35386733a66b1ffd710ba14551ed7dcf360b36d09366c06364d16a71c2",
+ "browser": "159.0.8154.113",
+ "cycles": [
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 8446076,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 8628832,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 8708480,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 8749064,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 8774304,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 9060332,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 9090392,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 9113988,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 9138004,
+   "listeners": 62
+  },
+  {
+   "job": null,
+   "results": [
+    [
+     80,
+     "shut",
+     "parked",
+     0,
+     "候送"
+    ],
+    [
+     480,
+     "shut",
+     "parked",
+     2,
+     "候送"
+    ],
+    [
+     1070,
+     "shut",
+     "parked",
+     5,
+     "候送"
+    ],
+    [
+     1800,
+     "shut",
+     "parked",
+     7,
+     "候送"
+    ],
+    [
+     3000,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5300,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     5610,
+     "shut",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6000,
+     "carry",
+     "parked",
+     12,
+     "候送"
+    ],
+    [
+     6300,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6510,
+     "carry",
+     "parked",
+     12,
+     "门板担架"
+    ],
+    [
+     6900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     7500,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     8900,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     9950,
+     "bed",
+     "parked",
+     12,
+     "棚下养伤"
+    ],
+    [
+     10800,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11050,
+     "bed",
+     "depart",
+     12,
+     "棚下养伤"
+    ],
+    [
+     11340,
+     "bed",
+     "gone",
+     12,
+     "棚下养伤"
+    ]
+   ],
+   "events": [
+    [
+     "hammer",
+     5544
+    ],
+    [
+     "doorOff",
+     5773
+    ],
+    [
+     "patientLift",
+     6089
+    ],
+    [
+     "patientSafe",
+     6581
+    ],
+    [
+     "depart",
+     10800
+    ],
+    [
+     "yardExit",
+     11136
+    ]
+   ],
+   "hp": 52,
+   "loaded": 12,
+   "truck": "gone",
+   "door": "bed",
+   "crew": [
+    "driver",
+    "oak"
+   ],
+   "resources": {
+    "nodes": 1118,
+    "meshes": 862,
+    "geometries": 339,
+    "textures": 3,
+    "programs": 16,
+    "timelines": null,
+    "lost": false,
+    "saves": 3
+   },
+   "heap": 9160156,
+   "listeners": 62
+  }
+ ],
+ "errors": [],
+ "summary": {
+  "steps": 113400,
+  "heapFirst": 8708480,
+  "heapLast": 9160156,
+  "heapDelta": 451676,
+  "resources": {
+   "nodes": 1118,
+   "meshes": 862,
+   "geometries": 339,
+   "textures": 3,
+   "programs": 16,
+   "timelines": null,
+   "lost": false,
+   "saves": 3
+  },
+  "listeners": 62
+ },
+ "ok": true
+}

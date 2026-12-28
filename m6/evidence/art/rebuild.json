@@ -1,0 +1,162 @@
+[
+  {
+    "file": "dist/art.json",
+    "source_sha256": "fdf0427e102cffaf0f59356669ddb966940c22f3db75d9a758de169ecf5bcb07",
+    "rebuild_sha256": "fdf0427e102cffaf0f59356669ddb966940c22f3db75d9a758de169ecf5bcb07"
+  },
+  {
+    "file": "dist/plan.json",
+    "source_sha256": "9157df3da2d6e44b080a3d522661be48cd57ec3647ad62c0e5e66b08b74855f7",
+    "rebuild_sha256": "9157df3da2d6e44b080a3d522661be48cd57ec3647ad62c0e5e66b08b74855f7"
+  },
+  {
+    "file": "dist/qa.json",
+    "source_sha256": "5384b48d28706f6b480730b21505aecd0933afcf242845ac84d3bdfa873d56fd",
+    "rebuild_sha256": "5384b48d28706f6b480730b21505aecd0933afcf242845ac84d3bdfa873d56fd"
+  },
+  {
+    "file": "models/beam_scale.glb",
+    "source_sha256": "92ede97244e5abf312c61fbb3a72fbfe9a7b1fb3a8114eff616dd500c7acb275",
+    "rebuild_sha256": "92ede97244e5abf312c61fbb3a72fbfe9a7b1fb3a8114eff616dd500c7acb275"
+  },
+  {
+    "file": "models/canteens.glb",
+    "source_sha256": "9da5d751af7af05f4a92473c8d2a00f19e15b6a081241e4f77c90bef24e50707",
+    "rebuild_sha256": "9da5d751af7af05f4a92473c8d2a00f19e15b6a081241e4f77c90bef24e50707"
+  },
+  {
+    "file": "models/chimney.glb",
+    "source_sha256": "565791285d3487c0c7ffa32252890605e34b3ce9c99c52cc9d3b57e5deefceb5",
+    "rebuild_sha256": "565791285d3487c0c7ffa32252890605e34b3ce9c99c52cc9d3b57e5deefceb5"
+  },
+  {
+    "file": "models/cut_stone.glb",
+    "source_sha256": "8238bbd4c5d59aaf6aa11795fce12a4072fd2d00f9bb45a0679e61c6d11869ae",
+    "rebuild_sha256": "8238bbd4c5d59aaf6aa11795fce12a4072fd2d00f9bb45a0679e61c6d11869ae"
+  },
+  {
+    "file": "models/dressings.glb",
+    "source_sha256": "6f1cec3bc475dba162867104d31676ac0046f87003ada5518af73beb165b469e",
+    "rebuild_sha256": "6f1cec3bc475dba162867104d31676ac0046f87003ada5518af73beb165b469e"
+  },
+  {
+    "file": "models/drum.glb",
+    "source_sha256": "4e4274e08a5d840c4d65148fd5f8f66b309828a27e542d6ce059a8c596d6b731",
+    "rebuild_sha256": "4e4274e08a5d840c4d65148fd5f8f66b309828a27e542d6ce059a8c596d6b731"
+  },
+  {
+    "file": "models/firewood.glb",
+    "source_sha256": "928f5ce8d50f326e378b79778402f51f5e7989315be5e9dd8a4f8a1f014b1198",
+    "rebuild_sha256": "928f5ce8d50f326e378b79778402f51f5e7989315be5e9dd8a4f8a1f014b1198"
+  },
+  {
+    "file": "models/floor_runner.glb",
+    "source_sha256": "f67ed7c5d9f316e55205e56a2943441e1b85d015f0d9bcbf56e367f536175a00",
+    "rebuild_sha256": "f67ed7c5d9f316e55205e56a2943441e1b85d015f0d9bcbf56e367f536175a00"
+  },
+  {
+    "file": "models/freight.glb",
+    "source_sha256": "b001eceeeca645efea46ad983fa7c4cc2789f42ce8fcc7daaf5808cc60ff4a08",
+    "rebuild_sha256": "b001eceeeca645efea46ad983fa7c4cc2789f42ce8fcc7daaf5808cc60ff4a08"
+  },
+  {
+    "file": "models/garage.glb",
+    "source_sha256": "3a7ce8d8dc35fd90bdb520f9bf4dd5c57d6adf3e41cc944438bb23d2f0442ccd",
+    "rebuild_sha256": "3a7ce8d8dc35fd90bdb520f9bf4dd5c57d6adf3e41cc944438bb23d2f0442ccd"
+  },
+  {
+    "file": "models/gate_left.glb",
+    "source_sha256": "17fd7570a673dc5876e13abd1205bf9f4046ea7853e76b1670680de782b5223f",
+    "rebuild_sha256": "17fd7570a673dc5876e13abd1205bf9f4046ea7853e76b1670680de782b5223f"
+  },
+  {
+    "file": "models/gate_right.glb",
+    "source_sha256": "109572ec5934d140c9253a918715c58b771d1a569376c25eba0ffcda32b49429",
+    "rebuild_sha256": "109572ec5934d140c9253a918715c58b771d1a569376c25eba0ffcda32b49429"
+  },
+  {
+    "file": "models/grain.glb",
+    "source_sha256": "7f9ec627e7c52f8ff1b6c752c33957ae47357bacd6c39c9f626bd47e4ec277d0",
+    "rebuild_sha256": "7f9ec627e7c52f8ff1b6c752c33957ae47357bacd6c39c9f626bd47e4ec277d0"
+  },
+  {
+    "file": "models/hanging_board.glb",
+    "source_sha256": "c42d26c48d7578dbdb37e2c8c4cb1dc5b5bc5e3b91466546924d817f02f6fda4",
+    "rebuild_sha256": "c42d26c48d7578dbdb37e2c8c4cb1dc5b5bc5e3b91466546924d817f02f6fda4"
+  },
+  {
+    "file": "models/ledger_desk.glb",
+    "source_sha256": "e5ef8750e8f0cb4e71e433ac425f08403d75628d3a5b6139df505d24d16eab95",
+    "rebuild_sha256": "e5ef8750e8f0cb4e71e433ac425f08403d75628d3a5b6139df505d24d16eab95"
+  },
+  {
+    "file": "models/portico.glb",
+    "source_sha256": "e1cb71f9ee09f1c4dd2920faf000709fde560353b4251ce30bcd2de654b415d5",
+    "rebuild_sha256": "e1cb71f9ee09f1c4dd2920faf000709fde560353b4251ce30bcd2de654b415d5"
+  },
+  {
+    "file": "models/ridge_flag.glb",
+    "source_sha256": "c35488c2afd4d4729d8f94129b1cac60bbb649892d0de4a1387bfbc7eda17f22",
+    "rebuild_sha256": "c35488c2afd4d4729d8f94129b1cac60bbb649892d0de4a1387bfbc7eda17f22"
+  },
+  {
+    "file": "models/roof_oxide.glb",
+    "source_sha256": "ec089727705d1b9108b67e92c8ceea779a9b8afd8c78c415c4ccf4544bada641",
+    "rebuild_sha256": "ec089727705d1b9108b67e92c8ceea779a9b8afd8c78c415c4ccf4544bada641"
+  },
+  {
+    "file": "models/roof_sienna.glb",
+    "source_sha256": "5939ea2aa8653c5d8cc18ec86e498aae8ed7b36e1ba24d9b71a4cc676df3ad59",
+    "rebuild_sha256": "5939ea2aa8653c5d8cc18ec86e498aae8ed7b36e1ba24d9b71a4cc676df3ad59"
+  },
+  {
+    "file": "models/roof_zinc.glb",
+    "source_sha256": "9892ae4087df56d8727a698bf85c411db54f320099b9426adb50def934e5be3a",
+    "rebuild_sha256": "9892ae4087df56d8727a698bf85c411db54f320099b9426adb50def934e5be3a"
+  },
+  {
+    "file": "models/stove.glb",
+    "source_sha256": "6aaf4224f0a3ae079e8aa4e606c737029b813d2f56f05666d147967c03174386",
+    "rebuild_sha256": "6aaf4224f0a3ae079e8aa4e606c737029b813d2f56f05666d147967c03174386"
+  },
+  {
+    "file": "models/supply_chest.glb",
+    "source_sha256": "75bda743b6504aaa940d0b31d83ec62622654498c9b73da56749b649b7771167",
+    "rebuild_sha256": "75bda743b6504aaa940d0b31d83ec62622654498c9b73da56749b649b7771167"
+  },
+  {
+    "file": "models/timber_barn.glb",
+    "source_sha256": "1ed0fc51d317fa464fed20b1ce73340ef31972a150d9b437aefaa99e186573bd",
+    "rebuild_sha256": "1ed0fc51d317fa464fed20b1ce73340ef31972a150d9b437aefaa99e186573bd"
+  },
+  {
+    "file": "models/tool_wall.glb",
+    "source_sha256": "a582f95d9ff45309b9bca6b7b056bbc685d6f197b7f1c17da3c974209603a1c1",
+    "rebuild_sha256": "a582f95d9ff45309b9bca6b7b056bbc685d6f197b7f1c17da3c974209603a1c1"
+  },
+  {
+    "file": "models/tyres.glb",
+    "source_sha256": "8aa993b3694a87c45a739429db728dfbe88e6ec2e00a1bb6ab26279c5759d391",
+    "rebuild_sha256": "8aa993b3694a87c45a739429db728dfbe88e6ec2e00a1bb6ab26279c5759d391"
+  },
+  {
+    "file": "models/water_chest.glb",
+    "source_sha256": "cf1be3d1e4f77cba6a42142e639ce3f6ecf37c66d88bba5723661f91a901be33",
+    "rebuild_sha256": "cf1be3d1e4f77cba6a42142e639ce3f6ecf37c66d88bba5723661f91a901be33"
+  },
+  {
+    "file": "models/water_tower.glb",
+    "source_sha256": "29e475e982f5a15020865773567d7a8cf2b1afdd5961994a4f4b384e15b8f07a",
+    "rebuild_sha256": "29e475e982f5a15020865773567d7a8cf2b1afdd5961994a4f4b384e15b8f07a"
+  },
+  {
+    "file": "models/waybill.glb",
+    "source_sha256": "3253ac183664003cd9412a7da311a49ee8bd2f81bd933cccd64a6aa287c5a71a",
+    "rebuild_sha256": "3253ac183664003cd9412a7da311a49ee8bd2f81bd933cccd64a6aa287c5a71a"
+  },
+  {
+    "file": "models/weigh_house.glb",
+    "source_sha256": "b371fbc86bd3df5dd558d40a1dbd5d2ce50cb67d896fcf611ff31b72c235ff6a",
+    "rebuild_sha256": "b371fbc86bd3df5dd558d40a1dbd5d2ce50cb67d896fcf611ff31b72c235ff6a"
+  }
+]

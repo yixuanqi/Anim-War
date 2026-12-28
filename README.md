@@ -1,5 +1,11 @@
 # Anim-War · 归途
 
+## 晒谷院 · M6 美术与交互对照
+
+**[A/B 在线试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-m6/?v=254b0467)**　[完整工程与操作](m6/) · [验收报告](m6/Anim-War-M6-QA.md) · [模型与烘焙](m6/B/art/) · [性能实测](m6/evidence/perf/PERFORMANCE.md)
+
+A 是晒谷院 01b，B 加入 Sculta 建筑与器物、GSAP 移门、掀盖和翻找动作。按 J 安全切版，按 L 返回对照页。选「自由走访」可按 1～6 选点，再按 F 互动。选「从断渠醒来」体验原有潜入、勤务与撤离。
+
 ## 双溪河的第一夜 · D2.3
 
 **[晒谷院 · 直接试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-d2/?v=D2.3)**　[完整工程与操作](d2.3/) · [验收记录](d2.3/D2.3-QA.md) · [关卡设计](d2.3/design/)

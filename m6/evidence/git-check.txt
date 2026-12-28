@@ -1,0 +1,12 @@
+git status --short --branch
+fatal: not a git repository (or any of the parent directories): .git
+git log -1 --oneline
+fatal: not a git repository (or any of the parent directories): .git
+git diff --stat
+warning: Not a git repository. Use --no-index to compare two paths outside a working tree
+git diff --cached --stat
+error: unknown option `cached'
+git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+git rev-parse HEAD
+fatal: not a git repository (or any of the parent directories): .git

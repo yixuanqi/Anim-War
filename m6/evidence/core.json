@@ -1,0 +1,299 @@
+{
+ "sha": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee",
+ "errors": [],
+ "checks": [
+  {
+   "name": "M6.GSAP",
+   "pass": true
+  },
+  {
+   "name": "M6.state",
+   "pass": true
+  },
+  {
+   "name": "M6.interact",
+   "pass": true
+  },
+  {
+   "name": "save namespace",
+   "pass": true
+  },
+  {
+   "name": "new game gate starts open",
+   "pass": true
+  },
+  {
+   "name": "gate blocks eye",
+   "pass": true,
+   "data": "sliding"
+  },
+  {
+   "name": "gate blocks body",
+   "pass": true
+  },
+  {
+   "name": "gate F",
+   "pass": true
+  },
+  {
+   "name": "door interpolation",
+   "pass": true,
+   "data": 0.339716
+  },
+  {
+   "name": "symmetry",
+   "pass": true
+  },
+  {
+   "name": "no save mid move",
+   "pass": true
+  },
+  {
+   "name": "pause stops",
+   "pass": true
+  },
+  {
+   "name": "continue finishes",
+   "pass": true
+  },
+  {
+   "name": "cannot close on player",
+   "pass": true
+  },
+  {
+   "name": "closing stroke",
+   "pass": true
+  },
+  {
+   "name": "player safety return",
+   "pass": true
+  },
+  {
+   "name": "NPC safety return",
+   "pass": true
+  },
+  {
+   "name": "close restored blocker",
+   "pass": true
+  },
+  {
+   "name": "close from inside",
+   "pass": true,
+   "data": "布条湿透了。左手使不上劲，肚子也空着。"
+  },
+  {
+   "name": "back to handle",
+   "pass": true
+  },
+  {
+   "name": "chest blocks",
+   "pass": true
+  },
+  {
+   "name": "no floating prone opening",
+   "pass": true
+  },
+  {
+   "name": "med prompt",
+   "pass": true,
+   "data": [
+    "meds",
+    "掀开急救箱"
+   ]
+  },
+  {
+   "name": "hinge",
+   "pass": true,
+   "data": [
+    18,
+    0.9670000076293944,
+    -2.331000020503998
+   ]
+  },
+  {
+   "name": "lid opens",
+   "pass": true,
+   "data": [
+    "medssearch",
+    "搜索急救箱 · 移动会中断"
+   ]
+  },
+  {
+   "name": "item moved",
+   "pass": true,
+   "data": -0.05001071428571429
+  },
+  {
+   "name": "movement cancels",
+   "pass": true
+  },
+  {
+   "name": "damage cancels",
+   "pass": true
+  },
+  {
+   "name": "aim interrupts",
+   "pass": true
+  },
+  {
+   "name": "nothing before commit",
+   "pass": true
+  },
+  {
+   "name": "gauze exactly once",
+   "pass": true
+  },
+  {
+   "name": "lid closed",
+   "pass": true
+  },
+  {
+   "name": "empty",
+   "pass": true
+  },
+  {
+   "name": "shared pouch limit",
+   "pass": true
+  },
+  {
+   "name": "outside wall",
+   "pass": true
+  },
+  {
+   "name": "paper prompt",
+   "pass": true,
+   "data": [
+    "ledger",
+    "翻阅砝码下的路单"
+   ]
+  },
+  {
+   "name": "page lift before grant",
+   "pass": true,
+   "data": [
+    22.088151323539652,
+    1.703,
+    2.1969868112167963
+   ]
+  },
+  {
+   "name": "paper cancelled",
+   "pass": true
+  },
+  {
+   "name": "copy and diary",
+   "pass": true
+  },
+  {
+   "name": "parts prompt",
+   "pass": true,
+   "data": [
+    "parts",
+    "掀开行军箱"
+   ]
+  },
+  {
+   "name": "parts visible",
+   "pass": true
+  },
+  {
+   "name": "shared canteen",
+   "pass": true
+  },
+  {
+   "name": "no second flask",
+   "pass": true
+  },
+  {
+   "name": "save after completion",
+   "pass": true
+  },
+  {
+   "name": "loaded",
+   "pass": true
+  },
+  {
+   "name": "other user interrupts",
+   "pass": true
+  },
+  {
+   "name": "ledger locked while in use",
+   "pass": true
+  },
+  {
+   "name": "combat cancels looting",
+   "pass": true
+  },
+  {
+   "name": "old copy compatible",
+   "pass": true
+  },
+  {
+   "name": "upgrade keeps progress",
+   "pass": true
+  },
+  {
+   "name": "reject invalid gate",
+   "pass": true
+  },
+  {
+   "name": "story door reserved",
+   "pass": true
+  },
+  {
+   "name": "west vault",
+   "pass": true
+  },
+  {
+   "name": "scene cancels",
+   "pass": true
+  },
+  {
+   "name": "dead cancels",
+   "pass": true
+  },
+  {
+   "name": "NPC automatically opens and exits",
+   "pass": true,
+   "data": [
+    1,
+    1.8983901650978405,
+    -4.524747647269923
+   ]
+  },
+  {
+   "name": "twelve sacks",
+   "pass": true
+  },
+  {
+   "name": "story outcome",
+   "pass": true
+  },
+  {
+   "name": "departed",
+   "pass": true
+  },
+  {
+   "name": "audible event",
+   "pass": true,
+   "data": [
+    {
+     "tick": 0,
+     "time": 940,
+     "type": "hear",
+     "detail": {
+      "who": "guard",
+      "what": "gate",
+      "x": 18,
+      "z": 6
+     }
+    }
+   ]
+  },
+  {
+   "name": "gpu",
+   "pass": true
+  }
+ ],
+ "failures": []
+}

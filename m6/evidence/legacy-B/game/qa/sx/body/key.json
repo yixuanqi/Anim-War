@@ -1,0 +1,73 @@
+{
+  "candidate": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee",
+  "test": "63f531fd6d926b6b8cdf021e41d9ed2d1a691badeb052ba58306cc12053979af",
+  "browser": "159.0.8154.113",
+  "platform": "win32",
+  "clips": [
+    {
+      "name": "fatigue",
+      "key": "Q04-A",
+      "views": 1,
+      "side": 448,
+      "frames": 72,
+      "hz": 18,
+      "playbackHz": 18,
+      "maxArmError": 0,
+      "maxGripError": 0,
+      "maxBoreError": 0,
+      "sha256": "573dc718a11723a87d1cdda8904040bc5543d54646d23017a7a8060c7a1efd0f"
+    },
+    {
+      "name": "cold",
+      "key": "Q04-B",
+      "views": 1,
+      "side": 448,
+      "frames": 72,
+      "hz": 18,
+      "playbackHz": 18,
+      "maxArmError": 1.1102230246251565e-16,
+      "maxGripError": 0,
+      "maxBoreError": 0,
+      "sha256": "e51e89e4d450ab0b8d683d868f6503066e4e8470e7e4cb2aa76679f9b85974e0"
+    },
+    {
+      "name": "stable",
+      "key": "Q04-C",
+      "views": 1,
+      "side": 448,
+      "frames": 72,
+      "hz": 18,
+      "playbackHz": 18,
+      "maxArmError": 2.7755575615628914e-16,
+      "maxGripError": 0,
+      "maxBoreError": 0,
+      "sha256": "d20e33b25081606adf0678265a9199c6c0ac499612b500e394be7aad40c283c4"
+    },
+    {
+      "name": "pain",
+      "key": "Q04-D",
+      "views": 1,
+      "side": 448,
+      "frames": 72,
+      "hz": 18,
+      "playbackHz": 18,
+      "maxArmError": 1.6653345369377348e-16,
+      "maxGripError": 0,
+      "maxBoreError": 0,
+      "sha256": "6de8e1b1c827f0a905fe748f31eb496d2a158277bb3613faa710e586167c0f4e"
+    },
+    {
+      "name": "motion",
+      "key": "Q03",
+      "views": 3,
+      "side": 352,
+      "frames": 324,
+      "hz": 30,
+      "playbackHz": 15,
+      "maxArmError": 2.220446049250313e-16,
+      "maxGripError": 2.7755575615628914e-17,
+      "maxBoreError": 2.220447352317889e-16,
+      "sha256": "f787e17d2b41d31cc83afc9e5049c7ab25ef5d5eabf27403013b34ee47a9b34b"
+    }
+  ]
+}

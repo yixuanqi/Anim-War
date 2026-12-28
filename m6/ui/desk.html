@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>归途 · 双溪河的第一夜 ｜ 晒谷院 A / B</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-tap-highlight-color:transparent}
+:root{--edge:clamp(18px,4.1vw,80px);--paper:#fff5d7;--sun:#ffdb8b;--ink:#203e34;color-scheme:dark}
+html,body,iframe{width:100%;height:100%;border:0;margin:0;overflow:hidden;display:block}
+body{background:#1a3029;color:var(--paper);font:600 clamp(13px,1.1vw,17px)/1.55 "Microsoft YaHei",system-ui,sans-serif}
+iframe{position:fixed;inset:0;background:#97cfea}iframe[aria-hidden=true]{visibility:hidden;pointer-events:none}[hidden]{display:none!important}
+button{font:inherit;cursor:pointer;letter-spacing:.04em;border:1px solid #ffedbf42;background:#142c26db;color:inherit;border-radius:.55em;transition:background .13s,color .13s;padding:.58em 1em;white-space:nowrap}
+button:hover,button:focus-visible{outline:2px solid #ffedba97;outline-offset:2px;background:#375a46}
+button[aria-pressed=true],.primary{background:var(--sun);color:#293c2c;border-color:transparent}
+button[aria-pressed=true]:hover,.primary:hover{background:#ffe6a9}
+#menu{position:fixed;inset:0;background:linear-gradient(90deg,rgba(12,34,27,.83),rgba(13,36,26,.53) 21%,transparent 57%),linear-gradient(0deg,#091f1ed1,transparent 26%);text-shadow:0 2px 9px #1b1f17a1;pointer-events:none}
+#menu button{pointer-events:auto}
+#tag{position:absolute;left:var(--edge);top:5%;letter-spacing:.21em;color:#fbe7b2;display:flex;gap:1em;align-items:center;font-size:.83em}
+#tag svg{width:2.5em;stroke:#ffe2a0;stroke-width:1.6;fill:none;stroke-linecap:round}
+h1,h2{margin:0;font-family:STKaiti,KaiTi,"Noto Serif CJK SC",serif}
+h1{font-size:min(14vh,10.6vw);font-weight:900;line-height:1.15;letter-spacing:.09em;position:relative;display:inline-block}
+h1 i{font:600 .132em/1.18 KaiTi,serif;position:absolute;right:-1.6em;bottom:1.18em;background:#a74a32;padding:.3em .18em;border:1px solid #efad7c;border-radius:2px;color:#ffeac6;letter-spacing:.02em;transform:rotate(6deg)}
+h2{font-size:min(4.4vh,3.7vw);font-weight:600;letter-spacing:.08em;margin-top:1.3vh}
+#brief{position:absolute;left:var(--edge);top:46%;transform:translateY(-50%)}
+#caption{color:#f9deb0;margin:.1em 0 2.7vh;letter-spacing:.08em;font-size:.9em}
+#play{display:flex;flex-wrap:wrap;gap:.6em;margin-top:4vh}
+#play button{padding:.73em 1.25em}
+#extra{display:flex;gap:1em;margin-top:1.1em;align-items:center}
+#extra button{font-size:.89em;padding:.24em 0;border-radius:0;background:none;border:none;border-bottom:1px solid #ffedb373}
+nav{position:fixed;right:var(--edge);top:4.8%;display:flex;gap:.42em;align-items:center}
+#pair{display:flex;gap:3px;background:#132e26e8;padding:4px;border-radius:.7em;box-shadow:0 1px 8px #29200935}
+#pair button{background:transparent;border:0;padding:.55em 1.05em}
+#pair button[aria-pressed=true]{color:#213930;background:#fff0c8}
+#j{font-size:.8em;text-shadow:0 1px 3px #082117;margin-right:.35em}kbd{font:inherit;padding:.09em .36em;border:1px solid #ffeff7a6;border-radius:4px}
+#views{position:absolute;bottom:5.2%;left:var(--edge);right:var(--edge);display:flex;align-items:center;gap:.5em}
+#views .rule{height:1px;background:#fbeaaf61;flex-grow:1}
+#views button{font-size:.9em}
+#views strong{font:500 2.2em/1 Georgia,serif;color:#ffe1a3;margin-right:.13em}
+#views small{margin-right:.8em}
+#views .arr{padding:.32em .62em;border-radius:3em;font-size:1.06em}
+#toast{position:fixed;top:17%;left:50%;transform:translateX(-50%);border-radius:8px;padding:.5em 1em;background:#142f28ea;text-align:center;max-width:90vw;pointer-events:none}
+body.playing nav{top:2.4vh;right:auto;left:50%;transform:translateX(-50%);font-size:.84em}
+body.playing nav #j{display:none}body.playing #menu{display:none}
+#walk{position:fixed;top:10%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.2em;background:#142721bb;border-radius:.55em;padding:.19em .44em;font-size:.8em}
+#walk button{font-size:.94em;background:none;border:none;padding:.22em .46em}
+#walk span{color:#ffe19a;white-space:nowrap}
+#screen{position:fixed;inset:0;background:#0d201e85;display:grid;place-items:center;padding:12px}
+article{background:#f9efd7;color:#213b32;width:min(36em,95vw);max-height:95vh;overflow:auto;border-radius:14px;padding:1.6em 1.9em;box-shadow:0 12px 70px #0c211d70}
+article h2{font-size:1.55em;margin:0 0 .8em}article button{color:var(--paper)}article p{font-weight:500}article table{width:100%;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:.42em;border-bottom:1px solid #26382722}
+#loading{position:fixed;inset:0;display:grid;place-items:center;letter-spacing:.3em;background:#193931}
+@media(max-width:920px){#views button{padding:.47em .65em}#views small{display:none}#j{display:none}#views{gap:.35em}#pair button{padding:.43em .7em}#walk{top:12%}#brief{top:47%}}
+@media(max-height:500px){#brief{top:45%}#caption{margin-bottom:.7em}#extra{margin-top:.5em}#play{margin-top:1.4em}#views{bottom:3.5%}#play button{padding:.46em .8em}#tag{top:4%}#walk{top:14%}h1{font-size:13vh}h2{font-size:5.2vh}}
+@media(max-width:650px) and (orientation:portrait){#tag{top:2%}nav{top:8%}h1{font-size:23vw}h2{font-size:7vw}#views{flex-wrap:wrap}#views strong,#views .rule,#views .arr{display:none}#views button{flex:1 1 26%}body.playing nav{top:10%}#walk{top:17%}#toast{top:23%}}
+</style></head><body>
+<div id="menu">
+<div id="tag"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M2 27h36M5 23l8-14 4 7 5-10 10 17m-23-1 6-4 4 2 10-4m-7 7 4-4"/><circle cx="33" cy="7" r="4"/></svg>双 溪 河　／　第一夜</div>
+<section id="brief"><h1>归途<i>壹<br>章</i></h1><h2>晒谷院</h2><p id="caption">十五时四十分　·　敌后补给站</p>
+<div id="play"><button id="normal" class="primary">从断渠醒来　→</button><button id="tour">自由走访</button><button id="resume" hidden>继续潜入</button></div>
+<div id="extra"><button id="help">操作与版本</button><button id="test">性能实测</button></div></section>
+<div id="views"><strong id="num">01</strong><small>／ 06</small><button id="prev" class="arr" aria-label="上个机位">‹</button><button id="next" class="arr" aria-label="下个机位">›</button><div class="rule"></div></div>
+</div>
+<nav><span id="j"><kbd>J</kbd> 切换</span><div id="pair"><button id="a">A　晒谷院 01b</button><button id="b">B　Sculta + GSAP</button></div><button id="home" hidden>主菜单</button></nav>
+<div id="walk" hidden><span>走访 · 免战</span></div><div id="toast" hidden></div>
+<div id="screen" hidden><article><h2 id="head"></h2><div id="desc"></div><button id="close">回到院落</button></article></div>
+<div id="loading">正在铺开双溪河谷…</div>
+<script>
+const editions=/*M6_PAGES*/;
+</script>
+<script>/*M6_DESK*/</script>
+</body></html>

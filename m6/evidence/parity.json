@@ -1,0 +1,144 @@
+{
+ "sha": {
+  "A": "98444e35386733a66b1ffd710ba14551ed7dcf360b36d09366c06364d16a71c2",
+  "B": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee"
+ },
+ "results": [
+  {
+   "name": "A opening",
+   "ok": true
+  },
+  {
+   "name": "A no chests",
+   "ok": true
+  },
+  {
+   "name": "A real save",
+   "ok": true
+  },
+  {
+   "name": "A original is still present",
+   "ok": true
+  },
+  {
+   "name": "B read unmodified A slot",
+   "ok": true
+  },
+  {
+   "name": "migration defaults and continuity",
+   "ok": true
+  },
+  {
+   "name": "write B leaves A untouched",
+   "ok": true
+  },
+  {
+   "name": "gate solid stance 0",
+   "ok": true,
+   "detail": 5.363999999999999
+  },
+  {
+   "name": "chest solid stance 0",
+   "ok": true,
+   "detail": -0.5519999999999999
+  },
+  {
+   "name": "gate solid stance 1",
+   "ok": true,
+   "detail": 5.298999999999997
+  },
+  {
+   "name": "chest solid stance 1",
+   "ok": true,
+   "detail": -0.5799999999999997
+  },
+  {
+   "name": "gate solid stance 2",
+   "ok": true,
+   "detail": 5.934666666666662
+  },
+  {
+   "name": "chest solid stance 2",
+   "ok": true,
+   "detail": 0.040000000000000036
+  },
+  {
+   "name": "med taken",
+   "ok": true
+  },
+  {
+   "name": "path to desk",
+   "ok": true,
+   "detail": [
+    [
+     21.5,
+     1
+    ],
+    [
+     21.5,
+     0.5
+    ],
+    [
+     21.5,
+     0
+    ],
+    [
+     21.5,
+     -0.5
+    ],
+    [
+     21,
+     -0.5
+    ],
+    [
+     20.5,
+     -0.5
+    ],
+    [
+     20,
+     -0.5
+    ],
+    [
+     19.5,
+     -0.5
+    ],
+    [
+     19,
+     -0.5
+    ],
+    [
+     18.5,
+     -0.5
+    ],
+    [
+     18,
+     -0.5
+    ]
+   ]
+  },
+  {
+   "name": "all claims before departure",
+   "ok": true
+  },
+  {
+   "name": "extraction and save",
+   "ok": true,
+   "detail": {
+    "coat": false,
+    "letter": true,
+    "food": false,
+    "road": true,
+    "water": 2,
+    "roll": 2,
+    "flask": true,
+    "gauze": true,
+    "clean": true,
+    "foodGone": false,
+    "ate": false,
+    "wrapping": false
+   }
+  }
+ ],
+ "fails": [],
+ "errors": []
+}

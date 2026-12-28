@@ -1,0 +1,849 @@
+{
+ "isolated": true,
+ "filesBeforeReports": 611,
+ "allHashes": true,
+ "rebuilt": {
+  "Anim-War-M6-A.html": "98444e35386733a66b1ffd710ba14551ed7dcf360b36d09366c06364d16a71c2",
+  "Anim-War-M6-AB.html": "254b046714a5b93b5cd3f02fe4e853e1418a385218d2e5634f5876bd52be577c",
+  "Anim-War-M6-B.html": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee"
+ },
+ "core": {
+  "sha": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee",
+  "errors": [],
+  "checks": [
+   {
+    "name": "M6.GSAP",
+    "pass": true
+   },
+   {
+    "name": "M6.state",
+    "pass": true
+   },
+   {
+    "name": "M6.interact",
+    "pass": true
+   },
+   {
+    "name": "save namespace",
+    "pass": true
+   },
+   {
+    "name": "new game gate starts open",
+    "pass": true
+   },
+   {
+    "name": "gate blocks eye",
+    "pass": true,
+    "data": "sliding"
+   },
+   {
+    "name": "gate blocks body",
+    "pass": true
+   },
+   {
+    "name": "gate F",
+    "pass": true
+   },
+   {
+    "name": "door interpolation",
+    "pass": true,
+    "data": 0.339716
+   },
+   {
+    "name": "symmetry",
+    "pass": true
+   },
+   {
+    "name": "no save mid move",
+    "pass": true
+   },
+   {
+    "name": "pause stops",
+    "pass": true
+   },
+   {
+    "name": "continue finishes",
+    "pass": true
+   },
+   {
+    "name": "cannot close on player",
+    "pass": true
+   },
+   {
+    "name": "closing stroke",
+    "pass": true
+   },
+   {
+    "name": "player safety return",
+    "pass": true
+   },
+   {
+    "name": "NPC safety return",
+    "pass": true
+   },
+   {
+    "name": "close restored blocker",
+    "pass": true
+   },
+   {
+    "name": "close from inside",
+    "pass": true,
+    "data": "布条湿透了。左手使不上劲，肚子也空着。"
+   },
+   {
+    "name": "back to handle",
+    "pass": true
+   },
+   {
+    "name": "chest blocks",
+    "pass": true
+   },
+   {
+    "name": "no floating prone opening",
+    "pass": true
+   },
+   {
+    "name": "med prompt",
+    "pass": true,
+    "data": [
+     "meds",
+     "掀开急救箱"
+    ]
+   },
+   {
+    "name": "hinge",
+    "pass": true,
+    "data": [
+     18,
+     0.9670000076293944,
+     -2.331000020503998
+    ]
+   },
+   {
+    "name": "lid opens",
+    "pass": true,
+    "data": [
+     "medssearch",
+     "搜索急救箱 · 移动会中断"
+    ]
+   },
+   {
+    "name": "item moved",
+    "pass": true,
+    "data": -0.05001071428571429
+   },
+   {
+    "name": "movement cancels",
+    "pass": true
+   },
+   {
+    "name": "damage cancels",
+    "pass": true
+   },
+   {
+    "name": "aim interrupts",
+    "pass": true
+   },
+   {
+    "name": "nothing before commit",
+    "pass": true
+   },
+   {
+    "name": "gauze exactly once",
+    "pass": true
+   },
+   {
+    "name": "lid closed",
+    "pass": true
+   },
+   {
+    "name": "empty",
+    "pass": true
+   },
+   {
+    "name": "shared pouch limit",
+    "pass": true
+   },
+   {
+    "name": "outside wall",
+    "pass": true
+   },
+   {
+    "name": "paper prompt",
+    "pass": true,
+    "data": [
+     "ledger",
+     "翻阅砝码下的路单"
+    ]
+   },
+   {
+    "name": "page lift before grant",
+    "pass": true,
+    "data": [
+     22.088151323539652,
+     1.703,
+     2.1969868112167963
+    ]
+   },
+   {
+    "name": "paper cancelled",
+    "pass": true
+   },
+   {
+    "name": "copy and diary",
+    "pass": true
+   },
+   {
+    "name": "parts prompt",
+    "pass": true,
+    "data": [
+     "parts",
+     "掀开行军箱"
+    ]
+   },
+   {
+    "name": "parts visible",
+    "pass": true
+   },
+   {
+    "name": "shared canteen",
+    "pass": true
+   },
+   {
+    "name": "no second flask",
+    "pass": true
+   },
+   {
+    "name": "save after completion",
+    "pass": true
+   },
+   {
+    "name": "loaded",
+    "pass": true
+   },
+   {
+    "name": "other user interrupts",
+    "pass": true
+   },
+   {
+    "name": "ledger locked while in use",
+    "pass": true
+   },
+   {
+    "name": "combat cancels looting",
+    "pass": true
+   },
+   {
+    "name": "old copy compatible",
+    "pass": true
+   },
+   {
+    "name": "upgrade keeps progress",
+    "pass": true
+   },
+   {
+    "name": "reject invalid gate",
+    "pass": true
+   },
+   {
+    "name": "story door reserved",
+    "pass": true
+   },
+   {
+    "name": "west vault",
+    "pass": true
+   },
+   {
+    "name": "scene cancels",
+    "pass": true
+   },
+   {
+    "name": "dead cancels",
+    "pass": true
+   },
+   {
+    "name": "NPC automatically opens and exits",
+    "pass": true,
+    "data": [
+     1,
+     1.8983901650978405,
+     -4.524747647269923
+    ]
+   },
+   {
+    "name": "twelve sacks",
+    "pass": true
+   },
+   {
+    "name": "story outcome",
+    "pass": true
+   },
+   {
+    "name": "departed",
+    "pass": true
+   },
+   {
+    "name": "audible event",
+    "pass": true,
+    "data": [
+     {
+      "tick": 0,
+      "time": 940,
+      "type": "hear",
+      "detail": {
+       "who": "guard",
+       "what": "gate",
+       "x": 18,
+       "z": 6
+      }
+     }
+    ]
+   },
+   {
+    "name": "gpu",
+    "pass": true
+   }
+  ],
+  "failures": []
+ },
+ "ui/results": {
+  "sha": "254b046714a5b93b5cd3f02fe4e853e1418a385218d2e5634f5876bd52be577c",
+  "errors": [],
+  "checks": [
+   {
+    "name": "default B",
+    "ok": true
+   },
+   {
+    "name": "same real size both buffers",
+    "ok": true,
+    "value": [
+     [
+      1280,
+      720
+     ],
+     [
+      1280,
+      720
+     ]
+    ]
+   },
+   {
+    "name": "live bench",
+    "ok": true
+   },
+   {
+    "name": "closed first",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:40",
+     8,
+     18,
+     5.92,
+     1,
+     1,
+     false,
+     null,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "busy refusal",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:40",
+     17,
+     18,
+     5.92,
+     1,
+     1,
+     false,
+     "gate",
+     0.143318,
+     0
+    ]
+   },
+   {
+    "name": "opened",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:40",
+     50,
+     18,
+     5.92,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "walk through gate",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:41",
+     118,
+     18,
+     -0.12800000000000422,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "actual search",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:42",
+     207,
+     18,
+     -0.12800000000000422,
+     2,
+     1,
+     false,
+     null,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "work site",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:42",
+     211,
+     2.62,
+     12.56,
+     2,
+     1,
+     false,
+     null,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "blue door still there",
+    "ok": true
+   },
+   {
+    "name": "water tower",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:42",
+     219,
+     7.1,
+     -4.1,
+     2,
+     1,
+     false,
+     null,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "repeat swap preserves loot and position",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:42",
+     220,
+     7.1,
+     -4.1,
+     2,
+     1,
+     false,
+     null,
+     1,
+     1
+    ]
+   },
+   {
+    "name": "cannot switch into chest",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:42",
+     243,
+     18,
+     -1.6900000000000004,
+     2,
+     1,
+     false,
+     "",
+     1,
+     null
+    ]
+   },
+   {
+    "name": "tour writes nothing",
+    "ok": true
+   },
+   {
+    "name": "new start",
+    "ok": true,
+    "value": [
+     "normal",
+     "",
+     "15:40",
+     4,
+     6.42,
+     34,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "unchanged position/time",
+    "ok": true,
+    "value": [
+     "normal",
+     "",
+     "15:40",
+     4,
+     6.42,
+     34,
+     1,
+     1,
+     false,
+     "",
+     1,
+     null
+    ]
+   },
+   {
+    "name": "no jumps in mission",
+    "ok": true
+   },
+   {
+    "name": "pause",
+    "ok": true,
+    "value": [
+     "normal",
+     "pause",
+     "15:40",
+     6,
+     6.42,
+     34,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "B save",
+    "ok": true
+   },
+   {
+    "name": "A separate",
+    "ok": true
+   },
+   {
+    "name": "restore B",
+    "ok": true,
+    "value": [
+     "normal",
+     "",
+     "15:40",
+     9,
+     6.42,
+     34,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "hazard refusal",
+    "ok": true,
+    "value": [
+     "normal",
+     "",
+     "15:42",
+     200,
+     4.440243620989765,
+     20.90076075950334,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "default B",
+    "ok": true
+   },
+   {
+    "name": "closed first",
+    "ok": true,
+    "value": [
+     "tour",
+     "",
+     "15:40",
+     5,
+     18,
+     5.92,
+     1,
+     1,
+     false,
+     null,
+     0,
+     0
+    ]
+   },
+   {
+    "name": "tour writes nothing",
+    "ok": true
+   },
+   {
+    "name": "new start",
+    "ok": true,
+    "value": [
+     "normal",
+     "",
+     "15:40",
+     3,
+     6.42,
+     34,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "pause",
+    "ok": true,
+    "value": [
+     "normal",
+     "pause",
+     "15:40",
+     6,
+     6.42,
+     34,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   },
+   {
+    "name": "B save",
+    "ok": true
+   },
+   {
+    "name": "A separate",
+    "ok": true
+   },
+   {
+    "name": "restore B",
+    "ok": true,
+    "value": [
+     "normal",
+     "",
+     "15:40",
+     9,
+     6.42,
+     34,
+     1,
+     1,
+     false,
+     null,
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ "parity": {
+  "sha": {
+   "A": "98444e35386733a66b1ffd710ba14551ed7dcf360b36d09366c06364d16a71c2",
+   "B": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee"
+  },
+  "results": [
+   {
+    "name": "A opening",
+    "ok": true
+   },
+   {
+    "name": "A no chests",
+    "ok": true
+   },
+   {
+    "name": "A real save",
+    "ok": true
+   },
+   {
+    "name": "A original is still present",
+    "ok": true
+   },
+   {
+    "name": "B read unmodified A slot",
+    "ok": true
+   },
+   {
+    "name": "migration defaults and continuity",
+    "ok": true
+   },
+   {
+    "name": "write B leaves A untouched",
+    "ok": true
+   },
+   {
+    "name": "gate solid stance 0",
+    "ok": true,
+    "detail": 5.363999999999999
+   },
+   {
+    "name": "chest solid stance 0",
+    "ok": true,
+    "detail": -0.5519999999999999
+   },
+   {
+    "name": "gate solid stance 1",
+    "ok": true,
+    "detail": 5.298999999999997
+   },
+   {
+    "name": "chest solid stance 1",
+    "ok": true,
+    "detail": -0.5799999999999997
+   },
+   {
+    "name": "gate solid stance 2",
+    "ok": true,
+    "detail": 5.934666666666662
+   },
+   {
+    "name": "chest solid stance 2",
+    "ok": true,
+    "detail": 0.040000000000000036
+   },
+   {
+    "name": "med taken",
+    "ok": true
+   },
+   {
+    "name": "path to desk",
+    "ok": true,
+    "detail": [
+     [
+      21.5,
+      1
+     ],
+     [
+      21.5,
+      0.5
+     ],
+     [
+      21.5,
+      0
+     ],
+     [
+      21.5,
+      -0.5
+     ],
+     [
+      21,
+      -0.5
+     ],
+     [
+      20.5,
+      -0.5
+     ],
+     [
+      20,
+      -0.5
+     ],
+     [
+      19.5,
+      -0.5
+     ],
+     [
+      19,
+      -0.5
+     ],
+     [
+      18.5,
+      -0.5
+     ],
+     [
+      18,
+      -0.5
+     ]
+    ]
+   },
+   {
+    "name": "all claims before departure",
+    "ok": true
+   },
+   {
+    "name": "extraction and save",
+    "ok": true,
+    "detail": {
+     "coat": false,
+     "letter": true,
+     "food": false,
+     "road": true,
+     "water": 2,
+     "roll": 2,
+     "flask": true,
+     "gauze": true,
+     "clean": true,
+     "foodGone": false,
+     "ate": false,
+     "wrapping": false
+    }
+   }
+  ],
+  "fails": [],
+  "errors": []
+ },
+ "B/suite": {
+  "sha": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee",
+  "exit": {
+   "smoke": 0,
+   "routes": 0,
+   "duty": 0
+  }
+ }
+}
