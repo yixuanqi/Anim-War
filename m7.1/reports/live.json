@@ -1,0 +1,611 @@
+{
+ "sha": "01c8a791b7fc1c69f1b50cbbdb5aa21900051275e77b5e27475520f1acd83be7",
+ "A": {
+  "results": [
+   {
+    "hz": 20,
+    "side": "A",
+    "frames": 180,
+    "peakGap": 0.14084651924891034,
+    "overlap": -0.172240876178688,
+    "peakBurial": 0.15486188385096922,
+    "minZ": 24.033187534404945,
+    "freeze": 0,
+    "drift": 0,
+    "burialAt": {
+     "tick": 115,
+     "i": 76,
+     "x": 5.778412284580022,
+     "z": 29.754876172061255
+    },
+    "gapAt": {
+     "tick": 148,
+     "i": 98,
+     "x": 5.59430450537255,
+     "z": 28.536710204044105
+    }
+   },
+   {
+    "hz": 30,
+    "side": "A",
+    "frames": 270,
+    "peakGap": 0.14059113673933865,
+    "overlap": -0.17197524106222717,
+    "peakBurial": 0.15513921085857452,
+    "minZ": 24.033187534404945,
+    "freeze": 0,
+    "drift": 0,
+    "burialAt": {
+     "tick": 115,
+     "i": 114,
+     "x": 5.778412284580022,
+     "z": 29.754876172061255
+    },
+    "gapAt": {
+     "tick": 148,
+     "i": 147,
+     "x": 5.59430450537255,
+     "z": 28.536710204044105
+    }
+   },
+   {
+    "hz": 60,
+    "side": "A",
+    "frames": 540,
+    "peakGap": 0.14059514668281636,
+    "overlap": -0.17207824656677018,
+    "peakBurial": 0.15553551564066026,
+    "minZ": 24.033187534404945,
+    "freeze": 0,
+    "drift": 0,
+    "burialAt": {
+     "tick": 116,
+     "i": 231,
+     "x": 5.7728332609676745,
+     "z": 29.71796205181831
+    },
+    "gapAt": {
+     "tick": 148,
+     "i": 296,
+     "x": 5.59430450537255,
+     "z": 28.536710204044105
+    }
+   },
+   {
+    "hz": 120,
+    "side": "A",
+    "frames": 1080,
+    "peakGap": 0.14057573916482724,
+    "overlap": -0.17209877020231512,
+    "peakBurial": 0.1557268119775982,
+    "minZ": 24.033187534404945,
+    "freeze": 0,
+    "drift": 0,
+    "burialAt": {
+     "tick": 116,
+     "i": 463,
+     "x": 5.7728332609676745,
+     "z": 29.71796205181831
+    },
+    "gapAt": {
+     "tick": 148,
+     "i": 594,
+     "x": 5.59430450537255,
+     "z": 28.536710204044105
+    }
+   }
+  ],
+  "clips": [
+   {
+    "name": "断渠出发",
+    "max": 0.15514377583565464,
+    "at": 114,
+    "n": 242
+   },
+   {
+    "name": "迎坡爬行",
+    "max": 0.14968236192706996,
+    "at": 55,
+    "n": 160
+   },
+   {
+    "name": "下坡返回",
+    "max": 0.1553347187491255,
+    "at": 73,
+    "n": 160
+   },
+   {
+    "name": "向右横坡",
+    "max": 0.23544166020267498,
+    "at": 7,
+    "n": 156
+   },
+   {
+    "name": "向左横坡",
+    "max": 0.22542767143728604,
+    "at": 133,
+    "n": 156
+   },
+   {
+    "name": "坡上转向",
+    "max": 0.22209440569143227,
+    "at": 125,
+    "n": 192
+   },
+   {
+    "name": "持枪瞄准",
+    "max": 0.07078727462264167,
+    "at": 55,
+    "n": 162
+   },
+   {
+    "name": "负伤包扎",
+    "max": 0.09854105204896377,
+    "at": 48,
+    "n": 132
+   },
+   {
+    "name": "坡上起伏",
+    "max": 0.09353543767034292,
+    "at": 124,
+    "n": 125
+   },
+   {
+    "name": "急卧过渡",
+    "max": 0.1170760086475138,
+    "at": 23,
+    "n": 92
+   },
+   {
+    "name": "平地基准",
+    "max": -0.06731142086127195,
+    "at": 45,
+    "n": 130
+   },
+   {
+    "name": "西侧缓坡",
+    "max": 0.027089498509552445,
+    "at": 113,
+    "n": 180
+   },
+   {
+    "name": "东侧缓坡",
+    "max": 0.02145566178329883,
+    "at": 114,
+    "n": 180
+   }
+  ],
+  "stats": {
+   "frames": 2070,
+   "failed": 789,
+   "groups": {
+    "final": {
+     "frames": 2070,
+     "failed": 789
+    }
+   },
+   "faults": {
+    "face.buried": {
+     "limit": 0.012,
+     "count": 652,
+     "byActor": {
+      "hero": 652
+     },
+     "first": {
+      "value": 0.022646,
+      "actor": "hero",
+      "group": "final",
+      "clip": "20Hz",
+      "frame": 53
+     },
+     "worst": {
+      "value": 0.156241,
+      "actor": "hero",
+      "group": "final",
+      "clip": "120Hz",
+      "frame": 463
+     }
+    },
+    "neck.reserve": {
+     "limit": 0,
+     "count": 613,
+     "byActor": {
+      "hero": 613
+     },
+     "first": {
+      "value": 0.009168,
+      "actor": "hero",
+      "group": "final",
+      "clip": "20Hz",
+      "frame": 68
+     },
+     "worst": {
+      "value": 0.180241,
+      "actor": "hero",
+      "group": "final",
+      "clip": "20Hz",
+      "frame": 90
+     }
+    },
+    "neck.gap": {
+     "limit": 0.002,
+     "count": 575,
+     "byActor": {
+      "hero": 575
+     },
+     "first": {
+      "value": 0.00736,
+      "actor": "hero",
+      "group": "final",
+      "clip": "20Hz",
+      "frame": 70
+     },
+     "worst": {
+      "value": 0.140847,
+      "actor": "hero",
+      "group": "final",
+      "clip": "20Hz",
+      "frame": 98
+     }
+    }
+   },
+   "ranges": {
+    "neck.gap": {
+     "value": 0.140847,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 98
+    },
+    "neck.reserve": {
+     "value": 0.180241,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 90
+    },
+    "face.buried": {
+     "value": 0.156241,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 463
+    },
+    "neck.snap": {
+     "value": 0.051153,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 131
+    },
+    "arm.length": {
+     "value": 0,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 1079
+    },
+    "wrist": {
+     "value": 0,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 1079
+    },
+    "hip.outside": {
+     "value": 0.09267,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 803
+    },
+    "leg.length": {
+     "value": 0,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 1079
+    },
+    "hand.snap": {
+     "value": 0.078257,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 78
+    },
+    "boot.snap": {
+     "value": 0.079963,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 135
+    }
+   },
+   "roles": {
+    "hero": 2070
+   },
+   "matrix": {},
+   "cases": {
+    "final": {
+     "hero/20Hz": {
+      "frames": 180,
+      "failed": 68
+     },
+     "hero/30Hz": {
+      "frames": 270,
+      "failed": 103
+     },
+     "hero/60Hz": {
+      "frames": 540,
+      "failed": 206
+     },
+     "hero/120Hz": {
+      "frames": 1080,
+      "failed": 412
+     }
+    }
+   },
+   "checks": {}
+  }
+ },
+ "B": {
+  "results": [
+   {
+    "hz": 20,
+    "side": "B",
+    "frames": 180,
+    "peakGap": 0,
+    "overlap": 0.14116116245511268,
+    "peakBurial": -0.024241375625648542,
+    "minZ": 24.033187534404945,
+    "freeze": 54,
+    "drift": 3.552713678800501e-15,
+    "burialAt": {
+     "tick": 75,
+     "i": 49,
+     "x": 6.001573229073927,
+     "z": 31.231440981779013
+    }
+   },
+   {
+    "hz": 30,
+    "side": "B",
+    "frames": 270,
+    "peakGap": 0,
+    "overlap": 0.1409873721438395,
+    "peakBurial": -0.024270123472442062,
+    "minZ": 24.033187534404945,
+    "freeze": 54,
+    "drift": 3.552713678800501e-15,
+    "burialAt": {
+     "tick": 75,
+     "i": 74,
+     "x": 6.001573229073927,
+     "z": 31.231440981779013
+    }
+   },
+   {
+    "hz": 60,
+    "side": "B",
+    "frames": 540,
+    "peakGap": 0,
+    "overlap": 0.1410149086122442,
+    "peakBurial": -0.023820391053920975,
+    "minZ": 24.033187534404945,
+    "freeze": 54,
+    "drift": 3.552713678800501e-15,
+    "burialAt": {
+     "tick": 75,
+     "i": 149,
+     "x": 6.001573229073927,
+     "z": 31.231440981779013
+    }
+   },
+   {
+    "hz": 120,
+    "side": "B",
+    "frames": 1080,
+    "peakGap": 0,
+    "overlap": 0.14099894481126496,
+    "peakBurial": -0.02358165871544693,
+    "minZ": 24.033187534404945,
+    "freeze": 54,
+    "drift": 3.552713678800501e-15,
+    "burialAt": {
+     "tick": 75,
+     "i": 299,
+     "x": 6.001573229073927,
+     "z": 31.231440981779013
+    }
+   }
+  ],
+  "clips": [
+   {
+    "name": "断渠出发",
+    "max": -0.024365773571992655,
+    "at": 74,
+    "n": 242
+   },
+   {
+    "name": "迎坡爬行",
+    "max": -0.023233874990843173,
+    "at": 4,
+    "n": 160
+   },
+   {
+    "name": "下坡返回",
+    "max": -0.02486586892272058,
+    "at": 128,
+    "n": 160
+   },
+   {
+    "name": "向右横坡",
+    "max": -0.02638419308167121,
+    "at": 142,
+    "n": 156
+   },
+   {
+    "name": "向左横坡",
+    "max": -0.029947269754932268,
+    "at": 15,
+    "n": 156
+   },
+   {
+    "name": "坡上转向",
+    "max": -0.03729472528144975,
+    "at": 154,
+    "n": 192
+   },
+   {
+    "name": "持枪瞄准",
+    "max": -0.025576821837574926,
+    "at": 21,
+    "n": 162
+   },
+   {
+    "name": "负伤包扎",
+    "max": -0.05835425118518879,
+    "at": 8,
+    "n": 132
+   },
+   {
+    "name": "坡上起伏",
+    "max": -0.03918489856013985,
+    "at": 93,
+    "n": 125
+   },
+   {
+    "name": "急卧过渡",
+    "max": -0.033937303091479354,
+    "at": 20,
+    "n": 92
+   },
+   {
+    "name": "平地基准",
+    "max": -0.06731142086127195,
+    "at": 45,
+    "n": 130
+   },
+   {
+    "name": "西侧缓坡",
+    "max": -0.022030992144800976,
+    "at": 88,
+    "n": 180
+   },
+   {
+    "name": "东侧缓坡",
+    "max": -0.02182976223811356,
+    "at": 144,
+    "n": 180
+   }
+  ],
+  "stats": {
+   "frames": 2070,
+   "failed": 0,
+   "groups": {
+    "final": {
+     "frames": 2070,
+     "failed": 0
+    }
+   },
+   "faults": {},
+   "ranges": {
+    "neck.gap": {
+     "value": 0,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 0
+    },
+    "neck.reserve": {
+     "value": -0.132987,
+     "actor": "hero",
+     "group": "final",
+     "clip": "30Hz",
+     "frame": 124
+    },
+    "face.buried": {
+     "value": -0.023707,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 731
+    },
+    "neck.snap": {
+     "value": 0.050293,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 1
+    },
+    "arm.length": {
+     "value": 0,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 1079
+    },
+    "wrist": {
+     "value": 0,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 1079
+    },
+    "hip.outside": {
+     "value": 0.09267,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 803
+    },
+    "leg.length": {
+     "value": 0,
+     "actor": "hero",
+     "group": "final",
+     "clip": "120Hz",
+     "frame": 1079
+    },
+    "hand.snap": {
+     "value": 0.079728,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 78
+    },
+    "boot.snap": {
+     "value": 0.079963,
+     "actor": "hero",
+     "group": "final",
+     "clip": "20Hz",
+     "frame": 135
+    }
+   },
+   "roles": {
+    "hero": 2070
+   },
+   "matrix": {},
+   "cases": {
+    "final": {
+     "hero/20Hz": {
+      "frames": 180,
+      "failed": 0
+     },
+     "hero/30Hz": {
+      "frames": 270,
+      "failed": 0
+     },
+     "hero/60Hz": {
+      "frames": 540,
+      "failed": 0
+     },
+     "hero/120Hz": {
+      "frames": 1080,
+      "failed": 0
+     }
+    }
+   },
+   "checks": {}
+  }
+ }
+}

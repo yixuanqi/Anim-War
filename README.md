@@ -1,5 +1,13 @@
 # Anim-War · 归途
 
+## 晒谷院 · M7.1 动作校验与角色修复
+
+**[同局 A/B 在线试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-m71/?v=01c8a791)**　[完整工程](m7.1/) · [验收报告](m7.1/Anim-War-M71-QA.md) · [动画检查](m7.1/motion/) · [构建和回归](m7.1/build.py)
+
+A 为 M6 主线的原版动作，B 在同一关卡增量修复了斜坡匍匐、动作切换、敌军工作和持枪姿势。检验场默认定位迎坡第 63 帧，左右键逐帧，空格慢放。点「试玩 A」或「试玩 B」，按住 W 出渠，按 J 或顶部按钮原地切换。完整关卡的进度在 A、B 间共享，与旧版和各互动起点分开存放。
+
+`m7.1/` 保留发布前的完整验收快照，包括 README 与报告中当时的候选状态说明。在线页面直接使用 `m7.1/dist/Anim-War-Motion-AB.html`。进入 `m7.1/` 执行 `py -3 -B build.py --jobs 3` 可重新构建，并运行美术、动作、玩法与浏览器检查。
+
 ## 晒谷院 · M6 美术与交互对照
 
 **[A/B 在线试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-m6/?v=254b0467)**　[完整工程与操作](m6/) · [验收报告](m6/Anim-War-M6-QA.md) · [模型与烘焙](m6/B/art/) · [性能实测](m6/evidence/perf/PERFORMANCE.md)

@@ -1,0 +1,630 @@
+{
+ "sha": "e0ecfb7c3a472c2e203b3b98e78d4fd8c6236098c64b7f413098b6c25c5e3bcf",
+ "samples": [
+  {
+   "name": "阿穗 · 迎坡爬行",
+   "version": 0,
+   "visible": 34055,
+   "ideal": 34683,
+   "ratio": 0.9818931464982844,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 迎坡爬行",
+   "version": 1,
+   "visible": 32005,
+   "ideal": 32011,
+   "ratio": 0.9998125644309769,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 迎坡爬行",
+   "version": 0,
+   "visible": 48844,
+   "ideal": 49008,
+   "ratio": 0.9966536075742736,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 迎坡爬行",
+   "version": 1,
+   "visible": 46053,
+   "ideal": 46138,
+   "ratio": 0.9981577008106116,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 迎坡爬行",
+   "version": 0,
+   "visible": 48259,
+   "ideal": 48259,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 迎坡爬行",
+   "version": 1,
+   "visible": 47993,
+   "ideal": 47993,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 断渠出发",
+   "version": 0,
+   "visible": 34968,
+   "ideal": 35360,
+   "ratio": 0.9889140271493213,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 断渠出发",
+   "version": 1,
+   "visible": 32257,
+   "ideal": 32257,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 断渠出发",
+   "version": 0,
+   "visible": 49861,
+   "ideal": 49872,
+   "ratio": 0.9997794353545075,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 断渠出发",
+   "version": 1,
+   "visible": 47247,
+   "ideal": 47257,
+   "ratio": 0.9997883911378208,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 断渠出发",
+   "version": 0,
+   "visible": 47579,
+   "ideal": 47579,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 断渠出发",
+   "version": 1,
+   "visible": 47279,
+   "ideal": 47279,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 持枪瞄准",
+   "version": 0,
+   "visible": 35665,
+   "ideal": 35867,
+   "ratio": 0.9943680820810216,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 持枪瞄准",
+   "version": 1,
+   "visible": 32443,
+   "ideal": 32455,
+   "ratio": 0.9996302572793098,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 持枪瞄准",
+   "version": 0,
+   "visible": 48365,
+   "ideal": 49673,
+   "ratio": 0.9736677873291325,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 持枪瞄准",
+   "version": 1,
+   "visible": 44967,
+   "ideal": 46344,
+   "ratio": 0.9702874158467115,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 持枪瞄准",
+   "version": 0,
+   "visible": 50095,
+   "ideal": 50095,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 持枪瞄准",
+   "version": 1,
+   "visible": 47736,
+   "ideal": 47736,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 下坡返回",
+   "version": 0,
+   "visible": 39834,
+   "ideal": 39834,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 下坡返回",
+   "version": 1,
+   "visible": 38047,
+   "ideal": 38047,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 下坡返回",
+   "version": 0,
+   "visible": 39136,
+   "ideal": 40556,
+   "ratio": 0.9649866850774238,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 下坡返回",
+   "version": 1,
+   "visible": 40158,
+   "ideal": 41030,
+   "ratio": 0.9787472581038265,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 下坡返回",
+   "version": 0,
+   "visible": 18101,
+   "ideal": 27662,
+   "ratio": 0.6543633865953293,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 下坡返回",
+   "version": 1,
+   "visible": 19876,
+   "ideal": 26580,
+   "ratio": 0.7477802859292701,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 向右横坡",
+   "version": 0,
+   "visible": 34059,
+   "ideal": 35624,
+   "ratio": 0.9560689422860993,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 向右横坡",
+   "version": 1,
+   "visible": 35731,
+   "ideal": 35933,
+   "ratio": 0.9943784265160159,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 向右横坡",
+   "version": 0,
+   "visible": 34217,
+   "ideal": 42887,
+   "ratio": 0.7978408375498403,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 向右横坡",
+   "version": 1,
+   "visible": 39014,
+   "ideal": 43671,
+   "ratio": 0.8933617274621602,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 向右横坡",
+   "version": 0,
+   "visible": 37157,
+   "ideal": 37605,
+   "ratio": 0.9880866905996543,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 向右横坡",
+   "version": 1,
+   "visible": 41579,
+   "ideal": 41962,
+   "ratio": 0.9908726943425004,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 向左横坡",
+   "version": 0,
+   "visible": 33520,
+   "ideal": 34177,
+   "ratio": 0.9807765456301021,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 向左横坡",
+   "version": 1,
+   "visible": 34850,
+   "ideal": 34879,
+   "ratio": 0.9991685541443275,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 向左横坡",
+   "version": 0,
+   "visible": 518,
+   "ideal": 46779,
+   "ratio": 0.01107334487697471,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 向左横坡",
+   "version": 1,
+   "visible": 1943,
+   "ideal": 49493,
+   "ratio": 0.0392580768997636,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 向左横坡",
+   "version": 0,
+   "visible": 28605,
+   "ideal": 29598,
+   "ratio": 0.9664504358402595,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 向左横坡",
+   "version": 1,
+   "visible": 33245,
+   "ideal": 34123,
+   "ratio": 0.9742695542595903,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 坡上转向",
+   "version": 0,
+   "visible": 34552,
+   "ideal": 35048,
+   "ratio": 0.9858479799132618,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 坡上转向",
+   "version": 1,
+   "visible": 32166,
+   "ideal": 32177,
+   "ratio": 0.999658140908102,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 坡上转向",
+   "version": 0,
+   "visible": 47875,
+   "ideal": 48055,
+   "ratio": 0.9962542919571324,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 坡上转向",
+   "version": 1,
+   "visible": 44631,
+   "ideal": 44674,
+   "ratio": 0.9990374714599096,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 坡上转向",
+   "version": 0,
+   "visible": 48174,
+   "ideal": 48174,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 坡上转向",
+   "version": 1,
+   "visible": 48183,
+   "ideal": 48183,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 负伤包扎",
+   "version": 0,
+   "visible": 34611,
+   "ideal": 35106,
+   "ratio": 0.9858998461801401,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 负伤包扎",
+   "version": 1,
+   "visible": 30718,
+   "ideal": 30718,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 负伤包扎",
+   "version": 0,
+   "visible": 47608,
+   "ideal": 47650,
+   "ratio": 0.9991185729275971,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 负伤包扎",
+   "version": 1,
+   "visible": 44711,
+   "ideal": 44711,
+   "ratio": 1,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 负伤包扎",
+   "version": 0,
+   "visible": 45900,
+   "ideal": 45900,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 负伤包扎",
+   "version": 1,
+   "visible": 46473,
+   "ideal": 46473,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 坡上起伏",
+   "version": 0,
+   "visible": 34436,
+   "ideal": 34861,
+   "ratio": 0.9878087260835892,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 坡上起伏",
+   "version": 1,
+   "visible": 31619,
+   "ideal": 31638,
+   "ratio": 0.9993994563499589,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 坡上起伏",
+   "version": 0,
+   "visible": 48776,
+   "ideal": 48812,
+   "ratio": 0.9992624764402196,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 坡上起伏",
+   "version": 1,
+   "visible": 45706,
+   "ideal": 45706,
+   "ratio": 1,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 坡上起伏",
+   "version": 0,
+   "visible": 47371,
+   "ideal": 47371,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 坡上起伏",
+   "version": 1,
+   "visible": 47354,
+   "ideal": 47354,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 急卧过渡",
+   "version": 0,
+   "visible": 34103,
+   "ideal": 34633,
+   "ratio": 0.9846966765801404,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 急卧过渡",
+   "version": 1,
+   "visible": 31356,
+   "ideal": 31369,
+   "ratio": 0.9995855781185247,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 急卧过渡",
+   "version": 0,
+   "visible": 48528,
+   "ideal": 48755,
+   "ratio": 0.9953440672751512,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 急卧过渡",
+   "version": 1,
+   "visible": 45451,
+   "ideal": 45596,
+   "ratio": 0.9968198964821475,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 急卧过渡",
+   "version": 0,
+   "visible": 47233,
+   "ideal": 47233,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 急卧过渡",
+   "version": 1,
+   "visible": 47471,
+   "ideal": 47471,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 平地基准",
+   "version": 0,
+   "visible": 34326,
+   "ideal": 34326,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 平地基准",
+   "version": 1,
+   "visible": 34326,
+   "ideal": 34326,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 平地基准",
+   "version": 0,
+   "visible": 27090,
+   "ideal": 43124,
+   "ratio": 0.6281884797328634,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 平地基准",
+   "version": 1,
+   "visible": 27090,
+   "ideal": 43124,
+   "ratio": 0.6281884797328634,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 平地基准",
+   "version": 0,
+   "visible": 29584,
+   "ideal": 29584,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 平地基准",
+   "version": 1,
+   "visible": 29584,
+   "ideal": 29584,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 西侧缓坡",
+   "version": 0,
+   "visible": 34657,
+   "ideal": 34768,
+   "ratio": 0.996807409111827,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 西侧缓坡",
+   "version": 1,
+   "visible": 32878,
+   "ideal": 32878,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 西侧缓坡",
+   "version": 0,
+   "visible": 48126,
+   "ideal": 48140,
+   "ratio": 0.9997091815538014,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 西侧缓坡",
+   "version": 1,
+   "visible": 45853,
+   "ideal": 45855,
+   "ratio": 0.999956384254716,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 西侧缓坡",
+   "version": 0,
+   "visible": 44127,
+   "ideal": 44128,
+   "ratio": 0.9999773386511965,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 西侧缓坡",
+   "version": 1,
+   "visible": 44205,
+   "ideal": 44206,
+   "ratio": 0.9999773786363843,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 东侧缓坡",
+   "version": 0,
+   "visible": 34876,
+   "ideal": 35114,
+   "ratio": 0.9932220766645782,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 东侧缓坡",
+   "version": 1,
+   "visible": 33040,
+   "ideal": 33040,
+   "ratio": 1,
+   "angle": 1
+  },
+  {
+   "name": "阿穗 · 东侧缓坡",
+   "version": 0,
+   "visible": 47661,
+   "ideal": 47680,
+   "ratio": 0.9996015100671141,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 东侧缓坡",
+   "version": 1,
+   "visible": 45223,
+   "ideal": 45229,
+   "ratio": 0.9998673417497623,
+   "angle": 2
+  },
+  {
+   "name": "阿穗 · 东侧缓坡",
+   "version": 0,
+   "visible": 44123,
+   "ideal": 44123,
+   "ratio": 1,
+   "angle": 3
+  },
+  {
+   "name": "阿穗 · 东侧缓坡",
+   "version": 1,
+   "visible": 44243,
+   "ideal": 44243,
+   "ratio": 1,
+   "angle": 3
+  }
+ ],
+ "errors": []
+}

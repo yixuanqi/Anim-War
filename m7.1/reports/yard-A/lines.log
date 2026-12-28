@@ -1,0 +1,7 @@
+{
+  sha256: 'a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee',
+  controlled: 4,
+  natural: 3,
+  shots: 72,
+  errors: 0
+}
