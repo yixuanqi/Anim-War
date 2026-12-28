@@ -1,0 +1,44 @@
+{
+ "raw": {
+  "bindings": {
+   "hero": 22,
+   "guard": 13,
+   "driver": 14,
+   "man": 16,
+   "oak": 15,
+   "clerk": 15,
+   "patient": 13
+  },
+  "hits": [
+   "missing paw",
+   "missing cup",
+   "nonfinite pose",
+   "unregistered actor"
+  ],
+  "seed": 38293
+ },
+ "B": {
+  "bindings": {
+   "hero": 22,
+   "guard": 13,
+   "driver": 14,
+   "man": 16,
+   "oak": 15,
+   "clerk": 15,
+   "patient": 13,
+   "west24": 13,
+   "east24": 13,
+   "check24": 13,
+   "receive24": 15,
+   "north24": 13,
+   "relay24": 14
+  },
+  "hits": [
+   "missing paw",
+   "missing cup",
+   "nonfinite pose",
+   "unregistered actor"
+  ],
+  "seed": 38293
+ }
+}

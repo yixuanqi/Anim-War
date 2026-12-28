@@ -1,0 +1,182 @@
+{
+  "sha256": "8734621841e3fdc08db52433653ee1637e3c554aa93c43ca7e7c28c8b4bfe98d",
+  "checks": [
+    {
+      "command": [
+        "node",
+        "qa/yard24.cjs",
+        "dist/yard.html",
+        "yard"
+      ],
+      "exit": 0,
+      "seconds": 2.64
+    },
+    {
+      "command": [
+        "node",
+        "qa/yard24.cjs",
+        "dist/river.html",
+        "banks"
+      ],
+      "exit": 0,
+      "seconds": 2.86
+    },
+    {
+      "command": [
+        "node",
+        "qa/launch.cjs"
+      ],
+      "exit": 0,
+      "seconds": 13.37
+    },
+    {
+      "command": [
+        "node",
+        "qa/role.cjs",
+        "dist/river.html"
+      ],
+      "exit": 0,
+      "seconds": 1.95
+    },
+    {
+      "command": [
+        "node",
+        "qa/layers.cjs"
+      ],
+      "exit": 0,
+      "seconds": 2.71
+    },
+    {
+      "command": [
+        "node",
+        "qa/continuity.cjs"
+      ],
+      "exit": 0,
+      "seconds": 3.48
+    },
+    {
+      "command": [
+        "node",
+        "qa/retreat24.cjs"
+      ],
+      "exit": 0,
+      "seconds": 2.13
+    },
+    {
+      "command": [
+        "node",
+        "qa/haul-red.cjs"
+      ],
+      "exit": 0,
+      "seconds": 2.07
+    },
+    {
+      "command": [
+        "node",
+        "qa/haul-trace.cjs",
+        "dist/river.html",
+        "final"
+      ],
+      "exit": 0,
+      "seconds": 3.05
+    },
+    {
+      "command": [
+        "node",
+        "qa/convoy.cjs",
+        "dist/river.html",
+        "release01"
+      ],
+      "exit": 0,
+      "seconds": 2.8
+    },
+    {
+      "command": [
+        "node",
+        "qa/issues.cjs"
+      ],
+      "exit": 0,
+      "seconds": 1.97
+    },
+    {
+      "command": [
+        "node",
+        "qa/walk.cjs"
+      ],
+      "exit": 1,
+      "seconds": 3.43
+    },
+    {
+      "command": [
+        "node",
+        "qa/compare.cjs"
+      ],
+      "exit": 0,
+      "seconds": 35.37
+    },
+    {
+      "command": [
+        "node",
+        "qa/compare.cjs",
+        "goal"
+      ],
+      "exit": 0,
+      "seconds": 41.7
+    },
+    {
+      "command": [
+        "node",
+        "qa/compare.cjs",
+        "cold"
+      ],
+      "exit": 0,
+      "seconds": 42.14
+    },
+    {
+      "command": [
+        "node",
+        "qa/compare.cjs",
+        "dry"
+      ],
+      "exit": 0,
+      "seconds": 40.53
+    },
+    {
+      "command": [
+        "node",
+        "qa/views.cjs"
+      ],
+      "exit": 0,
+      "seconds": 2.86
+    },
+    {
+      "command": [
+        "node",
+        "qa/frames.cjs"
+      ],
+      "exit": 0,
+      "seconds": 17.89
+    },
+    {
+      "command": [
+        "node",
+        "qa/frames.cjs",
+        "--full"
+      ],
+      "exit": 0,
+      "seconds": 17.92
+    },
+    {
+      "command": [
+        "node",
+        "qa/posts.cjs",
+        "dist/river.html",
+        "release01",
+        "--capture",
+        "--coat"
+      ],
+      "exit": 0,
+      "seconds": 4.75
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+ "sha256": "f73ac9ec3ea08632e023293fcf691300446699a95feaa67b6b8c0e82ba434f3d",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": [
+  [
+   "west24",
+   true
+  ],
+  [
+   "east24",
+   true
+  ],
+  [
+   "check24",
+   false
+  ],
+  [
+   "receive24",
+   false
+  ]
+ ],
+ "failures": [
+  "check24",
+  "receive24"
+ ]
+}

@@ -1,0 +1,14 @@
+# Independent workshop repository. Never stage it in the game.
+/M8/
+
+# Disposable build, regression and review directories
+/D24-track/
+/review-files/
+/.m9-work/
+/.m9-check-*/
+/verifyD24-*/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

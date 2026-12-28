@@ -1,0 +1,84 @@
+--- M71/game/qa/sx/start.cjs
++++ fixture/game/qa/sx/start.cjs
+@@ -52,11 +52,11 @@
+  const errors=[];try{
+   const p=await b.newPage({viewport:{width:740,height:470}});
+   p.on('pageerror',e=>errors.push(e.message));
+-  const keyList=['animwar.m6.sculta.D','animwar.m6.sculta.D.0','animwar.m6.sculta.D.1','animwar.shuangxi.yard1b.D','animwar.shuangxi.yard1b.D.0','animwar.shuangxi.yard1b.D.1','homebound.p3.1','homebound.p3.1.win35','homebound.p3.wardrobe','homebound.range.3','homebound.p3','homebound.p2','another-app','animwar.shuangxi.v1','animwar.shuangxi.v1.0','animwar.shuangxi.v1.1','animwar.shuangxi.yard1.B','animwar.shuangxi.yard1.C','animwar.shuangxi.yard1.D','animwar.shuangxi.yard1.D.0','animwar.shuangxi.yard1.D.1'];
++  const keyList=["animwar.m6.sculta.motion71.D", "animwar.m6.sculta.motion71.D.0", "animwar.m6.sculta.motion71.D.1", "animwar.m6.sculta.motion71.review.full.D", "animwar.m6.sculta.motion71.review.full.D.0", "animwar.m6.sculta.motion71.review.full.D.1", "animwar.shuangxi.d24.banks.shore.D", "animwar.shuangxi.d24.banks.shore.D.0", "animwar.shuangxi.d24.banks.shore.D.1", "animwar.shuangxi.d24.banks.ford.D", "animwar.shuangxi.d24.banks.ford.D.0", "animwar.shuangxi.d24.banks.ford.D.1", "animwar.shuangxi.d24.banks.chapter.D", "animwar.shuangxi.d24.banks.chapter.D.0", "animwar.shuangxi.d24.banks.chapter.D.1",'animwar.m6.sculta.D','animwar.m6.sculta.D.0','animwar.m6.sculta.D.1','animwar.shuangxi.yard1b.D','animwar.shuangxi.yard1b.D.0','animwar.shuangxi.yard1b.D.1','homebound.p3.1','homebound.p3.1.win35','homebound.p3.wardrobe','homebound.range.3','homebound.p3','homebound.p2','another-app','animwar.shuangxi.v1','animwar.shuangxi.v1.0','animwar.shuangxi.v1.1','animwar.shuangxi.yard1.B','animwar.shuangxi.yard1.C','animwar.shuangxi.yard1.D','animwar.shuangxi.yard1.D.0','animwar.shuangxi.yard1.D.1'];
+   await p.addInitScript(keys=>keys.forEach((k,i)=>localStorage.setItem(k,'sentinel '+i)),keyList);
+   await p.route('**/*',r=>r.fulfill({contentType:'text/html',body:source.replace('/* SX QA SEAM */',()=>('window.checkStartup='+verify.toString()+';'))}));
+   await p.goto('http://sx-isolated.test/');let report=await p.evaluate(()=>window.checkStartup());
+-  const keys=await p.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>!/^animwar\.m6\.sculta\.motion71\.D(?:\.[01])?$/.test(k))));
++  const keys=await p.evaluate(()=>Object.fromEntries(Object.entries(localStorage).filter(([k])=>!/^animwar\.shuangxi\.d24\.yard\.D(?:\.[01])?$/.test(k))));
+   report.tests.sentinels=Object.keys(keys).length===keyList.length&&keyList.every((k,i)=>keys[k]==='sentinel '+i);
+   const t=await b.newPage({hasTouch:true,isMobile:true,viewport:{width:844,height:390}});t.on('pageerror',e=>errors.push(e.message));
+   await t.route('**/*',r=>r.fulfill({contentType:'text/html',body:source}));
+--- M71/game/qa/sx/m6-core.cjs
++++ fixture/game/qa/sx/m6-core.cjs
+@@ -13,7 +13,7 @@
+   beginSX(d);sxMute=true;p=d.player;at(x,z,a);dynamicSX(sx);sxRender(0);
+  }
+  setup();
+- check('save namespace',SX_KEY.indexOf('yard1b')<0&&SX_KEY.includes('m6'));
++ check('save namespace',SX_KEY==='animwar.shuangxi.d24.yard.D');
+  check('new game gate starts open',freshSX().m6.gate===1);
+  check('gate blocks eye',ray()==='sliding',ray());
+  check('gate blocks body',blockSX(18,4.61,2,.5)?.id==='sliding');
+--- M71/game/art/audit.cjs
++++ fixture/game/art/audit.cjs
+@@ -80,7 +80,7 @@
+ const page=fs.readFileSync(process.argv[2]||'../dist/shuangxi.html');
+ const s=page.toString();
+ check('inline only',!/<script[^>]+\bsrc=|<link\b[^>]+href=|<img[^>]*src="https?:/i.test(s));
+-check('private storage',!s.includes('animwar.shuangxi.yard1b')&&s.includes("SX_KEY='animwar.m6.sculta."));
++check('private storage',!s.includes('animwar.shuangxi.yard1b')&&s.includes('animwar.shuangxi.d24.')&&!s.includes("SX_KEY='animwar.m6.sculta."));
+ check('no capture seam',!s.includes('window.nextPhoto')&&!s.includes('SNAPplay')&&!s.includes('window.runYard=')&&!s.includes('labTesting'));
+ check('runtime exact GSAP bundle',s.includes(fs.readFileSync('../gsap.cjs','utf8').replace(/\r\n/g,'\n')));
+ check('code and geometry inline',s.includes(fs.readFileSync('dist/art.json','utf8')));
+--- M71/tests/suites.cjs
++++ fixture/tests/suites.cjs
+@@ -16,10 +16,10 @@
+ for(const name of process.argv[2]?[process.argv[2]]:suites)try{
+  let r=execute(name,html),bad=r.errors||r.failures||[],n=0;
+  if(name.startsWith('routes')){
+-  const a=execute(name,baseline);
++  const a=JSON.parse(read('reference.json'))[name].data;
+   if(!r.slice(0,2).every(t=>t.page==='end'&&t.ammo===4&&t.hp===52&&!t.bag.road&&!t.bag.coat&&!t.bag.food&&!t.bag.flask&&!t.bag.gauze))bad.push('ending');
+   const signature=v=>v.map(({name,page,at,hp,ammo,bag,trouble,history})=>({name,page,at,hp,ammo,bag,trouble,history}));
+-  if(JSON.stringify(signature(a))!==JSON.stringify(signature(r)))bad.push('route trace changed');
++  if(JSON.stringify(a)!==JSON.stringify(r))bad.push('route trace changed');
+   n=r.length
+  }else if(r.tests){
+   n=Object.keys(r.tests).length;bad=Object.keys(r.tests).filter(k=>!r.tests[k])
+--- M71/tests/parity.cjs
++++ fixture/tests/parity.cjs
+@@ -55,7 +55,7 @@
+     name = title;
+     check(!out.scenes[name],'unique case');
+     sceneInfo = out.scenes[name] = {steps:0,events:[],inputs:[]};
+-    const d = freshSX();
++    const d = freshSX(); d.run24='fixture-'+title;
+     check(d.seed===seed,'same initial RNG seed');
+     if(!live) for(const u of d.units) u.hp=0;
+     if(at) {
+@@ -414,7 +414,7 @@
+     summary.builds[id]={file,sha256:digest(html[id])};
+   }
+   assert.equal(summary.builds.raw.sha256,baseline.files[pages.raw.slice(2)],'raw page differs from frozen baseline');
+-  const paths={raw:'raw','AB-A':'AB','AB-B':'AB','AB-switch':'AB',B:'B'};
++  const paths={raw:'B','AB-A':'AB','AB-B':'AB','AB-switch':'AB',B:'B'};
+   const streams={},hashes={},completed={};
+   for(const [version,id] of Object.entries(paths)) {
+     const command=exercise.toString()+'\nreport(exercise('+JSON.stringify(version)+','+summary.seed+'));';
+@@ -449,8 +449,8 @@
+   }
+   const original=completed.raw;
+   assert.ok(summary.matchedSamples>original.steps && original.steps>0 && Object.keys(original.scenes).length);
+-  assert.notEqual(original.namespace,completed['AB-A'].namespace,'review must use isolated saves');
+-  assert.notEqual(original.namespace,completed.B.namespace,'standalone must use isolated saves');
++  assert.equal(original.namespace,'animwar.shuangxi.d24.yard.D');
++  assert.ok(Object.values(completed).every(v=>v.namespace===original.namespace));
+   for(const [version,result] of Object.entries(completed)) {
+     const {namespace,steps,checks,renderedSteps,gun,hud,switches}=result;
+     summary.versions[version]={namespace,steps,checks,renderedSteps,scenes:Object.keys(result.scenes).length,

@@ -1,5 +1,21 @@
 # Anim-War · 归途
 
+## 双溪河的第一夜 · D2.4-D1 西桥暮色
+
+**[动态断桥试玩](https://yixuanqi.github.io/Anim-War/?v=67648e55)**　[从断渠醒来](https://yixuanqi.github.io/Anim-War/river.html?v=195f25ad)　[旧版 C 对照](https://yixuanqi.github.io/Anim-War/previous.html)
+
+选「岸边观望」，约 10 秒后会看到炮击。选「桥上进退」，按 W 前进、S 折返或 T 等候。桥上有人时，桥板会等人上岸才落下。之后可以沿布桩涉水，也可以绕到东桥。按 M 重选片段。片段和正常剧情分别存档。
+
+[完整工程](d2.4/) · [构建与操作](d2.4/D24D/README.md) · [验收报告](d2.4/D24D/QA.md) · [历史基线](d2.4/D24/) · [C 版](d2.4/D24C/) · [分模块提交](https://github.com/yixuanqi/Anim-War/commits/d2.4-d1/)
+
+`d2.4/` 保存 10 笔提交截至 `d249122` 的完整游戏快照，含源码、离线单页、测试和证据。独立美术仓 M8 未纳入。根清单中 95 条 M8 记录仅供双仓复核，游戏可独立运行。
+
+### 恢复与换行保护
+
+需要以工程根目录继续开发时，可单独检出 `d2.4-d1` 分支。冻结快照中的内层属性会影响首次入库。克隆后在本地 Git 仓库中复核 `.git/info/attributes`，合并已有规则时注意作用范围。仅在独立分支的专用工作副本使用 `* -text`，在主分支的工作副本中只对 `d2.4/** -text` 生效，避免影响其他版本。不要重新规范化冻结文件。
+
+从 `d2.4/` 或独立分支根目录运行 `py -3 -I -B -X utf8 tools/m9_verify.py` 复核历史游戏原件。分别进入 `D24C` 执行 `py -3 -I -B -X utf8 qa/package.py --verify`，进入 `D24D` 执行 `py -3 -I -B -X utf8 qa/verify_d1.py`。
+
 ## 晒谷院 · M7.1 动作校验与角色修复
 
 **[同局 A/B 在线试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-m71/?v=01c8a791)**　[完整工程](m7.1/) · [验收报告](m7.1/Anim-War-M71-QA.md) · [动画检查](m7.1/motion/) · [构建和回归](m7.1/build.py)

@@ -1,0 +1,171 @@
+{
+  "sha": "f73ac9ec3ea08632e023293fcf691300446699a95feaa67b6b8c0e82ba434f3d",
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "tests": [
+    {
+      "name": "first-input-audio",
+      "ok": true,
+      "details": "running"
+    },
+    {
+      "name": "order-in-journal",
+      "ok": true
+    },
+    {
+      "name": "rail-tells-me-how-to-look",
+      "ok": true,
+      "details": "断栏下能望见棚里 · E 细看"
+    },
+    {
+      "name": "witnessed-care-and-litter",
+      "ok": true,
+      "details": [
+        {
+          "name": "clerk",
+          "tick": 780,
+          "id": "clerk",
+          "obstruction": "",
+          "ndc": [
+            0.6621646641836837,
+            0.35718441080229896,
+            0.9974704034059549
+          ]
+        },
+        {
+          "name": "drink",
+          "tick": 942,
+          "id": "man",
+          "obstruction": "",
+          "ndc": [
+            -0.46282077112397085,
+            0.3429381401922936,
+            0.99686472013009
+          ]
+        },
+        {
+          "name": "hinge",
+          "tick": 5874,
+          "id": "oak",
+          "obstruction": "",
+          "ndc": [
+            -0.5677856986500632,
+            0.34642533633423367,
+            0.99701019251316
+          ]
+        },
+        {
+          "name": "litter",
+          "tick": 6090,
+          "id": "man",
+          "obstruction": "",
+          "ndc": [
+            -0.2612024995510595,
+            0.3478292418436248,
+            0.9970689950641478
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clerk-visible-when-noted",
+      "ok": true
+    },
+    {
+      "name": "no-advance-directions",
+      "ok": true,
+      "details": {
+        "tick": 10800,
+        "x": 0.0013888888888888887,
+        "story": [
+          "记账员会离开柜台，去院里过秤。",
+          "他跪在伤兵身边，扶着水壶，等他慢慢咽下去。",
+          "柴房朝院里敞开了，过门时要留意过秤房的窗。",
+          "他们用门板把伤员抬向了棚子。",
+          "院里响起了发动机声。"
+        ]
+      }
+    },
+    {
+      "name": "separate-engine-and-movement",
+      "ok": true,
+      "details": {
+        "x": 0.5249999999999999,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ]
+      }
+    },
+    {
+      "name": "turning-away-hides-route",
+      "ok": true
+    },
+    {
+      "name": "new-life-has-own-retry",
+      "ok": true,
+      "details": {
+        "old": 11150,
+        "label": "本局 · 回到起点",
+        "resumed": 0,
+        "story": []
+      }
+    },
+    {
+      "name": "20-retries-one-corrupt-slot-each",
+      "ok": true,
+      "details": 20
+    },
+    {
+      "name": "no-unheard-wake",
+      "ok": true
+    },
+    {
+      "name": "threat-opens-view",
+      "ok": true,
+      "details": {
+        "job": true,
+        "fov": 54.65
+      }
+    },
+    {
+      "name": "orchard-free-camera",
+      "ok": true,
+      "details": {
+        "visible": 145,
+        "valid": 163,
+        "clear": 163,
+        "inside": 0
+      }
+    },
+    {
+      "name": "verified-direction-after-turn",
+      "ok": true,
+      "details": {
+        "story": [
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+        ],
+        "view": 2.58726960117587
+      }
+    },
+    {
+      "name": "remote-search-does-not-freeze-player",
+      "ok": true
+    },
+    {
+      "name": "quota-and-retry-stay-in-life",
+      "ok": true
+    },
+    {
+      "name": "manual-history-only",
+      "ok": true
+    },
+    {
+      "name": "old-save-byte-identical",
+      "ok": true,
+      "details": 36
+    }
+  ],
+  "mainKey": "animwar.shuangxi.d24.banks.chapter.D",
+  "failures": []
+}

@@ -1,0 +1,20 @@
+000 open
+001 f 800
+002 ArrowLeft:500
+003 ArrowLeft:245 w:3150
+004 z 550 w:1720 ArrowRight:430 ArrowDown:200
+005 a:1800 ArrowRight:290 ArrowDown:255
+006 w:2950
+007 w:770 d:2100
+008 w:3350
+009 d:500 w:4100
+010 ArrowLeft:735 w:2020
+011 d:2110 ArrowRight:755 ArrowUp:395
+012 w:2260 c 800 ArrowRight:340
+013 a:1960 w:1630 ArrowUp:138
+014 w:4050 ArrowRight:192
+015 c 350 Shift+w:3850 ArrowDown:142
+016 ArrowRight:270 w:4230
+017 w:3220 ArrowLeft:245
+018 w:1060 d:620
+019 d:1000 w:780 f 550

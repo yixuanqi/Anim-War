@@ -1,0 +1,23 @@
+{
+  "source": "M7.1 7eea0b8d1696fe922c11d67ccc2b891f61566f1a",
+  "manifest_entries": 1009,
+  "rebuilt_sha256": {
+    "M71/dist/Anim-War-Motion-AB.html": "01c8a791b7fc1c69f1b50cbbdb5aa21900051275e77b5e27475520f1acd83be7",
+    "M71/dist/Anim-War-Motion-B.html": "9d6e6b6388221e98f3f27128ecc638edfba73a0f3c01250f56f1166c3749d909",
+    "M71/dist/Anim-War-Motion-A.html": "a47b2ee8cd8a5092a8f7b5b4df2f71b423a3e99ee0ab019ff039e6ce3a7ac5ee",
+    "P353/dist/index.html": "458d78453986ff6280474779d583fdb891634d6dda5b909692cf65e6dd01a0fe",
+    "L10/dist/index.html": "759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d",
+    "L10/baseline/P4.1-C.html": "8e9d89d1b196c00ab1c69a40d66c5d61d3e6a7d6db504fa7d7bf7e03560dfdfe"
+  },
+  "runtime": [
+    "Python 3.13.9",
+    "v24.15.0",
+    "ffmpeg version 9.0-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "159.0.8154.113",
+    "1.62.1"
+  ],
+  "M71_stages": 31,
+  "P353_checks": 72,
+  "L10_published_reference": true,
+  "L10_fresh_run": true
+}

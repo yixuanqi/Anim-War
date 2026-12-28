@@ -1,0 +1,104 @@
+{
+ "candidate": "dist/yard.html",
+ "sha256": "3db5ea35c2ab4b8dfbe685fda21cb38dc368a112a73b0f1f0c6cfc2d35dbc5fc",
+ "clips": [
+  {
+   "name": "game/qa/sx/body/Q04-A.mp4",
+   "sha256": "e51e89e4d450ab0b8d683d868f6503066e4e8470e7e4cb2aa76679f9b85974e0",
+   "decoded": 72,
+   "distinct": 72,
+   "hz": 18,
+   "dimensions": [
+    448,
+    448
+   ],
+   "pixelSequenceSha256": "d1a43bf6488524f55bc0d05df573b9cd83f92168ae529de4a04e21013ffbfae7"
+  },
+  {
+   "name": "game/qa/sx/body/Q04-B.mp4",
+   "sha256": "6de8e1b1c827f0a905fe748f31eb496d2a158277bb3613faa710e586167c0f4e",
+   "decoded": 72,
+   "distinct": 72,
+   "hz": 18,
+   "dimensions": [
+    448,
+    448
+   ],
+   "pixelSequenceSha256": "7481aeae60041d582b76081e49c838a7a9ae3e80cb5b237939158ac30ea67d0f"
+  },
+  {
+   "name": "game/qa/sx/body/Q04-C.mp4",
+   "sha256": "573dc718a11723a87d1cdda8904040bc5543d54646d23017a7a8060c7a1efd0f",
+   "decoded": 72,
+   "distinct": 72,
+   "hz": 18,
+   "dimensions": [
+    448,
+    448
+   ],
+   "pixelSequenceSha256": "89079824b3d39e14a29422ce12e2dc10928e1babeb37020db29a93f479f19604"
+  },
+  {
+   "name": "game/qa/sx/body/Q04-D.mp4",
+   "sha256": "d20e33b25081606adf0678265a9199c6c0ac499612b500e394be7aad40c283c4",
+   "decoded": 72,
+   "distinct": 72,
+   "hz": 18,
+   "dimensions": [
+    448,
+    448
+   ],
+   "pixelSequenceSha256": "a1b8a8f4517f428e7058d113a5575ab956d78ebbf0bd441512e8aa72b4c7eacb"
+  },
+  {
+   "name": "game/qa/sx/body/Q03.mp4",
+   "sha256": "f787e17d2b41d31cc83afc9e5049c7ab25ef5d5eabf27403013b34ee47a9b34b",
+   "decoded": 324,
+   "distinct": 324,
+   "hz": 15,
+   "dimensions": [
+    1056,
+    352
+   ],
+   "pixelSequenceSha256": "18fffa707d02846081746ee514deb6afc6dbc53ba4617b533a5cb82fb6cea3d5"
+  },
+  {
+   "name": "reports/interaction/motions.mp4",
+   "sha256": "1be33027022887a97dcab1c54578ec0929b9ec8025f60e2ad1f3817a370798aa",
+   "decoded": 305,
+   "distinct": 305,
+   "hz": 15,
+   "dimensions": [
+    1280,
+    360
+   ],
+   "pixelSequenceSha256": "b545ea2ef3ec9b1bfa75558e2f9e36de6d44638046da998631168529417117fc"
+  },
+  {
+   "name": "reports/interaction/crouch/motions.mp4",
+   "sha256": "80e22199dd7c5c9c63aec8f8118e60e937bce06e31e8872416fdd12108d3b6c9",
+   "decoded": 305,
+   "distinct": 305,
+   "hz": 15,
+   "dimensions": [
+    1280,
+    360
+   ],
+   "pixelSequenceSha256": "2ab78c28f8d98f9abbd59247b1667c2fc56c804b43cb1db4087a1f4a458c2fd7"
+  },
+  {
+   "name": "reports/interaction/prone/motions.mp4",
+   "sha256": "d47fd5a57caedec521280cbede7e043d93d1a8786839383221800734058a62cc",
+   "decoded": 53,
+   "distinct": 53,
+   "hz": 15,
+   "dimensions": [
+    1280,
+    360
+   ],
+   "pixelSequenceSha256": "9da1263f1836fafab0c8f2f587c2a7f11b1d88d0fab68664ef6edbf3f84782ea"
+  }
+ ],
+ "decoded": 1275,
+ "distinctWithinClips": 1275
+}

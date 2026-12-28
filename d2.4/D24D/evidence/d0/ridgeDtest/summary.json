@@ -1,0 +1,9 @@
+{
+ "build": "D",
+ "file": "dist/river.html",
+ "sha256": "faf51332e85864b39dfbb4c1aaa980ee30f5426360722b39dc32af13ca2939c9",
+ "errors": [],
+ "failures": [],
+ "runs": {},
+ "browser": "159.0.8154.113"
+}

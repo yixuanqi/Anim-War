@@ -1,0 +1,63 @@
+Start build-A
+PASS build-A 0.37
+Start raw
+PASS raw 4.89
+Start sensitivity
+PASS sensitivity 0.05
+Start station
+PASS station 0.75
+Start bake
+PASS bake 0.21
+Start clearance
+PASS clearance 0.15
+Start assemble
+PASS assemble 0.76
+Start art-AB
+PASS art-AB 0.1
+Start art-B
+PASS art-B 0.1
+Start inventory
+PASS inventory 0.7
+Start injections
+PASS injections 0.4
+Start yard-A
+Start interaction-0
+Start motion-A
+Start motion-crawl
+Start motion-hero
+PASS motion-A 7.18
+Start motion-B
+PASS motion-hero 7.78
+Start legacy
+PASS motion-crawl 7.92
+Start cuts
+PASS interaction-0 8.31
+Start interaction-1
+PASS cuts 0.86
+Start suites
+PASS legacy 7.28
+Start parity
+PASS motion-B 8.42
+Start workers
+PASS interaction-1 8.5
+Start interaction-2
+PASS workers 5.31
+Start live
+PASS interaction-2 4.35
+Start visibility
+PASS suites 12.56
+PASS live 2.62
+PASS visibility 5.58
+Start web
+PASS yard-A 48.46
+Start yard-B
+PASS parity 38.77
+PASS yard-B 42.87
+Start zones
+PASS web 66.62
+PASS zones 6.75
+Start core
+PASS core 2.01
+Start gate
+PASS gate 0.66
+PASS verified distribution <test>\M71\dist\Anim-War-Motion-AB.html

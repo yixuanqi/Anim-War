@@ -1,0 +1,26 @@
+{
+ "sha256": "f73ac9ec3ea08632e023293fcf691300446699a95feaa67b6b8c0e82ba434f3d",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "tick": 11136,
+  "clock": "17:43",
+  "x": 34.051388888888724,
+  "z": 6.2,
+  "phase": "gone",
+  "loaded": 12,
+  "people": [
+   [
+    "driver",
+    true
+   ],
+   [
+    "oak",
+    true
+   ]
+  ]
+ },
+ "failures": [
+  "same truck and both crew past x=34"
+ ]
+}

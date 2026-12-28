@@ -1,0 +1,2816 @@
+{
+ "source": "../D24C/evidence/blind/F08/",
+ "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+ "keys": "c4659a1e24953bf6e6e1f89b5a2a10e3dea996acc680eb4b0622a31c0e15c575",
+ "offset": 0,
+ "rows": [
+  {
+   "n": "000",
+   "line": "open",
+   "tick": 0,
+   "time": "15:40",
+   "page": "start",
+   "x": 6.42,
+   "z": 34,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "d49ed5082c6632bc5016f7ec07ed96b449029621c63ac3b542cdfe7e4c65d4fa",
+   "rendered": "f6c616c4b78e33b05e5225579a1934eb5e0720497feb8973eb1fa178046d8477"
+  },
+  {
+   "n": "001",
+   "line": "start",
+   "tick": 1,
+   "time": "15:40",
+   "page": "",
+   "x": 6.42,
+   "z": 34,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「过河，到白石教堂。」……这是最后的口令。",
+   "events": [],
+   "original": "ba6f227bbcdad3013db6a0977ce944f2b32adc31ea8fef61264784c95a0c6efc",
+   "rendered": "237b090a5848e3aad8211a8697deb66fc0860490ca2d70e0350267fc831f264f"
+  },
+  {
+   "n": "002",
+   "line": "m",
+   "tick": 1,
+   "time": "15:40",
+   "page": "pause",
+   "x": 6.42,
+   "z": 34,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「过河，到白石教堂。」……这是最后的口令。",
+   "events": [],
+   "original": "8b8a547d2c9f38f5f1a3cbc629eacba7ab167e745e98e046598e3ae7acf430d8",
+   "rendered": "66f6108c919ccd370479f0ff9fbcce9311fec67e673d965651e3b8fb6ee84bf6"
+  },
+  {
+   "n": "003",
+   "line": "m z w:2500",
+   "tick": 77,
+   "time": "15:40",
+   "page": "",
+   "x": 5.437,
+   "z": 27.497,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「过河，到白石教堂。」……这是最后的口令。",
+   "events": [],
+   "original": "c14950a68efc84e3409bd8422a1f7bd93cc427d68651a74abda5ee59b9c24926",
+   "rendered": "41cdb9c28a1fcb61adcc3cc8780e302300b450125d29914c744137df48e1887d"
+  },
+  {
+   "n": "004",
+   "line": "c e",
+   "tick": 78,
+   "time": "15:40",
+   "page": "",
+   "x": 5.437,
+   "z": 27.497,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「过河，到白石教堂。」……这是最后的口令。",
+   "events": [],
+   "original": "fbae6f6dff9955805fc3b4df839bc1f3a533672af0b8d85d101c37802af30d65",
+   "rendered": "d34fd467f519857d07a7dd971f195a537bbe44edbb6e11cd0885817b7b0b64b2"
+  },
+  {
+   "n": "005",
+   "line": "e d:2100 w:1700",
+   "tick": 193,
+   "time": "15:42",
+   "page": "",
+   "x": 8.808,
+   "z": 23.944,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "363a1c708320853daeb6f0e190d64e2a8cd65b44daf5f113475f144387862070",
+   "rendered": "363a1c708320853daeb6f0e190d64e2a8cd65b44daf5f113475f144387862070"
+  },
+  {
+   "n": "006",
+   "line": "w+d:2200 e",
+   "tick": 260,
+   "time": "15:42",
+   "page": "",
+   "x": 11.119,
+   "z": 20.81,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "6c0164d3ce09d783b30cd0bc779c2fe0db09f5b561d1e130c8b09a66ef00fb75",
+   "rendered": "6c0164d3ce09d783b30cd0bc779c2fe0db09f5b561d1e130c8b09a66ef00fb75"
+  },
+  {
+   "n": "007",
+   "line": "e d:3100",
+   "tick": 354,
+   "time": "15:43",
+   "page": "",
+   "x": 16.544,
+   "z": 19.99,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 69,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 336,
+     "time": 943.7333333333333,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "791603fa8b66fe2cc9e2e9e3c7196ad1ad833794b83668bca126c459352acfd2",
+   "rendered": "35ea170bc33d7e511be8adc2a30afd9684ee1883c6a7d1c3fb508daae73910b7"
+  },
+  {
+   "n": "008",
+   "line": "q d:2700 ArrowRight:350",
+   "tick": 447,
+   "time": "15:44",
+   "page": "",
+   "x": 18.864,
+   "z": 18.102,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 60,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「院里有人！警卫！」",
+   "events": [
+    {
+     "tick": 336,
+     "time": 943.7333333333333,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 405,
+     "time": 944.5,
+     "type": "confirm",
+     "detail": "clerk"
+    }
+   ],
+   "original": "04d251c9e1a20aa6aed78ca1b31a3b5f019e956c50e6d116b96d522d452d8325",
+   "rendered": "04d251c9e1a20aa6aed78ca1b31a3b5f019e956c50e6d116b96d522d452d8325"
+  },
+  {
+   "n": "009",
+   "line": "z Shift+w:3150",
+   "tick": 543,
+   "time": "15:46",
+   "page": "",
+   "x": 27.352,
+   "z": 4.604,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 29,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「……听见什么了？」",
+   "events": [
+    {
+     "tick": 477,
+     "time": 945.3,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 493,
+     "time": 945.4777777777778,
+     "type": "confirm",
+     "detail": "driver"
+    },
+    {
+     "tick": 500,
+     "time": 945.5555555555555,
+     "type": "notice",
+     "detail": "guard"
+    }
+   ],
+   "original": "54aca234449d1209eab46164f7881052a3fd06eb0ac747ce17e46204f25943d1",
+   "rendered": "e6be4cd01b120ef3fb9b6a4c40de52e6e743d88320af1906a0fc71e0fc0d7056"
+  },
+  {
+   "n": "010",
+   "line": "Shift+w+d:1050 w:1500 ArrowLeft:520 q",
+   "tick": 636,
+   "time": "15:47",
+   "page": "",
+   "x": 35.045,
+   "z": -0.284,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 12,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「谁在那儿？」",
+   "events": [
+    {
+     "tick": 565,
+     "time": 946.2777777777778,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 575,
+     "time": 946.3888888888889,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 585,
+     "time": 946.5,
+     "type": "confirm",
+     "detail": "clerk"
+    }
+   ],
+   "original": "3661bf180939ff52a16fc00fec2fa959e2eb6a1e21142e322cd0a57144572bcd",
+   "rendered": "f5cf32eacec7880538f228c68b381d619eefdd7ba5fb153ee21aeaf71009d927"
+  },
+  {
+   "n": "011",
+   "line": "y 3200 e",
+   "tick": 733,
+   "time": "15:48",
+   "page": "",
+   "x": 34.41,
+   "z": -1.524,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 43,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 565,
+     "time": 946.2777777777778,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 575,
+     "time": 946.3888888888889,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 585,
+     "time": 946.5,
+     "type": "confirm",
+     "detail": "clerk"
+    }
+   ],
+   "original": "f9dc22693a34ea9a77936639803f49bae312603e0268176e9d9294fe76f2af6e",
+   "rendered": "7ef014c533dbe5c9d91525ae22c8f0df0b1fb5c16bc47b6f4e0be792d5c2451a"
+  },
+  {
+   "n": "012",
+   "line": "e z w+d:2100 w:3400",
+   "tick": 899,
+   "time": "15:49",
+   "page": "",
+   "x": 31.612,
+   "z": -15.402,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 43,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 585,
+     "time": 946.5,
+     "type": "confirm",
+     "detail": "clerk"
+    },
+    {
+     "tick": 746,
+     "time": 948.2888888888889,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 770,
+     "time": 948.5555555555555,
+     "type": "confirm",
+     "detail": "clerk"
+    }
+   ],
+   "original": "6ef337808c63d928e01b30099ce0ba38d0b9b909b769604bec248fa270605dce",
+   "rendered": "6ef337808c63d928e01b30099ce0ba38d0b9b909b769604bec248fa270605dce"
+  },
+  {
+   "n": "013",
+   "line": "Shift+w:2100 w:2200",
+   "tick": 1029,
+   "time": "15:51",
+   "page": "",
+   "x": 24.036,
+   "z": -16.782,
+   "hp": 9.08,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 22,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 995,
+     "time": 951.0555555555555,
+     "type": "confirm",
+     "detail": "driver"
+    },
+    {
+     "tick": 1024,
+     "time": 951.3777777777777,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1024,
+     "time": 951.3777777777777,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "1764382ce357734547ca05942e6db3ae9a8257cb4a3077f42a1324d69154c347",
+   "rendered": "1764382ce357734547ca05942e6db3ae9a8257cb4a3077f42a1324d69154c347"
+  },
+  {
+   "n": "014",
+   "line": "d:1400 Shift+w:1800 q b 2500",
+   "tick": 1071,
+   "time": "15:51",
+   "page": "dead",
+   "x": 26.943,
+   "z": -16.782,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 23,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1024,
+     "time": 951.3777777777777,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "guard"
+     }
+    },
+    {
+     "tick": 1071,
+     "time": 951.9,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1071,
+     "time": 951.9,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "d2256b18a3b5445486ad3acbdfccd1128d9b463c8b24a310528eac55c07a8d73",
+   "rendered": "c48991b9284f7593bd514f13622624c0f19a43c31aaa99fc2f526f6068c7518b"
+  },
+  {
+   "n": "015",
+   "line": "start",
+   "tick": 2,
+   "time": "15:40",
+   "page": "",
+   "x": 6.42,
+   "z": 34,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "回到 15:40",
+   "events": [],
+   "original": "3841641505c5f7639bb878b3366cb14d0fa370eb5c326e91a0bda52bf791ea86",
+   "rendered": "d1c1adf4c1a8d8f45913b65b038d29c79801e57e4e5ce107c69f5a72249f9ef9"
+  },
+  {
+   "n": "016",
+   "line": "z d:4800 ArrowRight:380",
+   "tick": 158,
+   "time": "15:41",
+   "page": "",
+   "x": 19.473,
+   "z": 32.027,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "32c0ba4047fd8c3a2f7901854639c2340f36f9a9e19e151310b8815f1acc8d1f",
+   "rendered": "32c0ba4047fd8c3a2f7901854639c2340f36f9a9e19e151310b8815f1acc8d1f"
+  },
+  {
+   "n": "017",
+   "line": "w+d:2900 w:4700",
+   "tick": 387,
+   "time": "15:44",
+   "page": "",
+   "x": 34.668,
+   "z": 22.695,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 69,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「我去复秤。路单压在砝码底下，别让风吹了！」",
+   "events": [],
+   "original": "45848eb1cb70bc000e933b5ef8e487e0149d79f1b9063da49bbde8878ef2202d",
+   "rendered": "74f4ee8422a1d3394c0d368a07feaed06629b0b0b2d397aca30acb0e5a27231e"
+  },
+  {
+   "n": "018",
+   "line": "d:1400 w:4400 ArrowLeft:310",
+   "tick": 572,
+   "time": "15:46",
+   "page": "",
+   "x": 44.827,
+   "z": 14.114,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 70,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "33c0afa4e08e7aeaeffbc9f11fe901873967ab26199b634027f8929937587df2",
+   "rendered": "3ad5c34f51f1b3e74805ff006f3ea9a33f74a9449a91c6b8b495b99f94b84656"
+  },
+  {
+   "n": "019",
+   "line": "w:5400 ArrowRight:185 e",
+   "tick": 740,
+   "time": "15:48",
+   "page": "",
+   "x": 43.502,
+   "z": -1.382,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 71,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "51446c27d91a04b8ee562de306173e6c018bf9b6b27dd38aea5f26312794bd3b",
+   "rendered": "aed45eadb2dd396db2942e918a87fcaabe35476258e2ee8cdf6d6ddf74e9239a"
+  },
+  {
+   "n": "020",
+   "line": "e ArrowLeft:375 a:1150 w:5400",
+   "tick": 949,
+   "time": "15:50",
+   "page": "",
+   "x": 33.422,
+   "z": -13.692,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 72,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "9487adba9cd7b647108ea961e8517352a3a2d33a253bd86651b613eeab3414cc",
+   "rendered": "9ba56253456f60fc4369205a3e1fae13830430f7da1bab8785dcb88f999576f2"
+  },
+  {
+   "n": "021",
+   "line": "d:1150 w:5600",
+   "tick": 1153,
+   "time": "15:52",
+   "page": "",
+   "x": 29.06,
+   "z": -28.126,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 73,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "28c7227d5798a2d0079b706b8bd9df4cef67d10b3b61fbee5f36d9a6728edb6b",
+   "rendered": "a2d7e8e82cf7e3dc0b92ed2859a9a57ab583fb9ca34d7e6a02232fb0575c8f2c"
+  },
+  {
+   "n": "022",
+   "line": "a:1800 w:2300 ArrowLeft:500",
+   "tick": 1292,
+   "time": "15:54",
+   "page": "",
+   "x": 21.426,
+   "z": -30.89,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 74,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "渡口剩下根缆绳。红旗下有两道深车辙，蓝旗下搭着木桥。",
+   "events": [],
+   "original": "204f8275e7a1c98fad0c67765a2a9375c830e9069030a12ea4d324bd9b78c135",
+   "rendered": "4e7eec571737304cbd92e7f8190b4ad6ba6f4ac8cf14ffe736b42b4d707cda56"
+  },
+  {
+   "n": "023",
+   "line": "f",
+   "tick": 1293,
+   "time": "15:54",
+   "page": "",
+   "x": 21.426,
+   "z": -30.89,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 74,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "船被拖走了。朝教堂看，左手是木桥，右手是运粮的大桥。",
+   "events": [],
+   "original": "6f8661a774358bda703008f5b9c9002a7282580cc243fea574dc8c4e0d11ce32",
+   "rendered": "d1f7eda17cf75c9894b81132523b63a5c5571ec2e7df5d3cf8e6ebd3de44a31b"
+  },
+  {
+   "n": "024",
+   "line": "w:7400 ArrowRight:120",
+   "tick": 1520,
+   "time": "15:56",
+   "page": "",
+   "x": 15.332,
+   "z": -31.402,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 79,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "07a56b7488f7918b1ad1570f78e8b16ea45d0dfcb9f2740c6b3bf95fdbb7f3ce",
+   "rendered": "a419cebd34699adb110c7ec52dbc6b6426d6db6a778f55cfc354272ac843c3dd"
+  },
+  {
+   "n": "025",
+   "line": "a:1500 ArrowLeft:195 w:7500",
+   "tick": 1797,
+   "time": "15:59",
+   "page": "",
+   "x": 7.934,
+   "z": -28.785,
+   "hp": 8.92,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 87,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1736,
+     "time": 959.2888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 29,
+      "from": "guard"
+     }
+    },
+    {
+     "tick": 1783,
+     "time": 959.8111111111111,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1783,
+     "time": 959.8111111111111,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "9f2e9fe5ea013db8667f0e920854f65060adcc64bcc4b1d0a3478c83222b5ca9",
+   "rendered": "bc9013d459efe5dacfa90ede2f0354a308643a87d7f741b8eae50f9a31201a84"
+  },
+  {
+   "n": "026",
+   "line": "Shift+d:650 Shift+w:2650 q",
+   "tick": 1897,
+   "time": "16:01",
+   "page": "",
+   "x": -3.605,
+   "z": -31.248,
+   "hp": 7.16,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 46,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 1852,
+     "time": 960.5777777777778,
+     "type": "notice",
+     "detail": "driver"
+    },
+    {
+     "tick": 1877,
+     "time": 960.8555555555556,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 1886,
+     "time": 960.9555555555555,
+     "type": "notice",
+     "detail": "man"
+    }
+   ],
+   "original": "365333d5a0cd551cd48d78a59569ec0eaf3026b224805c936724b4065f900932",
+   "rendered": "86e9a2a313e7fe0fa168466d27f3813cc3e054b4d6cbcebd49599ecfb57bc86e"
+  },
+  {
+   "n": "027",
+   "line": "w+d:2600 w:3200 2600",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "5fa9940487fbd53fa3e6afb986d03a0d409d1a618736d90c9722f0fd085c21c7",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "028",
+   "line": "d:1500 c w:5700 ArrowRight:340 e",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "d644974c4da7844d77b3ccb28b402faac3ff2ffc57b514797cebc83f862d1869",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "029",
+   "line": "e ArrowLeft:275 c w:4000",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "05dbb5eca27e35e0d0b46cbbb671e000524ff13fab7520f89cbc1ccbe7e167d9",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "030",
+   "line": "q 450 b 3200",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "6d40bd696a2ebf6ca9f3e4518cddd943e1317bc59389318eed3231accdd99895",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "031",
+   "line": "m",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "a564387c112bb0a91513c2864d5ce926b85d9cdf3c49ba0986260d55e9418e36",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "032",
+   "line": "m b 2800",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "77d6ba775191ec524fd2a6b7792d23dc909a2e6e3214e9404ede67f6a258483b",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "033",
+   "line": "1100 w:7500",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "0a2cb470b949faa912685360bb73c02ed7998463d684a8c39f5dcd1ea54fca36",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "034",
+   "line": "z Shift+w:2800 q",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "997556bd0e2df04dfcab2ac7cf2b4c3b9255f000ab7725c00e44532e1cc9aa78",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "035",
+   "line": "d:1500 w:4300 ArrowRight:645",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "7048a5e87b8a63330789c99c7a53c86c1081ad3e64d05f2ce118997e1c4372c5",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "036",
+   "line": "a:5500 y 2900 e",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "ce9427986a29675eb5b979984827483aae2c3913d434911d2ef6a175ef912022",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "037",
+   "line": "e c a:2350 w:2000",
+   "tick": 2110,
+   "time": "16:03",
+   "page": "dead",
+   "x": -8.956,
+   "z": -31.205,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 45,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 2084,
+     "time": 963.1555555555556,
+     "type": "confirm",
+     "detail": "guard"
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "shot",
+     "detail": {
+      "who": "guard",
+      "hit": true
+     }
+    },
+    {
+     "tick": 2110,
+     "time": 963.4444444444445,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "guard"
+     }
+    }
+   ],
+   "original": "b8c84d425492663456409897f33e03ce0d4e8b089ac177fc97c7072e444f422c",
+   "rendered": "ad21305c29f4a25733ba5716101687ab94b5339a94f77aa7a90ebccf1b1271e5"
+  },
+  {
+   "n": "038",
+   "line": "start",
+   "tick": 1111,
+   "time": "15:52",
+   "page": "",
+   "x": 30.898,
+   "z": -25.734,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 73,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "回到 15:52",
+   "events": [],
+   "original": "8e2ea23d4d7f01066abda450a55cd3050af8dac4a36ab04e244e3dd1d85b3ba9",
+   "rendered": "b5551c737b0ae8c0251c33e5aada691abacd0534834dc6917725c54aa598d2ef"
+  },
+  {
+   "n": "039",
+   "line": "ArrowRight:915 s:980 w:4900",
+   "tick": 1316,
+   "time": "15:54",
+   "page": "",
+   "x": 41.726,
+   "z": -29.061,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 74,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "8ae45c1193b7ada94ff8a7d6b597ff5b3d1f3986d7c212d86a42091c47d6f20f",
+   "rendered": "6dcdc54e1bea3fb91c735532108f3edf86d14380847b3ddf049ae1b2cf13d937"
+  },
+  {
+   "n": "040",
+   "line": "c w:4200 ArrowRight:140 e",
+   "tick": 1447,
+   "time": "15:56",
+   "page": "",
+   "x": 47.989,
+   "z": -31.298,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 75,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "1d2100354e35e0640f2ae85ba0df52f485278aadeb68befc1549b5407f6f862a",
+   "rendered": "a7188d933cdbd2fea66c60737e5841692586bcdcc17f762fdf33e3b53d50cdcb"
+  },
+  {
+   "n": "041",
+   "line": "ArrowLeft:280 t 3000",
+   "tick": 1638,
+   "time": "15:58",
+   "page": "",
+   "x": 47.989,
+   "z": -31.298,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 82,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "5a312c9176e59802e3f50bc0ab50da7eff1a66253a33cd2e55a06344a442dbd9",
+   "rendered": "ec56ed0691eca41e9e3bc0ce8d690d4097dc65011f2279d9fdd77099a4af535a"
+  },
+  {
+   "n": "042",
+   "line": "1500 ArrowRight:400 e w:3500",
+   "tick": 1756,
+   "time": "15:59",
+   "page": "",
+   "x": 54.036,
+   "z": -29.95,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 83,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「桥口有人！隐蔽！」",
+   "events": [
+    {
+     "tick": 1648,
+     "time": 958.3111111111111,
+     "type": "notice",
+     "detail": "check24"
+    },
+    {
+     "tick": 1705,
+     "time": 958.9444444444445,
+     "type": "confirm",
+     "detail": "check24"
+    }
+   ],
+   "original": "de1a91214099ce404e59cc1a4ac135bd04ba51f8d1feb8016af3aa0b6b5100d0",
+   "rendered": "318f322e55fc6e6908dd55f7f2d738b89899b602a254b17d3d80712d3315de00"
+  },
+  {
+   "n": "043",
+   "line": "d:1000 w:3200 ArrowLeft:140 e",
+   "tick": 1887,
+   "time": "16:00",
+   "page": "",
+   "x": 58.644,
+   "z": -27.111,
+   "hp": 9.05,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1833,
+     "time": 960.3666666666667,
+     "type": "hurt",
+     "detail": {
+      "hp": 29,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "c105616bba9733694d78bb3f279d3b4724fa2d0bc8bf73d5bb34d731909914ab",
+   "rendered": "91a40707c13b30aa1b15a37c37bb1eb3f3510d589a244e4c040dd3032bff2b4b"
+  },
+  {
+   "n": "044",
+   "line": "w:1500 t 3900",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "2775edccc3a8d2e9b8bafd47ff15f05b8d772a57c94b76f8ce3f1e7a541f3cbb",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "045",
+   "line": "e q 900 a:2200 t 4100",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "019e06a154ca694f971866cbe376e38f117898a4b5537ec6603f2031d3ff83bd",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "046",
+   "line": "a:2200 6500 ArrowLeft:210 e",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "e6c9e2a7f26746e679a86c5457ef27542cd809973fa078f53a3de6361ba7067d",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "047",
+   "line": "e ArrowRight:320 w+d:1600 w:3100",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "a51fe3eac2457156a8d28ecd44f8aba22ee0166ff785d423d1db3254ae6bc03b",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "048",
+   "line": "w:3800 t 3800",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "c6a93f33a26b38377e9e38729d579174b8a5a1df6ceb515555185d2c7224c0ce",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "049",
+   "line": "a:580 w:2400 t 3900 t 3900",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "96f5789100e8cb7153dbeefe77a7c49cd6e0ee2b06e1bcd34da4cf2f7135246d",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "050",
+   "line": "s:1000 d:1850 w:4600 ArrowLeft:300",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "0dc0eee54a9dc0a9f3efe517e18542895519983cdc00f2eba5dd500b38c799b8",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "051",
+   "line": "ArrowRight:215 c w:3000",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "1ed55fd550ad1636de4cb927eddf3871cbee850017de0621e522aac871c1727c",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "052",
+   "line": "ArrowLeft:755 e",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "08738a15441b5d0b761f7f6acacd8e0300786ee2c6cc6a7900e240b066c8031d",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "053",
+   "line": "e d:1800",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "6ed44daea8b9b232915eb50bf14b664d5a9c662e27300fb2c75ab0673cda3245",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "054",
+   "line": "s:1450 d:2250 ArrowRight:370",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "b40809fd658f483193aa6651fb8dad4443fdeffeff44bff211f3ca507d9b03a0",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "055",
+   "line": "c w+d:1400 ArrowLeft:340",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "9ae611efc2174bec3cb8b43470e4b4133747907ca67b47f2ce44d66e8d4027fe",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "056",
+   "line": "a:2600 ArrowRight:840",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "e1d35b8d3c89a304320c06f452ae8f42e533e41da985bd2f5f80d7d87353c8c8",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "057",
+   "line": "d:1150 w:2250 ArrowLeft:810 q",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "19f99565ae3c2530989afb141962421fd5cd84b9f54020693c89862faaa7d7f2",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "058",
+   "line": "ArrowRight:490 4600 e",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "11421af63cf66fc28d76b43b4249d9932a13934288af605e024e16d42ed80774",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "059",
+   "line": "e d:2900 ArrowLeft:400",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "b926b79e1d8f4b21aa7a13236079d284ab66156b94f45b3870637b68f4a8f12e",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "060",
+   "line": "w:3800 ArrowLeft:125",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "ed87497b5b81f5339a82a9382d2a6a8a993f9c54308e261b8834a254b3e9309b",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "061",
+   "line": "z Shift+w:3150",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "379421f2f77bd193a6e60e81687798bd0d71f13e89c154bf352168c3d885d57e",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "062",
+   "line": "q w+a:1050 w:2700",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "9b66b5ac2a6132d65e3750f20384d2a2b67568e54a1a30518db44e6cdf4f539d",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "063",
+   "line": "b 3800",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "6d5a32402ea02ded77041b881a45401212ac11d163289b6212521fa732380918",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "064",
+   "line": "w:5600 w+a:2700 ArrowLeft:235",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "3df7dda04c6ebf8b4f0337c839c0382b8b397f448b030400b2e14aa1168cd20b",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "065",
+   "line": "w:6900 ArrowLeft:330",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "e0f4ea7d0e8c6a70f5eaccafd6964bb778b81861017e72ab73b4d4d6f700fb3d",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "066",
+   "line": "ArrowLeft:210 w:7800",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "e587a3467825585dc965fba61115f9ef60d0b025c940395d5872f72046c376f8",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "067",
+   "line": "w:7500",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "d13a485911c5ed66a9e499af8db0e753e4c83cc810060498706f6a342665edad",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "068",
+   "line": "w:5100 c w:5200",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "83058ea8bb305b9cec3f6ac9a603b434d27403170a26e01dcb85a1f4e8bb8bd4",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "069",
+   "line": "c ArrowLeft:155 w:5800 ArrowRight:720",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "6c4664ab65575ab3da4b93725754d7233afb3edcbbfc1e92bb85b4cdca90d15c",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "070",
+   "line": "a:4900 ArrowLeft:220",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "d6af165c6dacb96d516ea76ef25fb1b0d64d38d2fd6c11185beebb52777570e0",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  },
+  {
+   "n": "071",
+   "line": "f 1150",
+   "tick": 1927,
+   "time": "16:01",
+   "page": "dead",
+   "x": 60.554,
+   "z": -27.186,
+   "hp": 0,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂又在渗血 · 静止按 B 包扎",
+   "events": [
+    {
+     "tick": 1880,
+     "time": 960.8888888888889,
+     "type": "hurt",
+     "detail": {
+      "hp": 9.169666666666654,
+      "from": "check24"
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "shot",
+     "detail": {
+      "who": "check24",
+      "hit": true
+     }
+    },
+    {
+     "tick": 1927,
+     "time": 961.4111111111112,
+     "type": "hurt",
+     "detail": {
+      "hp": 0,
+      "from": "check24"
+     }
+    }
+   ],
+   "original": "e87b50d9e28ff2f731635062c4e2e7b0141efee10f85b7719a2bf639a2727b18",
+   "rendered": "b9483a0f3662faed5afb97234953bbf68cf3e677f9461d875d0ea972f3881f7b"
+  }
+ ]
+}

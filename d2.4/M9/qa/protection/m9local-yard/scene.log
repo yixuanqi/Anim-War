@@ -1,0 +1,10 @@
+{
+  which: 'before',
+  wall: { dist: 5.228012189398568, visible: true, occludes: false },
+  pose: { dropped: true, position: [ 11, 17.43 ] }
+}
+{
+  which: 'after',
+  wall: { dist: 5.228012189398568, visible: true, occludes: false },
+  pose: { dropped: true, position: [ 11, 17.43 ] }
+}

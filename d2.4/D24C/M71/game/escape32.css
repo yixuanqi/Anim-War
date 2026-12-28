@@ -1,0 +1,53 @@
+body.captive32 :is(#mission,#tags,#use,#restart,#toField,#fold,#hide,#hint),body.disarmed32 #equip,
+body.ended32 :is(#escape32,#trial32,#injury32),body.clean :is(#escape32,#trial32,#injury32){display:none!important}
+body.captive32 #timeButton{pointer-events:none}
+#escape32{position:absolute;inset:0;z-index:3;pointer-events:none;color:#fff9e6;overflow:hidden}
+#orders32,#trial32,#injury32{position:absolute;color:#fff8e7;font-weight:700;box-shadow:0 3px 1px #30170340;border:1.5px solid #f6c681a8;text-align:center;background:#352517ed}
+#orders32{left:50%;bottom:calc(25px + env(safe-area-inset-bottom));transform:translateX(-50%);border-radius:18px;padding:10px 17px;min-width:240px;max-width:95vw}
+#orderTitle32{font-size:16px;letter-spacing:.04em;color:#ffe4a0}
+#orderHint32{margin-top:3px;font-size:13px;line-height:1.45}
+#path32{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px}
+#escape32 button{pointer-events:auto;display:flex;gap:4px;align-items:center;justify-content:center;white-space:nowrap;min-height:36px;padding:5px 10px;border:1px solid #8b5733;border-radius:12px;background:#ffefc9;font-size:13px;color:#52321d;box-shadow:0 2px #4b270fa1}
+#escape32 button:hover{background:#ffc769}
+#escape32 button:active{transform:translateY(1px)}
+#escape32 button .itemArt{width:25px;height:25px}
+#path32 button{margin-top:8px}
+#pins32 button{position:absolute;transform:translate(-50%,-100%);border-radius:24px;background:#382417e6;color:#fff7d4;border:1px solid #f9ce74;min-height:32px;padding:3px 10px 3px 5px}
+#pins32 button:hover{background:#704326}
+#pins32 button:active{transform:translate(-50%,-95%)}
+#pins32 button:after{content:'';position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);border:5px solid transparent;border-top:7px solid #ffd271;border-bottom:0}
+#pins32 .way32{pointer-events:none;background:#28534eeb}
+#escape32 #act32{margin:7px auto 0;background:#ffc856}
+#meter32{margin-top:7px;height:6px;border-radius:6px;background:#150d08;overflow:hidden}
+#meter32 i{display:block;background:#f9bf54;height:100%}
+#trial32,#injury32{z-index:3;left:var(--edge);border-radius:14px;padding:6px 12px;font-size:13px}
+#trial32{bottom:var(--top);pointer-events:none}
+#injury32{top:calc(var(--top) + 175px);background:#8f2d1eef}
+body.captive32.armedPlay #orders32{bottom:calc(var(--base3) + 119px)}
+body.captive32.armedPlay #trial32{display:none}
+@media(max-width:850px),(max-height:570px){
+ #orders32{bottom:calc(var(--base3) + 6px);padding:7px 10px;border-radius:13px;min-width:170px}
+ #orderTitle32{font-size:13px}#orderHint32{font-size:11px}
+ #escape32 button{min-height:31px;font-size:12px;padding:4px 7px}
+ #escape32 button .itemArt{width:20px;height:20px}
+ #trial32,#injury32{font-size:11px;padding:4px 7px}
+ #trial32{left:50%;transform:translateX(-50%);top:calc(var(--top) + 60px);bottom:auto}
+ #injury32{top:calc(var(--top) + 201px)}
+ body.captive32.armedPlay #orders32{bottom:calc(var(--base3) + 87px)}
+}
+@media(max-width:650px) and (orientation:portrait){
+ #orders32{width:max-content;max-width:95%;bottom:calc(var(--base3) + 4px)}
+ #trial32{top:calc(var(--top) + 145px)}
+ #injury32{top:calc(var(--top) + 154px)}
+ #path32{gap:4px}
+ #path32 button{margin-top:5px}
+ body.captive32 #pad,body.captive32 #mobile,body.captive32 #lower{bottom:calc(var(--base3) + 116px)}
+ body.captive32.armedPlay #orders32{bottom:calc(var(--base3) + 177px)}
+}
+@media(orientation:landscape) and (max-height:550px){
+ #orders32{bottom:5px;max-width:55%;padding:5px 9px}
+ #trial32{left:auto;transform:none;right:9px;top:calc(var(--top) + 42px)}
+ #injury32{top:calc(var(--top) + 124px)}
+ #path32 button{margin-top:4px}
+ #path32 button .itemArt{display:none}
+}

@@ -1,0 +1,53 @@
+{
+ "sha256": "f73ac9ec3ea08632e023293fcf691300446699a95feaa67b6b8c0e82ba434f3d",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "events": [
+   [
+    10800,
+    "17:40",
+    "depart",
+    0.00139,
+    0,
+    -0.00057,
+    null,
+    12,
+    null
+   ],
+   [
+    11136,
+    "17:43",
+    "gone",
+    34.05139,
+    6.2,
+    0,
+    null,
+    12,
+    null
+   ]
+  ],
+  "firstExit": true
+ },
+ "checks": [
+  {
+   "name": "first lorry survives the yard boundary",
+   "pass": false,
+   "detail": [
+    11136,
+    "17:43",
+    "gone",
+    34.05139,
+    6.2,
+    0,
+    null,
+    12,
+    null
+   ]
+  }
+ ],
+ "failures": [
+  "first lorry survives the yard boundary",
+  "no bridge traversal"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "sha": "3db5ea35c2ab4b8dfbe685fda21cb38dc368a112a73b0f1f0c6cfc2d35dbc5fc",
+ "errors": [],
+ "checks": [
+  {
+   "key": "falling fruit: restores once and pile disappears",
+   "ok": true
+  },
+  {
+   "key": "second interaction gives nothing",
+   "ok": true
+  },
+  {
+   "key": "save carries fruit state",
+   "ok": true
+  },
+  {
+   "key": "south opening shows alternative, no reach through wall",
+   "ok": true
+  },
+  {
+   "key": "desk from outside",
+   "ok": true
+  },
+  {
+   "key": "pouch by entrance",
+   "ok": true
+  },
+  {
+   "key": "ledger accessible on approach",
+   "ok": true
+  },
+  {
+   "key": "focus keeps weapon holstered",
+   "ok": true
+  },
+  {
+   "key": "T returns control for evidence",
+   "ok": true,
+   "data": {
+    "tick": 180,
+    "time": 942,
+    "type": "witness",
+    "detail": "bag"
+   }
+  },
+  {
+   "key": "can save after observation",
+   "ok": true
+  },
+  {
+   "key": "evidence persists",
+   "ok": true
+  },
+  {
+   "key": "focus releases when aiming",
+   "ok": true
+  },
+  {
+   "key": "no unseen clue at a distant hideout",
+   "ok": true
+  },
+  {
+   "key": "explain bleeding",
+   "ok": true
+  },
+  {
+   "key": "explain active search without identifying unseen target",
+   "ok": true
+  },
+  {
+   "key": "distinguish direct sight",
+   "ok": true
+  },
+  {
+   "key": "specific muzzle feedback",
+   "ok": true
+  },
+  {
+   "key": "read tag before offering",
+   "ok": true
+  },
+  {
+   "key": "can offer one bandage",
+   "ok": true
+  },
+  {
+   "key": "real cost, no magic healing",
+   "ok": true
+  },
+  {
+   "key": "orchard spring arm no intervening trunk",
+   "ok": true,
+   "data": [
+    23.92234877172085,
+    1.1491728320409913,
+    10.99924773796944,
+    4.607609637786688
+   ]
+  }
+ ],
+ "failures": []
+}

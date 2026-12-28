@@ -1,0 +1,42 @@
+000 open
+001 start
+002 e 900
+003 e z 1000 w:2100
+004 z 600 e 500
+005 e ArrowRight:450 800
+006 w:5200
+007 ArrowLeft:230 e 600
+008 t 1200
+009 e ArrowRight:330 z 650 w:1500
+010 w:1350 ArrowLeft:660 w:1000
+011 f d:1400 w:2600
+012 d:670 w:2050 f 600
+013 d:430 w:950 f 900
+014 f 3000
+015 b 3600 ArrowRight:800
+016 d:650 w:1100 f 500
+017 d:620 f 450
+018 1600 ArrowRight:370
+019 d:550 w:430 f 900
+020 d:1300 ArrowRight:250 w:950 f 1000
+021 s:450 d:1450 Shift+w:4600 ArrowLeft:790
+022 Shift+w:3200 ArrowLeft:650 z 750
+023 ArrowLeft:120 w:7600
+024 d:1900 z 500 w:5300
+025 ArrowRight:150 Shift+w:4800
+026 Shift+d:2250 w:1300 z 600 b 3400 ArrowRight:580
+027 click:180:255 z 550 b 3000
+028 680 ArrowRight:1520 w:5300
+029 w:1600 ArrowLeft:840 w:7300
+030 w:4600 ArrowLeft:400 w:7500
+031 w:14800 ArrowRight:210
+032 ArrowLeft:170 w:14000 e 500
+033 e ArrowRight:670 w:10600
+034 w:5500 ArrowLeft:850 e 500
+035 e d:2350 w:3600
+036 d:4100 w:5000
+037 w:27500
+038 w:11000 ArrowLeft:585
+039 ArrowRight:690 z 600 w:4900 ArrowLeft:575 Shift+w:5100
+040 ArrowLeft:295 Shift+w:10400 ArrowRight:285
+041 ArrowLeft:460 w:5600 ArrowRight:820 w:1300 f 600

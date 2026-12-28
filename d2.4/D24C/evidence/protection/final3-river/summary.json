@@ -1,0 +1,404 @@
+{
+ "label": "final3-river",
+ "file": "dist/river.html",
+ "sha256": "3b0f9099ba84a3f1984190b50ecd6dc4a1f1f69d0696eae13a2cdef7c069ae78",
+ "node": "v24.15.0",
+ "python": "3.13.9",
+ "expectedKey": "animwar.shuangxi.d24.banks.chapter.D",
+ "full": true,
+ "banks": false,
+ "plan": [
+  "raw",
+  "suites",
+  "inventory",
+  "art",
+  "clearance",
+  "core",
+  "smoke",
+  "start",
+  "routes",
+  "routes-careful",
+  "pose",
+  "goods",
+  "details",
+  "gaps",
+  "perch",
+  "duty",
+  "lines",
+  "scene",
+  "body",
+  "zones",
+  "inject",
+  "live",
+  "workers",
+  "matrix",
+  "thresholds",
+  "parity",
+  "interaction-0",
+  "interaction-1",
+  "interaction-2"
+ ],
+ "results": {
+  "raw-world": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/suites.cjs"
+   ],
+   "seconds": 10.91,
+   "exit": 1,
+   "diagnosticOnly": true
+  },
+  "raw-art": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "audit.cjs",
+    "../dist/shuangxi.html",
+    "../../reports/raw-art.json"
+   ],
+   "seconds": 0.12,
+   "exit": 1,
+   "diagnosticOnly": true
+  },
+  "suites": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/suites.cjs"
+   ],
+   "seconds": 9.49,
+   "exit": 0
+  },
+  "inventory": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/inventory.cjs"
+   ],
+   "seconds": 0.72,
+   "exit": 0
+  },
+  "art": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "audit.cjs",
+    "../dist/shuangxi.html",
+    "../../reports/art.json"
+   ],
+   "seconds": 0.11,
+   "exit": 0
+  },
+  "clearance": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "clearance.cjs",
+    "dist",
+    "../../reports/geometry.json"
+   ],
+   "seconds": 0.15,
+   "exit": 0
+  },
+  "core": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-core.cjs",
+    "dist/shuangxi.html",
+    "../reports/core.json"
+   ],
+   "seconds": 2.23,
+   "exit": 0
+  },
+  "smoke": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/smoke.cjs"
+   ],
+   "seconds": 5.06,
+   "exit": 0
+  },
+  "start": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/start.cjs"
+   ],
+   "seconds": 4.53,
+   "exit": 0
+  },
+  "routes": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/routes.cjs",
+    "D"
+   ],
+   "seconds": 2.11,
+   "exit": 0
+  },
+  "routes-careful": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/routes-careful.cjs",
+    "D"
+   ],
+   "seconds": 1.92,
+   "exit": 0
+  },
+  "pose": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/pose.cjs"
+   ],
+   "seconds": 1.69,
+   "exit": 0
+  },
+  "goods": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/goods.cjs"
+   ],
+   "seconds": 1.96,
+   "exit": 0
+  },
+  "details": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/details.cjs"
+   ],
+   "seconds": 1.89,
+   "exit": 0
+  },
+  "gaps": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/gaps.cjs"
+   ],
+   "seconds": 1.92,
+   "exit": 0
+  },
+  "perch": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/perch.cjs"
+   ],
+   "seconds": 2.51,
+   "exit": 0
+  },
+  "duty": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/duty.cjs"
+   ],
+   "seconds": 4.45,
+   "exit": 0
+  },
+  "lines": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/lines.cjs"
+   ],
+   "seconds": 2.07,
+   "exit": 0
+  },
+  "scene": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/scene.cjs",
+    "<stage>\\A\\dist\\shuangxi.html"
+   ],
+   "seconds": 3.0,
+   "exit": 0
+  },
+  "body": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/body.cjs"
+   ],
+   "seconds": 5.38,
+   "exit": 0
+  },
+  "zones": {
+   "cwd": "game/art",
+   "cmd": [
+    "node",
+    "zones.cjs",
+    "../dist/shuangxi.html",
+    "../../reports/zones"
+   ],
+   "seconds": 7.45,
+   "exit": 0
+  },
+  "inject": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/inject.cjs"
+   ],
+   "seconds": 0.45,
+   "exit": 0
+  },
+  "live": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/live.cjs"
+   ],
+   "seconds": 2.06,
+   "exit": 0
+  },
+  "workers": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/workers.cjs"
+   ],
+   "seconds": 3.93,
+   "exit": 0
+  },
+  "matrix": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/run.cjs",
+    "B"
+   ],
+   "seconds": 6.58,
+   "exit": 0
+  },
+  "thresholds": {
+   "cwd": ".",
+   "cmd": [
+    "E:\\0qyx\\res\\miniconda\\python.exe",
+    "-B",
+    "-c",
+    "import sys;sys.path.insert(0,'tests');import gate;r=gate.validate('B');print(r['frames']);assert r['sha256']=='3b0f9099ba84a3f1984190b50ecd6dc4a1f1f69d0696eae13a2cdef7c069ae78'"
+   ],
+   "seconds": 0.06,
+   "exit": 0
+  },
+  "parity": {
+   "cwd": ".",
+   "cmd": [
+    "node",
+    "tests/parity.cjs"
+   ],
+   "seconds": 25.72,
+   "exit": 0
+  },
+  "interaction-0": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-motion.cjs",
+    "dist/shuangxi.html",
+    "--stance=0",
+    "--video"
+   ],
+   "seconds": 5.1,
+   "exit": 0
+  },
+  "interaction-1": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-motion.cjs",
+    "dist/shuangxi.html",
+    "--stance=1",
+    "--video"
+   ],
+   "seconds": 4.99,
+   "exit": 0
+  },
+  "interaction-2": {
+   "cwd": "game",
+   "cmd": [
+    "node",
+    "qa/sx/m6-motion.cjs",
+    "dist/shuangxi.html",
+    "--stance=2",
+    "--video"
+   ],
+   "seconds": 2.54,
+   "exit": 0
+  }
+ },
+ "complete": true,
+ "raw-world": {
+  "m6-core": {
+   "n": 60,
+   "bad": [
+    {
+     "name": "save namespace",
+     "pass": false
+    }
+   ]
+  },
+  "details": {
+   "n": 21,
+   "bad": []
+  },
+  "pose": {
+   "n": 20,
+   "bad": []
+  },
+  "duty": {
+   "n": 33,
+   "bad": []
+  },
+  "gaps": {
+   "n": 6,
+   "bad": []
+  },
+  "goods": {
+   "n": 23,
+   "bad": []
+  },
+  "start": {
+   "n": 22,
+   "bad": [
+    "west road all the way to fence",
+    "east edge",
+    "end with no kill"
+   ]
+  },
+  "lines": {
+   "n": 79,
+   "bad": []
+  },
+  "perch": {
+   "n": 23,
+   "bad": []
+  },
+  "routes": {
+   "n": 5,
+   "bad": [
+    "ending",
+    "route trace changed"
+   ]
+  },
+  "routes-careful": {
+   "n": 5,
+   "bad": [
+    "ending",
+    "route trace changed"
+   ]
+  }
+ },
+ "sourceUnchangedSinceStart": true,
+ "failures": []
+}

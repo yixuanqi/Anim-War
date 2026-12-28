@@ -1,0 +1,177 @@
+{
+  "sha": "01c8a791b7fc1c69f1b50cbbdb5aa21900051275e77b5e27475520f1acd83be7",
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "tests": [
+    {
+      "name": "first-input-audio",
+      "ok": false,
+      "details": "uninitialised"
+    },
+    {
+      "name": "order-in-journal",
+      "ok": false
+    },
+    {
+      "name": "rail-tells-me-how-to-look",
+      "ok": false,
+      "details": ""
+    },
+    {
+      "name": "witnessed-care-and-litter",
+      "ok": true,
+      "details": [
+        {
+          "name": "clerk",
+          "tick": 780,
+          "id": "clerk",
+          "obstruction": "wall",
+          "ndc": [
+            0.4223232666113847,
+            0.3571844108022989,
+            0.9974704034059549
+          ]
+        },
+        {
+          "name": "drink",
+          "tick": 942,
+          "id": "man",
+          "obstruction": "",
+          "ndc": [
+            -0.7546370612578073,
+            0.3429381401922936,
+            0.99686472013009
+          ]
+        },
+        {
+          "name": "hinge",
+          "tick": 5844,
+          "id": "oak",
+          "obstruction": "",
+          "ndc": [
+            -0.8856499397329781,
+            0.3485748937353024,
+            0.9971003047923078
+          ]
+        },
+        {
+          "name": "litter",
+          "tick": 6090,
+          "id": "man",
+          "obstruction": "",
+          "ndc": [
+            -0.535628385747637,
+            0.3478292418436249,
+            0.9970689950641478
+          ]
+        }
+      ]
+    },
+    {
+      "name": "clerk-visible-when-noted",
+      "ok": false
+    },
+    {
+      "name": "no-advance-directions",
+      "ok": false,
+      "details": {
+        "tick": 10800,
+        "x": 0.0013888888888888887,
+        "story": [
+          "记账员会离开柜台，去院里过秤。",
+          "地上躺的是狼军的伤员。",
+          "柴房朝院里敞开了，过门时要留意过秤房的窗。",
+          "他们用门板把伤员抬向了棚子。",
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+        ]
+      }
+    },
+    {
+      "name": "separate-engine-and-movement",
+      "ok": false,
+      "details": {
+        "x": 0.5249999999999999,
+        "story": [
+          "他们用门板把伤员抬向了棚子。",
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+        ]
+      }
+    },
+    {
+      "name": "turning-away-hides-route",
+      "ok": false
+    },
+    {
+      "name": "new-life-has-own-retry",
+      "ok": false,
+      "details": {
+        "old": 11150,
+        "label": "回到 17:43",
+        "resumed": 11150,
+        "story": [
+          "记账员会离开柜台，去院里过秤。",
+          "地上躺的是狼军的伤员。",
+          "柴房朝院里敞开了，过门时要留意过秤房的窗。",
+          "他们用门板把伤员抬向了棚子。",
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+        ]
+      }
+    },
+    {
+      "name": "20-retries-one-corrupt-slot-each",
+      "ok": true,
+      "details": 20
+    },
+    {
+      "name": "no-unheard-wake",
+      "ok": false
+    },
+    {
+      "name": "threat-opens-view",
+      "ok": false,
+      "details": {
+        "job": true,
+        "fov": 46.65
+      }
+    },
+    {
+      "name": "orchard-free-camera",
+      "ok": false,
+      "details": {
+        "visible": 44,
+        "valid": 163,
+        "clear": 163,
+        "inside": 18
+      }
+    },
+    {
+      "name": "verified-direction-after-turn",
+      "ok": true,
+      "details": {
+        "story": [
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+        ],
+        "view": 2.58726960117587
+      }
+    },
+    {
+      "name": "old-save-byte-identical",
+      "ok": true,
+      "details": 24
+    }
+  ],
+  "mainKey": "animwar.m6.sculta.motion71.review.full.D",
+  "failures": [
+    "first-input-audio",
+    "order-in-journal",
+    "rail-tells-me-how-to-look",
+    "clerk-visible-when-noted",
+    "no-advance-directions",
+    "separate-engine-and-movement",
+    "turning-away-hides-route",
+    "new-life-has-own-retry",
+    "no-unheard-wake",
+    "threat-opens-view",
+    "orchard-free-camera"
+  ]
+}

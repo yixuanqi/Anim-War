@@ -1,0 +1,95 @@
+{
+ "source": "soak-1200-final.json",
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "environment": {
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 (0x00002D05) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "canvas": [
+   1920,
+   1080
+  ],
+  "ratio": 1
+ },
+ "complete": true,
+ "overall": {
+  "windows": 235,
+  "n": 71975,
+  "ms": 1202356.1,
+  "p50": 16.7,
+  "p95": 17,
+  "p99": 17.2,
+  "worst": 225.1,
+  "slow": 38
+ },
+ "scenes": {
+  "bed": {
+   "windows": 39,
+   "n": 12873,
+   "ms": 214733.6,
+   "p50": 16.7,
+   "p95": 16.9,
+   "p99": 17.2,
+   "worst": 149.9,
+   "slow": 5
+  },
+  "contact": {
+   "windows": 39,
+   "n": 7381,
+   "ms": 123203.6,
+   "p50": 16.7,
+   "p95": 17,
+   "p99": 17.3,
+   "worst": 100.2,
+   "slow": 5
+  },
+  "injury": {
+   "windows": 39,
+   "n": 12834,
+   "ms": 214652.3,
+   "p50": 16.7,
+   "p95": 17,
+   "p99": 17.2,
+   "worst": 225.1,
+   "slow": 8
+  },
+  "inspection": {
+   "windows": 39,
+   "n": 12863,
+   "ms": 214766.8,
+   "p50": 16.7,
+   "p95": 17,
+   "p99": 17.2,
+   "worst": 150,
+   "slow": 8
+  },
+  "queue": {
+   "windows": 40,
+   "n": 13195,
+   "ms": 220151.0,
+   "p50": 16.7,
+   "p95": 16.9,
+   "p99": 17.1,
+   "worst": 166.7,
+   "slow": 3
+  },
+  "transfer": {
+   "windows": 39,
+   "n": 12829,
+   "ms": 214848.8,
+   "p50": 16.7,
+   "p95": 17,
+   "p99": 17.1,
+   "worst": 183.2,
+   "slow": 9
+  }
+ },
+ "activeContacts": 39,
+ "objectsAfterWarmup": {
+  "geometries": [
+   470,
+   471
+  ],
+  "textures": [
+   28
+  ]
+ }
+}

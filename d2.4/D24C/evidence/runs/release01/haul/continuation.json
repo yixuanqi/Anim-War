@@ -1,0 +1,28 @@
+{
+ "sha256": "8734621841e3fdc08db52433653ee1637e3c554aa93c43ca7e7c28c8b4bfe98d",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "tick": 11136,
+  "clock": "17:43",
+  "x": 34.051388888888724,
+  "z": 6.2,
+  "phase": "approach",
+  "loaded": 12,
+  "people": [
+   [
+    "driver",
+    false
+   ],
+   [
+    "oak",
+    false
+   ],
+   [
+    "relay24",
+    false
+   ]
+  ]
+ },
+ "failures": []
+}

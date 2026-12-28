@@ -1,0 +1,128 @@
+{
+ "sha256": "f73ac9ec3ea08632e023293fcf691300446699a95feaa67b6b8c0e82ba434f3d",
+ "browser": "159.0.8154.113",
+ "checks": [
+  [
+   "titlefalse",
+   true
+  ],
+  [
+   "mode shorefalse",
+   true
+  ],
+  [
+   "spawn shorefalse",
+   true
+  ],
+  [
+   "pause shorefalse",
+   true
+  ],
+  [
+   "mute false",
+   true
+  ],
+  [
+   "mode fordfalse",
+   true
+  ],
+  [
+   "spawn fordfalse",
+   true
+  ],
+  [
+   "pause fordfalse",
+   true
+  ],
+  [
+   "mode chapterfalse",
+   true
+  ],
+  [
+   "spawn chapterfalse",
+   true
+  ],
+  [
+   "pause chapterfalse",
+   true
+  ],
+  [
+   "save keys false",
+   true
+  ],
+  [
+   "continue false",
+   true
+  ],
+  [
+   "titletrue",
+   true
+  ],
+  [
+   "mode shoretrue",
+   true
+  ],
+  [
+   "spawn shoretrue",
+   true
+  ],
+  [
+   "touch stance shore",
+   true
+  ],
+  [
+   "pause shoretrue",
+   true
+  ],
+  [
+   "mute true",
+   true
+  ],
+  [
+   "mode fordtrue",
+   true
+  ],
+  [
+   "spawn fordtrue",
+   true
+  ],
+  [
+   "touch stance ford",
+   true
+  ],
+  [
+   "pause fordtrue",
+   true
+  ],
+  [
+   "mode chaptertrue",
+   true
+  ],
+  [
+   "spawn chaptertrue",
+   true
+  ],
+  [
+   "touch stance chapter",
+   true
+  ],
+  [
+   "pause chaptertrue",
+   true
+  ],
+  [
+   "save keys true",
+   true
+  ],
+  [
+   "continue true",
+   true
+  ],
+  [
+   "offline",
+   true
+  ]
+ ],
+ "errors": [],
+ "external": []
+}

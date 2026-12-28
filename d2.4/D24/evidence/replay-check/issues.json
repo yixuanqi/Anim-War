@@ -1,0 +1,65 @@
+{
+ "sha256": "c3d72457b9ba46464828ea2edf2023ec3d7e4f7ecf54c160557b111c9036596f",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": [
+  [
+   "blocked against crate",
+   true,
+   [
+    -36.11,
+    73.4901999999994
+   ]
+  ],
+  [
+   "river stamina cue",
+   true,
+   "水中脱力 · 上岸再歇"
+  ],
+  [
+   "hero visible beneath deck",
+   true,
+   [
+    -43.63356296,
+    -0.8827615119999999,
+    -43.221034688287304
+   ]
+  ],
+  [
+   "empty bandage cue",
+   true,
+   "绷带用完了 · 停下按 R 压住伤口"
+  ],
+  [
+   "post-cross death",
+   true,
+   null
+  ],
+  [
+   "two lines in danger",
+   true,
+   [
+    "前方有人看见你 · 切断视线",
+    "移门在身后 · 出门贴墙走",
+    122.78125,
+    132.390625
+   ]
+  ],
+  [
+   "south-bank cause",
+   true,
+   null
+  ],
+  [
+   "pass empty berth",
+   false,
+   [
+    17.871999999999996,
+    -30
+   ]
+  ]
+ ],
+ "failures": [
+  "pass empty berth"
+ ]
+}

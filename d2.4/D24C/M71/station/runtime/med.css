@@ -1,0 +1,55 @@
+#sx #sxPage.apHome{background:linear-gradient(90deg,#102824f7 0%,#132c27d6 21%,#16292032 53%,transparent 75%),linear-gradient(0deg,#30261166,transparent 28%);padding:6vh 5.8vw;align-items:center}
+#sx .apIntro{width:min(370px,42vw);margin-block:auto;color:#fff2ce}
+#sx .apTop{display:flex;gap:14px;align-items:center;font-size:14px;letter-spacing:.16em}
+#sx .apTop b{font:bold 17px/1.45 KaiTi,serif;border:1px solid #f1c593;background:#a9442f;outline:2px solid #9f432c;padding:2px 4px 2px 7px}
+#sx .apIntro h1{margin:4vh 0 1vh;font:900 clamp(40px,5.7vw,81px)/1.24 KaiTi,STKaiti,"Noto Serif CJK SC",serif;letter-spacing:.064em;white-space:nowrap}
+#sx .apIntro p{font:500 15px/1.85 system-ui;letter-spacing:.052em;color:#fff4d5}
+#sx .apRow,#sx .apActions,#sx .apFilm,#sx .apTools,#sx #apJumps{display:flex;gap:8px;align-items:center}
+#sx .apRow{margin:3.6vh 0 13px;gap:0;border:1px solid #fcf1c054;overflow:hidden;border-radius:6px}
+#sx .apRow button,#sx .apActions button{flex:1;background:#132920b3;border-radius:6px;white-space:nowrap;box-shadow:none;font-size:15px;padding:.86em .5em}
+#sx .apRow button{font-size:14px;padding:.56em .51em;border-radius:0;border:0}
+#sx .apRow button[aria-pressed=true]{background:#397570;box-shadow:inset 0 -2px #9dcdc0}
+#sx .apActions button:first-child{background:#ffda8a;color:#3f2c16;text-shadow:none;border-color:#ffe7ae}
+#sx .apIntro button:hover,#sx .apFilm button:hover{filter:brightness(1.2);outline:1px solid #fff1da}
+#sx .apHint{font-size:12px;font-weight:500;letter-spacing:.03em;line-height:1.87;margin-top:2.2vh}
+#sx .apResume{background:none;border:none;box-shadow:none;padding:10px 0 2px;font-size:13px;border-bottom:1px solid #ffda8a;border-radius:0;color:#ffda8a}
+#sx .apFilm{position:absolute;bottom:5.3vh;right:5vw;border:1px solid #fce8ac4f;border-radius:6px;background:#182820da;padding:5px 6px}
+#sx .apFilm button{font:22px/1 system-ui;background:none;box-shadow:none;border:none;width:32px;height:33px;padding:0}
+#medFrame{min-width:120px;text-align:center;font-size:14px}
+#sx #sxPage.sxPause{background:#10211fd4!important}
+#sx .apTools{position:absolute;top:var(--edge);right:var(--edge);gap:5px}
+#sx .apTools button,#sx #apJumps button{padding:7px 11px;font-size:13px;border-radius:5px;background:#15261fe0}
+#sx #apSwap{color:#ffdc94}
+#sx #apJumps{position:absolute;top:calc(var(--edge) + 51px);left:var(--edge);gap:4px}
+#sx #apJumps button{font-size:12px;padding:6px 8px}
+#sx #apDir{position:absolute;left:50%;transform:translateX(-50%);top:var(--edge);white-space:nowrap;color:#ffe1a1}
+#sx #apMeter{position:absolute;right:var(--edge);top:calc(var(--edge) + 47px);font:600 12px/1.4 system-ui;color:#fff3c1;text-shadow:0 1px 3px #311,0 1px 2px #211}
+#sx #apProgress{position:absolute;bottom:calc(11% - 6px);height:4px;left:42%;width:16%;background:#19271baf;border-radius:3px;overflow:hidden}
+#sx #apProgress i{display:block;height:100%;background:#ffd786}
+@media(max-width:900px),(pointer:coarse){
+ #sx .apTools button,#sx #apJumps button{padding:5px 7px;font-size:11px}
+ #sx #sxTime,#sx #sxTime b{font-size:12px;padding:5px;margin:0}
+ #sx #apJumps{top:103px;flex-wrap:wrap;max-width:165px}
+ #sx #apMeter{display:none}
+ #sx #apDir{left:auto;right:var(--edge);top:103px;transform:none;font-size:11px;max-width:41vw;padding:4px;white-space:normal;text-align:center}
+ #sx #sxState small{display:none}
+ #sx #sxCmd{bottom:4%;font-size:12px}
+ #sx #apProgress{bottom:calc(4% - 5px)}
+ #sx #sxTip{bottom:31%;font-size:12px}
+}
+@media(max-width:650px){
+ #sx #sxPage.apHome{padding:18px 6vw 80px;align-items:end;background:linear-gradient(0deg,#0e231ffb,#12261fe0 37%,#172c260a 88%)!important}
+ #sx .apIntro{margin-block:auto 0;width:min(340px,88vw)}
+ #sx .apIntro h1{font-size:clamp(36px,10vw,50px);margin:15px 0 6px}
+ #sx .apIntro p{font-size:13px;line-height:1.6;margin:8px 0}
+ #sx .apRow{margin:14px 0 9px}
+ #sx .apHint{margin-top:8px;font-size:11px}#sx .apFilm{bottom:15px}
+ #sx .apTools{gap:3px}
+}
+@media(max-height:490px){
+ #sx .apIntro h1{font-size:37px;margin:12px 0 4px}
+ #sx .apIntro p,#sx .apHint{font-size:11px;line-height:1.44;margin:7px 0}
+ #sx .apRow{margin:8px 0}
+ #sx .apActions button{padding:.56em .4em}
+ #sx .apFilm{bottom:9px}
+}
