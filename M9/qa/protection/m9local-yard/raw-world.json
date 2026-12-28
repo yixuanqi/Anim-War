@@ -1,0 +1,55 @@
+{
+ "m6-core": {
+  "n": 60,
+  "bad": [
+   {
+    "name": "save namespace",
+    "pass": false
+   }
+  ]
+ },
+ "details": {
+  "n": 21,
+  "bad": []
+ },
+ "pose": {
+  "n": 20,
+  "bad": []
+ },
+ "duty": {
+  "n": 33,
+  "bad": []
+ },
+ "gaps": {
+  "n": 6,
+  "bad": []
+ },
+ "goods": {
+  "n": 23,
+  "bad": []
+ },
+ "start": {
+  "n": 22,
+  "bad": []
+ },
+ "lines": {
+  "n": 79,
+  "bad": []
+ },
+ "perch": {
+  "n": 23,
+  "bad": []
+ },
+ "routes": {
+  "n": 5,
+  "bad": [
+   "route trace changed"
+  ]
+ },
+ "routes-careful": {
+  "n": 5,
+  "bad": [
+   "route trace changed"
+  ]
+ }
+}
