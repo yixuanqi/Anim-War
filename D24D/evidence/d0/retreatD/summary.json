@@ -1,0 +1,26 @@
+{
+ "build": "D",
+ "file": "dist/river.html",
+ "sha256": "faf51332e85864b39dfbb4c1aaa980ee30f5426360722b39dc32af13ca2939c9",
+ "errors": [],
+ "failures": [],
+ "runs": {
+  "F04-retreat": {
+   "time": "21:11",
+   "route": "",
+   "finish": false,
+   "hp": 39.9,
+   "blockedAt": [
+    -45.522,
+    -41.868,
+    "timber"
+   ],
+   "backAt": [
+    -42.062,
+    -28.08,
+    "land"
+   ]
+  }
+ },
+ "browser": "159.0.8154.113"
+}

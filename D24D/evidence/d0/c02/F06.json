@@ -1,0 +1,1339 @@
+{
+ "source": "../D24C/evidence/blind/F06/",
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "keys": "d71c66cf2503919bad89fe27eb4965856cb6e08e03b1e3ce9d77476e3de56210",
+ "offset": 0,
+ "rows": [
+  {
+   "n": "000",
+   "line": "open",
+   "tick": 0,
+   "time": "15:40",
+   "page": "start",
+   "x": 6.42,
+   "z": 34,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [],
+   "original": "867c43149ee727ebe511d5d44b0f33c9da40dca25a56531ddf1c1329d29fadd5",
+   "rendered": "d1887882c049b6ef753624eefe96f50f831b8efc8560bfc1d5c4e5d98d6768db"
+  },
+  {
+   "n": "001",
+   "line": "start",
+   "tick": 1,
+   "time": "15:40",
+   "page": "",
+   "x": 6.42,
+   "z": 34,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 68,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「过河，到白石教堂。」……这是最后的口令。",
+   "events": [],
+   "original": "237b090a5848e3aad8211a8697deb66fc0860490ca2d70e0350267fc831f264f",
+   "rendered": "26086d85abc089eb806e60476050af824539075fd86b6c294745f6447f4dc8a1"
+  },
+  {
+   "n": "002",
+   "line": "b 2500",
+   "tick": 77,
+   "time": "15:40",
+   "page": "",
+   "x": 6.42,
+   "z": 34,
+   "hp": 52,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 70,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「过河，到白石教堂。」……这是最后的口令。",
+   "events": [],
+   "original": "770f711d114b5305bedf427421c5ab56f4bc01a4b38eb514c5d9f4ee2065c2a6",
+   "rendered": "d005b29a9865a98f8062570cbfb027771c19428aad504a52508fc24c13a1c23c"
+  },
+  {
+   "n": "003",
+   "line": "1600",
+   "tick": 126,
+   "time": "15:41",
+   "page": "",
+   "x": 6.42,
+   "z": 34,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 72,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂扎紧了 · 还得省着用力",
+   "events": [],
+   "original": "7ba05f8d9e83f8ce75f9d4c90eb3fbd07bb6542a832cae39f91617b6850042ae",
+   "rendered": "7ba05f8d9e83f8ce75f9d4c90eb3fbd07bb6542a832cae39f91617b6850042ae"
+  },
+  {
+   "n": "004",
+   "line": "m",
+   "tick": 126,
+   "time": "15:41",
+   "page": "pause",
+   "x": 6.42,
+   "z": 34,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 72,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "左臂扎紧了 · 还得省着用力",
+   "events": [],
+   "original": "4a71eded3a430e2e7c154d8385c978897778e4291b6bf7fecba067f91481d507",
+   "rendered": "4a71eded3a430e2e7c154d8385c978897778e4291b6bf7fecba067f91481d507"
+  },
+  {
+   "n": "005",
+   "line": "m z w:3600",
+   "tick": 235,
+   "time": "15:42",
+   "page": "",
+   "x": 4.964,
+   "z": 24.364,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 72,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "搬粮的人一趟趟往返，扛起袋子时只顾看脚下。",
+   "events": [],
+   "original": "99e3564e026013ffe2e4576221368a79a784d2a12f4d93da149c5358dba4e736",
+   "rendered": "99e3564e026013ffe2e4576221368a79a784d2a12f4d93da149c5358dba4e736"
+  },
+  {
+   "n": "006",
+   "line": "c e 700",
+   "tick": 257,
+   "time": "15:42",
+   "page": "",
+   "x": 4.964,
+   "z": 24.364,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 73,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "搬粮的人一趟趟往返，扛起袋子时只顾看脚下。",
+   "events": [],
+   "original": "547946f141d93c88ae1ee9680e8aa878dd813270d989e160fc5be97d8731b48c",
+   "rendered": "547946f141d93c88ae1ee9680e8aa878dd813270d989e160fc5be97d8731b48c"
+  },
+  {
+   "n": "007",
+   "line": "e ArrowRight:510 w:3600",
+   "tick": 382,
+   "time": "15:44",
+   "page": "",
+   "x": 9.894,
+   "z": 20.327,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 74,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "「我去复秤。路单压在砝码底下，别让风吹了！」",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "a25f2a8c0ad740bc0f58cfc2a6baa6f5ac5fc2ed46d5d785a7e5b3b23e2d9f35",
+   "rendered": "332b98a9a404a9b7233ea91498348a35f6debf8897ccbc3d69ca4dfb4b190bb2"
+  },
+  {
+   "n": "008",
+   "line": "q w:4200 ArrowLeft:470",
+   "tick": 523,
+   "time": "15:45",
+   "page": "",
+   "x": 14.363,
+   "z": 18.016,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 65,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "68eb925009199b4a9f5b92cf1a645e88470a6243fd5b4b0bd5322d9e0e2d83d2",
+   "rendered": "68eb925009199b4a9f5b92cf1a645e88470a6243fd5b4b0bd5322d9e0e2d83d2"
+  },
+  {
+   "n": "009",
+   "line": "f a:2200",
+   "tick": 590,
+   "time": "15:46",
+   "page": "",
+   "x": 14.176,
+   "z": 18.067,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 83,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "只有一颗没磕坏。缓了口气，还是没吃饱。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "d32a08f3e267224660df4f578cf62bf69188e06acac2d84f49ce70d238b55aa3",
+   "rendered": "c5b8d591060bef3850fd8c19dbeccb36c370894e72aa922961975f33c070c9ef"
+  },
+  {
+   "n": "010",
+   "line": "s:3500 ArrowRight:620",
+   "tick": 715,
+   "time": "15:47",
+   "page": "",
+   "x": 14.257,
+   "z": 21.986,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 83,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "f67cd5b2ebc929cc228a1206c2300b737fac1afb7b0f4c44a30c848ec72f74c0",
+   "rendered": "6fd53d36dc51115ffa13600989594b4ea98f401c2d55b80c1f1edeedfa55734b"
+  },
+  {
+   "n": "011",
+   "line": "w:2500 c w:4800",
+   "tick": 935,
+   "time": "15:50",
+   "page": "",
+   "x": 24.603,
+   "z": 18.059,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 83,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "fcef559c4beea4c3b2e9dd65ca8e5c7d005f7a850826f4a1dbf52fcd744cd033",
+   "rendered": "fcef559c4beea4c3b2e9dd65ca8e5c7d005f7a850826f4a1dbf52fcd744cd033"
+  },
+  {
+   "n": "012",
+   "line": "ArrowLeft:420 c w:5800",
+   "tick": 1123,
+   "time": "15:52",
+   "page": "",
+   "x": 30.537,
+   "z": 5.773,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 84,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "8037e7d82bfc3e462788217d1a68c89a2aa170c0e3e3f29da2739961554938a6",
+   "rendered": "8037e7d82bfc3e462788217d1a68c89a2aa170c0e3e3f29da2739961554938a6"
+  },
+  {
+   "n": "013",
+   "line": "w+d:1300 w:2700 c e 500",
+   "tick": 1259,
+   "time": "15:53",
+   "page": "",
+   "x": 36.751,
+   "z": -3.004,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 85,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "a92d69a8d56dcfd0eaebebe52f132686b1dbbc8c086965aa68a61cac799894ed",
+   "rendered": "d828aad810258c6aaf620d1022d44e91c11ed868a0b7aa18e7a8dd8b90d80491"
+  },
+  {
+   "n": "014",
+   "line": "e c w:4700 ArrowLeft:215",
+   "tick": 1407,
+   "time": "15:55",
+   "page": "",
+   "x": 41.548,
+   "z": -15.469,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 85,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "8d57e35900cad857319fd6845013c206a02e340e0c00ff2494597c7074cc0ae0",
+   "rendered": "9f231d56f3ea4e8444f08ae355ee42d5bda093f7be0f33d4b598555aa41c41b7"
+  },
+  {
+   "n": "015",
+   "line": "ArrowLeft:200 w:4000",
+   "tick": 1535,
+   "time": "15:57",
+   "page": "",
+   "x": 36.97,
+   "z": -26.04,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 86,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "9bfab83a90a57e362465c70c279501dcb992611794fc4f8a2f624831ed425d41",
+   "rendered": "1556c9f07796028451be316f54f33d36114f07e7aeb7c085997d448fb3c3f811"
+  },
+  {
+   "n": "016",
+   "line": "ArrowRight:485 e 400",
+   "tick": 1562,
+   "time": "15:57",
+   "page": "",
+   "x": 36.97,
+   "z": -26.04,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 87,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "0a6594be65106e97c3e4d79be36f00fb9ff4b908e9088d19fd7e5e0926a8c815",
+   "rendered": "b3ef47168b968b0f4b4dcc7172800bbd0e92ee907b6c9dc64202146dfcc67df7"
+  },
+  {
+   "n": "017",
+   "line": "e ArrowLeft:1030 w:3700",
+   "tick": 1705,
+   "time": "15:58",
+   "page": "",
+   "x": 26.335,
+   "z": -26.709,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 89,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "740aad2ece3ed2c29eebe03b5f8ceb1642fc239fd8401fa2ff288ac820391f5f",
+   "rendered": "740aad2ece3ed2c29eebe03b5f8ceb1642fc239fd8401fa2ff288ac820391f5f"
+  },
+  {
+   "n": "018",
+   "line": "w+d:1650 w:3250 ArrowRight:285",
+   "tick": 1862,
+   "time": "16:00",
+   "page": "",
+   "x": 13.867,
+   "z": -30.894,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 90,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "渡口剩下根缆绳。红旗下有两道深车辙，蓝旗下搭着木桥。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "71f54bb267dad7b0ff7a8a1c4f1dce3c62fe3c6f27a308c477de47c0c541b7e1",
+   "rendered": "cd3e806a1f8e86da85c317cf1cf31e1c23f196e2a9041e0470a9994b1995003f"
+  },
+  {
+   "n": "019",
+   "line": "f 430",
+   "tick": 1876,
+   "time": "16:00",
+   "page": "",
+   "x": 13.867,
+   "z": -30.894,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 90,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "船被拖走了。朝教堂看，左手是木桥，右手是运粮的大桥。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    }
+   ],
+   "original": "c2aa702d95c0d3af56becdf6858d7a846a1ae5946700ef3cdbe978df11ac45cf",
+   "rendered": "d9cd0501b0b957e7e245e7bca21dd92a30a4204050631e0a41558b86d39e1871"
+  },
+  {
+   "n": "020",
+   "line": "ArrowLeft:410 w:7100",
+   "tick": 2102,
+   "time": "16:03",
+   "page": "",
+   "x": -6.406,
+   "z": -28.269,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 91,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "先听见了流水声。顺着河岸，两边都留着脚印。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "b2bdbcc92101d1a6f95814dc6097f24b6991c0d3c202856e27b36a9e9dac66fb",
+   "rendered": "b2bdbcc92101d1a6f95814dc6097f24b6991c0d3c202856e27b36a9e9dac66fb"
+  },
+  {
+   "n": "021",
+   "line": "c ArrowRight:175 w:5900",
+   "tick": 2286,
+   "time": "16:05",
+   "page": "",
+   "x": -16.536,
+   "z": -30.929,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 92,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "2c162d77d8353c1528223cbcf6e425f21e9aebc23a6b2e665350acbf3890e6bc",
+   "rendered": "dfdb82d9bf5738bdcc5a4c1f2ee719afb4d2da5ab3393a70bcca00e3d4f1bf2b"
+  },
+  {
+   "n": "022",
+   "line": "ArrowLeft:115 c w:4750 c ArrowRight:380",
+   "tick": 2444,
+   "time": "16:07",
+   "page": "",
+   "x": -30.057,
+   "z": -31.4,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 93,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "6366ecccec8f7e25d69363335c954f42d3125bdeda52491c05317ad20ae7caee",
+   "rendered": "2c274f1db5987d9a6a95065126b78985c68f30dcf86ccf0f5b8b41438ce15f06"
+  },
+  {
+   "n": "023",
+   "line": "ArrowLeft:530 w:4600",
+   "tick": 2599,
+   "time": "16:08",
+   "page": "",
+   "x": -36.043,
+   "z": -29.302,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 94,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "3c454a416d80f9effd90a9b6290bd2ad1cd67182c538e20615e56584e418c5c4",
+   "rendered": "e4f6e226da5781432aa4982919f581e0b30abddcd3fe86fa08bbfc4e4a5cbed7"
+  },
+  {
+   "n": "024",
+   "line": "d:650 w:2750 ArrowRight:920",
+   "tick": 2730,
+   "time": "16:10",
+   "page": "",
+   "x": -40.885,
+   "z": -29.196,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 96,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "桥面两侧有挡板。走布桩里的浅水，会从桥侧露出来。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "68336bbd9f293bc48a1c2cbc2961aaa93c79f4a4ecf74fca239a207f90beaa2e",
+   "rendered": "677117e7e5f252a732da28eecf293357b27439e1a0b900c70cdf6b28721cef46"
+  },
+  {
+   "n": "025",
+   "line": "a:1500 w:2600 q 400",
+   "tick": 2866,
+   "time": "16:11",
+   "page": "",
+   "x": -43.666,
+   "z": -35.262,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "timber",
+   "stance": 2,
+   "energy": 88,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "ff037a762a0623c142d3d0b1a202e0e017bfff29c93591fa7fe30bdd9ea98b74",
+   "rendered": "5e214638857c69c1879b1773dfaab1238deb52c62a661b0118abc1914078d112"
+  },
+  {
+   "n": "026",
+   "line": "ArrowLeft:40 w:7600",
+   "tick": 3097,
+   "time": "16:14",
+   "page": "",
+   "x": -44.391,
+   "z": -43.743,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "timber",
+   "stance": 2,
+   "energy": 86,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "2505249582235ab29b9fb851c475267bb2840a04934246bcc5c65a411adbe581",
+   "rendered": "def804fe6f5bcfc1db0ef2cee811154bf7e8e624e6da7953a7f25e667c37193e"
+  },
+  {
+   "n": "027",
+   "line": "c w:6100 q",
+   "tick": 3281,
+   "time": "16:16",
+   "page": "",
+   "x": -45.303,
+   "z": -54.398,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "timber",
+   "stance": 2,
+   "energy": 78,
+   "phase": "open",
+   "route": "",
+   "finish": false,
+   "tip": "桥头的木板快到头了。柳树下还有一截矮墙。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "9c711da5c867bc01662ce098f43c148984a50e5ec6ce8851c72e45213464261d",
+   "rendered": "89d6f6750d1d89d04ced7a18d586f7df6a5aacd3d4163fcaf851a0abf36b9d02"
+  },
+  {
+   "n": "028",
+   "line": "w:3900 w+a:1700",
+   "tick": 3450,
+   "time": "16:18",
+   "page": "",
+   "x": -45.822,
+   "z": -60.451,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 78,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "过河了。教堂的尖顶就在这边。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "48d4446165322b5d7980a56b3512595f04a462ff5d36de370f4c69393e609f01",
+   "rendered": "790ad057558be88487834e6bbefb0419cb28b8669e88daea317f713331e485eb"
+  },
+  {
+   "n": "029",
+   "line": "f 500",
+   "tick": 3466,
+   "time": "16:18",
+   "page": "",
+   "x": -45.822,
+   "z": -60.451,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 78,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "桥面有木板遮身，离开北口还有一截矮墙。布桩标的是水路外沿，桥底两侧漏光。",
+   "events": [
+    {
+     "tick": 379,
+     "time": 944.2111111111111,
+     "type": "notice",
+     "detail": "clerk"
+    },
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    }
+   ],
+   "original": "7ce3a081af22256ae70785b50137a554b934899f75295fa28c5ad9f3e3fa7020",
+   "rendered": "7c52c0edded6e7842b8f476c669801a2bd4626ab3fe3ea871f36e9426e6de8e9"
+  },
+  {
+   "n": "030",
+   "line": "a:1400 w:4100 c w:4150 ArrowRight:540",
+   "tick": 3773,
+   "time": "16:21",
+   "page": "",
+   "x": -46.4,
+   "z": -60.784,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 1,
+   "energy": 84,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "「桥口有人！隐蔽！」",
+   "events": [
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    },
+    {
+     "tick": 3663,
+     "time": 980.7,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "4e71536f38f09776a0a34ca1757b5d85c6f3a67e48d37924297fb0a7ab7676bc",
+   "rendered": "15e68fbe5e13970f691441166e8cae6b7826a4b931daeb1fa80a3c1a16ed1f7d"
+  },
+  {
+   "n": "031",
+   "line": "q s:2500",
+   "tick": 3849,
+   "time": "16:22",
+   "page": "",
+   "x": -46.504,
+   "z": -60.516,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 79,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    },
+    {
+     "tick": 3663,
+     "time": 980.7,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "077c5cbab914ba6006615113a3d6282642a909820b7eefb077efe9e97183c49b",
+   "rendered": "625f876e089ed8ee2eae889535bdde8c1c6d34cc8e8d250f47570adc1e1f0568"
+  },
+  {
+   "n": "032",
+   "line": "ArrowLeft:860 w:3600",
+   "tick": 3984,
+   "time": "16:24",
+   "page": "",
+   "x": -46.504,
+   "z": -60.662,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 84,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 2043,
+     "time": 962.7,
+     "type": "notice",
+     "detail": "oak"
+    },
+    {
+     "tick": 3663,
+     "time": 980.7,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "f927e4dd7743621cc7d853c92f3691d8161c3d4ef2443eaf26de5f197ac795c8",
+   "rendered": "acd46190ef27a3d3a2fbd66c4a64637314a6f75e6dab96bb329f4ecd79d1af4d"
+  },
+  {
+   "n": "033",
+   "line": "z w:500 f Shift+w:3200",
+   "tick": 4096,
+   "time": "16:25",
+   "page": "",
+   "x": -57.163,
+   "z": -65.942,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 52,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "「桥口有人！隐蔽！」",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "172f77f1cf01fbb0248821bf3598ad0791a6cb6de3476bf440980e3bacf8a9ac",
+   "rendered": "57dbbb2291223846b940db4b3d5a6a147f509cb3c430d777c03e5c96dd86f4b4"
+  },
+  {
+   "n": "034",
+   "line": "ArrowRight:380 Shift+w:2600 ArrowRight:540",
+   "tick": 4203,
+   "time": "16:26",
+   "page": "",
+   "x": -56.559,
+   "z": -74.847,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 28,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "b311f5840ad214b9dbd18dd916197711148faccad15806403f13f74bf9c18319",
+   "rendered": "3c975682d86816a0c388bc344199e91cfc276d1e2352424a713866dc3e04aab3"
+  },
+  {
+   "n": "035",
+   "line": "Shift+w:2400 w+a:3500 q y",
+   "tick": 4381,
+   "time": "16:28",
+   "page": "",
+   "x": -43.099,
+   "z": -86.551,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 28,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "喝完了最后半壶水",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "a62af5b43a6705c4088a55bcb90fe405fd5327901d899ac6fc1ef9e33f50ffc2",
+   "rendered": "5e6eb4bc13dd3152a348624411f69b5cc564b130d626191e6c9bada0e7937c3e"
+  },
+  {
+   "n": "036",
+   "line": "z w:5900 ArrowRight:270",
+   "tick": 4567,
+   "time": "16:30",
+   "page": "",
+   "x": -36.191,
+   "z": -89.698,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 2,
+   "energy": 26,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "fd1d8a7231faf50b9b5853f5d48ee8345ed23def047a15194f5aec103fdf6671",
+   "rendered": "a8687d9f8a8071b3c2edd3e6f9488eb67648391c8f7230f79e3dd424b818d691"
+  },
+  {
+   "n": "037",
+   "line": "z 400 w:6300 ArrowRight:285",
+   "tick": 4778,
+   "time": "16:33",
+   "page": "",
+   "x": -18.244,
+   "z": -88.494,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 27,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "283ae64cbf5337e33de3d94c13f1d1427f82d64f00b47baffb3a3d957cc1d5c7",
+   "rendered": "5764570ac43becf0185056c259f271e6743ac54722990284f3fa98fa9d206290"
+  },
+  {
+   "n": "038",
+   "line": "w:4800 ArrowLeft:490",
+   "tick": 4938,
+   "time": "16:34",
+   "page": "",
+   "x": -7.425,
+   "z": -79.89,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 29,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "尖顶就在坡上。先到教堂外的路牌看看。",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "d37a8e48c49391d3bcb2613be4c179fe76030639184e597969d0c5018b32c8e7",
+   "rendered": "094ece092cfddddcc6207d5c8421eaa93f742cf5e537071ecadcdb1c06ea4722"
+  },
+  {
+   "n": "039",
+   "line": "ArrowRight:810 w:2550 ArrowLeft:455",
+   "tick": 5053,
+   "time": "16:36",
+   "page": "",
+   "x": -5.151,
+   "z": -72.957,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 30,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "77266f37534c3206ea309f45a087510df6dcf4d73ec60e9c29ecfd7345dddca2",
+   "rendered": "bb94c88f1ec6ed431948541c69781167dfefb9bdfe70f1fd1613acde2014261e"
+  },
+  {
+   "n": "040",
+   "line": "ArrowLeft:580 w:1000",
+   "tick": 5102,
+   "time": "16:36",
+   "page": "",
+   "x": -3.177,
+   "z": -75.054,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 31,
+   "phase": "open",
+   "route": "timber",
+   "finish": false,
+   "tip": "",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "bf831d507c3c125bb6577d863fdb0370798b7d1f56267472ce23a70e8fceea59",
+   "rendered": "fa5779cf25ca80294cc13e77a57253c3a14951665f24a7aee123a3ac849ad37e"
+  },
+  {
+   "n": "041",
+   "line": "f 800",
+   "tick": 5102,
+   "time": "16:36",
+   "page": "pause",
+   "x": -3.177,
+   "z": -75.054,
+   "hp": 65,
+   "ammo": 4,
+   "layer": "land",
+   "stance": 0,
+   "energy": 31,
+   "phase": "open",
+   "route": "timber",
+   "finish": true,
+   "tip": "",
+   "events": [
+    {
+     "tick": 3712,
+     "time": 981.2444444444444,
+     "type": "confirm",
+     "detail": "west24"
+    },
+    {
+     "tick": 3993,
+     "time": 984.3666666666667,
+     "type": "notice",
+     "detail": "west24"
+    },
+    {
+     "tick": 4011,
+     "time": 984.5666666666667,
+     "type": "confirm",
+     "detail": "west24"
+    }
+   ],
+   "original": "052571276a0861ee0f9dd9091065e51c2a5f2d7df23fa9d41f97f79ae884d380",
+   "rendered": "052571276a0861ee0f9dd9091065e51c2a5f2d7df23fa9d41f97f79ae884d380"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "build": "D",
+ "file": "dist/river.html",
+ "sha256": "faf51332e85864b39dfbb4c1aaa980ee30f5426360722b39dc32af13ca2939c9",
+ "errors": [],
+ "failures": [],
+ "runs": {
+  "F04": {
+   "time": "21:41",
+   "route": "",
+   "finish": false,
+   "hp": 39.9,
+   "phaseDiff": "025",
+   "moveDiff": "036"
+  },
+  "F06": {
+   "time": "16:36",
+   "route": "timber",
+   "finish": true,
+   "hp": 65,
+   "phaseDiff": null,
+   "moveDiff": null
+  },
+  "F08": {
+   "time": "16:01",
+   "route": "",
+   "finish": false,
+   "hp": 0,
+   "phaseDiff": null,
+   "moveDiff": null,
+   "matchPriorReplayFrom044": 0,
+   "originalKeysFailure": true
+  },
+  "F08-16": {
+   "time": "18:25",
+   "route": "stone",
+   "finish": true,
+   "hp": 39.67,
+   "phaseDiff": null,
+   "moveDiff": null
+  },
+  "F04-retreat": {
+   "time": "21:11",
+   "route": "",
+   "finish": false,
+   "hp": 39.9,
+   "blockedAt": [
+    -45.522,
+    -41.868,
+    "timber"
+   ],
+   "backAt": [
+    -42.062,
+    -28.08,
+    "land"
+   ]
+  }
+ },
+ "browser": "159.0.8154.113",
+ "coat": [
+  [
+   0,
+   0,
+   false
+  ],
+  [
+   3,
+   52,
+   true
+  ],
+  [
+   6,
+   52,
+   true
+  ],
+  [
+   9,
+   52,
+   true
+  ],
+  [
+   12,
+   52,
+   true
+  ],
+  [
+   15,
+   52,
+   true
+  ]
+ ],
+ "shore": [
+  {
+   "plan": "early",
+   "route": "timber",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 8,
+   "time": 28.9,
+   "hp": 26.4,
+   "energy": 24.1,
+   "wet": 0
+  },
+  {
+   "plan": "early",
+   "route": "stone",
+   "count": 8,
+   "reached": 3,
+   "confirmed": 7,
+   "time": 28,
+   "hp": 52,
+   "energy": 36.7,
+   "wet": 0
+  },
+  {
+   "plan": "early",
+   "route": "ford",
+   "count": 8,
+   "reached": 8,
+   "confirmed": 7,
+   "time": 41.9,
+   "hp": 52,
+   "energy": 39.3,
+   "wet": 8
+  },
+  {
+   "plan": "low",
+   "route": "timber",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 2,
+   "time": 84,
+   "hp": 52,
+   "energy": 53.4,
+   "wet": 0
+  },
+  {
+   "plan": "low",
+   "route": "stone",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 5,
+   "time": 77.7,
+   "hp": 46.4,
+   "energy": 60,
+   "wet": 0
+  },
+  {
+   "plan": "low",
+   "route": "ford",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 2,
+   "time": 73.4,
+   "hp": 52,
+   "energy": 20.9,
+   "wet": 7
+  }
+ ]
+}

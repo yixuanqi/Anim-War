@@ -1,0 +1,77 @@
+{
+ "build": "C",
+ "file": "../D24C/dist/river.html",
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "errors": [],
+ "failures": [],
+ "runs": {},
+ "browser": "159.0.8154.113",
+ "shore": [
+  {
+   "plan": "early",
+   "route": "timber",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 8,
+   "time": 28.9,
+   "hp": 26.4,
+   "energy": 24.1,
+   "wet": 0
+  },
+  {
+   "plan": "early",
+   "route": "stone",
+   "count": 8,
+   "reached": 3,
+   "confirmed": 7,
+   "time": 28,
+   "hp": 52,
+   "energy": 36.7,
+   "wet": 0
+  },
+  {
+   "plan": "early",
+   "route": "ford",
+   "count": 8,
+   "reached": 8,
+   "confirmed": 7,
+   "time": 41.9,
+   "hp": 52,
+   "energy": 39.3,
+   "wet": 8
+  },
+  {
+   "plan": "low",
+   "route": "timber",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 2,
+   "time": 84,
+   "hp": 52,
+   "energy": 53.4,
+   "wet": 0
+  },
+  {
+   "plan": "low",
+   "route": "stone",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 5,
+   "time": 77.7,
+   "hp": 46.4,
+   "energy": 60,
+   "wet": 0
+  },
+  {
+   "plan": "low",
+   "route": "ford",
+   "count": 8,
+   "reached": 7,
+   "confirmed": 2,
+   "time": 73.4,
+   "hp": 52,
+   "energy": 20.9,
+   "wet": 7
+  }
+ ]
+}

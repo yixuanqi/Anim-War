@@ -1,0 +1,11 @@
+000 open
+001 m 500
+002 m v z w:5000
+003 Shift+w:3300
+004 f 400
+005 d:340 w:3500
+006 ArrowRight:590
+007 w:4000
+008 ArrowRight:210 Shift+w:4600
+009 ArrowLeft:470 w:1660
+010 d:1070 f 700

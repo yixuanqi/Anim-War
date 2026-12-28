@@ -1,0 +1,62 @@
+{
+ "build": "C",
+ "file": "../D24C/dist/river.html",
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "errors": [],
+ "failures": [
+  "F08"
+ ],
+ "runs": {
+  "F04": {
+   "time": "21:40",
+   "route": "timber",
+   "finish": true,
+   "hp": 39.9
+  },
+  "F06": {
+   "time": "16:36",
+   "route": "timber",
+   "finish": true,
+   "hp": 65
+  },
+  "F08": {
+   "time": "16:01",
+   "route": "",
+   "finish": false,
+   "hp": 0
+  }
+ },
+ "browser": "159.0.8154.113",
+ "coat": [
+  [
+   0,
+   0,
+   false
+  ],
+  [
+   3,
+   52,
+   true
+  ],
+  [
+   6,
+   52,
+   true
+  ],
+  [
+   9,
+   52,
+   true
+  ],
+  [
+   12,
+   52,
+   true
+  ],
+  [
+   15,
+   52,
+   true
+  ]
+ ]
+}

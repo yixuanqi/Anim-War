@@ -1,0 +1,16 @@
+{
+ "build": "C",
+ "file": "../D24C/dist/river.html",
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "errors": [],
+ "failures": [],
+ "runs": {
+  "F08-16": {
+   "time": "18:25",
+   "route": "stone",
+   "finish": true,
+   "hp": 39.67
+  }
+ },
+ "browser": "159.0.8154.113"
+}
