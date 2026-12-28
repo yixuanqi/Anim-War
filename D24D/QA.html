@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归途 · 西桥暮色　|　D2.4-D1 试玩对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#302e24;background:#f5efdf;font:16px/1.7 "Microsoft YaHei",sans-serif}
+main,header>div{width:min(1240px,92%);margin:auto}header{background:#213e3a;color:#fff4d7;border-bottom:4px solid #c89253}
+header>div{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding:36px 0}
+h1,h2{font-family:STKaiti,KaiTi,serif;line-height:1.25}h1{font-size:clamp(36px,4vw,58px);margin:.18em 0}h2{font-size:28px;margin:.4em 0}
+header small{color:#edc48c;letter-spacing:.23em}p{margin:.45em 0}nav{display:flex;flex-wrap:wrap;gap:10px}
+a,button{color:inherit;text-underline-offset:.24em}nav a,button{font:inherit;border:1px solid #ad9d7a;text-decoration:none;background:none;padding:.5em 1em;border-radius:4px;cursor:pointer}
+nav a:first-child{background:#ffd889;color:#28342d;font-weight:700;border-color:#ffd889}a:hover,button:hover{outline:2px solid #cf9752;outline-offset:2px}
+section{padding:24px 0;border-bottom:1px solid #cdbfa3}section>div,article{display:flex;flex-wrap:wrap;gap:8px}
+section>div{margin:16px 0}button[aria-pressed=true]{background:#31514c;color:#fff8e3;border-color:#31514c}article{gap:20px}
+figure{flex:1 1 350px;margin:0}figure img{max-width:100%;display:block;width:100%;border-radius:3px}
+figcaption{padding-bottom:8px;font-weight:700;color:#36514c}#note{margin-top:16px}footer{padding:20px 0 45px;color:#625541}
+table{border-collapse:collapse;width:100%}td,th{padding:8px;text-align:right;border-bottom:1px solid #d1c5ad}th:first-child,td:first-child{text-align:left}
+@media(max-width:660px){header>div{padding:18px 0}body{font-size:14px}nav a,button{padding:.4em .6em}td,th{padding:6px 2px}article{gap:12px}}
+</style>
+<header><div><div><small>双溪河的第一夜　 /　 D2.4-D1</small>
+<h1>归途 · 西桥暮色</h1>
+<p>选「岸边观望」，停留约 10 秒。选「桥上进退」，试着走完或折返。</p></div>
+<nav><a href="dist/bridge.html">直接试玩断桥　→</a><a href="dist/river.html">D1 从断渠醒来</a><a href="../D24C/dist/river.html">旧版 C</a></nav>
+</div></header>
+<main>
+<section>
+<h2>同一座桥，两种结果</h2>
+<div id="topics"></div>
+<article><figure><figcaption></figcaption><a><img alt=""></a></figure><figure><figcaption></figcaption><a><img alt=""></a></figure></article>
+<p id="note" aria-live="polite"></p>
+</section>
+<section>
+<h2>20:52　湿着衣服来到南岸</h2>
+<p>从同一局、同一位置和体力出发。浅滩省时间，绕东桥要等回程车让出空隙。两条路线都到了教堂外。</p>
+<table><thead><tr><th>走法</th><th>到达</th><th>生命</th><th>精力</th><th>衣况</th></tr></thead>
+<tbody><tr><td>沿桩涉水</td><td>21:06</td><td>39.9</td><td>43.97</td><td>湿</td></tr><tr><td>绕东桥</td><td>21:29</td><td>39.9</td><td>67.24</td><td>干</td></tr></tbody></table>
+<p>绕行多用约 23 个游戏分钟，多保留 23.27 点精力。数据来自定向按键，岗哨朝向和出发时机会影响结果。</p>
+</section>
+<footer>点图可打开原始画面。快捷试玩读取正常剧情存档，三个入口与正式剧情分开存储。按 M 查看手记或重选片段。<br>
+<a href="QA.md">自测与限制</a>　<a href="evidence/routes/README.md">路线证据</a>　<a href="evidence/d0/D0.md">旧输入复测</a></footer>
+</main>
+<script>
+const pairs=[
+ ['旧路重走','C　21:06 · 木桥仍可通过','d0/c02/F04/036','D1　21:06 · 止步南侧断口','d0/d02/F04/036','同一段 F04 夜行操作，第 036 个停点首次出现位置分歧。D1 可自行退回南岸，不能穿过缺口。'],
+ ['预警与落板','桥上 · 人未离开，桥板保留','bridge/preview/held','岸边 · 危险区清空，木梁落水','bridge/preview/splash','两次分别从剧情存档出发。19:08 开始预警，19:10 发生冲击。有人占用时，落板延后，其他人的行动照常继续。'],
+ ['早过再折返','C　从北岸回看木桥','routes/c06/early-back','D1　19:27 · 北侧残端','routes/d08/early-blocked','16:10 已到教堂外，零拾取、未开枪。等候后折返，C 仍能原路回去，D1 必须在北岸重新选路。'],
+ ['涉水或绕行','D1　涉水 · 经过布桩','routes/d08/wetFord-cross','D1　东桥 · 靠边让回程车','routes/d08/wetEast-yield','两组都先试水再退回南岸。左边是较快的路线，右边少耗精力，并且到达时衣服已干。'],
+ ['镜头复测','首版 D1 · 岸坡挡住浅滩','blind/seen01/GuestA-009','修订 D1 · 能看见脚下浅水和布桩','blind/seen02/GuestA-009','同一份独立试玩按键的两次回放。镜头在转弯后才抬高，保持玩家的原有朝向和位置。']
+];
+const buttons=pairs.map(([name],i)=>{
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);document.querySelector('#topics').append(b);return b
+});
+function show(i){
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+ document.querySelectorAll('figure').forEach((f,j)=>{
+  const label=pairs[i][1+2*j],path='evidence/'+pairs[i][2+2*j]+'.jpg';
+  f.querySelector('figcaption').textContent=label;f.querySelector('a').href=path;
+  const img=f.querySelector('img');img.alt=label;img.src=path
+ });document.querySelector('#note').textContent=pairs[i][5]
+}
+show(0)
+</script>
+</html>
