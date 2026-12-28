@@ -1,1 +1,0 @@
-94206 {'limit': 0.002, 'count': 1150, 'byActor': {'hero': 1150}, 'first': {'value': 0.021533, 'actor': 'hero', 'group': 'terrain', 'clip': '断渠出发', 'frame': 106}, 'worst': {'value': 0.220591, 'actor': 'hero', 'group': 'terrain', 'clip': '持枪瞄准', 'frame': 61}}

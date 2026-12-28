@@ -1,8 +1,0 @@
-B {
-  terrain: { frames: 2067, failed: 0 },
-  matrix: { frames: 77184, failed: 0 },
-  world: { frames: 72750, failed: 0 },
-  GSAP: { frames: 1326, failed: 0 },
-  input: { frames: 1200, failed: 0 },
-  stress: { frames: 5280, failed: 0 }
-} 12125 bad: 0
