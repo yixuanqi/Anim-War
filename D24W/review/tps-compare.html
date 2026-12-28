@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>归途 · 双溪河｜狼兵与坡地对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#142720;color:#fff7df;font:15px/1.6 "Microsoft YaHei",sans-serif}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}button:focus-visible{outline:3px solid #ffda85;outline-offset:4px}button:hover{filter:brightness(1.12)}[hidden]{display:none!important}
+#home{isolation:isolate;min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:center;padding:5vh 7vw;overflow:hidden}
+#land{position:absolute;right:0;top:0;height:100%;width:78%;object-fit:cover;object-position:45% 45%;z-index:-3}
+#home:before{content:'';position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#11251fff 1%,#11251fff 22%,#11251fde 32%,#14282096 42%,#14282000 60%),linear-gradient(0deg,#101f19b3,transparent 27%)}
+.mark{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.22em;color:#f6d38e}.mark:before{content:'';height:2px;width:36px;background:currentColor}
+h1{font:900 clamp(76px,9vw,145px)/1.1 STKaiti,KaiTi,serif;letter-spacing:.09em;margin:2.8vh 0 0 -.03em;text-shadow:0 4px 4px #251a0922}
+h2{font:700 clamp(18px,1.85vw,28px)/1.6 SimSun,serif;letter-spacing:.13em;margin:.8vh 0 3.4vh}
+aside{width:min(421px,39vw)}.choices{border-block:1px solid #ffeaaf59;display:grid;grid-template-columns:1fr 1fr;padding:8px 0;gap:5px}
+.choices button{display:flex;align-items:center;text-align:left;padding:11px 8px;gap:10px;border-radius:5px;font-weight:600}
+.choices button:before{content:'';width:8px;height:8px;transform:rotate(45deg);border:1px solid #fff6da7a}
+.choices button:hover{background:#eeb7511a}.choices [aria-pressed=true]{color:#ffdb93;background:#eeb75122}.choices [aria-pressed=true]:before{background:#f9ce82;border-color:#f9ce82}
+#tip{min-height:3.6em;font-size:14px;color:#efeedd;line-height:1.8;margin:2vh 0 3vh}
+.go{display:flex;gap:12px;flex-wrap:wrap}.go button{background:#12241ce0;border:1px solid #ffedc57d;border-radius:6px;padding:13px 16px;font-weight:700;font-size:16px;flex:1;white-space:nowrap}.go #play{color:#332610;background:#ffda8e;flex:1.16}
+footer{font-size:12px;margin-top:2.4vh;color:#dcded4}#bar{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#15271f;color:#fef7da;height:46px;font-size:13px;padding:0 14px}#bar button{padding:5px 12px;border:1px solid #fff3cc55;border-radius:4px}#bar button:hover{background:#355044}#bar strong{color:#ffdc93;letter-spacing:.07em}#bar span{flex:1;text-align:center}#frame{position:fixed;inset:46px 0 0;display:grid;place-items:center}iframe{border:0;width:100%;height:100%;position:absolute;inset:0;background:#192e24}
+@media(max-width:880px){#home{padding:4vh 5vw}aside{width:min(440px,48vw)}.go button{font-size:14px;padding:10px}.choices button{font-size:14px;padding:7px}#bar span{display:none}h1{font-size:68px}}
+@media(max-height:520px){h1{font-size:48px;margin-top:6px}h2{font-size:16px;margin:0 0 6px}#tip{margin:8px 0;font-size:12px}footer{margin-top:5px}.mark{font-size:11px}.choices{padding:4px 0}.choices button{padding:5px}.go button{padding:8px}}
+@media(max-width:620px) and (orientation:portrait){#land{width:100%;height:54%;object-position:50% 52%}#home:before{background:linear-gradient(0deg,#12241d 52%,transparent 75%)}#home{justify-content:flex-end;padding:24vh 7vw 5vh}aside{width:100%}h1{font-size:64px}#bar{gap:4px;padding:0 5px;font-size:11px}#bar button{padding:5px}}
+#tools{display:flex;gap:6px;align-items:center}#count{font-variant-numeric:tabular-nums;color:#f6d38e;min-width:60px;text-align:right}
+@media(max-width:700px){#bar{padding:0 4px;gap:3px;font-size:11px}#bar button{padding:5px}#mode{display:none}#bar #count{display:none}#tools{gap:3px}}
+</style>
+<main id="home">
+<img id="land" alt="" src="data:image/jpeg;base64,@FIELD@">
+<aside><div class="mark">双溪河的第一夜　/　D2.4</div>
+<h1>归途</h1><h2>狼兵与坡地 · 新旧对照</h2>
+<div class="choices" aria-label="选择起点">
+<button data-scene="patrol">巡逻与转身</button>
+<button data-scene="alert">察觉与举枪</button>
+<button data-scene="pass">搬运兵错身</button>
+<button data-scene="clerk">穿过秤房门</button>
+<button data-scene="cot">柴房外的伤员</button>
+<button data-scene="mill">风车坡石墙</button>
+<button data-scene="yard">试玩 · 晒谷院</button>
+<button data-scene="story">试玩 · 完整剧情</button>
+</div>
+<p id="tip"></p>
+<div class="go"><button id="play">查看新版　→</button><button id="old">对照原版 TPS</button></div>
+<footer>前六项是固定机位观察，可切换同一帧。最后两项可自由操作，版本与存档各自独立。</footer>
+</aside></main>
+<div id="game" hidden><div id="bar"><button id="exit">‹ 选场景</button><strong id="mode"></strong><span id="help"></span>
+<div id="tools"><output id="count"></output><button id="toggle">暂停</button><button id="speed">1×</button><button id="step">下一帧</button></div>
+<button id="swap"></button><button id="again">重载</button></div><div id="frame"></div></div>
+<script>
+const $=s=>document.getElementById(s),pages=/*PACKED*/;
+let scene='patrol',version='new',epoch=0,paused=false,speed=1,current=null;
+const playable=()=>scene==='story'||scene==='yard';
+const notes={
+ patrol:'看警卫从站岗转入巡逻。切到半速后，留意头盔上下晃动和靴子落地时的变化。',
+ alert:'主角在警卫侧前方露面。观察他先看向哪里，何时转身、抬枪和射击。',
+ pass:'小满背着粮袋走向车尾，大栎正往回走。看到两人靠近时暂停，切换同一帧。',
+ clerk:'记账员从秤房门内走出来。注意头盔和门框右侧的距离。',
+ cot:'从柴房外看向养伤的绒生。注意靴子、尾巴与地面的位置。',
+ mill:'从坡脚仰看风车。切换版本，观察左右两段石墙和门前台阶的底部。',
+ yard:'直接从晒谷院起步。点击画面转动镜头，WASD 移动，V 拔枪，右键瞄准，左键开火。',
+ story:'从断渠醒来，按 Z 起身、C 蹲下、F 互动、M 暂停。可在这里继续完整剧情。'
+};
+function choose(key){
+ scene=key;$('tip').textContent=notes[scene];
+ $('play').textContent=playable()?'试玩新版　→':'查看新版　→';
+ for(const el of document.querySelectorAll('[data-scene]'))el.setAttribute('aria-pressed',el.dataset.scene===key)
+}
+for(const b of document.querySelectorAll('.choices button'))b.onclick=()=>choose(b.dataset.scene);
+function controls(){
+ $('toggle').textContent=paused?'继续':'暂停';
+ $('speed').textContent=speed+'×';
+}
+const command=(cmd,v)=>current?.contentWindow?.reviewControl?.(cmd,v);
+$('toggle').onclick=()=>{paused=!paused;command('play',!paused);controls()};
+$('step').onclick=()=>{paused=true;command('play',false);command('step');controls()};
+$('speed').onclick=()=>{speed=speed===1?.5:speed===.5?.25:1;command('speed',speed);controls()};
+async function launch(which,at=0){
+ version=which;const ticket=++epoch,box=$('frame');
+ $('home').hidden=true;$('game').hidden=false;
+ const movie=!playable()&&scene!=='mill';
+ $('tools').hidden=!movie;current=null;controls();
+ $('mode').textContent=(version==='new'?'新版':'原版 TPS')+'　'+document.querySelector('.choices [aria-pressed=true]').textContent;
+ $('help').textContent=playable()?'点击画面转镜 · M 暂停 · 换版会重载':'固定机位　/　'+(movie?'暂停后可同帧切换':'查看坡脚和门阶');
+ $('swap').textContent=version==='new'?'切换原版 TPS':'切换新版';
+ $('swap').disabled=true;$('tools').inert=true;$('count').textContent='';
+ box.replaceChildren('正在进入双溪河…');
+ try{
+  const raw=atob(pages[version]);
+  const stream=new Blob([Uint8Array.from(raw,c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const html=await new Response(stream).text();
+  if(epoch!==ticket)return;
+  const frame=document.createElement('iframe');frame.title='归途';frame.dataset.scene=scene;
+  if(!playable())frame.style.pointerEvents='none';
+  Object.assign(frame.dataset,{start:at,pause:paused?'1':'0',speed});
+  frame.addEventListener('progress',()=>{if(epoch===ticket)$('count').textContent=frame.dataset.frame+' / '+frame.dataset.length});
+  frame.tabIndex=0;frame.style.visibility='hidden';
+  frame.onload=()=>{
+   if(ticket!==epoch||!frame.contentDocument?.querySelector('#loading[hidden]'))return;
+   current=frame;$('swap').disabled=false;$('tools').inert=false;
+   frame.style.visibility='visible';if(playable()){frame.focus();frame.contentWindow.focus()}
+   if(box.firstChild!==frame)box.firstChild.remove()
+  };
+  frame.srcdoc=html;box.appendChild(frame);
+ }catch(err){box.textContent='载入失败，请用新版 Chrome 或 Edge 打开。'+err.message}
+}
+$('play').onclick=()=>launch('new');$('old').onclick=()=>launch('old');
+$('swap').onclick=()=>launch(version==='old'?'new':'old',Number(current?.dataset.frame)||0);
+$('again').onclick=()=>{paused=false;launch(version)};
+$('exit').onclick=()=>{epoch++;current=null;paused=false;speed=1;$('frame').replaceChildren();$('game').hidden=true;$('home').hidden=false};
+choose(scene)
+</script></html>
