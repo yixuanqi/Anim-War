@@ -18,13 +18,14 @@ function endMouseDrag(){
 function releasePointer351(){
  const p=pointer351;
  p.ticket++;p.state='free';p.alt=p.resume=false;
+ document.body.classList.remove('locked415');
  document.body.classList.remove('mouseLook');
  endMouseDrag();
  if(document.pointerLockElement===canvas)document.exitPointerLock()
 }
 function pauseMouse351(){
- releasePointer351();releaseInput();
- if(ridge41.status==='play'&&!panel&&!task)showMap41();
+ if(ridge41.status==='play'&&!panel&&!task)return showMap41();
+ releasePointer351();releaseInput()
 }
 function resumeMouse351(){
  if(panel!=='pause351')return;
@@ -55,11 +56,16 @@ function changedMouse351(){
   if(p.state==='look')return;
   if(p.state!=='pending'||!playMouse351()){document.exitPointerLock();return}
   p.state='look';p.denied=p.resume=false;
+  document.body.classList.add('locked415');
   document.body.classList.add('mouseLook')
  }else if(p.state==='look'){
   // Escape may be eaten by the browser and never reach keydown.
   if(document.hidden||document.hasFocus?.()===false){releasePointer351();releaseInput()}
-  else pauseMouse351()
+  // Escape may release native lock without ever sending keydown. Alt,
+  // menus and programmatic release switch state before exiting the lock.
+  else if(ridge41.status==='play'&&task?.aid41){
+   stopAid41();releasePointer351();releaseInput()
+  }else pauseMouse351()
  }
 }
 function pointerKey351(e){
@@ -91,7 +97,7 @@ function restoreAlt351(){
 }
 function pressMouse351(e){
  const p=pointer351;
- if(e.target!==canvas||e.sourceCapabilities?.firesTouchEvents||!playMouse351()||task||e.button!==0&&e.button!==2)return;
+ if(e.target!==canvas||e.sourceCapabilities?.firesTouchEvents||!playMouse351()||task&&(!lookBandage415()||e.button!==2)||e.button!==0&&e.button!==2)return;
  e.preventDefault();p.desktop=true;awake();
  if(p.state==='free'){
   if(p.denied)p.state='fallback';
@@ -116,7 +122,7 @@ function moveMouse351(e){
  const p=pointer351;
  if(!playMouse351())return;
  if(mouseDrag&&!(e.buttons&2))endMouseDrag();
- if(task||routePlan)return;
+ if(task&&!lookBandage415()||routePlan)return;
  let dx=e.movementX,dy=e.movementY;
  if(!ownsMouse351()){
   if(!mouseDrag||p.state!=='fallback')return;
@@ -134,7 +140,7 @@ function moveMouse351(e){
 }
 function rotateMouse351(e,dx,dy){
  if(!Number.isFinite(dx)||!Number.isFinite(dy))return;
- if(gunReady()){panSight(e,dx,dy);return}
+ if(gunReady()||lookBandage415()&&params.carry){panSight(e,dx,dy);return}
  const sens=1.47/Math.max(400,Math.min(920,innerHeight));
  rig.targetRot-=dx*sens;
  rig.targetPitch=clamp(rig.targetPitch+dy*sens,indoors()?.24:-.187,indoors()?.92:1.095)
@@ -157,13 +163,13 @@ function pointerFrame351(dt){
  if((p.state!=='free'||p.alt)&&(pointerMenu351()||document.hidden))releasePointer351();
  if(p.state==='pending'&&(p.age+=dt)>3)deniedMouse351();
  const drag=mouseDrag;
- if(p.state==='fallback'&&drag&&(drag.edgeX||drag.edgeY)&&playMouse351()&&!task&&!routePlan){
+ if(p.state==='fallback'&&drag&&(drag.edgeX||drag.edgeY)&&playMouse351()&&(!task||lookBandage415())&&!routePlan){
   drag.edgeTime+=dt;
   const speed=sm(.07,.32,drag.edgeTime)*Math.max(400,Math.min(920,innerHeight))*dt;
   rotateMouse351({type:'mousemove'},drag.edgeX*speed,drag.edgeY*speed*.76)
  }
  if(panel!=='pause351'&&!$('#pause351').hidden)$('#pause351').hidden=true;
- const label=p.state==='look'?'移动转镜 · Alt 光标 · Esc 暂停':p.alt?'松开 Alt 返回':p.state==='pending'?'正在接管…':p.state==='fallback'?'右键拖动 · 方向键转镜':'点击接管视角';
+ const label=p.state==='look'?'移动转镜 · Alt 光标 · Esc 暂停':p.alt?'松开 Alt 返回':p.state==='pending'?'正在接管…':p.state==='fallback'?'右键拖动 · 方向键转镜':'WASD 移动 · 点击接管鼠标';
  put('#turn351',p.desktop?label:'拖动转向');
  const hint=$('#mouseHint351');
  hint.hidden=!p.desktop||!!(pointerMenu351()||task||routePlan||survey33)||gunReady()&&innerWidth>850&&!combat.challenge&&!combat.glass||p.state==='look';

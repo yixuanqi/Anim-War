@@ -34,7 +34,7 @@ function restoreAmmo(){
  });
 }
 function resetGunTimers(){
- Object.assign(combat,{kick:0,recoil:0,offset:0,wait:0,calm:0,boltDelay:0,zoom:0,raisePose:0,breath:1,winded:false,aim:false,steady:false,queued:null,drawU:-1,reloadU:-1,boltU:-1,opening:0,smoothEye:false,focusDepth:24,elapsed:0,fatigue:0});
+ Object.assign(combat,{kick:0,recoil:0,offset:0,wait:0,calm:0,boltDelay:0,zoom:0,raisePose:0,breath:1,winded:false,aim:false,steady:false,queued:null,drawU:-1,reloadU:-1,boltU:-1,reloadNext:false,opening:0,smoothEye:false,focusDepth:24,elapsed:0,fatigue:0});
 }
 function rangeAmmo(){combat.rounds=gunBook.map(w=>[w.cap,w.cap*4])}
 function leaveHoles(){
@@ -113,13 +113,17 @@ function loadGun(){
 function clearSight(){
  endMouseDrag();
  const c=combat;c.aim=false;c.steady=false;c.queued=null;c.pendingAim=false;c.taps?.clear();
- c.reloadNext=false;
+ // R during a bolt cycle belongs to that cycle, not to a held key.
+ if(panel!=='review41'||ridge41.status!=='play')c.reloadNext=false;
 }
 function setAim(on){
  const c=combat;
  if(!on){endMouseDrag();c.aim=c.steady=false;return}
  // Zoom is independently suppressed by draw, reload and bolt animations.
- if(!gunReady()||!mouseDrag?.right&&(c.drawU>=0||c.reloadU>=0))return;
+ // Remember X and the touch toggle during a weapon change, just like
+ // holding the right button. Zoom and live fire still wait for the draw.
+ const switching=ridge41.status==='play'&&!c.range;
+ if(!gunReady()||!mouseDrag?.right&&((!switching&&c.drawU>=0)||c.reloadU>=0))return;
  awake();routePlan=null;
  if(!c.aim){
   const hit=sightTrace3(camera.getWorldDirection(V()),88);
@@ -148,8 +152,18 @@ function requestShot(){
  c.queued={sight,field,scoped:scopeShot33(field),delay:c.zoom>.45||c.raisePose>.4?0:gunData().raise*.47};
  c.raisePose=1;c.calm=.48;c.pendingAim=false
 }
+// A paused RAF restarts the timestamp origin. Snap only a roundoff-sized
+// distance from an animation event, storing the boundary so it fires once.
+function gunEvent415(value,edge){
+ return Math.abs(value-edge)<1e-10?edge:value
+}
 function updateGuns(dt){
  const c=combat,w=gunData();
+ // The pause releases the trigger and ADS, not the half-changed magazine.
+ // No switch, reload or bolt time can elapse while the map covers the field.
+ if(panel==='review41'&&ridge41.status==='play'){
+  c.zoom=0;c.hold=c.glass=false;return
+ }
  if(!gunReady()||routePlan){
   if(c.aim||c.steady||c.queued||mouseDrag?.right)clearSight();
   c.drawU=c.reloadU=c.boltU=-1;c.reloadNext=false;c.boltDelay=0;
@@ -162,7 +176,8 @@ function updateGuns(dt){
  c.kick*=Math.exp(-dt*13);c.recoil*=Math.exp(-dt*(c.weapon===2?4.8*settle:8.4));c.offset*=Math.exp(-dt*8);
  if(c.queued)c.queued.delay-=dt;
  if(c.drawU>=0){
-  const prev=c.drawU;c.drawU+=dt/c.drawSeconds;
+  const prev=c.drawU;
+  c.drawU=gunEvent415(gunEvent415(prev+dt/c.drawSeconds,.5),1);
   if(prev<.5&&c.drawU>=.5){
    c.weapon=c.dest;if(c.dest!==0)c.primary=c.dest;
    c.wait=0;c.calm=0;remember()
@@ -170,7 +185,9 @@ function updateGuns(dt){
   if(c.drawU>=1)c.drawU=-1
  }
  if(c.reloadU>=0){
-  const prev=c.reloadU;c.reloadU+=dt/w.reload;
+  const prev=c.reloadU;
+  const next=gunEvent415(prev+dt/w.reload,1);
+  c.reloadU=gunEvent415(gunEvent415(gunEvent415(next,.246),.676),.873);
   if(prev<.246&&c.reloadU>=.246)gunSfx('out',c.weapon);
   if(prev<.676&&c.reloadU>=.676)gunSfx('in',c.weapon);
   if(prev<.873&&c.reloadU>=.873)gunSfx('bolt',c.weapon);
@@ -179,8 +196,8 @@ function updateGuns(dt){
    box[0]+=take;box[1]-=take;c.reloadU=-1;remember()
   }
  }
- if(c.boltDelay>0&&(c.boltDelay-=dt)<=0){c.boltU=0;gunSfx('bolt',c.weapon)}
- if(c.boltU>=0&&(c.boltU+=dt/.76)>=1){c.boltU=-1;if(c.reloadNext)loadGun()}
+ if(c.boltDelay>0&&(c.boltDelay=gunEvent415(c.boltDelay-dt,0))<=0){c.boltU=0;gunSfx('bolt',c.weapon)}
+ if(c.boltU>=0&&(c.boltU=gunEvent415(c.boltU+dt/.76,1))>=1){c.boltU=-1;if(c.reloadNext)loadGun()}
  const show=c.aim&&c.boltU<0&&c.reloadU<0&&c.drawU<0;
  const steady=show&&!c.winded&&(c.steady||down.has('ShiftLeft')||down.has('ShiftRight'))&&motion.move<.24;
  c.breath=clamp(c.breath+dt*(steady?-1/holdSeconds34():.28*(level>=3?1.15:1)),0,1);
@@ -190,7 +207,7 @@ function updateGuns(dt){
  c.zoom=clamp(c.zoom+(show?1:-1)*dt/(show?w.raise:.16),0,1);
  c.raisePose= Math.max(0,Math.min(1,c.raisePose+(c.calm>0?dt*16:-dt*5)));
  // Raise the muzzle toward the sight line from the rabbit's hand height.
- const lift=sightHeight-(1.16-.28*motion.low);
+ const lift=height412()-(1.16-.28*motion.low);
  const depth=c.focusDepth||24;
  c.elevation=Math.atan2(lift-depth*sin(rig.pitch),depth*cos(rig.pitch))+c.recoil
 }
@@ -201,23 +218,28 @@ function gunCamera(dt,snap){
  rig.targetPitch=sightPitch(rig.targetPitch);
  rig.pitch=sightPitch(mix(rig.pitch,rig.targetPitch,s));
  const a=sm(0,1,c.zoom),sc=c.weapon===2?sm(.57,1,c.zoom):0;
- const anchor=V(player.x,player.y+sightHeight,player.z);
+ const anchor=shoulder412(sightHeight,rig.rot);
  const power=mix(1,lens351[combat.weapon],a);
  const axis=V(sin(rig.rot)*cos(rig.pitch),sin(rig.pitch),cos(rig.rot)*cos(rig.pitch));
  camera.fov=360/PI*Math.atan(Math.tan(fieldFov()*PI/360)/power);
  if(pointer351.desktop)rig.zoom=mix(rig.zoom,rig.wanted,snap?1:1-Math.exp(-dt*11));
- const span=sightDistance()*(pointer351.desktop?clamp(rig.zoom,.74,1.33):1)-.24*a-.04*c.kick;
- let distance=span;
+ const span=limitLens412(anchor,axis,sightDistance()*(pointer351.desktop?clamp(rig.zoom,.74,1.33):1)-.24*a-.04*c.kick);
+ // Maintain the old ballistic origin while giving the chase camera
+ // extra room over a shallow lid. Smooth the two spans independently.
+ const ease=(length,prev)=>c.smoothEye&&!snap&&length>prev?mix(prev,length,1-Math.exp(-dt*9)):length;
+ let distance=span,shotSpan=span;
  if(!c.range){
   const end=anchor.clone().addScaledVector(axis,span);
+  const fromHit=f=>f<1?Math.max(.05,span*f-.12):span;
   const free=segmentObstruction(anchor,end);
-  if(free<1)distance=Math.max(.05,span*free-.12);
-  // Pull in immediately at a wall. Smooth only the retreat, never the yaw.
-  if(c.smoothEye&&!snap&&distance>c.eyeDistance)
-   distance=mix(c.eyeDistance,distance,1-Math.exp(-dt*9));
+  shotSpan=ease(fromHit(free),c.shotSpan415??c.eyeDistance);
+  // Preserve a long orbit. Do not cut from a close view to the far
+  // side of a box, including at spawn or during a dressing close-up.
+  const orbit=!snap&&c.smoothEye&&c.eyeDistance>=5.8&&!task;
+  distance=ease(free<1&&axis.y>0&&orbit?fromHit(segmentObstruction(anchor,end,false,true)):fromHit(free),c.eyeDistance);
  }
- c.eyeDistance=rig.dist=distance;
- camera.position.copy(anchor).addScaledVector(axis,distance);
+ c.shotSpan415=shotSpan;
+ camera.position.copy(anchor).addScaledVector(axis,shotSpan);
  camera.position.y=Math.max(camera.position.y,floorAt(camera.position.x,camera.position.z)+.46);
  c.smoothEye=true;
  const deficit=(100-life.health)*.009+Math.max(0,36-life.energy)*.016+Math.max(0,24-life.water)*.018;
@@ -228,16 +250,27 @@ function gunCamera(dt,snap){
  const pitch=rig.pitch+sin(clock*2.72)*sway+.0015*motion.move*sin(motion.p*TAU*2)-c.recoil;
  const yaw=rig.rot+sin(clock*1.68+.4)*sway*.76+c.offset;
  camera.rotation.set(-pitch,yaw,0,'YXZ');
+ // Recede along the final optical axis, after sway and recoil. The point
+ // under the reticle stays on that ray even when the zoom or arm changes.
+ if(distance>shotSpan+1e-7){
+  const rear=V(0,0,1).applyQuaternion(camera.quaternion);
+  const eye=camera.position.clone().addScaledVector(rear,distance-shotSpan);
+  if(eye.y>=floorAt(eye.x,eye.z)+.46&&segmentObstruction(anchor,eye,false,true)===1)
+   camera.position.copy(eye);
+  else distance=shotSpan
+ }else distance=shotSpan;
+ c.eyeDistance=rig.dist=distance;
  camera.updateProjectionMatrix();camera.updateMatrixWorld();
  c.glass=sc>=.42;
- hero.visible=!c.glass&&distance>1.15;
+ hero.visible=heroInFrame412(distance,c.glass,snap);
 }
 // A branch cut away between the chase camera and the avatar cannot stop a
 // shot in front of the avatar. Leave real cover beyond the pivot in place.
 function sightTrace3(dir,limit){
  const skip=combat.range?0:Math.min(combat.eyeDistance,limit);
  const eye=camera.position.clone().addScaledVector(dir,skip);
- const sight=trace3(eye,dir,limit-skip);
+ const extension=combat.range?0:Math.max(0,skip-(combat.shotSpan415??skip));
+ const sight=trace3(eye,dir,limit-skip+extension);
  sight.d+=skip;
  return sight
 }

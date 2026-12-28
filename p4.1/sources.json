@@ -65,7 +65,14 @@
   "stage352.js",
   "studio351.js",
   "diagnostics353.js",
+  "signal413.js",
   "guards41.js",
   "ridge41.js",
+  "wound41.js",
+  "fieldaid41.js",
+  "intel414.js",
+  "map414.js",
+  "warning41.js",
+  "camera412.js",
   "travel3.js"
 ]

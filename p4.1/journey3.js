@@ -67,7 +67,11 @@ function taskStart(kind,seconds,text,stop,item,done,more={}){
  }
  endSurvey33();
  const fromBag=panel==='bag';
- panelClose();routePlan=null;still();awake();params.crouch=false;updateToggles();
+ panelClose();routePlan=null;still();awake();
+ // First aid keeps the stance chosen by the player, including on interruption.
+ // Other interactions still stand up for their authored animation.
+ if(kind!=='bandage'||ridge41.status!=='play')params.crouch=false;
+ updateToggles();
  task={kind,seconds,text,stop,item,done,t:0,u:0,fromBag,...more};
  if(stop)task.bearing=Math.atan2(stop.fx-player.x,stop.fz-player.z);
  document.body.classList.add('busy');
@@ -174,8 +178,11 @@ function animateCharacter(){
 }
 const viewEye=V(),lookAt=V();
 function followView(dt,instant=false){
+ // A pause is not a camera-mode change. Keep the last optical axis and
+ // helmet cutaway, even when the rear boom was compressed against cover.
+ if(panel==='review41'&&ridge41.status==='play')return;
  hero.visible=true;
- if(task?.kind==='bandage'&&!indoors()&&params.carry){gunCamera(dt,instant);return}
+ if(task?.kind==='bandage'&&!indoors()&&params.carry){gunCamera(dt,instant);frameAid412(rig.dist);return}
  if(gunReady()&&!routePlan){gunCamera(dt,instant);return}
  combat.smoothEye=false;
  const home=indoors(),a=task,poseShot=a&&a.kind!=='bandage'&&a.kind!=='door'&&a.kind!=='wait',bag=panel==='bag';

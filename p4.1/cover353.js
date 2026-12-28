@@ -103,7 +103,7 @@ function drawCover353(dt=0){
   // Retain the live contact marker without flashing a text box while walking.
   const quiet=!c.aim&&!c.zoom&&!sight.enemy&&field.dist>6;
   warning.classList.toggle('compact353',quiet);
-  put('#cover353',quiet?'':field.reason==='muzzle'?'枪口被挡':'弹道受阻');
+  put('#cover353',quiet?'':field.reason==='muzzle'?'枪口前有障碍':field.result.kind==='dirt'?'开枪会打到地面':'开枪会打到掩体');
   const p=field.result.p.clone().project(camera);
   const x=p.x*innerWidth/2,y=-p.y*innerHeight/2;
   const distance=Math.hypot(x,y);

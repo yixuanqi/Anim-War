@@ -40,7 +40,7 @@ function eatOne(id){
  const v=supplies[id]?.[2];
  if(!v||!getQty(id))return false;
  swallow34(id);changeQty(id,-1);gains(v);
- if(id==='bandage')life.bleeding=false;
+ if(id==='bandage'){life.bleeding=false;settleWound41()}
  if(id in cookbook){life.flags.meal=true;life.meals++}
  return true
 }

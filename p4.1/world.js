@@ -89,16 +89,18 @@ canopyDepth34.onBeforeCompile=breezeShader34;
 for(const material of [landscapeMat,contourMat]){
  material.onBeforeCompile=s=>{
   Object.assign(s.uniforms,{bunnyFocus:cutaway,cutawayEnabled,chaseEye,chaseForward});
-  s.vertexShader='varying vec3 cutPoint;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
-    cutPoint=(modelMatrix*vec4(transformed,1.)).xyz;`);
+  // Preserve the authored surface flag on the paint and the ink. A stone
+  // and foliage can share the same batched draw call and material.
+  s.vertexShader='attribute float intact415; varying vec4 cutPoint;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
+    cutPoint=vec4((modelMatrix*vec4(transformed,1.)).xyz,intact415);`);
   breezeShader34(s);
-  s.fragmentShader=`varying vec3 cutPoint;
+  s.fragmentShader=`varying vec4 cutPoint;
    uniform vec3 bunnyFocus,chaseEye,chaseForward;
    uniform bool cutawayEnabled;
    `+s.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
-    if(cutawayEnabled){
+    if(cutawayEnabled&&cutPoint.w<.5){
      vec3 toBody=bunnyFocus-chaseEye;
-     vec3 offset=cutPoint-chaseEye;
+     vec3 offset=cutPoint.xyz-chaseEye;
      float depth=dot(offset,chaseForward);
      float endDepth=dot(toBody,chaseForward);
      // Test camera depth as well as proximity to the rabbit. In particular
@@ -157,7 +159,7 @@ function displace(x,z,objs=blocks,duck=false){
  }
  return [x,z]
 }
-function segmentObstruction(a,b,barnCutaway=false){
+function segmentObstruction(a,b,barnCutaway=false,boom415=false){
  let limit=1;
  const minX=Math.min(a.x,b.x)-.25,maxX=Math.max(a.x,b.x)+.25;
  const minZ=Math.min(a.z,b.z)-.25,maxZ=Math.max(a.z,b.z)+.25;
@@ -167,6 +169,18 @@ function segmentObstruction(a,b,barnCutaway=false){
    // The same test serves both the close camera and long guard sightlines.
    const pad=p.w+p.d+p.r;
    if(p.x<minX-pad||p.x>maxX+pad||p.z<minZ-pad||p.z>maxZ+pad)continue;
+   // The rear boom can skim the top of the sign beside the timber.
+   // Keep the wider cylinder for walking, sight and the ballistic origin.
+   // Only ease a long orbit that is already clear. Do not enter this
+   // path while raising the scope. The two slope limits avoid flip-flop.
+   if(boom415&&p.stockSign415&&gunReady()&&!task&&!routePlan){
+    const pastLip=combat.eyeDistance>combat.shotSpan415+.02;
+    const run=Math.hypot(dx,dz),slope=run>.01?(b.y-a.y)/run:0;
+    const gap=Math.max(0,Math.hypot(a.x-p.x,a.z-p.z)-(p.r+.07));
+    const margin=pastLip?0:.035;
+    if((pastLip||(!combat.aim&&!combat.zoom))&&slope>0&&
+       a.y>=p.hi-.012&&a.y+(slope-margin)*gap>=p.hi+.037)continue
+   }
    let u=0,v=limit;
    if(p.r>0){
     const dx0=a.x-p.x,dz0=a.z-p.z;
@@ -191,7 +205,23 @@ function segmentObstruction(a,b,barnCutaway=false){
    }
    if(u>v)continue;
    const y=a.y-p.grade*(a.z-p.z),dy=b.y-a.y-p.grade*dz;
-   const lo=p.lo-.2,hi=p.hi+(p.r?.27:.2);
+   // Do not mistake the padded space above a crate for its vertical face
+   // when the rear camera ray climbs away from the player. The lens itself
+   // still needs full clearance, as do every AI, projectile and aim query.
+   const lid=boom415&&p.lid415&&dy>0&&y+dy>=p.hi+.24;
+   // An overhead look still needs the full vertical margin. Ease it
+   // back in as the boom ceases to skim the top and turns upwards.
+   let extra=.2;
+   if(lid){
+    // Only preserve a clear orbit. At a grazing angle a lid may rise
+    // across the character again a few degrees later. Require space for
+    // the helmet silhouette (.74 m) and clearance at the closest yaw too.
+    const horizontal=Math.max(.001,Math.hypot(dx,dz)),slope=dy/horizontal;
+    const gap=Math.hypot(Math.max(0,Math.abs(a.x-p.x)-p.w-.24),Math.max(0,Math.abs(a.z-p.z)-p.d-.24));
+    if(gap>=.74&&y+slope*gap>=p.hi+.045)
+     extra=mix(.045,.2,sm(.21,.44,slope))
+   }
+   const lo=p.lo-.2,hi=p.hi+(p.r?.27:extra);
    if(Math.abs(dy)<1e-8){if(y<lo||y>hi)continue}
    else{
     const l=(lo-y)/dy,h=(hi-y)/dy;
@@ -233,6 +263,8 @@ function batch(root,parent,dynamic=false){
     a.i=a.pN>65535?new Uint32Array(a.iN):new Uint16Array(a.iN);
     a.f=a.eN>65535?new Uint32Array(a.fN):new Uint16Array(a.fN);
     a.flex=new Uint8Array(a.pN);a.rim=new Uint8Array(a.eN);
+    if(!dynamic&&!a.plank)a.intact=new Uint8Array(a.pN);
+    if(a.eN)a.inkIntact=new Uint8Array(a.eN);
     a.pi=a.ii=a.ei=a.fi=0;
  }
  function visit(o){
@@ -249,6 +281,10 @@ function batch(root,parent,dynamic=false){
     const g=o.geometry, ink=o.userData.w||0, c=new T.Color(o.userData.c),pos=g.attributes.position;
     if(!g.attributes.normal)g.computeVertexNormals();
     nmat.getNormalMatrix(mat);const start=a.pi/3,k=a.ei/3,tree=o.userData.tree34;
+    if(o.userData.intact415){
+     a.intact?.fill(1,start,start+pos.count);
+     if(ink>0)a.inkIntact.fill(1,k,k+pos.count)
+    }
     if(tree)a.leafy=true;
     for(let j=0;j<pos.count;j++){
       temp.fromBufferAttribute(pos,j).applyMatrix4(mat);
@@ -271,8 +307,10 @@ function batch(root,parent,dynamic=false){
     // Keep the source primitive behind each solid triangle without adding
     // draw calls. Tree crowns and shrubs bend in wind; trunks stay opaque.
     if(parent===world&&!dynamic){
+     a.parts353??=[];
      const leaves=!!o.userData.softSight353;
-     (a.parts353??=[]).push({start:a.ii,count,source:o.id,leaves})
+     // Surface glints share the static draw call but have no thickness in play.
+     if(!o.userData.ripple412)a.parts353.push({start:a.ii,count,source:o.id,leaves})
     }
     for(let i=0;i<count;i++){const ix=indices?indices[i]:i;a.i[a.ii++]=ix+start;if(ink>0)a.f[a.fi++]=ix+k}
    }
@@ -287,6 +325,7 @@ function batch(root,parent,dynamic=false){
    }
    g.computeBoundingSphere();
    if(isInk||!dynamic&&!a.plank)g.setAttribute('flex34',new T.BufferAttribute(isInk?a.rim:a.flex,1,true));
+   if(isInk||a.intact)g.setAttribute('intact415',new T.BufferAttribute(isInk?a.inkIntact:a.intact,1));
    const m=new T.Mesh(g,isInk?contourMat:a.plank?plankMat:dynamic?base:landscapeMat);m.castShadow=!isInk&&!a.plank;m.receiveShadow=!!a.plank&&!isInk; if(isInk&&!dynamic){m.userData.ink=true}
    if(a.leafy&&m.castShadow)m.customDepthMaterial=canopyDepth34;
    if(!isInk&&a.parts353)m.userData.parts353=a.parts353;

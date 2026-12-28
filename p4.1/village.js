@@ -15,7 +15,7 @@ function stoneBlock(x,y,z,w,h,d,yaw){
   const u=V().fromBufferAttribute(p,i),a=u.clone().clamp(lo,hi),norm=u.sub(a).normalize();
   a.addScaledVector(norm,r);p.setXYZ(i,a.x,a.y,a.z);n.setXYZ(i,norm.x,norm.y,norm.z)
  }
- const m=env.mesh(stage,g,one(stones),.031);m.position.set(x,y,z);m.rotation.y=yaw;
+ const m=env.mesh(stage,g,one(stones),.031);m.position.set(x,y,z);m.rotation.y=yaw;return m
 }
 function wall(ax,az,bx,bz,layers=3){
  const len=Math.hypot(bx-ax,bz-az),yaw=-Math.atan2(bz-az,bx-ax);

@@ -160,6 +160,12 @@ function gesture(kind,u,item,time,fireHeight=0,fireDistance=1.42){
   blink=hold>.89&&u<.59;
  }else if(wrap){
   pitch=.255+.032*put;lean=.071+.039*put;twist=.084;look=.16;ear=.125;
+  // The arm targets already use torso space. Follow the crouch solver for the
+  // pelvis and keep the boots planted instead of lifting the head to standing.
+  if(params.crouch&&ridge41.status==='play'){
+   hip=torso.position.y-.006*breath;offset=torso.position.z;
+   lean=torso.rotation.x+.039*put;pitch-=.13*motion.low
+  }
  }else if(bag){
   gear.pack.visible=gear.straps.visible=w<.37&&wearing.bag!==2;
   pitch=.324+.052*sin(time*4.1);lean=.145;look=.138*sin(time*2.24);ear=.16;twist=.05;

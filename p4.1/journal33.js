@@ -105,7 +105,7 @@ function fieldKey33(k){
 }
 function journalFrame33(dt){
  $('#abort33').hidden=task?.kind!=='plot33';
- if(stamp33>0&&(stamp33-=dt)<=0)$('#master33').hidden=true;
+ tickMaster33(dt);
  const bar=$('#navigation33');bar.hidden=true;
  if(combat.range||isDead32())return;
  walkChart33();view33(dt);

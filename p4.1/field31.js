@@ -42,8 +42,8 @@ function loadField31(){
   a.actor.equip41(f.ai.units[i].duty41)
  });
  f.grace=data.guards?2.8:0;f.flash=f.hit=f.close=0;f.outsideTime=life.time;f.near=null;
- f.bootTravel41=0;f.bootTime41=0;f.bootCue41='';
- f.engaged=false;f.banner=0;f.flashText='';
+ f.bootTravel41=0;f.bootTime41=0;f.bootCue41='';f.bootAngle41=null;
+ f.engaged=false;f.banner=f.quiet415=0;f.flashText='';
  if(data.captive&&!data.captive.phase){
   // A P3.1 fall at 0 HP was a capture with a guaranteed recovery.
   // Do not reinterpret a pending rescue from that release as a death.
@@ -92,12 +92,13 @@ function playerShot31(result,damage){
   if(e.hp>0)f.ai.alertHit(e);
   else{
    e.mode='down';e.sees=false;e.alert=e.windup=e.speed=0;
+   recordRifle414(e);
    life.field31.drops.push({id:e.id,x:e.x,z:e.z,items:{rifleBox:1,[['bandage','water','tin','scopeBox'][e.id%4]]:1},ammo:[0,0,0]})
   }
   f.hit=1.15;f.flashText=(e.hp<=0?'击倒':result.head?'要害命中':'命中')+'  −'+actual;
   combat.lastShot.enemy=e.id;combat.lastShot.damage=actual
  }else if(combat.lastShot.blocked){
-  f.hit=.85;f.flashText=combat.lastShot.reason==='muzzle'?'枪口被挡':'子弹击中掩体'
+  f.hit=.85;f.flashText=combat.lastShot.reason==='muzzle'?'枪口被挡':result.kind==='dirt'?'子弹击中地面':'子弹击中掩体'
  }
  f.ai.noise(player.x,player.z,[19,36,45][combat.weapon],null,result.kind==='air'?null:result.p)
 }
@@ -154,11 +155,12 @@ function enemyFire31(e,committed){
  if(rifle)confirmRound41(e);
  playShotFx(1,from,start,result.p,struck?'air':result.kind);
  if(!burst||e.burst41===1)f.ai.noise(e.x,e.z,18,e);
- if(!struck)return;
+ if(!struck){noteRound41(e,false,0);return}
  const helmet=wearing.hat===0&&closest.y>player.y+1.4-.39*motion.low&&canArm32();
  const loss=Math.round((rifle?rifle.loss:dist<8?21:dist<16?17:14)*(helmet?.8:1));
  const taken=Math.min(Math.ceil(life.hp),loss);
  gains({hp:-loss,health:-2,energy:-3});
+ noteRound41(e,true,taken);
  f.flash=1;f.loss=taken;rate=1;
  if(life.hp<=0){die32('交火中倒下');return}
  if(life.hp<30)life.bleeding=true;
@@ -182,17 +184,19 @@ function boxes31(){return [life.field31.cache,...life.field31.drops]}
 function bankSteps41(f,dt){
  const e=f.ai.units[9],previous=f.actors[9].before;
  const d=gapTo(e);
- if(!e.hp||d>22||Math.abs(player.x-59)>4||player.z< -104||player.z> -88){
-  f.bootTime41=f.bootTravel41=0;return
+ if(!e.present41||e.hp<=0||d>22||Math.abs(player.x-59)>4||player.z< -104||player.z> -88){
+  f.bootTime41=f.bootTravel41=0;f.bootAngle41=null;return
  }
  f.bootTime41=Math.max(0,f.bootTime41-dt);
+ if(!f.bootTime41)f.bootAngle41=null;
  const moved=Math.hypot(e.x-previous.x,e.z-previous.z);
  if(moved<dt*.3)return;
  f.bootTravel41+=moved;
  if(f.bootTravel41<.84)return;
  f.bootTravel41%=.84;
  f.bootCue41=d<gapTo(previous)?'脚步声正在靠近':'脚步声渐渐远去';
- f.bootTime41=1.3;
+ // Freeze the direction when a step sounds, including with audio muted.
+ f.bootAngle41=threatAngle41(e);f.bootTime41=1.3;
  rangeFx.audio('wood',0,0,clamp((24-d)*.046,.12,.68))
 }
 function withinReach31(s){
@@ -280,7 +284,15 @@ function tickField31(dt){
  if(danger)rate=1;
  const seen=f.ai.units.some(e=>e.hp>0&&(e.mode==='aim'||e.mode==='chase'));
  if(seen)f.engaged=true;
- if(!danger&&f.engaged&&!data.captive){
+ // At the ridge a distant guard can lose sight for a few ticks at cover.
+ // Require a continuous break. A new sighting also retires the old notice.
+ const ridge=ridge41.status==='play';
+ if(ridge){
+  const contact=danger||data.captive||f.ai.units.some(e=>e.hp>0&&e.sees);
+  if(contact)f.banner=0;
+  f.quiet415=contact||!f.engaged?0:f.quiet415+dt
+ }
+ if(!danger&&f.engaged&&!data.captive&&(!ridge||f.quiet415>=.9-1e-7)){
   f.engaged=false;f.banner=3;life.field31.evaded++;remember()
  }
  const cornered=life.hp>0&&life.hp<30&&f.ai.units.some(e=>e.hp>0&&e.hot&&e.sees&&gapTo(e)<2.3&&
@@ -303,12 +315,12 @@ function bearing31(e){
 function renderField31(dt){
  const f=front31;
  if(!f.ai)return;
- const out=!indoors()&&!combat.range,show=out&&!locked()&&!inBarn32();
+ const out=!indoors()&&!combat.range,bandaging=task?.kind==='bandage'&&!panel,show=out&&(!locked()||bandaging)&&!inBarn32();
  $('#encounter31').hidden=!show;
  $('#hurt31').hidden=!show||!f.flash;
  if(f.flash)$('#hurt31').style.opacity=String(f.flash);
  const playerEye=V(player.x,player.y+2.1-.36*motion.low,player.z);
- let peak=null,weight=-1;
+ let selected=null,second=null;
  for(const e of f.ai.units){
   const a=f.actors[e.id],o=a.actor.root,d=gapTo(e);
   o.visible=out&&d<80&&a.down<1;a.label.hidden=true;
@@ -326,10 +338,9 @@ function renderField31(dt){
     a.bar.hidden=e.hp>=80;a.bar.style.setProperty('--hp',e.hp/80*100+'%')
    }
   }
-  const level={aim:5,chase:4,suspect:3,search:2,patrol:1}[e.mode]||0;
-  if(!seen&&level<2||!seen&&e.mode==='search'&&d>21)continue;
-  const w=level*100+e.windup*12-d;
-  if(w>weight){weight=w;peak=e}
+  const cue=chooseWarning41(e,seen,d);
+  if(cue&&(!selected||cue.score>selected.score)){second=selected;selected=cue}
+  else if(cue&&(!second||cue.score>second.score))second=cue
  }
  const list=out?boxes31():[];f.near=null;
  f.boxes.forEach(({root,pin},i)=>{
@@ -350,44 +361,5 @@ function renderField31(dt){
  if(f.near)pickup.textContent=(innerWidth>850?'E　':'')+(f.near===life.field31.cache?'取回装备':'拾取补给');
  yieldButton.hidden=!canYield32();
  if(!yieldButton.hidden)yieldButton.textContent=(innerWidth>850?'Y　':'')+'放下武器 · '+Math.ceil(6-life.field31.mercy)+' 秒';
- const state=peak?.mode||'quiet',danger=state==='aim'||state==='chase';
- let title='',sub='',amount=0;
- const count=f.ai.units.filter(e=>e.hp>0).length;
- if(peak){
-  const d=Math.round(gapTo(peak)),bearing=bearing31(peak);
-  const search=peak.source==='report'?'同伴支援':peak.heard>0&&!peak.hot?'听见动静':
-    peak.subtask==='observe'?'远处观察':'正在搜索';
-  const chase=peak.subtask==='angle'?'敌人换位':peak.subtask==='hold'?'敌人守角':'发现了你';
-  const text={patrol:'巡逻兵',suspect:'正在辨认',search,chase,aim:peak.windup>0?'敌方瞄准':'正在交火'};
-  title=bearing+'  '+text[state]+(state==='search'?'':'  ·  '+d+' m');
-  sub=({patrol:'蹲伏绕行，或瞄准射击',suspect:'蹲下，退到掩体后',search:'保持安静，离开原地',chase:'拉开距离，切断视线',aim:'横向移动或寻找掩体'})[state];
-  if(state==='search'&&peak.subtask==='flank')sub='留意侧路，安静转移';
-  if(state==='chase'&&peak.cover353)sub='蹲下藏好，留意侧方';
-  amount=state==='aim'?peak.windup:peak.alert
- }
- if(state==='patrol'&&!params.carry)sub=innerWidth<851?'点步枪拔枪，或蹲伏绕行':'V 拔枪，或按 C 蹲伏绕行';
- if(peak?.present41){
-  const {label,cue}=guardInfo41(peak);
-  title=title.replace('巡逻兵',label);
-  if(cue){title=bearing31(peak)+'  '+label;sub=cue}
-  else if(peak.mode==='chase'&&peak.subtask==='hold')sub='守军留在阵位，试试绕行';
-  else if(peak.duty41&&peak.mode==='aim'){
-   title=bearing31(peak)+'  '+label+(peak.windup?'瞄准':'拉栓');
-   sub=peak.windup?'蹲下或退回掩体':'留意下一发'
-  }
- }
- if(!canArm32()&&state==='patrol')sub='蹲下绕过看守，注意脚步声';
- if(f.close>0){title='即将被俘';sub='快拉开距离';amount=f.close/1.8}
- if(!danger&&f.banner>0){title='已脱离交火';sub='可以整理背包和包扎伤口'}
- if(f.bootTime41>0&&(state==='quiet'||state==='patrol')){title='涵洞外的脚步';sub=f.bootCue41}
- if(!count&&!peak){title='北坡守军已清除';sub='向北靠近蓝白旗'}
- if(!life.field31.captive&&!danger&&(state==='quiet'||state==='patrol')&&life.field31.cache){title=bearing31(life.field31.cache)+'  遗失装备  ·  '+Math.ceil(gapTo(life.field31.cache))+' m';sub='沿金色箱子标记找回物资'}
- const alert=$('#alert31');alert.hidden=friendly35()||trial34||!title||life.field31.captive&&!danger&&state!=='search'&&state!=='suspect'||(!count&&life.field31.bridged&&!life.field31.cache);
- alert.dataset.tone=f.close||danger?'red':state==='search'||state==='suspect'?'amber':'calm';
- put('#state31',title);put('#tip31',sub);
- $('#gauge31').hidden=!amount;$('#level31').style.width=(100*clamp(amount,0,1)).toFixed(1)+'%';
- const hit=$('#impact31'),wound=$('#wound31');
- hit.hidden=f.hit<=0;wound.hidden=f.flash<=0;
- if(!hit.hidden)hit.textContent=f.flashText;
- if(!wound.hidden)wound.textContent='受伤  −'+f.loss
+ renderWarning41(f,selected,f.ai.units.filter(e=>e.hp>0).length,second)
 }

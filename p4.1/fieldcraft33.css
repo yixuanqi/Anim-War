@@ -35,6 +35,18 @@ body.reading :is(#message,#notice3),body:is(.looking,.busy,.ended32) #lens33{dis
 #master33{top:26%;left:50%;transform:translateX(-50%) rotate(-1deg);background:#fff3c9;color:#153f39;z-index:5;pointer-events:none;max-width:94vw;display:flex;gap:13px;align-items:center;padding:11px 26px 11px 18px;border-radius:5px 12px 7px 10px;box-shadow:0 3px 0 #ac7445,0 7px 20px #361e165e;animation:ink33 .4s ease-out both}
 #master33 svg{height:35px;width:35px}#master33 b{font-size:17px}#master33 small{color:#825634;white-space:nowrap}
 @keyframes ink33{from{opacity:0;transform:translate(-50%,14px) rotate(-3deg)}}
+/* Below the warning band once the player has fully lowered the weapon. */
+body.ridge41 #master33{top:65%;width:max-content}
+@media(max-height:480px),(max-width:620px){
+ body.ridge41 #master33{top:64%;padding:4px 9px;gap:6px}
+ body.ridge41 #master33 svg{width:24px;height:24px}
+ body.ridge41 #master33 b{font-size:14px}
+ body.ridge41 #master33 small{font-size:12px}
+}
+@media(max-width:620px) and (orientation:portrait){
+ body.ridge41 #master33{left:calc(100% - 82px);top:calc(var(--top) + 115px);max-width:145px;gap:3px;padding:4px 6px}
+ body.ridge41 #master33 small{white-space:normal}
+}
 #paper .openNotes33{background:#e9d6a8;width:100%;padding:10px;color:#604222;border-radius:12px;font-size:15px;margin-top:9px}
 #journal33{z-index:12;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;width:min(780px,95vw);max-height:94vh;padding:clamp(13px,3vh,28px);background:linear-gradient(104deg,#d6a57747,transparent 12%,transparent 85%,#be873a1a),#faeac1;border:7px solid #68422d;outline:2px solid #bf8b54;box-shadow:0 8px 0 #523424,0 12px 60px #2b1c10a1,inset 0 0 12px #ac732962;border-radius:13px 18px 15px 8px;color:#543821}
 #journal33 header,#journal33 nav,#journal33 footer,#journal33 h3,#folio33 button,#folio33 .steps33>div{display:flex;align-items:center;gap:10px}

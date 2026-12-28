@@ -265,3 +265,36 @@ body:not(.inside):not(.busy) #message{bottom:64%}
 #continue351{background:#335f4f;border:2px solid #204e41;border-radius:22px;color:#fff9da;padding:10px 35px;margin:auto;font-size:16px}
 #retry351{margin:12px auto 0;font-size:13px;text-decoration:underline}
 #pause351[hidden],#mouseHint351[hidden]{display:none!important}
+
+/* Leave the target lane clear through the whole raise / lower animation.
+   Cover and weapon state sit on the left. The projected contact X is
+   independent of the readout and keeps its actual screen coordinates. */
+body.ridge41{
+ --side41:min(26vmin,50vw - 122px);
+ --left41:calc(50% - var(--side41));
+}
+.ridge41 #combatHUD :is(#cover353:not(.compact353),#loadTimer,#notice3){
+ left:var(--left41);top:50%;transform:translate(-100%,-50%);
+ padding:4px 9px;font-size:clamp(12px,1.8vmin,14px);line-height:1.4;
+ white-space:normal;max-width:min(27vw,150px);min-width:0;width:max-content
+}
+.ridge41 #combatHUD #loadTimer:not([hidden]){min-width:min(25vw,86px)}
+.ridge41 #combatHUD #notice3{top:calc(50% - 28px);transform:translate(-100%,-100%)}
+.ridge41 #combatHUD #cover353:not(.compact353):after{left:auto;right:6px}
+.ridge41 #combatHUD #contact353{z-index:3}
+body.ridge41.glass #encounter31 :is(#wound31,#impact31){
+ left:calc(50% + var(--side41));top:50%;transform:translateY(-50%);
+ white-space:nowrap;padding:3px 8px;font-size:clamp(12px,1.85vmin,15px)
+}
+body.ridge41.glass #encounter31 #impact31{top:calc(50% - 33px)}
+body.ridge41.glass #combatHUD.sight33 #lens em{left:19%;top:23%}
+body.ridge41.glass #scopeEstimate33{top:64%;left:74%}
+@media(max-width:620px) and (orientation:portrait){
+ body.ridge41.glass #encounter31 #alert31{top:calc(var(--top) + 84px)}
+}
+@media(max-height:660px) and (orientation:portrait){
+ body.ridge41.glass #encounter31 #wound31{top:calc(50% - 14px)}
+ body.ridge41.glass #encounter31 #impact31{top:calc(50% - 41px)}
+ body.ridge41.glass #scopeState33{bottom:28%;padding:1px 8px 4px}
+ body.ridge41:not(.glass){--left41:min(27vw,50vw - 74px)}
+}

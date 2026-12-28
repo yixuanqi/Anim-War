@@ -107,7 +107,7 @@ function makePatrol31(){
   e.yaw=vAngle(e.yaw+clamp(diff,-rate*dt,rate*dt));
   return Math.abs(diff)
  }
- function move(e,x,z,speed,dt){
+ function move(e,x,z,speed,dt,finishPost=false){
   let r=e.route;
   if(!r||Math.hypot(r.x-x,r.z-z)>1.2&&r.age>.48){
    r=e.route={x,z,path:plan(e,{x,z}),age:0}
@@ -116,7 +116,19 @@ function makePatrol31(){
   const p=r.path[0];
   if(!p){e.speed=0;return true}
   const dx=p.x-e.x,dz=p.z-e.z,d=Math.hypot(dx,dz);
-  if(d<.13){r.path.shift();if(!r.path.length){e.speed=0;return true}return false}
+  if(d<.13){
+   r.path.shift();
+   if(r.path.length)return false;
+   e.speed=0;
+   // A* accepts a cell inside 0.50 m, but sentries scan inside 0.36 m.
+   // Walk the short clear remainder of an ordinary duty route. Never
+   // infer arrival from a blocked route, failed search or a relay order.
+   if(finishPost&&r.x===x&&r.z===z&&Math.hypot(p.x-x,p.z-z)<.5&&
+      Math.hypot(e.x-x,e.z-z)>.36&&clear(e,{x,z})){
+    r.path.push({x,z});return false
+   }
+   return true
+  }
   const angle=turn(e,Math.atan2(dx,dz),dt,e.mode==='patrol'?3:5.4);
   const step=Math.min(d,dt*speed*sm(1.8,.32,angle));
   const [u,v]=displace(e.x+step*dx/d,e.z+step*dz/d);

@@ -21,6 +21,17 @@ const skillData33={
  sniper:['狙击','开镜、蹲伏与屏息','识别呼吸节奏','静止后更快稳住枪','估距刻度与加快换气']
 };
 let stamp33=0;
+// Learning is immediate. Only the visible card spends its four seconds.
+// The lens can stay up after releasing aim, including during a switch.
+function tickMaster33(dt){
+ if(stamp33<=0)return;
+ const card=$('#master33');
+ if(combat.aim||combat.glass||combat.zoom>0||combat.drawU>=0||panel||task){
+  card.hidden=true;return
+ }
+ if(card.hidden){card.hidden=false;return}
+ if((stamp33-=dt)<=0)card.hidden=true
+}
 function pencil33(){
  if(!params.sound||!audioCtx||!bus||!noise)return;
  const a=audioCtx;
@@ -38,10 +49,9 @@ function learn33(key,level){
  if(level<=s[key]||level>3)return false;
  s[key]=level;
  s.log.unshift({key,level,time:life.time,area:region()});
- $('#master33').hidden=false;
  $('#masterName33').textContent=skillData33[key][0]+' · '+ranks33[level];
  $('#masterDesc33').textContent=skillData33[key][level+1];
- stamp33=4;pencil33();remember();return true
+ stamp33=4;tickMaster33(0);pencil33();remember();return true
 }
 function checkSkills33(){
  const s=skills33();

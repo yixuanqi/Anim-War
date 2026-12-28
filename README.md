@@ -1,8 +1,10 @@
 # Anim-War · 归途
 
-**北坡封锁线 P4.1-C**　[直接试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-p4/?v=4.1-C) · [34 生命负伤开局](https://yixuanqi.github.io/PhotoGallery/anim-war-p4/?v=4.1-C&hp=34) · [白盒工程与测试](p4.1/) · [P3.5.3 旧北坡](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.3&front=1)
+**[北坡封锁线 P4.1-D1.5-L10 · 直接试玩](https://yixuanqi.github.io/PhotoGallery/anim-war-p4/?v=4.1-D1.5-L10)**　[负伤开局](https://yixuanqi.github.io/PhotoGallery/anim-war-p4/?v=4.1-D1.5-L10&hp=34) · [工程与操作](p4.1/) · [验收记录](p4.1/QA-L10.md)
 
-这是独立的北坡关卡。菜单可切换 A 地形、B 换岗和 C 火力，抵达蓝白旗后结算。演练不读写战役存档。源码、离线单页、验收报告和复测脚本均放在 `p4.1/`。以下为根目录保留的正式战役。
+你和部队失散了，手里只剩一卷绷带。穿过封锁线后，可以自己去西侧蓝白旗，也可以先救通信员，试着走东侧接应点。巡逻兵换岗时，原本通畅的路也可能进入射界。按 M 看地图，按 F 救人，按 B 自救。
+
+北坡是独立演练，抵达接应点即结算，和下方的正式战役分开。保留 [P4.1-C 原版对照](https://yixuanqi.github.io/PhotoGallery/anim-war-p4/4.1-c/) 和 [P3.5.3 旧北坡](https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.3&front=1)。
 
 ## P3.5.3 · 回家的路
 

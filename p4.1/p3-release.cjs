@@ -88,7 +88,7 @@ function inspect(file = path.join(__dirname, release.name)) {
   const match = [release, centered, countryside, cottages, bridges, prisoners, wayfarers, journals, climate, homebound, studio351, motion352, current].find(r => bytes.length === r.size && digest === r.sha256);
   if (!match && path.basename(file)==="index.html") {
     const spec=JSON.parse(fs.readFileSync(path.join(path.dirname(file),"ridge-build.json"),"utf8"));
-    if (spec.version==="P4.1-C" && spec.sha256===digest && spec.size===bytes.length) return {bytes,match:spec};
+    if (["P4.1-C","P4.1-C.1","P4.1-D1.1","P4.1-D1.2","P4.1-D1.3","P4.1-D1.4","P4.1-D1.5"].includes(spec.version) && spec.sha256===digest && spec.size===bytes.length) return {bytes,match:spec};
   }
   if (!match || (path.basename(file) === release.name && match !== release)) {
     throw new Error('Unrecognized P3 build with ' + bytes.length +

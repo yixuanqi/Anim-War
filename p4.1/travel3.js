@@ -92,6 +92,7 @@ function game(t){
   if(ridge41.status!=='play')break;
   ridge41.elapsed+=slice;
   playerFrame(slice*.5);playerFrame(slice*.5);
+  tickWound41(slice);
   tickField31(slice);
   ridgeTravel41(slice)
  }
@@ -127,6 +128,7 @@ function game(t){
   const center=o.geometry.boundingSphere.center;
   o.visible=sq(center.x-focus.x)+sq(center.z-focus.z)<sq(quality===2?39:68);
  }
+ clearRadioView415();
  debugFrame353?.(dt);
  renderer.render(scene,camera);requestAnimationFrame(game)
 }

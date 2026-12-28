@@ -24,6 +24,7 @@ const paths={
 // the west gate, or slipping left when emerging from the culvert.
 const controlArgs=isMainThread?process.argv.slice(2):workerData.args;
 const detour=pick(controlArgs,'plan')==='detour';
+const pacing=controlArgs.includes('--pace');
 const fieldDressing=controlArgs.includes('--dress');
 // Approximate the independent player's left cut with fixed waypoints.
 const leftCut=pick(controlArgs,'plan')==='left';
@@ -65,6 +66,7 @@ async function play41(){
  let firstContact=null,firstAim=null,firstShot=null,firstHit=null;
  let closest=Infinity,walk=0,wetMax=0;
  const rounds=actors.map(a=>a.shots),ammo=JSON.stringify(combat.rounds),hits=[],fire={},lossGroups=[],seen=new Set(),shelfObservation=[];
+ let confirmedAt=null,positiveAim=null;
  const step=()=>{
   const [px,pz,ph]=[player.x,player.z,life.hp];
   assert(queue.length,'game RAF stopped');queue.shift()(last+1000/fps);n++;
@@ -76,6 +78,8 @@ async function play41(){
   const fired=[];
   for(const e of active){
    if(e.mode==='aim'){a++;firstAim??={t,id:e.id,p:pos(player)}}
+   if(e.hot&&e.sees)confirmedAt??={t,id:e.id,p:pos(player)};
+   if(e.mode==='aim'&&e.windup>0)positiveAim??={t,id:e.id,p:pos(player)};
    if(e.sees){s++;firstContact??={t,id:e.id,p:pos(player)};seen.add(e.id)}
    const dd=Math.hypot(player.x-e.x,player.z-e.z);
    closest=Math.min(dd,closest);
@@ -102,7 +106,8 @@ async function play41(){
   const dx=x-player.x,dz=z-player.z,d=Math.hypot(dx,dz);
   const sx=(dx*Math.cos(rig.rot)-dz*Math.sin(rig.rot))/d;
   const sy=(dx*Math.sin(rig.rot)+dz*Math.cos(rig.rot))/d;
-  const event={pointerId:4,clientX:60+47*sx,clientY:60+47*sy};
+  const stickRange=trial.pace&&woundInfo41().label==='伤口绷紧'?28:47;
+  const event={pointerId:4,clientX:60+stickRange*sx,clientY:60+stickRange*sy};
   if(padID===null)stick.onpointerdown(event);else stick.onpointermove(event);
  }
  // The first RAF establishes the clock origin, with no player command yet.
@@ -159,8 +164,8 @@ async function play41(){
   assert(cross,'arrived without crossing gate');
   assert(Math.hypot(player.x+34,player.z+171)<=4.1,'won outside goal');
  }
- const result={...trial,status:state,frames:n,seconds:num(ridge41.elapsed),walked:num(walk),end:pos(player),hpLeft:num(life.hp),
-   rearWatch,maxSeenSeconds:num(maxContinuous/fps),closest:num(closest),maxFrameMove:num(worstFrame),cross,firstContact,firstAim,firstShot,firstHit,
+ const result={...trial,status:state,frames:n,seconds:num(ridge41.elapsed),walked:num(walk),end:pos(player),hpLeft:num(life.hp),bleeding:life.bleeding,
+   rearWatch,maxSeenSeconds:num(maxContinuous/fps),closest:num(closest),maxFrameMove:num(worstFrame),cross,firstContact,confirmedAt,firstAim,positiveAim,firstShot,firstHit,
    seenBy:[...seen],visibleSeconds:num(sight/fps),aimSeconds:num(aim/fps),multiAimSeconds:num(multi/fps),maxAim,
    shots,shotsByGuard:fire,hitFrames:hits.length,hits,otherAbruptLoss:lossGroups,
    crouchSeconds:num(lowFrames/fps),maxWet:num(wetMax)};
@@ -209,7 +214,7 @@ function summarize(rows){
 async function run(){
  const args=process.argv.slice(2),release=args.includes('--release'),smoke=args.includes('--smoke');
  const file=path.resolve(__dirname,pick(args,'file')||'dist/index.html');
- const out=path.resolve(__dirname,pick(args,'out')||('qa/41/ridge-'+(smoke?'smoke':'matrix')+(shelf?'-shelf':'')+(leftCut?'-left':detour?'-detour':'')+(release?'':'-source')+'.json'));
+ const out=path.resolve(__dirname,pick(args,'out')||('qa/41/ridge-'+(smoke?'smoke':'matrix')+(pacing?'-pace':'')+(shelf?'-shelf':'')+(leftCut?'-left':detour?'-detour':'')+(release?'':'-source')+'.json'));
  const modes=(pick(args,'modes')|| (smoke?'C':'ABC')).split(/,|(?=[ABC])/);
  const phases=(pick(args,'phases')|| (smoke?'0':'0,13,26,39,52,65')).split(',').map(Number);
  const rates=(pick(args,'rates')||(smoke?'15':'15,30')).split(',').map(Number);
@@ -220,7 +225,7 @@ async function run(){
  const jobs=[];
  for(const fps of rates)for(const phase of phases)for(const hp of health)for(const route of ways)for(const mode of modes)for(const pause of waits){
   assert(['A','B','C','C0'].includes(mode)&&paths[route]&&[15,30].includes(fps)&&[34,72].includes(hp)&&phase>=0&&phase<78);
-  jobs.push({index:jobs.length,mode,route,phase,hp,fps,pause,dress:fieldDressing});
+  jobs.push({index:jobs.length,mode,route,phase,hp,fps,pause,dress:fieldDressing,pace:pacing});
  }
  const lanes=Math.min(jobs.length,+(pick(args,'workers')||8));assert(lanes>=1&&lanes<=24);
  const hash=release?sha(fs.readFileSync(file)):null;
@@ -251,7 +256,7 @@ async function run(){
  if(release)assert.equal(sha(fs.readFileSync(file)),hash,'build changed during matrix');
  const results=records.sort((a,b)=>a.index-b.index),summary=summarize(results);
  const report={version:'P4.1',plan:leftCut?'left':detour?'detour':'direct',artifact:release?path.basename(file):'sources.json',sha256:hash,gameSourceSha256:gameDigest,
-  setup:{seed,origin,target,phasesSeconds:phases,initialHp:health,rates,paths:nativePaths,controls:(fieldDressing?'Bandage once before departure. ':'No items. ')+'Maximum stick, 15 Hz steering, no shots, crouch through culvert. Player position and enemy state never injected. Native X,Z metres.',environment:'Real game loop and Three.js transforms via p3test. DOM, storage, sound, WebGL and frame scheduling are test doubles.'},summary,results};
+  setup:{seed,origin,target,phasesSeconds:phases,initialHp:health,rates,paths:nativePaths,controls:(fieldDressing?'Bandage once before departure. ':'No items. ')+(pacing?'Relax stick during wound warning':'Maximum stick')+', 15 Hz steering, no shots, crouch through culvert. Player position and enemy state never injected. Native X,Z metres.',environment:'Real game loop and Three.js transforms via p3test. DOM, storage, sound, WebGL and frame scheduling are test doubles.'},summary,results};
  fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n');
  console.log('Saved',path.relative(__dirname,out),summary.outcomes,'FPS splits',summary.divergentOutcomes.length+'/'+summary.fpsPairs);
  console.table(summary.lines.map(({outcomes,...r})=>({...r,won:outcomes.won||0,dead:outcomes.dead||0,captured:outcomes.captured||0})));

@@ -16,12 +16,14 @@ function endTriggerPointer(e){
    // A tap re-centres the view on the world point, never scores a hit by itself.
    const p=V(2*e.clientX/innerWidth-1,1-2*e.clientY/innerHeight,.5).unproject(camera).sub(camera.position).normalize();
    const at=sightTrace3(p,100).p;
-   const dx=at.x-player.x,dz=at.z-player.z;
+   if(tapInDrain412(at,c))return;
+   const pivot=shoulder412(sightHeight,rig.rot);
+   const dx=at.x-pivot.x,dz=at.z-pivot.z;
    const depth=Math.hypot(dx,dz);
    if(depth>.2){
     rig.targetRot=Math.atan2(-dx,-dz);
-    rig.targetPitch=sightPitch(Math.atan2(player.y+sightHeight-at.y,depth));
-    c.focusDepth=clamp(Math.hypot(depth,player.y+sightHeight-at.y),3,70)
+    rig.targetPitch=sightPitch(Math.atan2(pivot.y-at.y,depth));
+    c.focusDepth=clamp(Math.hypot(depth,pivot.y-at.y),3,70)
    }else{
     rig.targetRot=Math.atan2(-p.x,-p.z);
     rig.targetPitch=sightPitch(-Math.asin(p.y))
@@ -191,7 +193,7 @@ function initCombat(){
    else if(outsideStops.some(s=>s.id===id&&s.kind==='crate'))Object.assign(b.items,{pistolBox:1,rifleBox:1,scopeBox:1})
   }
  }
- restoreAmmo();prepBarrel();
+ restoreAmmo();initSignals413();prepBarrel();
  $('#toField').classList.add('fieldEntry');$('#toField').setAttribute('aria-label','进入靶场');
  $('#toField span').textContent='去靶场';
 }

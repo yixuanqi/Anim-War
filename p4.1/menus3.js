@@ -5,9 +5,31 @@ const isEmpty=s=>s?.kind==='sign35'?known35(s.id):!!s?.loot&&loadOf(contents(s))
 function say(str,dur=3.3){
  $('#message').textContent=str;$('#message').hidden=false;toastTime=dur
 }
+let bagResize415;
+function releaseBag415(){
+ bagResize415?.disconnect();bagResize415=null
+}
+function bagScroll415(){
+ const body=$('#paper article'),label=$('#bagScroll415');
+ if(!body?.focus||!label)return;
+ const update=()=>{
+  const limit=body.scrollHeight-body.clientHeight;
+  const hint=limit<2?'':body.scrollTop>=limit-1?'↑ 上方物品':'↓ 滚动看详情';
+  if(label.textContent!==hint)label.textContent=hint
+ };
+ body.tabIndex=-1;
+ body.setAttribute('aria-label','行军背包物品与身体状况');
+ body.focus({preventScroll:true});
+ body.onscroll=update;
+ if(typeof ResizeObserver!=='undefined'){
+  bagResize415=new ResizeObserver(update);bagResize415.observe(body)
+ }
+ update()
+}
 function panelClose(){
  if(isDead32())return;
  $('#album35').hidden=true;
+ releaseBag415();
  panel=null;document.body.classList.remove('looking');$('#shade').hidden=$('#paper').hidden=true;
  $('#paper').innerHTML='';still()
 }
@@ -18,6 +40,7 @@ function sheet(id,name,art,sub,body,setup){
  if(task)return;
  document.body.classList.remove('clean');
  awake();still();routePlan=null;
+ releaseBag415();
  panel=id;document.body.classList.add('looking');
  $('#message').hidden=true;
  const p=$('#paper');p.hidden=$('#shade').hidden=false;p.dataset.id=id;
@@ -32,8 +55,9 @@ function bagMenu(pick){
  const id=chosen,v=supplies[id],ammoKind=boxIds.indexOf(id);
  const stats=['hp','health','food','water','energy'].map(k=>'<div><small>'+statNames[k]+'</small><strong>'+roundStat(k)+(k==='hp'?'<small> / '+hpMax()+'</small>':'')+'</strong><i><b style="width:'+(k==='hp'?100*life.hp/hpMax():life[k])+'%;background:'+({hp:'#d95840',health:'#73a351',water:'#4ba0c0',energy:'#d49336',food:'#c67b42'})[k]+'"></b></i></div>').join('');
  const list=keys.map(k=>'<button class="itemTile '+(k===id?'picked':'')+'" data-key="'+k+'" aria-label="'+labelOf(k)+'">'+itemIcon(k)+'<b>'+getQty(k)+'</b><span>'+labelOf(k)+'</span></button>').join('');
- const slot=v?'<div id="desc">'+itemIcon(id)+'<div><h3>'+labelOf(id)+(cookbook[id]?hotFood34(id)?' · 热食':' · 已凉':'')+'</h3><p>'+v[1]+'</p><b>'+(yields(id)||'每件占 '+units(id)+' 格')+'</b></div></div><footer><button id="drop">丢弃一件</button>'+(ammoKind>=0?'<button class="primary" id="unbox">装入弹袋</button>':v[2]?'<button class="primary" id="consume">'+({eat:'吃掉',drink:'喝下',bandage:'包扎'})[v[3]]+'</button>':'')+'</footer>':'<p class="empty">行囊空空，去农舍找点吃的吧。</p>';
- sheet('bag','行军背包','bag','已用 '+loadOf()+' / '+capacity+' 格　·　时间暂停','<div id="stats">'+stats+'</div>'+comfortPanel34()+'<div id="pockets">'+list+'</div>'+slot,()=>{
+ const slot=v?'<div id="desc">'+itemIcon(id)+'<div><h3>'+labelOf(id)+(cookbook[id]?hotFood34(id)?' · 热食':' · 已凉':'')+'</h3><p>'+v[1]+'</p><b>'+(yields(id)||'每件占 '+units(id)+' 格')+'</b></div></div><footer><button id="drop">丢弃一件</button>'+(ammoKind>=0?'<button class="primary" id="unbox">装入弹袋</button>':v[2]?'<button class="primary" id="consume">'+({eat:'吃掉',drink:'喝下',bandage:'包扎'})[v[3]]+'</button>':'')+'</footer>':'<p class="empty">行囊空了。'+(ridge41.aid?.taken?'':'留意晒场的蓝色急救包。')+'</p>';
+ sheet('bag','行军背包','bag','已用 '+loadOf()+' / '+capacity+' 格 · 时间暂停<span id="bagScroll415"></span>','<div id="stats">'+stats+'</div><div id="pockets">'+list+'</div>'+slot+'<p class="injury41">'+woundInfo41().hint+' 健康会影响生命上限和持枪稳定性。</p>'+comfortPanel34(),()=>{
+  bagScroll415();
   document.querySelectorAll('.itemTile').forEach(b=>b.onclick=()=>bagMenu(b.dataset.key));
   if(!v)return;
   $('#drop').onclick=()=>{const b=$('#drop');b.textContent='确认丢弃';b.onclick=()=>{changeQty(id,-1);remember();bagMenu()}};
@@ -41,7 +65,7 @@ function bagMenu(pick){
    changeQty(id,-1);combat.rounds[ammoKind][1]+=gunBook[ammoKind].cap;remember();bagMenu();say(gunBook[ammoKind].name+'备弹 +'+gunBook[ammoKind].cap)
   };
   if(v[2])$('#consume').onclick=()=>{
-   if(!(hotFood34(id)&&body34().temp<36.9||id==='water'&&body34().temp>37.5)&&!Object.keys(v[2]).some(k=>life[k]<(k==='hp'?hpMax():100)-.05)){say('现在不需要用这件物品');return}
+   if(!(id==='bandage'&&life.bleeding)&&!(hotFood34(id)&&body34().temp<36.9||id==='water'&&body34().temp>37.5)&&!Object.keys(v[2]).some(k=>life[k]<(k==='hp'?hpMax():100)-.05)){say('现在不需要用这件物品');return}
    taskStart(v[3],v[3]==='bandage'?2.25:2.65,({eat:'吃',drink:'喝',bandage:'使用'})[v[3]]+v[0],null,id,()=>{
     eatOne(id);say(v[0]+'  ·  '+yields(id))
    })

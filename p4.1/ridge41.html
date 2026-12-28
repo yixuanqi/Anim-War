@@ -2,16 +2,19 @@
  <div id="mission41">
   <div class="place41"><span id="location41"></span><small id="time41"></small></div>
   <button id="hp41" title="打开背包"><svg viewBox="0 0 24 24"><path fill="#f87a57" d="M12 21C6 16 2 13 2 8A5.5 5.5 0 0 1 12 5 5.5 5.5 0 0 1 22 8C22 13 18 17 12 21Z"/></svg><b id="life41"></b><i><em id="bar41"></em></i><span id="condition41"></span></button>
+  <button id="vitals41" title="健康影响生命上限，打开背包查看"><span id="health41"></span><i><em id="well41"></em></i><span id="energy41"></span></button>
+  <div id="strain41" hidden></div>
   <div class="quick41"><button id="patch41"></button><button id="check41" title="地图与暂停 · M">地图</button></div>
  </div>
  <button id="bearing41" aria-label="查看蓝白旗方向"><svg viewBox="0 0 24 24" id="arrow41"><path d="m12 2 9 19-9-5-9 5z" fill="#92dbf0" stroke="#edfffb"/></svg><span id="distance41"></span></button>
  <div id="call41" hidden></div>
+ <button id="assist41" hidden></button>
 </div>
 <div id="intro41" class="cover41" hidden>
  <div class="titlecard41">
-  <div class="brand41"><svg viewBox="0 0 46 38"><path d="M6 35 10 3" stroke="#f2d78a" stroke-width="3"/><path fill="#8ee0e1" d="M10 4Q16 1 27 6T43 6L40 24Q32 27 23 22T8 22Z"/><path fill="#fff6d1" d="M9 10Q16 7 26 12T42 12L41 18Q33 21 24 16T8 16Z"/></svg>归 途<i></i><span>P4.1　白盒演练</span></div>
+  <div class="brand41"><svg viewBox="0 0 46 38"><path d="M6 35 10 3" stroke="#f2d78a" stroke-width="3"/><path fill="#8ee0e1" d="M10 4Q16 1 27 6T43 6L40 24Q32 27 23 22T8 22Z"/><path fill="#fff6d1" d="M9 10Q16 7 26 12T42 12L41 18Q33 21 24 16T8 16Z"/></svg>归 途<i></i><span>P4.1-D1.5　北坡演练</span></div>
   <h1>北坡封锁线</h1>
-  <p>穿过封锁线，抵达山脊后的蓝白旗。</p>
+  <p>穿过封锁线，抵达蓝白旗。红旗指示守军调防，北院有通信员求助。</p>
   <div class="select41" role="group" aria-label="选择演练版本">
     <button id="mode41A"><b>A</b>地形</button><button id="mode41B"><b>B</b>换岗</button><button id="mode41C"><b>C</b>火力</button>
   </div>
@@ -20,15 +23,15 @@
   <button class="go41" id="enter41">开始演练<span>→</span></button>
   <div class="options41"><button id="sound41">声音开</button><a href="https://yixuanqi.github.io/PhotoGallery/anim-war-p3/?v=3.5.3&amp;front=1" target="_blank" rel="noopener noreferrer">P3.5.3 旧北坡 ↗</a></div>
  </div>
- <div class="legend41"><span class="kb41">WASD 移动　 Shift 跑　 C 蹲起　 左键射击　 右键瞄准　 Alt 光标　 I 背包　 M 地图</span><span class="tap41">左侧移动　·　右侧划屏转向　·　点击枪械切换</span></div>
+ <div class="legend41"><span class="kb41">WASD 移动　 Shift 跑　 C 蹲起　 左键 / 空格射击　 右键瞄准　 F 救助或拾取　 I 背包　 M 地图</span><span class="tap41">左侧移动　·　右侧划屏转向　·　点击枪械切换</span></div>
 </div>
 <div id="review41" class="cover41" hidden>
  <div class="debrief41">
   <div id="map41"></div>
   <div class="meta41"><div class="brand41" id="modeName41"></div>
-   <h2 id="status41"></h2><div id="result41"></div>
+   <div class="heading415"><h2 id="status41"></h2><div id="shotKey415" hidden>空格射击 · 矮墙需绕行</div></div><div id="result41"></div>
    <div id="stats41"></div><div id="recent41"></div>
-   <p class="kb41">Shift 跑　C 蹲起　B 包扎　I 背包<br>1 / 2 / 3 切枪　R 换弹　V 收枪　Alt 光标</p>
+   <p class="kb41">Shift 跑　C 蹲起　B 包扎　F 救助或拾取　I 背包<br>1 / 2 / 3 切枪　R 换弹　V 收枪　Alt 光标</p>
    <div class="return41"><button id="resume41" class="go41">继续</button><button id="retry41">重新出发</button><button id="choose41">选版本</button></div>
   </div>
  </div>

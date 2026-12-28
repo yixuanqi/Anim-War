@@ -2,8 +2,8 @@
   "version": "P4.1",
   "plan": "direct",
   "artifact": "index.html",
-  "sha256": "8e9d89d1b196c00ab1c69a40d66c5d61d3e6a7d6db504fa7d7bf7e03560dfdfe",
-  "gameSourceSha256": "dcdfc858df6128f8e1eb07d975335479a3a1ebcec3fb76355d6627b540178381",
+  "sha256": "759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d",
+  "gameSourceSha256": "4007e6ab9348055c32dddbc38510dfd6684689aee0a18e2d3f65ebd3acf4ca14",
   "setup": {
     "seed": 123,
     "origin": [
@@ -197,7 +197,8 @@
   },
   "summary": {
     "outcomes": {
-      "won": 14
+      "dead": 4,
+      "won": 10
     },
     "lines": [
       {
@@ -205,13 +206,14 @@
         "route": "drain",
         "cases": 14,
         "outcomes": {
-          "won": 14
+          "dead": 4,
+          "won": 10
         },
         "crossed": 14,
-        "clean": 6,
-        "meanShots": 1.71,
-        "meanHitFrames": 0.86,
-        "meanAim": 5.98,
+        "clean": 0,
+        "meanShots": 1.57,
+        "meanHitFrames": 1.14,
+        "meanAim": 4.9,
         "meanClearTime": 93.37
       }
     ],
@@ -228,15 +230,17 @@
       "fps": 15,
       "pause": 0,
       "dress": false,
-      "status": "won",
-      "frames": 1221,
-      "seconds": 81.37,
-      "walked": 268.59,
+      "pace": false,
+      "status": "dead",
+      "frames": 937,
+      "seconds": 62.4,
+      "walked": 182.33,
       "end": [
-        -30.26,
-        -169.71
+        51.61,
+        -143.99
       ],
-      "hpLeft": 1.62,
+      "hpLeft": 0,
+      "bleeding": true,
       "rearWatch": {
         "t": 48.53,
         "wing": "drain",
@@ -248,7 +252,7 @@
       "cross": {
         "t": 37.13,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -259,7 +263,23 @@
           -99.2
         ]
       },
+      "confirmedAt": {
+        "t": 46.47,
+        "id": 9,
+        "p": [
+          59,
+          -100.54
+        ]
+      },
       "firstAim": {
+        "t": 49,
+        "id": 9,
+        "p": [
+          59.45,
+          -102.69
+        ]
+      },
+      "positiveAim": {
         "t": 49,
         "id": 9,
         "p": [
@@ -289,19 +309,17 @@
         "shooters": [
           9
         ],
-        "loss": 15
+        "loss": 15.01
       },
       "seenBy": [
-        9,
-        8
+        9
       ],
-      "visibleSeconds": 28.27,
-      "aimSeconds": 9.13,
+      "visibleSeconds": 16.6,
+      "aimSeconds": 5.4,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 3,
+      "shots": 2,
       "shotsByGuard": {
-        "8": 1,
         "9": 2
       },
       "hitFrames": 2,
@@ -315,7 +333,7 @@
           "shooters": [
             9
           ],
-          "loss": 15
+          "loss": 15.01
         },
         {
           "t": 53,
@@ -359,6 +377,7 @@
       "fps": 15,
       "pause": 4,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 1281,
       "seconds": 85.37,
@@ -367,19 +386,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 34,
+      "hpLeft": 10.25,
+      "bleeding": true,
       "rearWatch": {
         "t": 58.33,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 10.73,
-      "closest": 6.96,
+      "maxSeenSeconds": 23.2,
+      "closest": 8.39,
       "maxFrameMove": 0.3,
       "cross": {
         "t": 37.13,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -390,12 +410,28 @@
           -109.89
         ]
       },
+      "confirmedAt": {
+        "t": 56.33,
+        "id": 9,
+        "p": [
+          72.16,
+          -110.5
+        ]
+      },
       "firstAim": {
         "t": 56.33,
         "id": 9,
         "p": [
           72.16,
           -110.5
+        ]
+      },
+      "positiveAim": {
+        "t": 56.4,
+        "id": 9,
+        "p": [
+          72.42,
+          -110.66
         ]
       },
       "firstShot": {
@@ -411,13 +447,23 @@
         ],
         "distance": 8.39
       },
-      "firstHit": null,
+      "firstHit": {
+        "t": 68.87,
+        "p": [
+          40.93,
+          -146.84
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18.01
+      },
       "seenBy": [
         9,
         8
       ],
-      "visibleSeconds": 20.8,
-      "aimSeconds": 6.87,
+      "visibleSeconds": 23.2,
+      "aimSeconds": 5.67,
       "multiAimSeconds": 0,
       "maxAim": 1,
       "shots": 2,
@@ -425,8 +471,20 @@
         "8": 1,
         "9": 1
       },
-      "hitFrames": 0,
-      "hits": [],
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 68.87,
+          "p": [
+            40.93,
+            -146.84
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18.01
+        }
+      ],
       "otherAbruptLoss": [],
       "crouchSeconds": 30.87,
       "maxWet": 11.05,
@@ -517,6 +575,7 @@
       "fps": 15,
       "pause": 8,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 1341,
       "seconds": 89.37,
@@ -525,30 +584,99 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 34,
+      "hpLeft": 9.94,
+      "bleeding": true,
       "rearWatch": null,
-      "maxSeenSeconds": 0,
-      "closest": 13.44,
+      "maxSeenSeconds": 10.47,
+      "closest": 13.03,
       "maxFrameMove": 0.3,
       "cross": {
         "t": 37.13,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
-      "firstContact": null,
-      "firstAim": null,
-      "firstShot": null,
-      "firstHit": null,
-      "seenBy": [],
-      "visibleSeconds": 0,
-      "aimSeconds": 0,
+      "firstContact": {
+        "t": 79,
+        "id": 8,
+        "p": [
+          14.07,
+          -153.69
+        ]
+      },
+      "confirmedAt": {
+        "t": 79.67,
+        "id": 8,
+        "p": [
+          11.24,
+          -154.78
+        ]
+      },
+      "firstAim": {
+        "t": 79.73,
+        "id": 8,
+        "p": [
+          10.96,
+          -154.89
+        ]
+      },
+      "positiveAim": {
+        "t": 79.73,
+        "id": 8,
+        "p": [
+          10.96,
+          -154.89
+        ]
+      },
+      "firstShot": {
+        "t": 81.33,
+        "id": 8,
+        "p": [
+          4.16,
+          -157.49
+        ],
+        "from": [
+          -4.7,
+          -146.93
+        ],
+        "distance": 13.79
+      },
+      "firstHit": {
+        "t": 81.33,
+        "p": [
+          4.16,
+          -157.49
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18.01
+      },
+      "seenBy": [
+        8
+      ],
+      "visibleSeconds": 10.47,
+      "aimSeconds": 4,
       "multiAimSeconds": 0,
-      "maxAim": 0,
-      "shots": 0,
-      "shotsByGuard": {},
-      "hitFrames": 0,
-      "hits": [],
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 81.33,
+          "p": [
+            4.16,
+            -157.49
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18.01
+        }
+      ],
       "otherAbruptLoss": [],
       "crouchSeconds": 34.87,
       "maxWet": 12.45,
@@ -699,6 +827,7 @@
       "fps": 15,
       "pause": 12,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 1401,
       "seconds": 93.37,
@@ -707,19 +836,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 15.26,
+      "hpLeft": 27.64,
+      "bleeding": true,
       "rearWatch": {
         "t": 72.07,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 9.67,
-      "closest": 10.8,
+      "maxSeenSeconds": 11.6,
+      "closest": 13.44,
       "maxFrameMove": 0.3,
       "cross": {
         "t": 37.13,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -730,64 +860,44 @@
           -132.78
         ]
       },
-      "firstAim": {
-        "t": 82.13,
-        "id": 8,
+      "confirmedAt": {
+        "t": 70,
+        "id": 9,
         "p": [
-          17.75,
-          -152.28
+          69.1,
+          -134.25
         ]
       },
-      "firstShot": {
-        "t": 83.73,
+      "firstAim": {
+        "t": 76.4,
         "id": 8,
         "p": [
-          10.96,
-          -154.89
-        ],
-        "from": [
-          13.45,
-          -142.37
-        ],
-        "distance": 12.76
+          43.03,
+          -146.54
+        ]
       },
-      "firstHit": {
-        "t": 83.73,
+      "positiveAim": {
+        "t": 76.4,
+        "id": 8,
         "p": [
-          10.96,
-          -154.89
-        ],
-        "shooters": [
-          8
-        ],
-        "loss": 18
+          43.03,
+          -146.54
+        ]
       },
+      "firstShot": null,
+      "firstHit": null,
       "seenBy": [
         9,
         8
       ],
-      "visibleSeconds": 13.33,
-      "aimSeconds": 4.4,
+      "visibleSeconds": 16.73,
+      "aimSeconds": 0.47,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 1,
-      "shotsByGuard": {
-        "8": 1
-      },
-      "hitFrames": 1,
-      "hits": [
-        {
-          "t": 83.73,
-          "p": [
-            10.96,
-            -154.89
-          ],
-          "shooters": [
-            8
-          ],
-          "loss": 18
-        }
-      ],
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
       "otherAbruptLoss": [],
       "crouchSeconds": 38.87,
       "maxWet": 13.86,
@@ -998,6 +1108,7 @@
       "fps": 15,
       "pause": 16,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 1461,
       "seconds": 97.37,
@@ -1006,19 +1117,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 15.22,
+      "hpLeft": 9.33,
+      "bleeding": true,
       "rearWatch": {
         "t": 72.2,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 11.33,
-      "closest": 1.22,
+      "maxSeenSeconds": 21.73,
+      "closest": 13.44,
       "maxFrameMove": 0.3,
       "cross": {
         "t": 37.13,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -1029,6 +1141,14 @@
           -115.96
         ]
       },
+      "confirmedAt": {
+        "t": 70.2,
+        "id": 9,
+        "p": [
+          72.44,
+          -118.69
+        ]
+      },
       "firstAim": {
         "t": 70.33,
         "id": 9,
@@ -1037,36 +1157,44 @@
           -119.3
         ]
       },
+      "positiveAim": {
+        "t": 70.33,
+        "id": 9,
+        "p": [
+          72.42,
+          -119.3
+        ]
+      },
       "firstShot": {
-        "t": 87.2,
+        "t": 80.93,
         "id": 8,
         "p": [
-          13.22,
-          -154.02
+          40.63,
+          -146.88
         ],
         "from": [
-          11.62,
-          -153.33
+          22.73,
+          -132.01
         ],
-        "distance": 1.75
+        "distance": 23.28
       },
       "firstHit": {
-        "t": 87.2,
+        "t": 80.93,
         "p": [
-          13.22,
-          -154.02
+          40.63,
+          -146.88
         ],
         "shooters": [
           8
         ],
-        "loss": 18
+        "loss": 18.01
       },
       "seenBy": [
         9,
         8
       ],
-      "visibleSeconds": 19.6,
-      "aimSeconds": 5.53,
+      "visibleSeconds": 21.73,
+      "aimSeconds": 3.67,
       "multiAimSeconds": 0,
       "maxAim": 1,
       "shots": 1,
@@ -1076,15 +1204,15 @@
       "hitFrames": 1,
       "hits": [
         {
-          "t": 87.2,
+          "t": 80.93,
           "p": [
-            13.22,
-            -154.02
+            40.63,
+            -146.88
           ],
           "shooters": [
             8
           ],
-          "loss": 18
+          "loss": 18.01
         }
       ],
       "otherAbruptLoss": [],
@@ -1357,6 +1485,7 @@
       "fps": 15,
       "pause": 20,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 1521,
       "seconds": 101.37,
@@ -1365,19 +1494,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 34,
+      "hpLeft": 9.03,
+      "bleeding": true,
       "rearWatch": {
         "t": 73.47,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 11.33,
-      "closest": 6.97,
+      "maxSeenSeconds": 11.2,
+      "closest": 4.52,
       "maxFrameMove": 0.3,
       "cross": {
         "t": 37.13,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -1388,7 +1518,23 @@
           -106.79
         ]
       },
+      "confirmedAt": {
+        "t": 71.4,
+        "id": 9,
+        "p": [
+          68.51,
+          -108.34
+        ]
+      },
       "firstAim": {
+        "t": 72.27,
+        "id": 9,
+        "p": [
+          71.9,
+          -110.35
+        ]
+      },
+      "positiveAim": {
         "t": 72.27,
         "id": 9,
         "p": [
@@ -1409,22 +1555,44 @@
         ],
         "distance": 11.04
       },
-      "firstHit": null,
+      "firstHit": {
+        "t": 91.8,
+        "p": [
+          10.68,
+          -155
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18.01
+      },
       "seenBy": [
         9,
         8
       ],
-      "visibleSeconds": 22.53,
-      "aimSeconds": 7.2,
+      "visibleSeconds": 21.73,
+      "aimSeconds": 11.13,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 2,
+      "shots": 3,
       "shotsByGuard": {
-        "8": 1,
+        "8": 2,
         "9": 1
       },
-      "hitFrames": 0,
-      "hits": [],
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 91.8,
+          "p": [
+            10.68,
+            -155
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18.01
+        }
+      ],
       "otherAbruptLoss": [],
       "crouchSeconds": 46.87,
       "maxWet": 16.73,
@@ -1755,27 +1923,29 @@
       "fps": 15,
       "pause": 24,
       "dress": false,
-      "status": "won",
-      "frames": 1581,
-      "seconds": 105.37,
-      "walked": 268.58,
+      "pace": false,
+      "status": "dead",
+      "frames": 1187,
+      "seconds": 79.1,
+      "walked": 149.13,
       "end": [
-        -30.26,
-        -169.71
+        72.32,
+        -122.78
       ],
-      "hpLeft": 1.78,
+      "hpLeft": 0,
+      "bleeding": true,
       "rearWatch": {
         "t": 76.27,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 12.67,
+      "maxSeenSeconds": 5.67,
       "closest": 6.34,
       "maxFrameMove": 0.3,
       "cross": {
         "t": 37.13,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -1786,7 +1956,23 @@
           -104.01
         ]
       },
+      "confirmedAt": {
+        "t": 74.2,
+        "id": 9,
+        "p": [
+          63.82,
+          -105.56
+        ]
+      },
       "firstAim": {
+        "t": 75.07,
+        "id": 9,
+        "p": [
+          67.21,
+          -107.57
+        ]
+      },
+      "positiveAim": {
         "t": 75.07,
         "id": 9,
         "p": [
@@ -1816,19 +2002,17 @@
         "shooters": [
           9
         ],
-        "loss": 15
+        "loss": 15.01
       },
       "seenBy": [
-        9,
-        8
+        9
       ],
-      "visibleSeconds": 24.33,
-      "aimSeconds": 8.8,
+      "visibleSeconds": 5.67,
+      "aimSeconds": 4.13,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 3,
+      "shots": 2,
       "shotsByGuard": {
-        "8": 1,
         "9": 2
       },
       "hitFrames": 2,
@@ -1842,18 +2026,18 @@
           "shooters": [
             9
           ],
-          "loss": 15
+          "loss": 15.01
         },
         {
-          "t": 79.13,
+          "t": 79.1,
           "p": [
-            72.31,
-            -122.93
+            72.32,
+            -122.78
           ],
           "shooters": [
             9
           ],
-          "loss": 15.01
+          "loss": 13.73
         }
       ],
       "otherAbruptLoss": [],
@@ -2246,15 +2430,17 @@
       "fps": 30,
       "pause": 0,
       "dress": false,
-      "status": "won",
-      "frames": 2441,
-      "seconds": 81.37,
-      "walked": 268.61,
+      "pace": false,
+      "status": "dead",
+      "frames": 1873,
+      "seconds": 62.4,
+      "walked": 182.35,
       "end": [
-        -30.26,
-        -169.71
+        51.61,
+        -143.99
       ],
-      "hpLeft": 1.62,
+      "hpLeft": 0,
+      "bleeding": true,
       "rearWatch": {
         "t": 48.5,
         "wing": "drain",
@@ -2266,7 +2452,7 @@
       "cross": {
         "t": 37.1,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -2277,7 +2463,23 @@
           -99.17
         ]
       },
+      "confirmedAt": {
+        "t": 46.47,
+        "id": 9,
+        "p": [
+          59,
+          -100.54
+        ]
+      },
       "firstAim": {
+        "t": 48.97,
+        "id": 9,
+        "p": [
+          59.34,
+          -102.62
+        ]
+      },
+      "positiveAim": {
         "t": 48.97,
         "id": 9,
         "p": [
@@ -2310,16 +2512,14 @@
         "loss": 15
       },
       "seenBy": [
-        9,
-        8
+        9
       ],
-      "visibleSeconds": 28.27,
-      "aimSeconds": 9.2,
+      "visibleSeconds": 16.6,
+      "aimSeconds": 5.43,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 3,
+      "shots": 2,
       "shotsByGuard": {
-        "8": 1,
         "9": 2
       },
       "hitFrames": 2,
@@ -2377,6 +2577,7 @@
       "fps": 30,
       "pause": 4,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 2561,
       "seconds": 85.37,
@@ -2385,19 +2586,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 34,
+      "hpLeft": 10.25,
+      "bleeding": true,
       "rearWatch": {
         "t": 58.33,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 10.7,
-      "closest": 6.96,
+      "maxSeenSeconds": 23.2,
+      "closest": 8.39,
       "maxFrameMove": 0.15,
       "cross": {
         "t": 37.1,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -2408,12 +2610,28 @@
           -109.89
         ]
       },
+      "confirmedAt": {
+        "t": 56.3,
+        "id": 9,
+        "p": [
+          72.03,
+          -110.43
+        ]
+      },
       "firstAim": {
         "t": 56.3,
         "id": 9,
         "p": [
           72.03,
           -110.43
+        ]
+      },
+      "positiveAim": {
+        "t": 56.37,
+        "id": 9,
+        "p": [
+          72.29,
+          -110.58
         ]
       },
       "firstShot": {
@@ -2429,13 +2647,23 @@
         ],
         "distance": 8.39
       },
-      "firstHit": null,
+      "firstHit": {
+        "t": 68.87,
+        "p": [
+          40.93,
+          -146.84
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
       "seenBy": [
         9,
         8
       ],
-      "visibleSeconds": 20.77,
-      "aimSeconds": 6.9,
+      "visibleSeconds": 23.2,
+      "aimSeconds": 5.73,
       "multiAimSeconds": 0,
       "maxAim": 1,
       "shots": 2,
@@ -2443,8 +2671,20 @@
         "8": 1,
         "9": 1
       },
-      "hitFrames": 0,
-      "hits": [],
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 68.87,
+          "p": [
+            40.93,
+            -146.84
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
       "otherAbruptLoss": [],
       "crouchSeconds": 30.87,
       "maxWet": 11.06,
@@ -2535,6 +2775,7 @@
       "fps": 30,
       "pause": 8,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 2681,
       "seconds": 89.37,
@@ -2543,30 +2784,99 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 34,
+      "hpLeft": 9.94,
+      "bleeding": true,
       "rearWatch": null,
-      "maxSeenSeconds": 0,
-      "closest": 13.44,
+      "maxSeenSeconds": 10.4,
+      "closest": 13.03,
       "maxFrameMove": 0.15,
       "cross": {
         "t": 37.1,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
-      "firstContact": null,
-      "firstAim": null,
-      "firstShot": null,
-      "firstHit": null,
-      "seenBy": [],
-      "visibleSeconds": 0,
-      "aimSeconds": 0,
+      "firstContact": {
+        "t": 79,
+        "id": 8,
+        "p": [
+          14.07,
+          -153.69
+        ]
+      },
+      "confirmedAt": {
+        "t": 79.63,
+        "id": 8,
+        "p": [
+          11.38,
+          -154.72
+        ]
+      },
+      "firstAim": {
+        "t": 79.7,
+        "id": 8,
+        "p": [
+          11.1,
+          -154.83
+        ]
+      },
+      "positiveAim": {
+        "t": 79.7,
+        "id": 8,
+        "p": [
+          11.1,
+          -154.83
+        ]
+      },
+      "firstShot": {
+        "t": 81.33,
+        "id": 8,
+        "p": [
+          4.16,
+          -157.49
+        ],
+        "from": [
+          -4.7,
+          -146.93
+        ],
+        "distance": 13.79
+      },
+      "firstHit": {
+        "t": 81.33,
+        "p": [
+          4.16,
+          -157.49
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
+      "seenBy": [
+        8
+      ],
+      "visibleSeconds": 10.4,
+      "aimSeconds": 4,
       "multiAimSeconds": 0,
-      "maxAim": 0,
-      "shots": 0,
-      "shotsByGuard": {},
-      "hitFrames": 0,
-      "hits": [],
+      "maxAim": 1,
+      "shots": 1,
+      "shotsByGuard": {
+        "8": 1
+      },
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 81.33,
+          "p": [
+            4.16,
+            -157.49
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
       "otherAbruptLoss": [],
       "crouchSeconds": 34.87,
       "maxWet": 12.46,
@@ -2717,6 +3027,7 @@
       "fps": 30,
       "pause": 12,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 2801,
       "seconds": 93.37,
@@ -2725,19 +3036,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 15.26,
+      "hpLeft": 27.64,
+      "bleeding": true,
       "rearWatch": {
         "t": 72.03,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 9.63,
-      "closest": 10.8,
+      "maxSeenSeconds": 11.63,
+      "closest": 13.44,
       "maxFrameMove": 0.15,
       "cross": {
         "t": 37.1,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -2748,64 +3060,44 @@
           -132.78
         ]
       },
-      "firstAim": {
-        "t": 82.1,
-        "id": 8,
+      "confirmedAt": {
+        "t": 70,
+        "id": 9,
         "p": [
-          17.9,
-          -152.23
+          69.1,
+          -134.25
         ]
       },
-      "firstShot": {
-        "t": 83.73,
+      "firstAim": {
+        "t": 76.4,
         "id": 8,
         "p": [
-          10.96,
-          -154.89
-        ],
-        "from": [
-          13.45,
-          -142.37
-        ],
-        "distance": 12.76
+          43.03,
+          -146.54
+        ]
       },
-      "firstHit": {
-        "t": 83.73,
+      "positiveAim": {
+        "t": 76.4,
+        "id": 8,
         "p": [
-          10.96,
-          -154.89
-        ],
-        "shooters": [
-          8
-        ],
-        "loss": 18
+          43.03,
+          -146.54
+        ]
       },
+      "firstShot": null,
+      "firstHit": null,
       "seenBy": [
         9,
         8
       ],
-      "visibleSeconds": 13.27,
-      "aimSeconds": 4.4,
+      "visibleSeconds": 16.73,
+      "aimSeconds": 0.47,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 1,
-      "shotsByGuard": {
-        "8": 1
-      },
-      "hitFrames": 1,
-      "hits": [
-        {
-          "t": 83.73,
-          "p": [
-            10.96,
-            -154.89
-          ],
-          "shooters": [
-            8
-          ],
-          "loss": 18
-        }
-      ],
+      "shots": 0,
+      "shotsByGuard": {},
+      "hitFrames": 0,
+      "hits": [],
       "otherAbruptLoss": [],
       "crouchSeconds": 38.87,
       "maxWet": 13.87,
@@ -3016,6 +3308,7 @@
       "fps": 30,
       "pause": 16,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 2921,
       "seconds": 97.37,
@@ -3024,19 +3317,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 15.22,
+      "hpLeft": 9.33,
+      "bleeding": true,
       "rearWatch": {
         "t": 72.2,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 11.3,
-      "closest": 1.22,
+      "maxSeenSeconds": 21.73,
+      "closest": 13.44,
       "maxFrameMove": 0.15,
       "cross": {
         "t": 37.1,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -3047,6 +3341,14 @@
           -115.96
         ]
       },
+      "confirmedAt": {
+        "t": 70.17,
+        "id": 9,
+        "p": [
+          72.45,
+          -118.54
+        ]
+      },
       "firstAim": {
         "t": 70.33,
         "id": 9,
@@ -3055,24 +3357,32 @@
           -119.3
         ]
       },
+      "positiveAim": {
+        "t": 70.33,
+        "id": 9,
+        "p": [
+          72.42,
+          -119.3
+        ]
+      },
       "firstShot": {
-        "t": 87.17,
+        "t": 80.9,
         "id": 8,
         "p": [
-          13.37,
-          -153.97
+          40.78,
+          -146.86
         ],
         "from": [
-          11.62,
-          -153.33
+          22.73,
+          -132.01
         ],
-        "distance": 1.86
+        "distance": 23.38
       },
       "firstHit": {
-        "t": 87.17,
+        "t": 80.9,
         "p": [
-          13.37,
-          -153.97
+          40.78,
+          -146.86
         ],
         "shooters": [
           8
@@ -3083,8 +3393,8 @@
         9,
         8
       ],
-      "visibleSeconds": 19.53,
-      "aimSeconds": 5.2,
+      "visibleSeconds": 21.73,
+      "aimSeconds": 3.3,
       "multiAimSeconds": 0,
       "maxAim": 1,
       "shots": 1,
@@ -3094,10 +3404,10 @@
       "hitFrames": 1,
       "hits": [
         {
-          "t": 87.17,
+          "t": 80.9,
           "p": [
-            13.37,
-            -153.97
+            40.78,
+            -146.86
           ],
           "shooters": [
             8
@@ -3375,6 +3685,7 @@
       "fps": 30,
       "pause": 20,
       "dress": false,
+      "pace": false,
       "status": "won",
       "frames": 3041,
       "seconds": 101.37,
@@ -3383,19 +3694,20 @@
         -30.26,
         -169.71
       ],
-      "hpLeft": 34,
+      "hpLeft": 9.03,
+      "bleeding": true,
       "rearWatch": {
         "t": 73.43,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 11.3,
-      "closest": 6.97,
+      "maxSeenSeconds": 11.2,
+      "closest": 4.52,
       "maxFrameMove": 0.15,
       "cross": {
         "t": 37.1,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -3406,7 +3718,23 @@
           -106.79
         ]
       },
+      "confirmedAt": {
+        "t": 71.4,
+        "id": 9,
+        "p": [
+          68.51,
+          -108.34
+        ]
+      },
       "firstAim": {
+        "t": 72.27,
+        "id": 9,
+        "p": [
+          71.9,
+          -110.35
+        ]
+      },
+      "positiveAim": {
         "t": 72.27,
         "id": 9,
         "p": [
@@ -3427,22 +3755,44 @@
         ],
         "distance": 11.07
       },
-      "firstHit": null,
+      "firstHit": {
+        "t": 91.8,
+        "p": [
+          10.68,
+          -155
+        ],
+        "shooters": [
+          8
+        ],
+        "loss": 18
+      },
       "seenBy": [
         9,
         8
       ],
-      "visibleSeconds": 22.5,
-      "aimSeconds": 7.23,
+      "visibleSeconds": 21.7,
+      "aimSeconds": 11.17,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 2,
+      "shots": 3,
       "shotsByGuard": {
-        "8": 1,
+        "8": 2,
         "9": 1
       },
-      "hitFrames": 0,
-      "hits": [],
+      "hitFrames": 1,
+      "hits": [
+        {
+          "t": 91.8,
+          "p": [
+            10.68,
+            -155
+          ],
+          "shooters": [
+            8
+          ],
+          "loss": 18
+        }
+      ],
       "otherAbruptLoss": [],
       "crouchSeconds": 46.87,
       "maxWet": 16.74,
@@ -3773,27 +4123,29 @@
       "fps": 30,
       "pause": 24,
       "dress": false,
-      "status": "won",
-      "frames": 3161,
-      "seconds": 105.37,
-      "walked": 268.61,
+      "pace": false,
+      "status": "dead",
+      "frames": 2373,
+      "seconds": 79.1,
+      "walked": 149.15,
       "end": [
-        -30.26,
-        -169.71
+        72.32,
+        -122.78
       ],
-      "hpLeft": 1.78,
+      "hpLeft": 0,
+      "bleeding": true,
       "rearWatch": {
         "t": 76.23,
         "wing": "drain",
         "sender": 9
       },
-      "maxSeenSeconds": 12.67,
+      "maxSeenSeconds": 5.6,
       "closest": 6.34,
       "maxFrameMove": 0.15,
       "cross": {
         "t": 37.1,
         "x": 59,
-        "hp": 34,
+        "hp": 31.93,
         "low": true
       },
       "firstContact": {
@@ -3804,7 +4156,23 @@
           -104.01
         ]
       },
+      "confirmedAt": {
+        "t": 74.2,
+        "id": 9,
+        "p": [
+          63.82,
+          -105.56
+        ]
+      },
       "firstAim": {
+        "t": 75.07,
+        "id": 9,
+        "p": [
+          67.21,
+          -107.57
+        ]
+      },
+      "positiveAim": {
         "t": 75.07,
         "id": 9,
         "p": [
@@ -3837,16 +4205,14 @@
         "loss": 15
       },
       "seenBy": [
-        9,
-        8
+        9
       ],
-      "visibleSeconds": 24.3,
-      "aimSeconds": 8.8,
+      "visibleSeconds": 5.6,
+      "aimSeconds": 4.07,
       "multiAimSeconds": 0,
       "maxAim": 1,
-      "shots": 3,
+      "shots": 2,
       "shotsByGuard": {
-        "8": 1,
         "9": 2
       },
       "hitFrames": 2,
@@ -3871,7 +4237,7 @@
           "shooters": [
             9
           ],
-          "loss": 15
+          "loss": 13.73
         }
       ],
       "otherAbruptLoss": [],

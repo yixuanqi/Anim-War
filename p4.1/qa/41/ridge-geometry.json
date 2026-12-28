@@ -1,7 +1,7 @@
 {
   "version": "P4.1",
   "artifact": "release",
-  "gameSourceSha256": "dcdfc858df6128f8e1eb07d975335479a3a1ebcec3fb76355d6627b540178381",
+  "gameSourceSha256": "4007e6ab9348055c32dddbc38510dfd6684689aee0a18e2d3f65ebd3acf4ca14",
   "notes": "World X/Z metres. Static guard post, normal direction, angular limit and weapon range; checks actual 3D eye and estimated ready-muzzle lines against mesh triangles. No turning, weather, peer blocking or time. Gate widths measure available character centres. Not a hit probability.",
   "errors": [],
   "gateCut": {
@@ -38,8 +38,8 @@
     ]
   },
   "hardWalls": {
-    "count": 33,
-    "stoppedCentre": 33
+    "count": 34,
+    "stoppedCentre": 34
   },
   "lowCases": [
     {

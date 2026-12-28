@@ -44,14 +44,15 @@ function useCamera(dt,snap=false){
  // Pull the pivot down for close inspection, while keeping the standard
  // outdoor composition unchanged when drawing or holstering the weapon.
  const level=mix(1.99,sightHeight,sm(.72,1,rig.zoom))-(life.field31?.captive ? .58:0);
- const anchor=V(player.x,h+mix(level,1.48,q),player.z);
- const radius=mix(sightDistance(),portrait?6.35:5.61,q)*rig.zoom;
+ const anchor=shoulder412(mix(level,1.48,q),a);
+ let radius=mix(sightDistance(),portrait?6.35:5.61,q)*rig.zoom;
  const axis=V(sin(a)*cos(b),sin(b),cos(a)*cos(b));
+ radius=limitLens412(anchor,axis,radius);
  let wish=anchor.clone().addScaledVector(axis,radius);
  // Arc upward before a wall can force the camera inside the helmet.
- const space=inBarn32()?radius:radius*segmentObstruction(anchor,wish,cutBarn32());
+ const space=inBarn32()?radius:radius*segmentObstruction(anchor,wish,cutBarn32(),!dressing&&!snap&&!task&&rig.dist>=5.8);
  const arc=Math.min(5.23,radius*.95);
- const rise=space>=arc?0:Math.max(0,Math.acos(clamp((space-.07)/arc,.032,1))-b)*sm(arc,arc-.78,space);
+ const rise=insideLens412()>.05||space>=arc?0:Math.max(0,Math.acos(clamp((space-.07)/arc,.032,1))-b)*sm(arc,arc-.78,space);
  rig.rise=(!snap&&Number.isFinite(rig.rise)&&rig.rise>rise)?mix(rig.rise,rise,1-Math.exp(-dt*7)):rise;
  let available=space;
  if(rig.rise>.0001){
@@ -59,13 +60,13 @@ function useCamera(dt,snap=false){
   axis.set(sin(a)*cos(angle),sin(angle),cos(a)*cos(angle));
   anchor.y-=sm(.04,.79,rig.rise)*(.61-.46*q);
   wish=anchor.clone().addScaledVector(axis,radius);
-  available=radius*segmentObstruction(anchor,wish,cutBarn32());
+  available=radius*segmentObstruction(anchor,wish,cutBarn32(),!dressing&&!snap&&!task&&rig.dist>=5.8);
   if(available<3.46){
     // A glancing collision with a second wall or a trunk.
     const steep=Math.min(1.555,Math.acos(Math.max(.016,(available-.07)*cos(angle)/4.02)));
     axis.set(sin(a)*cos(steep),sin(steep),cos(a)*cos(steep));
     wish=anchor.clone().addScaledVector(axis,radius);
-    available=radius*segmentObstruction(anchor,wish,cutBarn32());
+    available=radius*segmentObstruction(anchor,wish,cutBarn32(),!dressing&&!snap&&!task&&rig.dist>=5.8);
   }
  }
  // Keep the shot below the eaves of low cottages and outside the canopy.
@@ -78,6 +79,7 @@ function useCamera(dt,snap=false){
  camera.projectionMatrix.elements[9]=bottomSheet?-Math.min(.30,176/innerHeight)*q:0;
  if(!bottomSheet)camera.projectionMatrix.elements[8]=-q*Math.min(.33,205/innerWidth);
  camera.updateMatrixWorld();
+ if(!dressing&&insideLens412()>.01)hero.visible=heroInFrame412(rig.dist,false,snap);
 }
 function wardrobeCamera(on){
  if(dressing===on)return;
@@ -95,10 +97,11 @@ function playerFrame(dt){
  if(!indoors()&&!combat.range)holdDrain35();
  const key=k=>+down.has(k);
  const engage=gunReady()&&!routePlan;
- if(!locked()){
-  const adjust=engage?(combat.aim?.53:1.03)/opticPower():1.94;
+ const looking=lookBandage415(),armedView=engage||looking&&params.carry;
+ if(!locked()||looking){
+  const adjust=armedView?(combat.aim?.53:1.03)/opticPower():1.94;
   rig.targetRot+=(key('ArrowLeft')-key('ArrowRight'))*dt*adjust;
-  if(engage)rig.targetPitch=sightPitch(rig.targetPitch+(key('ArrowDown')-key('ArrowUp'))*dt*adjust*.54)
+  if(armedView)rig.targetPitch=sightPitch(rig.targetPitch+(key('ArrowDown')-key('ArrowUp'))*dt*adjust*.54)
  }
  let x=key('KeyD')-key('KeyA')+input.mx,z=Math.max(key('KeyW'),engage?0:key('ArrowUp'))-Math.max(key('KeyS'),engage?0:key('ArrowDown'))+input.mz;
  const distance=Math.hypot(x,z);
@@ -124,12 +127,16 @@ function playerFrame(dt){
  const amt=ready?(combat.range?.93:.77):run?.74:0;
  pose(dt,{move:+walking,run:+run,armed:amt,low:+(params.crouch&&!dressing),aim:ready?Math.max(combat.zoom,combat.raisePose,combat.range?.89:.5):0,carry:canArm32()&&params.carry&&!indoors()&&!locked(),kit:(canArm32()||friendly35()&&!life.field31?.disarmed)&&!indoors()&&!locked(),step,turn,
  strafe:engage?x/Math.max(1,distance):0,forward:engage?z/Math.max(1,distance):1});
+ let pushing=false;
  if(!locked()&&motion.move>.015){
   const m=Math.min(path?gapTo(waypoint):10,motion.advance*clamp(1-.28*Math.abs(turn),.1,1)*(combat.aim?.65:1));
-  const [nx,nz]=walkable(player.x+m*(path||engage?sin(target):s),player.z+m*(path||engage?cos(target):c));
+  const [nx,nz]=avoidGuards41(avoidAlly41(...walkable(player.x+m*(path||engage?sin(target):s),player.z+m*(path||engage?cos(target):c))));
   const actual=Math.hypot(nx-player.x,nz-player.z);life.trek+=actual;
   if(path)routePlan.stuck=actual<.18*m?routePlan.stuck+dt:0;
-  if(Math.hypot(nx-player.x,nz-player.z)<m*.16)motion.move*=Math.exp(-dt*15);
+  if(actual<m*.16){
+   motion.move*=Math.exp(-dt*15);
+   pushing=walking&&!path&&actual<m*.05&&!combat.range&&!combat.aim&&!combat.zoom
+  }
   player.x=combat.range?clamp(nx,-2,2):nx;player.z=combat.range?clamp(nz,14.6,18.5):nz;
   if(path){
    if(gapTo(waypoint)<.055){routePlan.points.shift();if(!routePlan.points.length)finishRoute()}
@@ -137,6 +144,9 @@ function playerFrame(dt){
   }
   if(motion.move>.36&&Math.floor(motion.p*2)!==Math.floor(old*2))footfall(nx,nz);
  }
+ // Observe manual input only. A stationary player or a map route never
+ // produces a movement warning. Actual travel and step sounds stay unchanged.
+ ridge41.pushTime=pushing?Math.min(1,(ridge41.pushTime||0)+dt):0;
  const height=indoors()?0:floorAt(player.x,player.z);
  player.y=mix(player.y,height,1-Math.exp(-dt*32));
  hero.position.set(player.x,player.y,player.z);
@@ -145,7 +155,7 @@ const moves=new Map();let prevDistance=0;
 // Touch and the wardrobe turntable use captured pointer coordinates.
 // Gameplay mouse buttons are handled separately, including button chords.
 canvas.onpointerdown=e=>{
- if(guideUp){closeGuide();return}if(task||panel||!readied)return;
+ if(guideUp){closeGuide();return}if(panel||!readied||task&&(!lookBandage415()||moves.size))return;
  if(e.pointerType==='mouse'&&!dressing){pointer351.id=e.pointerId;return}
  if(e.pointerType!=='mouse')e.preventDefault();
  if(gunReady())rangePointerStart(e);
@@ -155,7 +165,7 @@ function zoomBy(f){if(indoors()&&!dressing){rig.wanted=clamp(rig.wanted*f,.72,1.
 canvas.onpointermove=e=>{
  const p=moves.get(e.pointerId);if(!p)return;
  const n=[e.clientX,e.clientY];moves.set(e.pointerId,n);
- if(gunReady()&&moves.size===1){panSight(e,n[0]-p[0],n[1]-p[1]);return}
+ if((gunReady()||lookBandage415()&&params.carry)&&moves.size===1){panSight(e,n[0]-p[0],n[1]-p[1]);return}
  if(moves.size===1){
    rig.targetRot-=(n[0]-p[0])*4.48/Math.max(510,Math.min(950,innerWidth));
    rig.targetPitch=clamp(rig.targetPitch+(n[1]-p[1])*.0042,indoors()&&!dressing?.24:-.187,indoors()&&!dressing?.92:1.095);

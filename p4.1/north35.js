@@ -23,6 +23,51 @@ function litNorth35(x,z){
  return sq(x-u)+sq(z-v)<sq(3.25)&&segmentObstruction(V(16,land(16,-106)+7,-106),V(x,floorAt(x,z)+1.2,z))>=1
 }
 const westTrail35=ridgeRoads41.west,mainTrail35=ridgeRoads41.road;
+// An abandoned field line crosses the return road, with loose coils by
+// the snag. Keep it on the terrain, not on the player's screen. The paint
+// must not consume the seeded foliage sequence or create cover.
+function lineToRelay415(){
+ const stroke=(points,width,c)=>{
+  pen.beginPath();pen.moveTo(...points[0]);
+  for(let i=1;i<points.length;i++)pen.lineTo(...points[i]);
+  pen.lineWidth=width;pen.strokeStyle=c;pen.stroke()
+ };
+ const wire=(points)=>{
+  stroke(points,.34,'#7d49294d');
+  stroke(points,.205,'#3f392e');
+  stroke(points,.07,'#918362')
+ };
+ pen.save();pen.lineCap='round';pen.lineJoin='round';
+ const run=[[-.7,-167.8],[-.7,-165.2],[.41,-162.66],[.57,-161.8],[.29,-160.2],[.04,-158.8],
+  [-.28,-158],[-.47,-156.2],[.2,-155],[1.04,-154.4],[1.44,-153.9],[1.43,-153.41],[1.02,-153.06],
+  [.38,-153.15],[.05,-153.56],[.05,-154.25],[.49,-154.65],[1.45,-154.55],[2.82,-153.65],[3.3,-152.68]];
+ const tail=[[3.5,-151.6],[3.67,-150.86],[3.14,-150.31],[.23,-148.73],[-.75,-147.36],[-1.64,-145.5],
+  [-2.01,-143.57],[-1.6,-141.5],[-1.67,-139.18],[-2.52,-136.11],[-2.38,-134.2],[-2.89,-133.39]];
+ // Scuffed drag marks in the steep grass, a heel pattern turning towards
+ // the operator. These are old prints, not a breadcrumb or a compass.
+ for(let i=0;i<19;i++){
+  const f=i/18,z=-149.8+14.7*f,x=3.1-5.86*Math.sqrt(f)+.19*cos(i*PI);
+  pen.save();pen.translate(x,z);pen.rotate((i<5?.57:.21)+cos(i*4)*.13);
+  pen.fillStyle=i%3===0?'#6d472966':'#774b2c4f';
+  pen.fillRect(-.16,-.23,.32,.29);pen.fillRect(-.14,.15,.28,.14);pen.restore()
+ }
+ wire(run);wire(tail);
+ for(const [x,z,s] of [[3.3,-152.68,1],[3.5,-151.6,-1]]){
+  stroke([[x,z],[x+.09*s,z+.27*s]],.105,'#c57735');
+  stroke([[x,z],[x-.23*s,z+.23*s]],.078,'#dda851')
+ }
+ // Scraps of the same signal cloth tied to the radio. The long strip is
+ // caught under a loose loop and lies flat across the track.
+ for(const [x,z,a,k] of [[1.36,-153.8,.25,1],[-1.68,-144.66,-.36,.64],[-2.53,-135.04,.52,.51]]){
+  pen.save();pen.translate(x,z);pen.rotate(a);pen.scale(k,k);
+  pen.beginPath();pen.moveTo(-.39,-.42);pen.lineTo(.28,-.56);pen.lineTo(.7,.86);
+  pen.lineTo(.82,2.18);pen.lineTo(.26,1.81);pen.lineTo(-.45,2.36);pen.lineTo(-.33,.64);pen.closePath();
+  pen.fillStyle='#2687a2';pen.fill();pen.strokeStyle='#584632';pen.lineWidth=.095;pen.stroke();
+  stroke([[-.16,-.3],[-.055,.7],[-.16,1.85]],.23,'#ffe5a5');
+  stroke([[-.42,.33],[.5,.15]],.16,'#443a2d');pen.restore()
+ }
+ pen.restore()
+}
 function buildRidge41(){
  const old=seed;seed=4101227;
  const post=fieldBox, bark=0x75442f,moss=0x708449,pine=0x935431,honey=0xd9974d,slate=0x455365,
@@ -70,7 +115,29 @@ function buildRidge41(){
  road(ridgeRoads41.drain.slice(7),2.73,'#dfae6c');
  road(mainTrail35,5.56,'#e7a45b',true);
  spot(59,-90,3.1,13.75,'#beaa68');spot(59,-90,2.12,12.1,'#739578');
- spot(-34,-171,8,6,'#d9a657');
+ spot(goal41.x,goal41.z,8,6,'#d9a657');
+ lineToRelay415();
+ // Paint the actual collection area onto the terrain, between the two
+ // posts. No meshes, collision, new randomness or screen-space overlays.
+ const paintRing=(radius,start,end,colour,width)=>{
+  pen.beginPath();pen.arc(goal41.x,goal41.z,radius,start,end);
+  pen.strokeStyle=colour;pen.lineWidth=width;pen.stroke()
+ };
+ pen.save();
+ const rim=rendezvousRadius415-.16;
+ for(let k=0;k<16;k++){
+  const from=k*TAU/16+.022,to=(k+1)*TAU/16-.022;
+  paintRing(rim,from,to,'#85582c',.42);
+  paintRing(rim,from,to,k%2?'#237595':'#fff5cf',.30)
+ }
+ // A pair of crossed canvas strips at the handoff point.
+ pen.translate(goal41.x,goal41.z);pen.rotate(PI/4);
+ for(let k=0;k<2;k++){
+  pen.fillStyle='#245d76';pen.fillRect(-1.44,-.29,2.88,.58);
+  pen.fillStyle='#ffefbb';pen.fillRect(-1.32,-.16,2.64,.32);
+  pen.rotate(PI/2)
+ }
+ pen.restore();
  // Hard cover can be recognised by its dark base stripe. Lighter sandbags
  // are low cover. Their physical top and the actual rounded mesh coincide.
  function sand(x,z,w,h=1.21){
@@ -117,7 +184,41 @@ function buildRidge41(){
  for(const [l,r] of ridgeFence41)paling(l,r);
  // Silhouettes vary by route. West is log stacks and a pine shelter,
  // centre is plaster and red oxide, east is limestone and teal sluices.
- function structure(x,z,w,d){
+ // Timbers left for the broken field line. The sign marks the western
+ // end, and the canvas wraps only the last few boards. Keep a flat,
+ // walkable shoulder on both long faces. No visual-only collision box.
+ function lineStock415(x,z,w,d){
+  const high=Math.max(...[-1,1].flatMap(s=>[-1,1].map(t=>land(x+s*w*.5,z+t*d*.5))));
+  const top=high+2.19,base=high-.65;
+  post(x,base+(top-base)*.5,z,w-.045,top-base-.05,d-.06,0x784630,.013);
+  const tones=[0xb67942,0xd3914d,0xba7641,0xd49758,0xb97744,0xb5733e,0xcf8b4d,0xb77140];
+  for(let i=0;i<8;i++){
+   const by=top-.18-.324*i;
+   post(x,by,z,w-.015,.304,d-.02,tones[i],.009);
+   for(const s of [-1,1])for(let j=0;j<3;j++){
+    const ex=x+s*(w*.5-.01),ez=z+d*(j-1)*.32;
+    post(ex,by,ez,.022,.27,d*.292,i%3===j?0xe6ac6a:0xd69a57,.006)
+   }
+  }
+  // A folded rain sheet, bound with two straps and buckles.
+  post(x+.38,top-.034,z,w-.78,.069,d,0x558a81,.009);
+  for(const s of [-1,1]){
+   const sz=z+s*d*.5;
+   post(x+.38,top-.26,sz,w-.78,.53,.047,0x57877f,.009);
+   post(x+.38,top-.46,sz+.025*s,w-.81,.047,.025,0x9bb49a,.004);
+   for(const k of [-1,1]){
+    const px=x+w*k*.334;
+    post(px,top-1.18,sz+.04*s,.102,2.37,.055,steel,.006);
+    post(px,top-.63,sz+.073*s,.143,.159,.035,0xdab47b,.005);
+    post(px,top-.63,sz+.095*s,.076,.067,.018,0x5e5141,0)
+   }
+  }
+  for(const k of [-1,1])post(x+w*k*.334,top,z,.108,.042,d+.14,steel,.005);
+  contact(x,z,w*.68,d*.78);
+  solid(x,z,w,d,0,top-land(x,z)+.02);blocks.at(-1).lid415=true
+ }
+ function structure(x,z,w,d,tag){
+  if(tag==='lineStock')return lineStock415(x,z,w,d);
   const y=land(x,z),wood=x< -18,canal=x>34,booth=x===16&&z===-106;
   const kind=booth?'booth':w===3?'wall':d>=6.95?'house':wood?'logs':canal?'stone':'crate';
   const h={wall:3.12,booth:4.5,house:4.4,logs:2.69,stone:2.8,crate:2.89}[kind];
@@ -162,6 +263,9 @@ function buildRidge41(){
    }
    post(x,top+ridgeH+.1,z,w+.76,.22,.41,roof,.012);
    if(!booth)post(x+w*.23,top+.87,z-d*.18,.87,2.65,.78,0xad7754,.015);
+   if((x===-28&&z===-136)||(x===52&&z===-133)){
+    signalRoofs413.push({x:x+(x<0?-.16:.36)*w,y:top+ridgeH+.2,z,wing:x<0?'road':'drain'})
+   }
    solid(x,z,w,d,0,top+ridgeH-y);
   }else{
    if(kind==='logs'){
@@ -190,19 +294,22 @@ function buildRidge41(){
     for(const r of [.25,.5,.75])post(x,high+r*h,z,w+.054,.055,d+.045,0xa67e4e,0)
    }
    post(x,top+.058,z,w+.12,.16,d+.12,kind==='wall'?rust:kind==='logs'?pine:kind==='crate'?honey:0xe7c298,.017);
-   solid(x,z,w,d,0,top+.14-y)
+   solid(x,z,w,d,0,top+.14-y);
+   // The lid is flat. Its painted upper face is at top + .138. Only the
+   // rear camera boom may pass above this lid with a closer clearance.
+   if(kind==='crate')blocks.at(-1).lid415=true
   }
   contact(x,z,w*.67,d*.72)
  }
  ridgeBlock41.forEach(a=>structure(...a));
- // The arch is clipped as a single piece when the camera follows a crouched rabbit.
+ // The arch stays visible. Camera clearance is resolved on its solid triangles.
  const bed=waterBed41,xWater=59;
  const water=new T.Mesh(new T.PlaneGeometry(3.76,22.8).rotateX(-PI/2),
   new T.MeshLambertMaterial({color:0x57bbc5,emissive:0x09333a,transparent:true,opacity:.87,depthWrite:false}));
  scene.add(water);water.position.set(xWater,bed+.136,-90);
  for(let i=0;i<48;i++){
   const x=xWater+rr(-1.78,1.78),z=rr(-101,-79),s=rr(.06,.26);
-  post(x,bed+.15,z,s*1.7,.017,.058,one([0x97d2b6,0x8ad6d9,0xdfffec]),0)
+  post(x,bed+.15,z,s*1.7,.017,.058,one([0x97d2b6,0x8ad6d9,0xdfffec]),0).userData.ripple412=true
  }
  for(const side of [-1,1]){
   for(let i=0;i<34;i++){
@@ -211,13 +318,19 @@ function buildRidge41(){
    for(const j of [-1,0,1])post(x,land(x,z)+.26,z,.05,rr(.48,.99),.06,one([0x819631,0x92ae42,0x548343]),0).rotation.z=j*.28
   }
   const x=59+side*3;
-  for(let i=0;i<4;i++)for(let row=0;row<8;row++)stoneBlock(x,bed+.21+row*.481,-95.25+i*1.5,2,.51,1.54,0);
+  for(let i=0;i<4;i++)for(let row=0;row<8;row++){
+   const block=stoneBlock(x,bed+.21+row*.481,-95.25+i*1.5,2,.51,1.54,0);
+   block.userData.intact415=true
+  }
   solid(x,-93,2,6,0,3.81);
-  for(const end of [-1,1])for(let k=0;k<6;k++)post(x,bed+1.2+.23*k,-93+end*3.14,.32,.23,.26,k%2?teal:cream,.009)
+  for(const end of [-1,1])for(let k=0;k<6;k++){
+   const marker=post(x,bed+1.2+.23*k,-93+end*3.14,.32,.23,.26,k%2?teal:cream,.009);
+   marker.userData.intact415=true
+  }
  }
  const top=new T.Group(),roof=group(world);
  function slab(x,y,z,w,h,d,c){
-  const m=env.mesh(top,new T.BoxGeometry(w,h,d),c,.018);m.position.set(x,y,z);return m
+  const m=env.mesh(top,new T.BoxGeometry(w,h,d),c,.018);m.position.set(x,y,z);m.userData.intact415=true;return m
  }
  slab(59,bed+2.94,-93,4.21,.64,6,0x8c806e);
  slab(59,bed+3.57,-93,4.26,.65,6.04,0xcfb692);
@@ -230,8 +343,9 @@ function buildRidge41(){
   slab(59,bed+4.66,-93+s*2.81,4.28,.15,.16,honey)
  }
  batch(top,roof);
- moving.push(()=>{roof.visible=!(Math.abs(player.x-59)<4.4&&Math.abs(player.z+93)<5||
-  Math.abs(camera.position.x-59)<3.4&&Math.abs(camera.position.z+93)<3.7)});
+ roof.updateMatrixWorld(true);
+ roof412=roof.children.filter(m=>m.isMesh&&!m.userData.ink);
+ for(const m of roof412)m.userData.cover412='bridge';
  // Semaphore arm stays off the road volume, so a lowered arm is never an
  // invisible collision or bullet shield. Motion, not just colour, signals shift.
  const arm=group(scene,7.77,land(7.77,-93)+3.16,-92.61);
@@ -260,7 +374,7 @@ function buildRidge41(){
   const f=group(scene,x,y+h-.14,z);
   for(let j=0;j<3;j++){
    const part=new T.Mesh(new T.BoxGeometry(4,.67,.063),new T.MeshLambertMaterial({color:[blue,cream,0x208ccc][j]}));
-   part.position.set(2,-.333-j*.665,0);f.add(part);
+   part.position.set(-2*s,-.333-j*.665,0);f.add(part);
   }
   moving.push(t=>{f.rotation.y=.1+.19*sin(t*1.74+s);f.rotation.z=.04*sin(t*3.15+s)});
   sand(-34+s*8.2,-173,5.85,1.15)
@@ -291,9 +405,10 @@ function buildRidge41(){
  }
  // Direction boards live on verge posts. The canvas lettering has no HUD or
  // save dependency. Solid posts and boards use the normal static world batch.
- function board(x,z,rows){
+ function board(x,z,rows,stockSign=false){
   const y=land(x,z);
   post(x,y+1.59,z,.24,3.71,.24,bark,.021);disc(x,z,.14,3.44);
+  if(stockSign)blocks.at(-1).stockSign415=true;
   contact(x,z,.75,.59);
   rows.forEach(([title,c],i)=>{
    const yy=y+3.01-i*.805;
@@ -315,8 +430,8 @@ function buildRidge41(){
  board(1.25,-30.9,[['↑  北 坡','#98432c'],['←  杉 林','#446337'],['东 沟  →','#26627a']]);
  board(-55.8,-42,[['↑  西 口','#446337']]);
  board(54.9,-66,[['低 涵 洞','#256579']]);
- board(-6.4,-141,[['↖  蓝 旗','#245f8b']]);
- board(34,-144,[['←  蓝 旗','#245f8b']]);
+ board(-6.4,-141,[['↖  西 旗','#245f8b']],true);
+ board(34,-144,[['←  西 旗','#245f8b']]);
  // A railway-style marker over the checkpoint stays legible over the bend.
  const towerY=land(16,-106)+4.7;
  for(let s of [-1,1]){

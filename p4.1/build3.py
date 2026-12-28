@@ -1,4 +1,4 @@
-"""Build P4.1-C using only checked-in sources and the Python standard library."""
+"""Build P4.1-D1.5 using only checked-in sources and the Python standard library."""
 import hashlib
 import json
 from pathlib import Path
@@ -28,6 +28,7 @@ PARTS = {
     '/*RETURN35*/': 'return35.css',
     '<!--RETURN35-->': 'return35.html',
     '/*RIDGE_CSS*/': 'ridge41.css',
+    '/*MAP414_CSS*/': 'map414.css',
     '<!--RIDGE_HUD-->': 'ridge41.html',
     '/*STUDIO351*/': 'studio351.css',
     '<!--STUDIO351-->': 'studio351.html',
@@ -62,7 +63,7 @@ def build():
     out = ROOT / 'dist' / 'index.html'
     out.parent.mkdir(exist_ok=True)
     out.write_bytes(html.encode('utf-8'))
-    (out.parent / 'ridge-build.json').write_text(json.dumps({'version':'P4.1-C','size':out.stat().st_size,'sha256':hashlib.sha256(out.read_bytes()).hexdigest()}),encoding='utf-8')
+    (out.parent / 'ridge-build.json').write_text(json.dumps({'version':'P4.1-D1.5','size':out.stat().st_size,'sha256':hashlib.sha256(out.read_bytes()).hexdigest()}),encoding='utf-8')
     (ROOT / 'testp3.cjs').write_bytes(game.encode('utf-8'))
     print(f'Built {out} ({out.stat().st_size} bytes, {len(scripts)} game scripts)')
 

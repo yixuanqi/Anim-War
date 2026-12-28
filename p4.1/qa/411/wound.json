@@ -1,0 +1,142 @@
+{
+  "sha256": "759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d",
+  "note": "Node RAF and DOM simulation at spawn, no GPU. Times in seconds. Start = HP, HP cap, health, energy, bleeding, bandages. All modes checked for both starts. C includes sprint with keyboard and stick, boundary collision, recovery, pauses, B, HUD and inventory dressings and retries. Fixtures inject one extra bandage for cap checks, then a fresh bleed and two supply states to check guidance.",
+  "results": [
+    {
+      "fps": 8,
+      "normal": {
+        "start": [
+          72,
+          88,
+          80,
+          91,
+          false,
+          1
+        ],
+        "hold": 4.707,
+        "sway": 0.00242968
+      },
+      "injured": {
+        "start": [
+          34,
+          73,
+          55,
+          65,
+          false,
+          1
+        ],
+        "hold": 4.005,
+        "sway": 0.00271678
+      },
+      "runMetres": 49.5051,
+      "warning": 6.125,
+      "bleed": 10.125,
+      "hpLostIn2s": 0.1528,
+      "bagHP": 55.7732,
+      "keyHP": 55.926,
+      "earlyHP": 56
+    },
+    {
+      "fps": 15,
+      "normal": {
+        "start": [
+          72,
+          88,
+          80,
+          91,
+          false,
+          1
+        ],
+        "hold": 4.707,
+        "sway": 0.00242968
+      },
+      "injured": {
+        "start": [
+          34,
+          73,
+          55,
+          65,
+          false,
+          1
+        ],
+        "hold": 4.005,
+        "sway": 0.00271678
+      },
+      "runMetres": 49.5074,
+      "warning": 6.0667,
+      "bleed": 10.0667,
+      "hpLostIn2s": 0.1528,
+      "bagHP": 55.7759,
+      "keyHP": 55.9287,
+      "earlyHP": 56
+    },
+    {
+      "fps": 30,
+      "normal": {
+        "start": [
+          72,
+          88,
+          80,
+          91,
+          false,
+          1
+        ],
+        "hold": 4.707,
+        "sway": 0.00242968
+      },
+      "injured": {
+        "start": [
+          34,
+          73,
+          55,
+          65,
+          false,
+          1
+        ],
+        "hold": 4.005,
+        "sway": 0.00271678
+      },
+      "runMetres": 49.5074,
+      "warning": 6.0667,
+      "bleed": 10.0667,
+      "hpLostIn2s": 0.1528,
+      "bagHP": 55.7759,
+      "keyHP": 55.9287,
+      "earlyHP": 56
+    },
+    {
+      "fps": 60,
+      "normal": {
+        "start": [
+          72,
+          88,
+          80,
+          91,
+          false,
+          1
+        ],
+        "hold": 4.707,
+        "sway": 0.00242968
+      },
+      "injured": {
+        "start": [
+          34,
+          73,
+          55,
+          65,
+          false,
+          1
+        ],
+        "hold": 4.005,
+        "sway": 0.00271678
+      },
+      "runMetres": 49.4888,
+      "warning": 6.0667,
+      "bleed": 10.0667,
+      "hpLostIn2s": 0.1528,
+      "bagHP": 55.7759,
+      "keyHP": 55.9274,
+      "earlyHP": 56
+    }
+  ]
+}

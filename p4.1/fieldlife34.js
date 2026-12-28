@@ -11,6 +11,12 @@ function iconSky34(k,h){
 }
 const nameSky34=(k,h)=>k==='sun'&&(h<5||h>=19.6)?'晴夜':k==='mist'&&h>10?'雾气':skyNames34[k];
 function advice34(){
+ if(ridge41.status==='play'){
+  if(body34().temp>=37.9)return '找掩体歇一下，背包里的水可以解渴。';
+  if(damp34()>=25)return '湿衣会带走热量，尽量沿干地走。';
+  if(weather34().mist>.38)return '雾里看不远，留意脚步和警哨。';
+  return '地图和背包暂停时间，包扎时岗哨仍会移动。'
+ }
  const w=weather34(),b=body34();
  if(b.temp>=37.9)return '慢下来，喝水或换薄衬衫。';
  if(b.temp<35.8)return '换干衣、靠近炉火，或喝热汤。';

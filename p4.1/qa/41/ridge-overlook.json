@@ -1,6 +1,6 @@
 {
-  "htmlSha256": "8e9d89d1b196c00ab1c69a40d66c5d61d3e6a7d6db504fa7d7bf7e03560dfdfe",
-  "gameSourceSha256": "dcdfc858df6128f8e1eb07d975335479a3a1ebcec3fb76355d6627b540178381",
+  "htmlSha256": "759c6acc888bbd527e834271e9503a8c0acea15e6920fb7bfa12bb6f75b6384d",
+  "gameSourceSha256": "4007e6ab9348055c32dddbc38510dfd6684689aee0a18e2d3f65ebd3acf4ca14",
   "mode": "C",
   "method": "Standing on the start side. Flood from spawn on 1m grid, midpoint checked, X +/-85 and Z -82..-23. Sample every 3m plus 1m intervals on two central rows. Only points outside all living guard weapon ranges count. Shoulder +1.13 to estimated raised barrel, eye +2.1 to head/torso, trace3 to displayed guard mesh (80m cull). W/N/E sectors. Examples use barrel-to-mesh distance.",
   "limits": "Six starting snapshots. Reachability means static collision only. Eye and muzzle proxies do not resolve reticle parallax or animation. Static sweep excludes pursuit, aim error and alert reactions. Unsampled locations can differ. BeyondEyes additionally excludes all nominal visual ranges, not adjusted for modifiers.",
