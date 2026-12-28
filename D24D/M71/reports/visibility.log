@@ -1,0 +1,47 @@
+78 mask pairs [] [
+  {
+    name: '阿穗 · 下坡返回',
+    version: 0,
+    visible: 22577,
+    ideal: 26294,
+    clipLoss: 0,
+    ratio: 0.8586369513957557,
+    angle: 3
+  },
+  {
+    name: '阿穗 · 下坡返回',
+    version: 1,
+    visible: 24492,
+    ideal: 27545,
+    clipLoss: 0,
+    ratio: 0.889163187511345,
+    angle: 3
+  },
+  {
+    name: '阿穗 · 向右横坡',
+    version: 0,
+    visible: 34059,
+    ideal: 35624,
+    clipLoss: 0,
+    ratio: 0.9560689422860993,
+    angle: 1
+  },
+  {
+    name: '阿穗 · 下坡返回',
+    version: 0,
+    visible: 39136,
+    ideal: 40556,
+    clipLoss: 0,
+    ratio: 0.9649866850774238,
+    angle: 2
+  },
+  {
+    name: '阿穗 · 向左横坡',
+    version: 0,
+    visible: 28605,
+    ideal: 29598,
+    clipLoss: 0,
+    ratio: 0.9664504358402595,
+    angle: 3
+  }
+]

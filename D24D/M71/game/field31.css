@@ -1,0 +1,84 @@
+/* The leather binocular badge tracks the closest active threat. */
+#encounter31,#markers31,#hurt31{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#encounter31{z-index:2}
+#hurt31{z-index:3;background:radial-gradient(ellipse at center,transparent 47%,#b2251159 80%,#b12511a8)}
+#alert31{--tone:#98b4ae;position:absolute;left:40%;top:var(--top);transform:translateX(-50%);padding:6px 16px 9px 9px;background:#fffae7f5;border:var(--rim);border-radius:22px;box-shadow:var(--lift);display:flex;align-items:center;gap:9px;color:#492c1c}
+#alert31 svg{width:36px;height:36px;background:var(--tone);border:1px solid #57352091;padding:2px;border-radius:50%;stroke:#43291e;stroke-width:2}
+#alert31 b,#alert31 small{display:block;white-space:nowrap}
+#alert31 b{font-size:16px;line-height:1.35}
+#alert31 small{font-size:12px;font-weight:650;color:#876046;margin-top:1px}
+#alert31[data-tone=red]{--tone:#e35530;background:#fff0d6}
+#alert31[data-tone=red] b{color:#b22f15}
+#alert31[data-tone=amber]{--tone:#ecaa34}
+#gauge31,#level31{display:block;height:5px;border-radius:4px}
+#gauge31{background:#e3c7a4;margin-top:4px}
+#level31{background:var(--tone);transition:width .1s linear}
+#markers31>div{position:absolute;transform:translate(-50%,-100%);display:grid;justify-items:center}
+.guard31 b{display:block;min-width:19px;height:21px;line-height:17px;text-align:center;font-weight:900;font-size:15px;border-radius:8px;background:#ffd26d;color:#542a1b;box-shadow:0 1px 1px #3823198c;border:1.5px solid #6e351c}
+.guard31[data-state=patrol] b{min-width:0;width:10px;height:10px;background:#536889;border:2px solid #fff7d9;border-radius:2px;transform:rotate(45deg);margin-bottom:4px}
+.guard31:is([data-state=aim],[data-state=chase]) b{background:#ca4028;color:#fff9db;border-color:#fff5d9}
+.guard31 i{width:36px;height:6px;border:1.5px solid #582816;border-radius:4px;margin-top:3px;background:linear-gradient(90deg,#ff8a55 var(--hp),#43281add var(--hp))}
+.case31{display:flex!important;align-items:center;gap:4px;white-space:nowrap;font-weight:750;font-size:12px;color:#432919;background:#ffe496;padding:2px 7px 3px 4px;border:1.5px solid #512d1d;border-radius:13px}
+.case31[hidden]{display:none!important}
+.case31 .itemArt{width:22px;height:22px}
+#impact31,#wound31{position:absolute;left:50%;top:40%;transform:translate(-50%,-100%);font-size:18px;padding:4px 13px;font-weight:850;border-radius:19px;background:#462717dd;color:#ffe794;text-shadow:0 1px #48250a}
+#wound31{color:white;background:#af371def}
+#impact31:not([hidden])+#wound31{top:calc(50% + 42px)}
+#encounter31 button{pointer-events:auto;position:absolute;left:50%;bottom:var(--base3);transform:translateX(-50%);border:var(--rim);background:#ffda72;box-shadow:var(--lift);border-radius:25px;padding:10px 15px;color:#51311f;white-space:nowrap}
+#encounter31 #giveup31{left:var(--edge);top:calc(var(--top) + 132px);bottom:auto;transform:none;padding:7px 13px;font-size:13px;background:#fff5d9}
+#paper[data-id=captured31] .row{padding:14px 4px}
+#paper[data-id=captured31] .row>b{border-radius:13px;background:#6c823f;color:#fffceb;padding:8px 12px;white-space:nowrap}
+@media(max-width:1320px){#alert31{left:34%}}
+@media(max-width:1160px),(max-height:570px){
+ #alert31{left:var(--edge);top:calc(var(--top) + 128px);transform:none;padding:5px 10px 7px 6px;border-radius:16px;gap:6px}
+ #alert31 svg{width:28px;height:28px}
+ #alert31 b{font-size:14px}#alert31 small{font-size:11px}
+ #encounter31 #giveup31{top:calc(var(--top) + 191px)}
+ #encounter31 button{font-size:13px}
+}
+@media(max-width:700px),(max-height:550px){
+ #alert31{top:calc(var(--top) + 96px);left:max(10px,env(safe-area-inset-left))}
+ #encounter31 #giveup31{top:calc(var(--top) + 154px);left:10px}
+ #alert31 b{font-size:13px}
+ #alert31 small{font-size:10px}
+ #impact31,#wound31{font-size:14px}
+}
+@media(orientation:portrait) and (max-width:850px){
+ #encounter31 button#pickup31{bottom:calc(var(--base3) + 173px)}
+ body:not(.armedPlay) #encounter31 button#pickup31{bottom:calc(var(--base3) + 65px)}
+ body:not(.armedPlay) #alert31{top:calc(var(--top) + 158px)}
+ body:not(.armedPlay) #encounter31 #giveup31{top:calc(var(--top) + 218px)}
+}
+@media(orientation:landscape) and (max-height:550px){
+ #alert31{left:36%;top:var(--top);transform:translateX(-50%);border-radius:14px;padding:3px 9px 5px}
+ #alert31 svg{display:none}
+ #alert31 small{display:none}
+ #alert31 b{font-size:12px}
+ #encounter31 button#pickup31{bottom:20%;left:67%}
+ #encounter31 #giveup31{top:calc(var(--top) + 91px);padding:5px 8px;font-size:11px}
+ #impact31,#wound31{top:35%;font-size:13px;padding:2px 8px}
+}
+@media(max-width:590px) and (orientation:landscape){#alert31{left:44%;top:calc(var(--top) + 42px)}}
+@media(orientation:portrait) and (max-width:570px){
+ body:not(.training) #tools #how3{display:none}
+ #alert31{max-width:165px}
+}
+
+@media(min-width:851px) and (max-width:1240px){
+ body:not(.training) #tools :is(#guide,#fold,#bagButton){width:42px;height:42px;padding:0}
+ body:not(.training) #tools :is(#guide,#fold,#bagButton) span{display:none}
+}
+@media(min-width:851px) and (max-width:1160px) and (min-height:551px){
+ #alert31{transform:translateX(-50%);top:var(--top);left:36%}
+ #encounter31 #giveup31{top:calc(var(--top) + 130px)}
+}
+@media(max-width:850px) and (min-height:551px){
+ body:not(.training) #tools #bagButton{padding:0}
+}
+@media(max-width:670px) and (orientation:portrait){
+ #alert31{left:10px}
+ body:not(.armedPlay) #alert31{top:calc(var(--top) + 158px)}
+ #encounter31 #giveup31{left:auto;right:10px;top:calc(var(--top) + 113px)}
+}
+#instruction3 .journeyKey31{display:none}
+body:not(.training) #instruction3 .journeyKey31{display:inline}

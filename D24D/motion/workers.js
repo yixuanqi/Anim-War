@@ -1,0 +1,115 @@
+// Only the render actor owns these transforms. Gameplay uses muzzleGuardSX and solidSX.
+function fitSegmentSX(node,start,end,radius){
+ const v=end.clone().sub(start);
+ node.position.lerpVectors(start,end,.5);
+ node.scale.y=(v.length()*.5+.085)/radius;
+ node.quaternion.setFromUnitVectors(Y,v.normalize())
+}
+function workerToolSX(a,e){
+ const enabled=useMotionFix&&motionPassSX.worker;
+ if(!enabled||!a.root.visible)actorTrailSX.delete(a);
+ if(!enabled&&a.loanHammerSX){
+  a.root.remove(a.loanHammerSX);
+  delete a.hammer;delete a.loanHammerSX
+ }
+ // An assigned hammer pose conveys the capability, including a replacement worker.
+ if(enabled&&!a.hammer&&e.pose==='hammer'){
+  a.loanHammerSX=a.hammer=hammerDutySX(a.root);
+  a.hammer.visible=false
+ }
+}
+function sameWorkerFrameSX(d,e,a,dt){
+ const old=actorTrailSX.get(a);
+ if(!old)return false;
+ const elapsed=d.sec-old.time;
+ if(old.d!==d||old.e!==e||elapsed<0||elapsed>Math.max(dt+1/30,.067)||dt>.2){
+  actorTrailSX.delete(a);
+  return false
+ }
+ // Resizing and paused redraws must not advance the original gait or smooth twice.
+ return dt===0&&elapsed===0&&old.pose===e.pose&&old.mode===e.mode&&old.hp===e.hp&&
+  old.riding===e.riding&&a.x===e.x&&a.z===e.z&&a.yaw===e.yaw&&old.flash===e.flash
+}
+function workerRifleSX(rifle,sockets,old,scale){
+ // Use the sentry model's two wrist offsets. Bring the stock up as a rigid body
+ // from the last hand line, including a direct switch from hammering to firing.
+ const grips=[V(-.026,-.058,0),V(.045,-.065,.363)];
+ const center=V().lerpVectors(...grips,.5),q=rifle.quaternion;
+ const mid=center.clone().applyQuaternion(q).add(rifle.position);
+ if(old){
+  const prev=V().lerpVectors(...old.hands,.5);
+  const span=grips[1].clone().sub(grips[0]),width=span.length();
+  const axis=old.hands[1].clone().sub(old.hands[0]);
+  const reserve=Math.abs(axis.length()-width)*.5;
+  const start=old.rifle?.clone()||new T.Quaternion()
+   .setFromUnitVectors(span.normalize().applyQuaternion(q),axis.normalize()).multiply(q);
+  const distance=prev.distanceTo(mid)+width*.5*start.angleTo(q);
+  // Leave room for the shoulder reach projection below during rapid reversals.
+  const u=clamp((.135*scale-reserve)/Math.max(distance,1e-7),0,1);
+  mid.lerp(prev,1-u);q.copy(start.slerp(q,u))
+ }
+ rifle.position.copy(mid).sub(center.applyQuaternion(q));
+ const centers=grips.map((g,i)=>sockets[i].clone().sub(g.applyQuaternion(q)));
+ // Intersect the two arms' reach spheres by alternating projections.
+ for(let pass=0;pass<8;pass++){
+  if(centers.every(c=>c.distanceToSquared(rifle.position)<=.644**2))break;
+  for(const c of centers)chasePointSX(rifle.position,c,.644)
+ }
+ return grips.map(g=>g.add(rifle.position))
+}
+function finishWorkerSX(d,e,a,dt){
+ const old=actorTrailSX.get(a),scale=clamp(30*dt,0,2);
+ const patient=e.id==='patient',dead=e.hp<=0,armed=a.rifle.visible&&!dead;
+ const {quaternion:rot,position:pos}=a.body;
+ if(e.role==='patient'&&dead&&old?.dead){
+  pos.copy(old.pos);rot.copy(old.rot);a.head.quaternion.copy(old.head)
+ }else if(old&&dt>0){
+  // A rigid stock couples the wrists. Limit how fast both sockets can chase it.
+  chasePointSX(pos,old.pos,(armed?.052:.078)*scale);
+  rot.copy(old.rot.clone().rotateTowards(rot,(armed?.086:.129)*scale));
+  a.head.quaternion.copy(old.head.clone().rotateTowards(a.head.quaternion,.178*scale))
+ }
+ const local=v=>v.applyQuaternion(rot).add(pos);
+ const cs=cos(e.yaw),sn=sin(e.yaw);
+ const floor=v=>(typeof D24BANK!=='undefined'&&D24BANK?riverFloor24(e):heightSX)(e.x+v.x*cs+v.z*sn,e.z+v.z*cs-v.x*sn)-a.root.position.y;
+ if(!patient&&!e.riding){
+  const skull=local(a.head.position.clone());
+  pos.y+=Math.max(0,floor(skull)+.525-skull.y)
+ }
+ const mem={d,e,time:d.sec,pose:e.pose,mode:e.mode,hp:e.hp,riding:e.riding,flash:e.flash,
+  dead,pos:pos.clone(),rot:rot.clone(),head:a.head.quaternion.clone(),hands:[]};
+ const sockets=a.arms.map(({s})=>local(V(s*.346,.565,0)));
+ a.rifle.visible=armed;
+ const wrists=armed?workerRifleSX(a.rifle,sockets,dt>0?old:null,scale):null;
+ if(wrists)mem.rifle=a.rifle.quaternion.clone();
+ for(const [i,arm] of a.arms.entries()){
+  const {upper,fore,s,paw}=arm,joint=sockets[i],hand=paw.position;
+  paw.visible=!wrists;
+  if(wrists)hand.copy(wrists[i]);
+  else{
+   // The armed relief worker holds 15 mm farther in on each handle. This
+   // leaves enough reach to switch directly to the narrower stock at 60 Hz.
+   if(e.role==='guard'&&e.pose==='bear')hand.x=s*.287;
+   if(dead&&!patient)hand.copy(local(V(s*.29,.106,.277)));
+   if(old&&dt>0)chasePointSX(hand,old.hands[i],.171*scale);
+   chasePointSX(hand,joint,.647)
+  }
+  mem.hands.push(hand.clone());
+  const elbow=bend(joint,hand,V(s*.66,-1,-.36),.325);
+  fitSegmentSX(upper,joint,elbow,.253);fitSegmentSX(fore,elbow,hand,.218);
+  const shoe=arm.bootSX,leg=arm.thighSX;
+  if(!patient&&!e.riding&&!dead){
+   let raise=0;
+   for(const x of [-.115,.115])for(const z of [-.135,.25]){
+    const v=V(x,.016,z).applyQuaternion(shoe.quaternion).add(shoe.position);
+    raise=Math.max(raise,floor(v)-v.y)
+   }
+   shoe.position.y+=raise
+  }
+  fitSegmentSX(leg,local(V(s*.156,.014,0)),V(0,.333,-.028).applyQuaternion(shoe.quaternion).add(shoe.position),.247)
+ }
+ for(const prop of [a.hammer,a.cup,a.stamp])if(prop?.visible)prop.position.copy(mem.hands[1]);
+ if(a.book?.visible)a.book.position.copy(mem.hands[0]).add(V(.268,-.014,.05));
+ if(a.bag?.visible)a.bag.position.lerpVectors(...mem.hands,.5).add(V(0,.023,.067));
+ actorTrailSX.set(a,mem)
+}
