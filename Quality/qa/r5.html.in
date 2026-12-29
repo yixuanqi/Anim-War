@@ -1,0 +1,105 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>归途 · R5 验收与复现</title>
+<style>
+:root{--ink:#1b312b;--mut:#50645b;--paper:#f5f2e9;--warm:#ecca8a;--line:#cdd2c6;--green:#1d604d;--deep:#112e28}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.72 "Microsoft YaHei UI","PingFang SC",sans-serif}main,header>div,nav>div,footer{width:min(1260px,93vw);margin:auto}
+button,a,input,select{font:inherit}a{color:var(--green);text-underline-offset:4px}button,select{cursor:pointer;color:inherit;background:transparent;padding:8px 13px;border-radius:5px;border:1px solid var(--line)}button:hover,select:hover{background:#e9e5d8}button:focus-visible,a:focus-visible{outline:3px solid #d49125;outline-offset:3px}
+header{background:var(--deep);color:#fbf6e5;border-top:5px solid var(--warm)}header>div,.row,.actions,.keys{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header>div{padding:26px 0 28px;justify-content:space-between}.title{letter-spacing:.08em;font:700 29px/1.4 "STKaiti","KaiTi","SimSun",serif}.brand{font-size:13px;color:var(--warm);letter-spacing:.15em}.major{color:#152d26;background:var(--warm);border:0;font-weight:bold;text-decoration:none;padding:11px 20px;border-radius:4px}.major:hover{background:#f9dfaf}nav{border-bottom:1px solid var(--line);margin-bottom:24px}nav>div{display:flex;gap:26px;overflow:auto}nav button{border:0;border-radius:0;border-bottom:3px solid transparent;white-space:nowrap;padding:14px 4px 12px}nav button.on{border-color:var(--green);font-weight:bold}main{min-height:64vh}h1,h2,h3,p,figure{margin:0}h1{font:700 clamp(23px,2.35vw,34px)/1.45 "SimSun",serif}h2{font:700 24px/1.6 "SimSun",serif;margin:22px 0 9px}h3{font-size:16px}p{margin:.45em 0;color:var(--mut)}small,.tiny{font-size:12px;color:var(--mut)}.tag{font:600 12px/1.65 Consolas,sans-serif;letter-spacing:.07em;color:var(--green)}.grid{display:grid;grid-template-columns:216px minmax(0,1fr);gap:32px}.side{max-height:calc(100vh - 65px);overflow-y:auto;display:flex;flex-direction:column;gap:2px;align-self:start}.side button{font-size:14px;text-align:left;border:none;padding:8px 10px;white-space:nowrap}.side span{font:12px Consolas;margin-right:12px;color:#787563}.side .on,.actions .on{background:var(--green);color:#fffefa}.side .on span{color:var(--warm)}.side small{margin:4px 10px 9px}.side small:not(:first-child){margin-top:18px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:17px 0 10px}.duo>*{min-width:0}figure video,figure img,.scene{width:100%;display:block;object-fit:contain;border-radius:4px;background:#162621;max-height:510px}.vertical img{height:min(53vh,510px);background:#e5e5da}figcaption{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 7px;font-weight:bold;font-size:14px}figcaption a{font-weight:normal;font-size:12px}.actions{gap:8px;margin:10px 0 12px}.actions button,.actions select{font-size:13px;padding:5px 11px}.actions input{min-width:90px;flex:1}input{accent-color:var(--green)}
+.bar{border-top:1px solid var(--line);padding-top:12px;margin-top:14px}.context{border-left:3px solid #c6a96a;padding-left:16px;margin-top:16px;color:#354d42}.numbers{display:flex;gap:18px;flex-wrap:wrap;margin:18px 0 26px}.numbers div{flex:1;min-width:150px;border-top:2px solid #8a9d8d;padding-top:9px}.numbers b{display:block;font:normal 31px/1.35 Georgia,"SimSun";color:var(--ink)}.numbers small{display:block}.offset{margin-left:auto}.data{overflow:auto;margin:13px 0}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}th{background:#e8e9dc;white-space:nowrap}td:first-child{font-weight:bold;white-space:nowrap}td button{padding:3px 9px;white-space:nowrap}audio{width:100%}.ok{color:var(--green);font-weight:bold}.log{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(210px,1fr);gap:22px}.log section{padding-left:18px;border-left:1px solid var(--line)}.note{border-radius:4px;background:#e7e8dc;padding:12px 16px;margin:12px 0}.note b{color:var(--green)}code{overflow-wrap:anywhere;font:13px/1.55 Consolas,monospace}summary{cursor:pointer;color:var(--green)}details{margin:13px 0}footer{display:flex;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:34px;padding:18px 0 34px;font-size:13px}.dim{color:var(--mut)}
+@media(max-width:840px){.grid,.log{grid-template-columns:1fr;gap:14px}.side{flex-direction:row;overflow:auto;flex-wrap:nowrap;max-width:93vw}.side small{display:none}.side button{border:1px solid var(--line);margin-right:5px}.log section{border:0;padding:0}.title{font-size:24px}nav>div{gap:17px}.numbers div{min-width:128px}.numbers b{font-size:24px}}
+@media(max-width:590px){.duo{grid-template-columns:1fr}.duo.vertical{grid-template-columns:1fr 1fr;gap:8px}.vertical img{height:42vh}.brand{letter-spacing:.06em}.major{padding:6px 13px}header>div{padding:15px 0}.actions{gap:5px}.actions input{flex-basis:100%}.actions button{padding:6px 9px}th,td{padding:7px;min-width:80px}.metrics td:last-child{min-width:180px}.data{font-size:13px}}
+.covers,.split,.results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.split,.results{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 42px}.covers button{text-align:left;overflow:hidden;padding:0 0 12px;background:#fbfaf5}.covers strong,.covers small{display:block;margin:4px 17px}.covers strong{font-size:18px}.covers img,.covers video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:12px;background:#233e36}.split{margin-bottom:26px}.split button{margin-top:8px}.warn{color:#a13a1a}.chart{margin:18px 0;background:#fbfaf5;padding:10px 16px;border:1px solid var(--line)}#trace svg{width:100%;display:block}.results section,.split section{min-width:0}.chart p{font-size:14px;font-variant-numeric:tabular-nums}.covers button:hover{border-color:#38685a}.side button{flex-shrink:0}td:first-child{white-space:normal}.brand{line-height:1.75}#action{overflow-wrap:anywhere}
+@media(max-width:860px){.results,.split{grid-template-columns:1fr}.covers{gap:10px}.covers small,.covers strong{margin:4px 10px}.chart{padding:8px}}
+@media(max-width:550px){.covers{grid-template-columns:1fr}.covers button{display:grid;grid-template-columns:42% 1fr;padding:0;align-items:center}.covers img,.covers video{grid-row:1/3;margin:0}.covers strong{font-size:16px;align-self:end}.covers small{align-self:start}.numbers{gap:10px}.numbers b{font-size:21px}td:first-child{white-space:nowrap}.results .metrics td:last-child{min-width:60px}}
+@media(max-width:590px){
+ main h1{font-size:clamp(19px,5.8vw,23px);line-height:1.45;text-wrap:balance}
+ .brand{font-size:11px;letter-spacing:.025em}
+ nav>div{display:grid;grid-template-columns:repeat(3,1fr);gap:0 6px}
+ nav button{padding:8px 1px;font-size:13px}
+}
+</style>
+<header><div><div><div class="brand">双溪河的第一夜　 /　 D24R　·　GAME CHECKER 1.1.0　·　2026.12.29</div><div class="title">归途　R5 验收与复现</div></div><div class="row"><span style="color:#e3ead8">W 对照　→　R 候选</span><a class="major" href="docs/R5.md">验收记录　↗</a></div></div></header>
+<nav><div id="nav"></div></nav><main></main>
+<footer><a href="REPORT.md">统一报告</a><a href="DEFECTS.csv">缺陷表</a><a href="PLAYTEST.md">试玩记录</a><a href="docs/R1.md">首次复现</a><a href="docs/R5.md">最终验收</a><a href="Q0.json">历史汇总 1.0.0</a><a href="R5.json">最终汇总</a><a href="../D24R/review/README.md">试玩说明</a><span class="offset dim">本地复核　·　未部署</span></footer>
+<script>
+const D=__PAYLOAD__;
+const main=document.querySelector('main'),nav=document.querySelector('#nav');
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const btn=(s,c,act=false)=>'<button class="'+(act?'on':'')+'" onclick="'+c+'">'+esc(s)+'</button>';
+const link=(p,t)=>'<a href="'+esc(p)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';
+const table=(heads,rows)=>'<div class="data"><table class="metrics"><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const stats=a=>'<div class="numbers">'+a.map(([k,v])=>'<div><small>'+esc(k)+'</small><b>'+esc(v)+'</b></div>').join('')+'</div>';
+let sub=0,idx=0,person=0,chapter=0,step=0,videos=[],raf;
+const items=['画面与录像','缺陷清单','盲玩记录','自动化与性能','边界与建议','验收概览'];
+function stop(){cancelAnimationFrame(raf);for(const v of videos)v.pause();videos=[]}
+function go(n,i=idx){stop();sub=n;idx=i;nav.innerHTML=[5,0,1,2,3,4].map(j=>btn(items[j],'go('+j+')',j===n)).join('');[gallery,issues,guests,tests,limits,overview][n]();window.scrollTo(0,0)}
+function gallery(){
+ const r=D.gallery[idx];
+ let list='<small>镜头与移动</small>';D.gallery.forEach((e,j)=>{if(e.group)list+='<small>'+e.group+'</small>';list+='<button class="'+(j===idx?'on':'')+'" onclick="go(0,'+j+')"><span>'+e.id+'</span>'+e.short+'</button>'});
+ main.innerHTML='<div class="grid"><aside class="side">'+list+'</aside><article><div class="tag">'+r.id+'　 /　 '+r.kind+'</div><h1>'+r.title+'</h1><p>'+r.text+'</p><div class="duo '+(r.vertical?'vertical':'')+'">'+r.files.map((p,j)=>'<figure><figcaption>'+esc(r.labels?.[j]||['A　修复前 W','B　修复后 R'][j])+' '+link(p,'原件 ↗')+'</figcaption>'+(p.endsWith('.mp4')?'<video muted playsinline preload="auto" src="'+p+'"></video>':p.endsWith('.wav')?'<audio controls src="'+p+'"></audio>':'<a target="_blank" href="'+p+'"><img alt="'+esc(r.short)+'" src="'+p+'"></a>')+'</figure>').join('')+'</div><div id="controls"></div>'+(r.rows?table(r.cols,r.rows):'')+'<div class="context">'+r.detail+'</div><div class="bar keys">'+r.refs.map(a=>link(...a)).join('')+'</div></article></div>';
+ const active=main.querySelector('.side .on');if(active){const scroller=active.parentNode;scroller.scrollTop=Math.max(0,active.offsetTop-scroller.offsetTop-scroller.clientHeight*.45);scroller.scrollLeft=Math.max(0,active.offsetLeft-scroller.offsetLeft-scroller.clientWidth*.45)}
+ videos=[...main.querySelectorAll('video')];if(!videos.length)return;
+ const controls=document.querySelector('#controls'),max=r.frames-1,hz=r.hz;
+ controls.innerHTML='<div class="actions">'+btn('同步播放','playPair()')+btn('前一帧','seek(-1)')+btn('后一帧','seek(1)')+'<input aria-label="逐帧查看" type="range" min="0" max="'+max+'" value="0" oninput="seek(0,+this.value)"><output>0 / '+max+'</output></div>';
+ const slider=controls.querySelector('input'),out=controls.querySelector('output'),play=controls.querySelector('button');
+ const update=n=>{slider.value=n;out.textContent=n+' / '+max};
+ const pause=()=>{cancelAnimationFrame(raf);videos.forEach(v=>v.pause());play.textContent='同步播放'};
+ window.seek=(d,v=+slider.value+d)=>{pause();v=Math.max(0,Math.min(max,v));videos.forEach(t=>t.currentTime=(v+.1)/hz);update(v)};
+ window.playPair=async()=>{if(videos.some(v=>!v.paused))return pause();if(+slider.value>=max)seek(0,0);const now=videos.slice();try{await Promise.all(now.map(t=>t.play()))}catch{pause();return}if(now[0]!==videos[0])return;play.textContent='暂停';const tick=()=>{const a=videos[0],b=videos[1];if(!a||!b)return;if(a.ended||b.ended){seek(0,max);return}if(Math.abs(a.currentTime-b.currentTime)>.06)b.currentTime=a.currentTime;update(Math.min(max,Math.floor(a.currentTime*hz)));raf=requestAnimationFrame(tick)};tick()};
+}
+function issues(){
+ main.innerHTML='<h1>已登记问题与新发现</h1><p>原 13 项均通过原输入回归。AW16 来自延长试玩中看见的车厢悬空。AW15 记录了午夜天空与地面光照的差异。AW14 位于浏览器文档标题，独立于游戏内菜单和教堂页脚。</p>'+stats([['P0　进度丢失','1 项通过'],['P1　恢复、移动与视野','4 项通过'],['P2　操作与反馈','5 通过 · 1 未修'],['P3　标识与局部画面','3 通过 · 2 未修']])+table(['编号','等级','首次触发与影响','处置与复测','证据'],D.defects.map(([id,lv,hit,fix,g])=>[id,lv,esc(hit),(['AW14','AW15','AW16'].includes(id)?'<b class="warn">待修复</b>':'<span class="ok">已通过</span>')+'　'+esc(fix),btn('查看','go(0,'+g+')')]))+'<div class="bar">'+link('REPORT.md','完整表与复现步骤 ↗')+'　'+link('docs/R5.md','试验口径与风险 ↗')+'</div>';
+}
+function overview(){
+ const t=D.perf[0], photos=D.sessions.flatMap(s=>s.people).reduce((n,p)=>n+p.rows.length,0);
+ main.innerHTML='<div class="tag">本地验收　/　'+D.hashes[2][1].slice(0,16)+'</div><h1>'+esc(D.notes.title)+'</h1><p>'+esc(D.notes.subtitle)+'</p>'+
+ stats([D.summary[0],['原登记问题回归','13 / 13'],['独立 Agent · '+photos+' 张截图','5 人'],['1080p · '+(t.elapsedMs/1000).toFixed(1)+' 秒',t.fps.toFixed(2)+' FPS']])+
+ '<div class="covers">'+[[0,'渡口起身','同输入同步慢放'],[22,'过秤房棕屏','抄单后与读档后'],[18,'狼兵移动','巡逻与警戒录像']].map(([i,title,h])=>{
+ const e=D.gallery[i],src=e.files[1];
+ return '<button onclick="go(0,'+i+')">'+(src.endsWith('.mp4')?'<video playsinline muted preload="auto" src="'+src+'#t=1"></video>':'<img src="'+src+'" alt="'+title+'">')+'<strong>'+title+'</strong><small>'+h+'　→</small></button>'}).join('')+'</div>'+
+ '<div class="split"><section><h2>仍可复现</h2><p><b class="warn">AW15　P2</b>　跨过午夜仍见蓝天和太阳，影响对夜间掩护的判断。</p><p><b class="warn">AW16　P3</b>　北坡两车的车轮与底盘之间缺少连接。</p><p><b class="warn">AW14　P3</b>　普通章菜单已显示 D2.4-R，文档标题仍是 D2.4-TPS，游戏名也有重复。3 次新开均复现。</p>'+btn('对照午夜天空','go(0,29)')+'　'+btn('车尾近景','go(0,30)')+'　'+btn('标题证据','go(0,27)')+'</section><section><h2>现场观察</h2><p>'+esc(D.notes.play)+'</p>'+btn('逐张查看独立试玩','go(2)')+'</section></div><div class="bar keys">'+btn('浏览全部检查','go(3)')+btn('查看缺陷表','go(1)')+link('PLAYTEST.md','试玩纪要 ↗')+link('REPORT.md','复现与修复建议 ↗')+'</div>';
+}
+
+function guests(){
+ const session=D.sessions[chapter],p=session.people[person],r=p.rows[step];
+ main.innerHTML='<h1>新档自由试玩</h1><p>每位 Agent 都使用独立上下文和存档。先看游戏画面自由操作，标准组封存后再回答三张情境图。两名长局玩家只做自由探索。滑杆按观察次数前进，每张图都有当时的输入和意图。</p><div class="actions">'+D.sessions.map((s,i)=>btn(s.title,'change('+i+',0)',i===chapter)).join('')+'</div><div class="actions">'+session.people.map((s,i)=>btn(s.id+'　'+s.rows.length+' 张','change('+chapter+','+i+')',i===person)).join('')+'</div><div class="log"><div><img class="scene" id="still" alt="本次观察的真实画面"><div class="actions">'+btn('上一张','jump(step-1)')+btn('下一张','jump(step+1)')+'<input type="range" min="0" max="'+(p.rows.length-1)+'" id="pos" aria-label="观察序号" oninput="jump(+this.value)"><output id="counter"></output>'+btn('停点','jump(999)')+'</div><div id="action"></div></div><section><div class="tag">本局停点　 /　 '+(p.ms/1000).toFixed(1)+' 秒输入</div><p>'+esc(p.stop)+'</p><div class="bar">'+link(p.base+'result.json','完整操作记录 ↗')+'</div>'+(p.choices.length?'<details><summary>查看锁定的预判和事后反馈</summary>'+p.choices.map((s,i)=>'<p><b>'+esc(s.n)+'　'+esc(s.input)+'</b><br>'+esc(s.note)+'</p>').join('')+'<p>'+esc(p.after)+'</p></details><p class="tiny">机械重放有 '+p.exact+' / '+p.rows.length+' 张与原图逐字节一致。本页展示决策当时的原图。</p>':'<p class="tiny">追加独立局 · 上限 120 张，未做机械重放或第二轮预判。</p>')+'</section></div>';jump(step)
+}
+function change(c,i){chapter=c;person=i;step=0;guests()}
+function jump(n){const p=D.sessions[chapter].people[person];step=Math.min(Math.max(n,0),p.rows.length-1);const r=p.rows[step];document.querySelector('#still').src=p.base+r.file;document.querySelector('#pos').value=step;document.querySelector('#counter').textContent=step+' / '+(p.rows.length-1);document.querySelector('#action').innerHTML='<b>'+esc(r.input||'开局')+'</b>　'+esc(r.reason||'初次观察')+'　'+link(p.base+r.file,'原图 ↗')}
+function tests(){
+ const t=D.perf[0],h=t.heap,links=['evidence/R5-view/R5-view/raw/soak-w.json','evidence/R5-quiet/R5-quiet/soak.json'];
+ main.innerHTML='<h1>全项目复扫</h1>'+stats(D.summary)+'<p>按普通章 SHA-256 归属计数。各套件的检查执行数包含交叉覆盖，不等同于独立缺陷数。点击通过数查看原始报告，W、TPS 等兼容名称以报告内实际散列为准。混合报告中的红色也可能来自历史对照。</p>'+
+ '<div class="results">'+Object.entries(D.tables).map(([name,rows])=>'<section><h2>'+name+'</h2>'+table(['范围','通过 / 合计','失败'],rows.map(([label,p,num,err])=>[label,link(p,num),err?'<b class="warn">'+err+'</b>':'0']))+'</section>').join('')+
+ '</div><div class="bar keys">'+link('evidence/R5-extra/audit.json','补测双版核验 ↗')+link('evidence/R5-v2-sweep/retest.json','2,756 条逐项重放 ↗')+link('evidence/R5-portable/checks.json','跨项目校准 ↗')+link('evidence/R5-env/tests.log','环境自测 ↗')+'</div>'+
+ '<h2>连续帧时与内存</h2><p>受控无头 Chromium · 1920 × 1080 · '+esc(t.environment.renderer)+'。长测和短测均与其他浏览器测试错开。每个间隔均计入，80 ms 为记录线。</p>'+
+ table(['样本','秒','总帧','FPS','平均 ms','P95','P99','最大 ms','≥ 80 ms','异常 / 崩溃'],D.perf.map((v,i)=>[link(links[i],i?'90 秒对照':'20 分钟'),(v.elapsedMs/1000).toFixed(2),v.n.toLocaleString(),v.fps.toFixed(2),v.mean,v.p95,v.p99,v.max,v.count,v.errors.length+' / '+v.crashes]))+
+ '<div class="chart"><div class="actions"><b>每段采样</b>'+btn('帧时峰值','plot(0)')+btn('P95','plot(1)')+btn('JS 堆','plot(2)')+'</div><div id="trace"></div><div class="actions"><label for="part">选择时段</label><input id="part" type="range" min="0" max="'+(t.segments-1)+'" value="0" oninput="focusRow(+this.value)"></div><p id="readout"></p></div>'+
+ '<p>堆占用 '+h.first.toFixed(2)+' → '+h.last.toFixed(2)+' MiB，峰值 '+h.peak.toFixed(2)+' MiB。缓存预热后，按时序三等分的最低值为 '+h.floors.join(' / ')+' MiB。资源计数见原始数据。堆受垃圾回收影响，不能直接换算进程或显存占用。</p>'+
+ '<p>长测在六个指定场景循环，另用普通章等候复核昼夜和断桥。'+btn('查看时间对照','go(0,28)')+'</p>'+
+ '<h2>构建指纹</h2>'+D.hashes.map(([k,v])=>'<div><b>'+esc(k)+'</b>　<code>'+esc(v)+'</code></div>').join('')+'<p>'+link('docs/R5.md','环境、判定与复测说明 ↗')+'</p>';
+ plot(0);
+}
+function focusRow(i){
+ const t=D.perf[0].markers, r=t[i],names={queue:'桥头排队',inspection:'查验',transfer:'井台转粮',injury:'北坡伤员',bed:'装载伤员与移动',contact:'遭遇警卫'};
+ const x=50+900*i/(t.length-1);
+ document.querySelector('#mark').setAttribute('x1',x);document.querySelector('#mark').setAttribute('x2',x);
+ document.querySelector('#part').value=i;
+ document.querySelector('#readout').textContent='第 '+(i+1)+' 段　'+names[r.name]+'　'+(r.ms/1000).toFixed(1)+' 秒　/　'+r.fps+' FPS　/　P95 '+r.p95+' ms　/　最长 '+r.max+' ms　/　堆 '+r.heapMiB.toFixed(1)+' MiB';
+}
+function plot(which){
+ const t=D.perf[0].markers, k=['max','p95','heapMiB'][which],u=which===2?'MiB':'ms', v=t.map(r=>r[k]),max=Math.ceil(Math.max(...v)*1.1);
+ const y=x=>170-148*x/max,xy=v.map((a,i)=>(50+900*i/(v.length-1)).toFixed(2)+','+y(a).toFixed(2)).join(' ');
+ document.querySelectorAll('.chart button').forEach((b,i)=>b.classList.toggle('on',i===which));
+ document.querySelector('#trace').innerHTML='<svg viewBox="0 0 1000 205" role="img" aria-label="按时间观察'+u+'"><g fill="#4e6658" font-size="14">'+[0,max/2,max].map(n=>'<text x="42" y="'+(y(n)+4)+'" text-anchor="end">'+n+'</text><path d="M50 '+y(n)+'h900" stroke="#cdd2c6"/>').join('')+'<text x="960" y="25">'+u+'</text><text x="50" y="195">0 min</text><text x="500" y="195">10 min</text><text x="907" y="195">20 min</text></g><polygon fill="#1d604d18" points="50,170 '+xy+' 950,170"/><polyline points="'+xy+'" fill="none" stroke="#1d604d" stroke-width="2.25"/><line id="mark" y1="13" y2="170" stroke="#bd663c" stroke-width="2"/></svg>';
+ document.querySelector('#trace').onpointermove=e=>{const r=e.currentTarget.getBoundingClientRect();focusRow(Math.round(Math.min(1,Math.max(0,((e.clientX-r.left)/r.width*1000-50)/900))*(v.length-1)))};
+ focusRow(v.indexOf(Math.max(...v)));
+}
+
+function limits(){main.innerHTML='<h1>仍需验证的边界</h1>'+D.limits.map(([k,v])=>'<h2>'+esc(k)+'</h2><p>'+esc(v)+'</p>').join('')+'<div class="bar">'+link('docs/R5.md','验收记录与复测说明 ↗')+'</div>'}
+function route(){
+ const key=location.hash.slice(1),k=D.gallery.findIndex(g=>'AW'+g.id===key);
+ if(k>=0)return go(0,k);
+ const n=['gallery','issues','players','tests','limits','summary'].indexOf(key);
+ go(n<0?5:n,0)
+}
+window.addEventListener('hashchange',route);route();
+</script></html>
