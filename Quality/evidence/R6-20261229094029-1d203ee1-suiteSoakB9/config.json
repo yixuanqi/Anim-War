@@ -1,0 +1,34 @@
+{
+  "id": "R6-20261229094029-1d203ee1-suiteSoakB9",
+  "target": "D24R6",
+  "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+  "diagnosticSha": "d66ed7caad3b03d231df81a939a8a763333b8242542b0d42f2d88ce794b368a1",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "seconds": 1200,
+  "scenesSha": "08c24224b0007ffcf3fa5e1b9c0937bd432f1771fb7dbbc356f768a5a9886aec",
+  "driver": "687dc398f7da37763fa8e71c675ec34464811d0c041d82578caa2b6e074d83ae",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "sampleColumns": "tick x z view yaw pitch fov cx cy cz visible hit distance heap yawError hidden",
+  "cpu": "Intel(R) Core(TM) i7-14700KF",
+  "logicalCores": 28,
+  "ramGiB": 64,
+  "platform": "win32 10.0.19045",
+  "errors": [],
+  "rows": [],
+  "browser": "159.0.8154.113",
+  "environment": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 (0x00002D05) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      1920,
+      1080
+    ],
+    "dpr": 1
+  },
+  "started": "2026-12-29T09:40:31.202Z"
+}
