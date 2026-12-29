@@ -1,0 +1,124 @@
+{
+  "id": "R6-20261229-12deae50-startup-z1",
+  "mode": "31",
+  "target": "D24R68",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "sha256": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "probe": "59fc1a582e252e58cf65af7ba010f77d4cc024a4830a9213d23fc26ac2cd7f7a",
+  "driver": "719a37fbff180632ac9582317de9e904ef2556d22312909b3daeb619cab56e13",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "columns": "time dt cpu tick run page hidden hp view yawError pitchError sight fov x y z hit visible geometries textures bound locked playerX playerZ heap",
+  "errors": [],
+  "started": "2026-12-29T12:42:42.725Z",
+  "duration": 31333.4,
+  "wall": 31318,
+  "frameTime": {
+    "n": 1877,
+    "durationMs": 31333.4,
+    "fps": 59.9,
+    "p50": 16.69999999999891,
+    "p95": 16.799999999999272,
+    "p99": 16.80000000000291,
+    "max": 50,
+    "firstFrame": 33.200000000000045,
+    "threshold": 80,
+    "count": 0,
+    "first": null,
+    "peak": 517,
+    "aboveMs": 0,
+    "buckets": [
+      1875,
+      1,
+      1,
+      0
+    ]
+  },
+  "slow": [],
+  "geometry": {
+    "first": 421,
+    "last": 515,
+    "max": 515,
+    "middle": 513
+  },
+  "textures": {
+    "first": 24,
+    "last": 28,
+    "max": 28,
+    "middle": 28
+  },
+  "heap": {
+    "first": 94499680,
+    "last": 82593076,
+    "max": 94499680,
+    "middle": 66915806
+  },
+  "cpu": {
+    "first": 3,
+    "last": 2.399999998509884,
+    "max": 5,
+    "middle": 2.2999999970197678
+  },
+  "finished": "2026-12-29T12:43:14.044Z",
+  "yawResidual": 3.774758283725532e-15,
+  "pitchResidual": 3.608224830031759e-16,
+  "frames": 1878,
+  "last": [
+    32670.9,
+    16.600000000002183,
+    2.399999998509884,
+    940,
+    "my8p4zws-1-qfu1ovk8ew",
+    "",
+    false,
+    65,
+    -3.9510740130768722,
+    -2.021286199229721e-15,
+    -2.220446049250313e-16,
+    0.000013217140792930224,
+    54,
+    2.791596050113882,
+    -0.08282881602301118,
+    37.66415912445711,
+    "bank",
+    true,
+    515,
+    28,
+    true,
+    true,
+    6.42,
+    34,
+    82593076
+  ],
+  "checks": [
+    {
+      "tag": "elapsed",
+      "ok": true
+    },
+    {
+      "tag": "continuous",
+      "ok": true
+    },
+    {
+      "tag": "active",
+      "ok": true
+    },
+    {
+      "tag": "storage",
+      "ok": true
+    },
+    {
+      "tag": "orientation",
+      "ok": true
+    },
+    {
+      "tag": "foreground",
+      "ok": true
+    },
+    {
+      "tag": "errors",
+      "ok": true
+    }
+  ]
+}
