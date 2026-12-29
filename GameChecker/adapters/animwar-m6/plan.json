@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "seed": 620261229,
+  "gameSeed": 38293,
+  "frameHz": 30,
+  "budgetMs": 10000,
+  "factors": {
+    "location": ["ditch","window","fruit","board","east"],
+    "pose": ["stand","crouch","prone"],
+    "gear": ["holster","pistol","aim"],
+    "delay": [1,6,26],
+    "device": ["keyboard","mouse","touch"]
+  },
+  "origins": {
+    "ditch": null,
+    "window": [-23.6,0,1.5707963267948966],
+    "fruit": [11.6,19.3,3.141592653589793],
+    "board": [16,-30.95,3.141592653589793],
+    "east": [67,-29.7,3.141592653589793],
+    "slant": [-23.78,0.41,1.6457963267948965],
+    "flank": [16.65,-30.85,3.085592653589793],
+    "bank": [-44,-29.65,3.141592653589793]
+  },
+  "holdout": {
+    "seed": 26290173,
+    "locations": ["slant","flank","bank"],
+    "delays": [4,13,23],
+    "routes": [
+      "aim use pause shoot use roll",
+      "rise advance focus aim blur reverse",
+      "dive wrap aim shoot pause use"
+    ]
+  },
+  "fixed": [
+    ["ditch","prone","holster",26,"keyboard","rise advance reverse"],
+    ["fruit","stand","holster",6,"touch","use use"],
+    ["window","stand","holster",1,"keyboard","use shoot idle use"],
+    ["ditch","crouch","aim",6,"mouse","shoot blur idle"],
+    ["board","prone","holster",26,"keyboard","riseAdvance reverse"],
+    ["east","stand","pistol",6,"keyboard","advance advance reverse"],
+    ["ditch","prone","aim",26,"touch","blur idle"],
+    ["window","crouch","aim",1,"mouse","shoot blur idle"]
+  ],
+  "known": [["overlap","board","clearance"]]
+}

@@ -1,0 +1,4 @@
+# Normal CLI runs are disposable. Keep the named M1 calibration evidence.
+/.work/
+/reports/run-*/
+/reports/replay-*/

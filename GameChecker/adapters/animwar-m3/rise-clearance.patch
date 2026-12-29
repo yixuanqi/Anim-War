@@ -1,0 +1,11 @@
+--- a/game/river24.js
++++ b/game/river24.js
+@@ -75,3 +75,8 @@
+   if(bodyBlockedSX(p,x,z,p.prone,p.crouch,p.yaw,layer))return;
++  // Reserve vertical clearance for the requested posture throughout ascent.
++  // Check the destination surface independently on each movement axis.
++  const rising=p.stance===0&&(p.prone>0||p.crouch>0)||p.stance===1&&p.prone>0;
++  if(rising&&bodyBlockedSX(p,x,z,0,+(p.stance===1),p.yaw,layer))return;
++
+   const last=p.layer;
+   p.x=x;p.z=z;p.layer=layer;

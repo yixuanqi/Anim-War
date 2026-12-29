@@ -1,0 +1,33 @@
+
+#audit{border-radius:14px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.audit-issue{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;color:#8c1533;background:#ffedf1;border-left:5px solid var(--red);padding:14px 18px;overflow-wrap:anywhere}
+.audit-issue code{font-size:12px;margin-left:auto;color:#8c1533}
+.audit-tabs{padding:12px 14px;gap:6px;background:var(--panel)}
+.audit-tabs button{color:#e8ecff;font-weight:600;background:transparent}
+.audit-tabs button[aria-pressed=true]{background:#c9f8ee;color:#104e4b}
+.audit-tabs button:hover{background:#e7f0ff;color:#233b71}
+.audit-body{padding:20px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.audit-body article{min-width:0}
+.audit-body h3{font-size:17px}
+.audit-body select{margin-left:auto;border:1px solid #c4cde3;color:var(--violet);max-width:100%;font-size:14px}
+.audit-count{font-size:13px;color:var(--muted);font-weight:600}
+.audit-body p{font-size:14px;margin:6px 0 14px;max-width:900px}
+.audit-scroll{overflow:auto;border:1px solid var(--line);border-radius:8px;max-height:440px}
+.audit-scroll table{font-size:14px;table-layout:auto;margin:0;border-collapse:separate;border-spacing:0}
+.audit-scroll :is(th,td){white-space:nowrap;color:inherit;padding:10px 13px;vertical-align:middle;border-bottom:1px solid #e2e8f2}
+.audit-scroll th{position:sticky;top:0;background:#eaf0fb;color:#3a4a6e;z-index:2;font-size:13px}
+.audit-scroll td{background:white}
+.audit-scroll td:first-child{position:sticky;left:0;font-weight:600}
+.audit-scroll th:first-child{left:0;z-index:3}
+.audit-scroll td:last-child{white-space:normal;min-width:85px}
+.audit-scroll tr:nth-child(even) td{background:#f7f9fd}
+.audit-scroll tbody tr:hover td{background:#eaf5fc}
+.audit-scroll tr.audit-fail td{background:#fff0f3;color:#a31c41;font-weight:600}
+.audit-scroll tr:last-child td{border-bottom:0}
+@media(max-width:680px){
+  .audit-body{padding:13px 10px}.audit-tabs{padding:8px;gap:4px}
+  .audit-tabs button{font-size:13px;padding:7px 8px}
+  .audit-scroll td:first-child{white-space:normal;min-width:72px;max-width:118px}
+  .audit-scroll :is(th,td){font-size:13px;padding:8px}
+  .audit-issue{padding:10px 12px}.audit-issue code{margin:0}
+}

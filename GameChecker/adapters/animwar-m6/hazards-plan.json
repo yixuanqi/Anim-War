@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "seed": 38293,
+  "frame": {"count": 1, "secondsPerStep": [1,30]},
+  "bridge": {
+    "origin": "chapter",
+    "route": [[-662.946558,24],[346.790416,524],[349.086262,555],[8.603814,83],[-6.968302,66]],
+    "waitUntil": [15240,18350],
+    "walk": 300,
+    "warning": 18720,
+    "hit": 18900,
+    "operations": ["wait","dive","rise"],
+    "training": [18718,18719,18720,18721],
+    "held": [18722],
+    "end": 18902
+  },
+  "box": {
+    "origin": "directed",
+    "pose": {"x": 2.62,"z": 12.95,"view": 0,"yaw": 0,"pitch": -0.65,"stance": 0,"prone": 0},
+    "searchSteps": 52,
+    "hurt": 125,
+    "training": [72,73,74],
+    "held": [78],
+    "end": 133
+  }
+}

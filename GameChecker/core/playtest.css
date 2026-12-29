@@ -1,0 +1,27 @@
+#playtest{margin:20px 0;background:#152438;color:#f6f8fb;border-radius:14px;overflow:hidden}
+#playtest .pt-head{padding:12px 18px;background:#21354f;justify-content:space-between}
+#playtest .pt-head>strong{font-size:19px;letter-spacing:.06em}
+#playtest .pt-body{padding:18px}
+#playtest button,#playtest code{background:#304763;color:#edf5ff;padding:7px 12px;border-radius:6px;white-space:normal;overflow-wrap:anywhere}
+#playtest button:hover{background:#415c7b}
+#playtest button[aria-pressed=true]{background:#98ecd5;color:#132c3f;font-weight:650}
+#playtest .pt-duo,#playtest .pt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#playtest .pt-duo>*,#playtest .pt-grid>*{min-width:0}
+#playtest .pt-grid{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+#playtest video,#playtest .pt-img,#playtest img{width:100%;display:block;aspect-ratio:16/9;border-radius:8px;object-fit:contain;background:#081529}
+#playtest .pt-img{padding:0;cursor:zoom-in}
+#playtest .pt-duo strong{display:block;margin-top:10px;color:#99efd8;font-size:17px}
+#playtest h3{margin:13px 0 6px;color:#fff;font-size:18px}
+#playtest p{color:#dae6f5;margin:6px 0 12px;overflow-wrap:anywhere}
+#playtest .pt-detail{background:#1f324b;padding:16px;border-radius:10px}
+#playtest .pt-line{justify-content:space-between;margin-bottom:14px}
+#playtest small,#playtest .pt-foot{color:#b6cce3;font-size:14px}
+#playtest .pt-scrub{margin:12px 0}
+#playtest .pt-scrub input{flex:1;min-width:95px;accent-color:#87ead2}
+#playtest .pt-scrub input::-webkit-slider-runnable-track{background:linear-gradient(to right,#8ae2d0 var(--played,0%),#516b89 var(--played,0%))}
+#playtest .row{gap:8px}
+#playtest .pt-foot{margin:12px 0 0;border-top:1px solid #435471;padding-top:10px}
+#playtest .pt-img+.pt-nav{margin-top:12px}
+#playtest details{color:#eef5ff;background:transparent}
+#playtest details summary{color:#9de7d7}
+@media(max-width:760px){#playtest .pt-duo,#playtest .pt-grid{grid-template-columns:minmax(0,1fr);gap:12px}#playtest .pt-body,#playtest .pt-head{padding:12px}#playtest button{padding:7px 9px;font-size:14px}}

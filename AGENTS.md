@@ -7,6 +7,12 @@
 3. 本仓根是 `AnimWar`。本地候选为 D2.4-TPS。先读 D24TPS/AGENTS.md、PROGRESS.md、QA.md、PLAYTEST.md 与 README.md。D2 暂停。D24TPS/dist/compare.html 直接试玩，checker.html 逐帧查看。D24D 为冻结对照 D1，线上仍是 D1。D24C 为旧 C，所有历史版本保留。`D24/dist/yard.html` 是 A 院落对照。`D24/M71/` 是冻结的 M7.1，旧动作 A/B 与本轮阶段名无关。
 4. 美术仓在 `M8/`，有自己的 Git、AGENTS、进度与路线图。在该目录单独开启美术会话。游戏仓忽略整个目录，不能把它作为 gitlink、子模块或游戏运行依赖。只在明确进行美术交接或双仓复核时读取。两个仓各自保存、各自恢复，单独克隆游戏不会带回美术仓。
 
+## 键鼠隔离（所有会话及独立 Agent）
+
+- 后续工作不得占用用户真实鼠标和键盘。常规检测、独立试玩、盲测、回放、截图和报告复查统一使用 Game Checker 受控的无头 Chromium、独立临时上下文与页面级虚拟键鼠或触摸事件。看画面用页面截图或录帧。不要使用桌面 CU、有头浏览器、用户浏览器配置、系统输入注入、移动系统光标或抢前台焦点。
+- 新脚本从 `GameChecker/core/run.cjs` 的 `environment()` 获取 `chromium` 与 `env`。启动旧脚本、子进程和 Python → Node 链路时完整传递这个 `env`。不要直接加载原始 Playwright 或连接已有浏览器。隔离失败就停止相应用例并报告，禁止自动切换到桌面操作。下文以及旧目录 README 中的浏览器命令也遵循此约定。
+- 指针锁只在测试上下文内模拟，禁止改游戏源码、交付单页、玩家设置和真实存档来配合检查。专项用 `node GameChecker/tests/pointer-lock.cjs D24TPS` 或 `node GameChecker/tests/pointer-lock.cjs D24R`，覆盖虚拟授权、缺失、拒绝、延迟和触摸。历史名称 `native` 在此仅指虚拟授权成功路径。保留原生专项脚本，本机禁止绕开隔离直跑或宣称已验证系统锁鼠。
+
 ## 基线与构建
 
 - 保留完整 `D24` 作为对照。D24C 已建立并独立构建，不要用原 B 覆盖。后续先读进度并核对来源。改源码在 `game/`、`motion/`，测试在 `qa/`、`tests/` 和 `review/`。禁止用 `compose.py` 重置、编辑交付单页或从远端覆盖本地候选。
@@ -14,7 +20,12 @@
 - TPS 在 D24TPS 内先只读运行 py -3 -I -B -X utf8 qa/verify_tps.py。复测按 D24TPS/README.md 新建隔离副本。正常章使用 d24.tps.banks、断桥片段用 d24.tps.preview.banks、练习用 d24.trial。
 - 脚本在对应游戏副本内运行。复测 D1 先在 D24D 内运行 py -3 -I -B -X utf8 qa/verify_d1.py，再按该目录 README.md 在隔离副本执行。复测 C 先核验 D24C 快照，再按 D24C/README.md 在隔离副本执行。下面的 D24 示例仅复测历史 A/B。保护套件、打包工具会使用它的同级目录，不能在游戏仓根直接摊开 D24 内容。
 
+以下复测示例在专用 PowerShell 子进程内执行。先加载隔离入口，供后续全部旧版浏览器脚本继承，结束后退出该子进程。
+
 ~~~powershell
+$checkerEnv = node -e "const {env}=require('./GameChecker/core/run.cjs').environment(); console.log(JSON.stringify([env.PLAYWRIGHT_PATH,env.GC_PLAYWRIGHT_MODULE,env.CHROME_PATH]))"
+if ($LASTEXITCODE -ne 0) { throw '无法加载 Game Checker 键鼠隔离入口' }
+$env:PLAYWRIGHT_PATH, $env:GC_PLAYWRIGHT_MODULE, $env:CHROME_PATH = $checkerEnv | ConvertFrom-Json
 py -3 -I -B -X utf8 tools/m9_verify.py
 $run = Join-Path $PWD ('.m9-work/' + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $run -ErrorAction Stop | Out-Null

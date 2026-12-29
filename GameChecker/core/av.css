@@ -1,0 +1,35 @@
+#av{margin-bottom:20px;color:#f0f8ff;background:#172538;border-radius:14px;overflow:hidden}
+#av .av-head{justify-content:space-between;padding:10px 16px;background:#21334b}
+#av .row{gap:5px}
+#av button{color:#d6e5f4;font-weight:600;background:transparent}
+#av button:hover{background:#2e435e}
+#av button[aria-pressed=true]{background:#a6ecda;color:#0d3b33}
+#av button:focus-visible,#av select:focus-visible{outline-color:#a6ecda}
+#av .av-body{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);align-items:center;gap:18px;padding:18px}
+#av .av-screen{display:grid;place-items:center;width:100%;aspect-ratio:16/9;background:#0d1622;border-radius:7px;cursor:zoom-in;overflow:hidden;position:relative;padding:0}
+#av .av-screen img{width:100%;height:100%;min-height:0;object-fit:contain;position:absolute}
+#av .av-screen span{position:absolute;right:8px;bottom:8px;padding:5px 10px;font-size:12px;background:#0a1328db;border-radius:5px;opacity:0}
+#av .av-screen:hover span,#av .av-screen:focus-visible span{opacity:1}
+#av .av-side{display:grid;gap:8px;align-content:center;min-width:0;font-size:14px}
+#av .av-nav{display:grid;grid-template-columns:34px minmax(0,1fr) 34px;gap:5px}
+#av .av-nav select{font-weight:650;color:#ecf5ff;background:#304563;width:100%}
+#av .av-nav button{font-size:21px;line-height:1;background:#304563}
+#av .av-pair{display:flex;align-items:baseline;gap:14px;justify-content:space-between;border-bottom:1px solid #34455b;padding-bottom:5px}
+#av .av-pair span{color:#b6cbdf;flex:none}
+#av .av-pair b{text-align:right;font-weight:550;overflow-wrap:anywhere}
+#av audio,#av canvas,#av input{width:100%;display:block;min-width:0}
+#av audio{height:38px;margin-bottom:3px}
+#av canvas{border-radius:4px;cursor:crosshair}
+#av canvas.av-crop{cursor:default}
+#av small,#av .av-caption{color:#bdd1e4;font-size:13px}
+#av .av-issue{border-left:3px solid #fd99a2;color:#ffcad0;padding:6px 9px;background:#412b3d;border-radius:3px}
+#av h3{margin-top:0;font-size:18px}
+#av .av-plot{min-width:0}
+#av input{accent-color:#a6ecda}
+@media(max-width:860px){
+  #av .av-body{grid-template-columns:minmax(0,1fr);padding:12px;gap:12px}
+  #av .av-head{padding:8px}
+  #av .av-head button{font-size:13px;padding:7px}
+  #av .av-side{font-size:13px}
+  #av .av-screen:has(img[alt*="320×"]),#av .av-screen:has(img[alt*="390×"]){aspect-ratio:4/5;max-height:470px}
+}

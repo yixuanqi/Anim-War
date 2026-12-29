@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>收集星光</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; text-align: center;
+         background: radial-gradient(ellipse at bottom, #204469, #10152c); color: #f7faff; font: 16px system-ui; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: .15em; }
+  p { margin: 16px 0 24px; font: bold 60px system-ui; color: #ffda72; }
+  button { padding: 12px 28px; border: 0; border-radius: 8px; background: #ffda72; color: #121c35;
+           font: bold 18px system-ui; cursor: pointer; }
+  button:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+  button:active { transform: translateY(2px); background: #efb945; }
+</style>
+<main>
+  <h1>收集星光</h1>
+  <p>★ <output id="score" aria-label="得分"></output></p>
+  <button id="collect" autofocus>收集一颗 · 空格或回车</button>
+</main>
+<script>
+  // 单页只处理原生按钮激活。键盘故障由适配器在隔离页注入。
+  const score = document.querySelector('#score');
+  const key = 'stars.score';
+  score.value = localStorage.getItem(key) ?? '0';
+  document.querySelector('#collect').addEventListener('click', () => {
+    score.value = String(Number(score.value) + 1);
+    localStorage.setItem(key, score.value);
+  });
+</script>
+</html>

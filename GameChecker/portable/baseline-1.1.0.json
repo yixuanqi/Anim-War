@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "frozenAt": "2026-12-29T03:24:59.794Z",
+  "previous": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "changes": {
+    "core/browser.cjs": "c55a68928becbf90f6011fcb83cc2d77b8a9f03180312e1e5116ac3f0f1d70b5",
+    "core/play.cjs": "04db261b4ed0324834bbe6b9387f2bcfd8ea0076218066b26c9034c6f5248859",
+    "core/record.cjs": "66b6908b72c59b0a0e762a82d7f28320110ab257df9573fb10b38976d36674d9",
+    "core/run.cjs": "720662fa429c94cf9a42b0871f7676936263939c596bb7308272a90564c26680"
+  }
+}

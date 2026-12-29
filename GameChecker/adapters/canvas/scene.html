@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>轨道试验</title>
+<style>
+body {margin:0;background:#143745;color:#e8f8ff;font:21px system-ui}
+main {padding:36px 48px 0}
+h1 {margin:0;font-size:28px}
+p {color:#afdae0;font-size:16px}
+canvas {background:#102b37;border-bottom:3px solid #70c6d6}
+</style>
+<main>
+<h1>轨道试验</h1>
+<p>按住 → 前进，松开停止。点击轨道切换车灯。</p>
+<canvas width="544" height="138"></canvas>
+<p id="status"></p>
+</main>
+<script>
+const track = document.querySelector('canvas'), ctx = track.getContext('2d');
+let x = 34, moving = false, lamp = false;
+window.onkeydown = e => { if (e.code === 'ArrowRight') moving = true; };
+window.onkeyup = e => { if (e.code === 'ArrowRight') moving = false; };
+track.onclick = () => lamp = !lamp;
+function draw() {
+  if (moving) x = Math.min(478, x+10);
+  ctx.clearRect(0,0,544,138);
+  ctx.fillStyle = '#4b929c';
+  for (let k=6; k<544; k+=24) ctx.fillRect(k,99,12,3);
+  ctx.fillStyle = '#ffbe69';
+  ctx.fillRect(496,10,5,94);
+  ctx.fillStyle = '#94e0e5';
+  ctx.fillRect(x-18,72,36,20);
+  ctx.fillRect(x-12,60,20,12);
+  ctx.fillStyle = lamp ? '#ffcc6a' : '#234452';
+  ctx.fillRect(x+9,74,8,11);
+  for (const dx of [-11,11]) {
+    ctx.beginPath(); ctx.arc(x+dx,93,6,0,Math.PI*2); ctx.fill();
+  }
+  document.querySelector('#status').textContent =
+    '里程 ' + x + '　车灯' + (lamp ? '亮' : '灭') + '　' + (moving ? '行进中' : '已停车');
+  requestAnimationFrame(draw);
+}
+draw();
+</script>
+</html>
