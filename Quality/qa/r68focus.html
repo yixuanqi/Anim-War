@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归途 · 镜头实测对照</title>
+<style>
+:root{color-scheme:light;--paper:#f6f4ec;--ink:#162f2a;--green:#176454;--line:#cbd3c8;--rust:#b95133}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:16px/1.75 "Microsoft YaHei UI",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}main,.wrap{width:min(1200px,93vw);margin:auto}
+header{background:#12362f;color:#fff7dc;border-bottom:4px solid #d4ae65}.wrap,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header .wrap{padding:22px 0}small{font-size:12px;letter-spacing:.09em}h1,h2,h3,figure,p{margin:0}
+h1,h2{font-family:STZhongsong,SimSun,serif;font-weight:700;line-height:1.35}h1{font-size:30px}h2{font-size:25px}h3{font-size:16px}nav{justify-content:start;gap:20px}a{color:var(--green);text-underline-offset:5px}header a{color:inherit;text-decoration:none}
+.cta{border:1px solid #dbbb74;color:#ffe19e;padding:7px 14px;border-radius:4px}
+section{padding:28px 0;border-bottom:1px solid var(--line)}.num{color:var(--rust);font:italic 21px Georgia;margin-right:12px}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #b6c7bc;background:none;padding:5px 13px;border-radius:4px}button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+button:hover{box-shadow:0 0 0 2px #609c8c}#choose{display:flex;flex-wrap:wrap;gap:6px;margin:17px 0}.pair,.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair figure{position:relative;min-width:0}.pair img{display:block;width:100%;border-radius:4px}.pair figcaption{position:absolute;top:0;left:0;background:#102b27e6;color:white;padding:3px 12px;font-size:13px;border-radius:4px 0}.pair a{display:block}.pair figcaption{pointer-events:none}
+p{margin-top:12px}.muted{font-size:14px;color:#54665e}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;white-space:nowrap;margin:12px 0}td,th{padding:9px 11px;border-bottom:1px solid var(--line)}th{color:#455e54;background:#eaece4}td:first-child{font-weight:700}td:last-child{font-weight:600}tr:last-child td{background:#deece3}svg{width:100%;background:#fffef9;border:1px solid #cdd5c8;border-radius:4px;display:block;margin-top:11px}svg text{font:14px Arial,"Microsoft YaHei UI";fill:#536860}
+.chart{min-width:0}.split{margin-top:16px;gap:25px}.value{color:var(--green);font:bold 24px Georgia}.rust{color:var(--rust)}.badge{font-size:14px}input{accent-color:var(--green);width:100%}.legend{font-size:14px}.legend b{padding-left:18px;color:var(--green)}.legend b:first-child{color:var(--rust)}
+footer{font-size:14px;padding:25px 0 60px}summary{cursor:pointer}details{padding-top:10px}code{word-break:break-all}
+@media(max-width:760px){body{font-size:14px}.pair,.split{grid-template-columns:1fr}nav{gap:13px}h1{font-size:26px}h2{font-size:22px}.num{font-size:17px}button{padding:4px 9px}section{padding:20px 0}.pair{gap:7px}td,th{padding:7px}.wrap{gap:12px}.legend b{padding:0 10px 0 0}}
+</style>
+<header><div class="wrap"><div><small>双溪河两岸　/　R6.6 – R6.8</small><h1>归途 · 镜头实测对照</h1></div>
+<nav><a href="R6.8-report.html">逐帧与慢放</a><a href="docs/R6.8-acceptance.md">验收记录</a><a class="cta" href="../D24R68/dist/compare.html">同局试玩　↗</a></nav></div></header>
+<main>
+<section><div class="row"><h2><span class="num">01</span>同一操作，两版画面</h2><span class="muted">选择场景，点击截图可查看原图</span></div>
+<div id="choose"></div><div class="pair"><figure><a id="a0"><img id="pic0" alt="修正前"></a><figcaption id="old"></figcaption></figure><figure><a id="a1"><img id="pic1" alt="修正后"></a><figcaption id="new">R6.8</figcaption></figure></div>
+<p id="caption" aria-live="polite"></p></section>
+<section><div class="row"><h2><span class="num">02</span>从转镜到举枪</h2><div class="legend"><b>━　R6.5</b><b>━　R6.8</b></div></div>
+<div class="split"><div class="chart"><h3>树干前急转 · 非输入位移（米 / 16.7 ms）</h3><div id="arm"></div><input id="sample" aria-label="选择帧" type="range"><p id="reading"></p></div>
+<div class="chart"><h3>跨过长帧 · 举枪首帧完成比例（%）</h3><div id="raise"></div>
+<p id="change"></p><p class="muted">每次只改变指定帧的间隔。使用受控时钟和实际绘制，鼠标增量在首帧应用。此图不代表实机帧率。</p></div></div>
+<p class="muted">左图扣除主动转镜、支点平移与预定构图变化，虚线为 0.25 米诊断线。树干前的提前避让会缩短起始距离。几何压力测试中仍有 <strong id="rest"></strong> 组越线，极端急转仍可能紧急推近。</p></section>
+<section><h2><span class="num">03</span>分开看采样等待与实际帧间隔</h2>
+<p>三个版本各自连续运行 20 分钟，使用相同的六类场景和输入规则。游戏帧按动画回调时间戳统计，采样还包括跨进程传输与切换场景的等待。下表采用毫秒，点击版本号打开归档。</p>
+<div class="scroll" id="summary"></div>
+<p class="muted">长帧按 ≥80 ms 计。回调间隔包含浏览器调度，无法从这些数据单独定位显卡、驱动或系统原因。每版只有一次完整的同条件测量。</p>
+<details><summary>查看每个长采样间隔前后的耗时</summary><div class="scroll" id="gaps"></div></details>
+</section>
+<section><h2><span class="num">04</span>首次细看时，角标怎样绘制</h2>
+<p>断渠新档使用相同指令。下表统计首次按键采样边界后 500 毫秒内最大的回调间隔，单位为毫秒。三组冷启动各三次，最后两行另列普通章连续 20 分钟。点击版本查看原始记录。</p>
+<div id="first" class="scroll"></div><p id="story"></p>
+<p class="muted">游戏回调间隔包含系统调度和合成等待，不等于按键到屏幕的延迟。另见 <a href="R6.8-round2.html">角标更换前的逐帧报告</a>，以及 <a href="docs/R6.8-acceptance.md">独立试玩与尚未解决的问题</a>。</p></section>
+<section><h2><span class="num">05</span>断桥预警的第一帧</h2>
+<p>普通章长测第 18,720 步回调用时 82.8 毫秒。另开两局，使用 T 等候推进至预警前，然后保持原地不动。下表记录两次诊断回放这一帧的分项耗时，单位为毫秒。</p>
+<div id="bridge" class="scroll"></div>
+<p class="muted">两次镜头位移均为零。绘制阶段新增了一个渲染程序，具体耗时仍可能包含驱动等待。诊断短测不计入长测。零点零表示计时精度内未测出耗时。</p></section>
+<footer>受控无头 Chromium · 页面虚拟输入 · 真人舒适度待确认<br>独立页 SHA256　<code id="hash"></code></footer>
+</main>
+<script>
+const data=/*DATA*/,q=id=>document.getElementById(id);
+function select(n){
+ const pair=data.pairs[n];q('old').textContent=pair.version;q('new').textContent=pair.other||'R6.8';q('caption').textContent=pair.caption;
+ pair.pics.forEach((p,i)=>{q('pic'+i).src=q('a'+i).href=p});
+ Array.from(q('choose').children).forEach((b,i)=>b.setAttribute('aria-pressed',n===i));
+}
+data.pairs.forEach((p,n)=>{const b=document.createElement('button');b.textContent=p.label;b.onclick=()=>select(n);q('choose').append(b)});select(0);
+const colors=['#b95133','#176454'];
+function plot(id,rows,ymax,threshold=0){
+ const x=i=>46+464*(rows[0][i][0]-rows[0][0][0])/(rows[0].at(-1)[0]-rows[0][0][0]),y=v=>188-v/ymax*160;
+ let s='<svg viewBox="0 0 535 224" role="img" aria-label="'+(id==='arm'?'树旁急转修正量曲线':'各次帧间隔下举枪完成比例')+'">';
+ for(let i=0;i<=4;i++){
+  const v=i*ymax/4;
+  s+='<path d="M46 '+y(v)+'H510" stroke="'+(threshold&&threshold===v?'#ac713d':'#dae1d9')+'" stroke-dasharray="5 3"/><text text-anchor="end" x="40" y="'+(y(v)+5)+'">'+v+'</text>'
+ }
+ rows[0].forEach((v,i)=>{if(rows[0].length<10||i%20===0)s+='<text text-anchor="middle" x="'+x(i)+'" y="212">'+v[0]+'</text>'});
+ rows.forEach((r,k)=>{s+='<polyline fill="none" stroke="'+colors[k]+'" stroke-width="3" points="'+r.map((v,i)=>x(i)+','+y(v[1])).join(' ')+'"/>';
+ if(r.length<10)r.forEach((v,i)=>s+='<circle cx="'+x(i)+'" cy="'+y(v[1])+'" r="4" fill="'+colors[k]+'"/>')});
+ q(id).innerHTML=s+(threshold?'<path id="cursor" stroke="#293f36" stroke-width="1.2"/>':'')+'</svg>';return x;
+}
+const x=plot('arm',data.contact.map(r=>r.map(v=>[v[0],v[2]])),1,.25);
+plot('raise',data.hitch.map(r=>r.map(v=>[v[0],v[1]*100])),100);
+const f=q('sample');f.min=0;f.max=data.contact[0].length-1;f.value=data.contact[0].findIndex(v=>v[0]===68);
+f.oninput=()=>{const i=Number(f.value),a=data.contact[0][i],b=data.contact[1][i];
+ q('cursor').setAttribute('d','M'+x(i)+' 22V190');
+ q('reading').innerHTML='第 '+a[0]+' 帧　<span class="value rust">'+a[2].toFixed(3)+'</span> → <span class="value">'+b[2].toFixed(3)+'</span> 米<br>镜臂长度　'+a[1].toFixed(2)+' → '+b[1].toFixed(2)+' 米';};f.oninput();
+q('change').innerHTML='间隔 200 ms　'+data.hitch.map((r,i)=>'<span class="value '+(i?'':'rust')+'">'+(r.find(v=>v[0]===200)[1]*100).toFixed(1)+'%</span>').join(' → ')+'<br>横轴为指定间隔（毫秒），数值按比例标注。';
+q('rest').textContent=Object.values(data.grid).reduce((x,y)=>x+y.B.alerts,0)+' / '+Object.values(data.grid).reduce((x,y)=>x+y.n,0);
+const tab=(id,header,rows)=>q(id).innerHTML='<table><thead><tr>'+header.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+(t??'—')+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+tab('summary',['版本','采样帧','平均 FPS','采样长帧','游戏长帧','游戏 P99','游戏最大间隔','回调耗时 P99','相机耗时 P99'],data.rows.map(r=>['<a href="evidence/'+r.id+'-phase/checks.json">'+r.label+'</a>',r.n,r.avg,r.count,r.raf,r.p99,r.max,r.game,r.cam]));
+tab('gaps',['版本','片段序号','帧','场景','采样','游戏','前帧相机','前帧回调','传输','重置'],data.rows.flatMap(r=>r.gaps.map(v=>[r.label,...v])));
+tab('bridge',['版本','世界推进','相机','绘制','整帧回调','渲染程序数'],data.bridge.map(({id,version,w})=>['<a href="evidence/'+id+'/checks.json">'+version+'</a>',...[w.world,w.camera,w.draw,w.ms].map(x=>x.toFixed(1)),w.programs+' → '+w.compiled]));
+const runs=data.cool.cold.concat(data.cool.story.map((r,i)=>({...r,label:i?'实线角标':'渐变角标',n:'20 分钟'})));
+tab('first',['版本','试次','首次 X 附近','首次 E 附近','全程最大间隔','间隔 ≥80 ms'],runs.map(v=>['<a href="evidence/'+v.id+'/checks.json">'+v.label+'</a>',v.n,v.x.ms,v.e.ms,v.max,v.raw]));
+const w=data.story;q('story').innerHTML='<a href="evidence/'+data.t+'-normal/checks.json">另测普通章节</a>　从新档开始，在断渠包扎、转镜和举枪，连续 '+(w.duration/1000).toFixed(1)+' 秒。共 '+w.frames+' 帧，≥80 ms 的间隔 '+w.slow.length+' 次，最长 '+w.frameTime.max.toFixed(1)+' ms。全程不载入快照，这段记录只覆盖开场区域。';q('hash').textContent=data.hash;
+</script></html>

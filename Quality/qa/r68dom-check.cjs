@@ -1,0 +1,27 @@
+// Check the historical Node HUD adapter without loading the game in a browser.
+'use strict';
+const path=require('path'),fs=require('fs'),assert=require('node:assert/strict');
+const {folder,bind}=require('../r68qa/r6.cjs');
+const {read,fileSha,put}=require('../../GameChecker/core/model.cjs');
+const {environment}=require('../../GameChecker/core/run.cjs');
+environment();
+const [id,out]=process.argv.slice(2),j=path.join;
+const p=read(j(folder(id),'progress.json')),root=j(__dirname,'../..'),f='D24TPS/M71/game/p3test.cjs';
+assert.equal(bind('D24R6'),p.hash);
+assert.equal(path.dirname(p.base),path.resolve(root,'.m9-work'));
+assert.match(path.basename(p.base),/^s6[a-f0-9]{8}$/);
+const before=fileSha(j(root,f)),after=fileSha(j(p.base,f));
+assert.equal(before,'eca9faf92683912ef8254d56ba6af16c56f8b0657966595348037c0634d3003e');
+assert.equal(after,fileSha(j(folder(id),'drivers',f)));
+assert.equal(fileSha(j(p.base,'D24R/dist/river.html')),p.hash);
+process.argv.push('--source');
+const node=base=>require(j(base,f)).context().document.querySelector('#sxHud');
+const old=node(root),el=node(p.base);
+assert.throws(()=>old.insertAdjacentHTML('beforeend','<i></i>'),TypeError);
+const tag='<span class="r68Edges" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
+el.innerHTML='<u>before</u>';
+el.insertAdjacentHTML('beforeend',tag);assert.equal(el.innerHTML,'<u>before</u>'+tag);
+el.insertAdjacentHTML('afterbegin','<i></i>');assert.equal(el.innerHTML,'<i></i><u>before</u>'+tag);
+assert.throws(()=>el.insertAdjacentHTML('invalid','unknown'),/Unsupported DOM position/);
+const dest=folder(out);fs.mkdirSync(dest);
+put(j(dest,'checks.json'),{id,source:p.hash,driver:fileSha(__filename),before,after,original:'TypeError',beforeend:true,afterbegin:true,rejectsUnknown:true,html:el.innerHTML});

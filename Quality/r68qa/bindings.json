@@ -1,0 +1,194 @@
+{
+  "GameChecker\\adapters\\animwar-r68\\sample.js": [
+    "26a744e34e2e6ff879d83dad6040b39943c150e72b9e9b470be59ee2c1c8eb60",
+    "26a744e34e2e6ff879d83dad6040b39943c150e72b9e9b470be59ee2c1c8eb60"
+  ],
+  "GameChecker\\adapters\\animwar-r68\\driver.cjs": [
+    "b3d9cc44164cc844dad6c975e189ea0658fef45b455fb441c18e79705a8f5934",
+    "45e01787c6a48aa93e61936b7da772dd43fde91d1896eba2bae1364b704127b4"
+  ],
+  "GameChecker\\adapters\\animwar-r68\\check.cjs": [
+    "69062d67264514bf86c901766b289826a2f1ff62f6ff78f92ffd3de6a198368a",
+    "69062d67264514bf86c901766b289826a2f1ff62f6ff78f92ffd3de6a198368a"
+  ],
+  "Quality\\r68qa\\r6-worlds.cjs": [
+    "a1ab81f462716994b40e403b0404cbd59868373d69233be7563d8854cf127acb",
+    "02af23cd039daccdc0013a5bf762a4013ff0cc735e18740f22e939c458dede3a"
+  ],
+  "Quality\\r68qa\\r6.cjs": [
+    "5248b7e20dfc65dd70080c81dd4d26980bd9f829a3426e2aa4c7c3b236a7341d",
+    "be06ed9374d6322f706e6424c1c2c6aa654c5fe52fcff1dc0b3e946a25a3032e"
+  ],
+  "Quality\\r68qa\\r6actions-film.cjs": [
+    "f55084fa04f6ad00a7344049090364197fa9b728499a16e1d81722d8a1a2f047",
+    "46e1b2d7160da1db317a06915e3753a13aac3e60a627ad1ddd70c4e74dac0728"
+  ],
+  "Quality\\r68qa\\r6actions.cjs": [
+    "5361a1abcd56d10011d756dc9750435e258afdca13fb42239aa63173adb9c8cb",
+    "aaa1f532974c0437bf45ab4366449b30330bf611dde2f180e9ba04dce2633e04"
+  ],
+  "Quality\\r68qa\\r6ballistics.cjs": [
+    "8bd73a3da9abdd1a7e12cee19a3562707626ef7bfd196ce81fc9d56c7b920a5b",
+    "eb10acb1fcebe436c6a9ca5bbee9f4fb3621c140cbc5d867bb0c156bc1b4f289"
+  ],
+  "Quality\\r68qa\\r6chest.cjs": [
+    "8b0e0a3bd110c759ebf91f8ba4dd25947223576a843bb0725c8780d0816a9bfb",
+    "8b0e0a3bd110c759ebf91f8ba4dd25947223576a843bb0725c8780d0816a9bfb"
+  ],
+  "Quality\\r68qa\\r6cold.cjs": [
+    "98df3738200376c74c880ed37885c920e13ffd125d245de9f3400dde3025e87e",
+    "754c04bf44dc727ed33e470b92d0d76905d78f982f810e5613a095df9567566a"
+  ],
+  "Quality\\r68qa\\r6contact.cjs": [
+    "dc3ea45f1aca59a2e2c75df5f0325bad0e7471be4b696b18e8a29b9194ea7dcc",
+    "ee87867906cd1b755630f5b8ed49f383835a52a12b49d279315b9edaa3dced47"
+  ],
+  "Quality\\r68qa\\r6film.cjs": [
+    "66c1cd42ae9ed3a9eb3b220d5ce57c057c2fda3d347c1be4d4163dc02cab842d",
+    "484c29b862a6d3b4885dc14a7e9723c5158ce416716876164fc80080919d714e"
+  ],
+  "Quality\\r68qa\\r6fire.cjs": [
+    "d95e3ab5ca1d3897fd49dbf60519b0c5f1f2896fa0bde6408966f0d8bf692885",
+    "f3b50759028aa7fa8abd2e0d570b10041077ad303c2d61bbaad8095ba76ef152"
+  ],
+  "Quality\\r68qa\\r6full.cjs": [
+    "7dc4f3bddb5d566029cee793d20e6c3ed9861bea5d77bafee5231734ecb98553",
+    "ba033d9ea09de1c11fd6cf2e282d71fa3b8eeab727f05a31e38a46be0b8cb315"
+  ],
+  "Quality\\r68qa\\r6metrics.cjs": [
+    "2c828bbea1e2c824ff8c26b8d94e795ff8b4e5eed3038625d5e33620283217f9",
+    "2c828bbea1e2c824ff8c26b8d94e795ff8b4e5eed3038625d5e33620283217f9"
+  ],
+  "Quality\\r68qa\\r6move.cjs": [
+    "1b6a37ee2fc3e90a1656fba6a5a4b64888963ec60cb8b2d42c0a55743f1395c6",
+    "eaf1919b7b3fa5f6bb0b7428d1f7c51e8530f2fc1ef59a581bc4d3dc45346bf0"
+  ],
+  "Quality\\r68qa\\r6op.cjs": [
+    "207cf2e5c2ebc0613e71c59bb1843566b16a886cc00c57b048016c3f2152e1b4",
+    "207cf2e5c2ebc0613e71c59bb1843566b16a886cc00c57b048016c3f2152e1b4"
+  ],
+  "Quality\\r68qa\\r6orbit.cjs": [
+    "e66b05cd91e863a833460e71ab3af5e79541bba01906b983e241770ed25629fc",
+    "09818891d381f21db13a32c9f28cfa4920baefa746c85c52affc6006e6142b74"
+  ],
+  "Quality\\r68qa\\r6pad.cjs": [
+    "6b0ad1219b4325c7d23853ab199ff58bee602b7c9316b6c3ba006aceae7f82a4",
+    "ca3dc025b95e94dfd7e6c0491f929723633085e9589c8f773e828733a563b35f"
+  ],
+  "Quality\\r68qa\\r6pairs.cjs": [
+    "53ee62efe82021b6ceb6234cb04002e973abb44d6aadc0f02a6e542e3a55caee",
+    "53ee62efe82021b6ceb6234cb04002e973abb44d6aadc0f02a6e542e3a55caee"
+  ],
+  "Quality\\r68qa\\r6params.cjs": [
+    "97ea50f752f5760b9cd484a99c79777d5fa4e4700af0dbebab92083e7c096a6e",
+    "d9742d8274d532fdeb2d361936cf28559eb89caac926f73b29b1909a78f4ac5f"
+  ],
+  "Quality\\r68qa\\r6parity.cjs": [
+    "7fd83118cd2b2780adc3fd49d8c4fdf7d8a21b74a2e761196cc5c0736cc010f8",
+    "7fd83118cd2b2780adc3fd49d8c4fdf7d8a21b74a2e761196cc5c0736cc010f8"
+  ],
+  "Quality\\r68qa\\r6rates.cjs": [
+    "c0486b035bf34887adbd23971e4a42dcce8569498a952a3b6e49d5e2634781e2",
+    "f3f0c9135f5ec22946d462754e3d4f9f0a947ab33a8cd4b5e5792bbab3132389"
+  ],
+  "Quality\\r68qa\\r6receipt.cjs": [
+    "1f50f78ed180cc0ab80ff41b215756198d569e0cedab42e5ecb58813a0e7584b",
+    "1f50f78ed180cc0ab80ff41b215756198d569e0cedab42e5ecb58813a0e7584b"
+  ],
+  "Quality\\r68qa\\r6report-test.cjs": [
+    "2088aeea9a69e61a6720d608624680de0cb24f3c61a4227a3f9cc72158af2cb4",
+    "d619aeecdbc598d9344ec15e5cff60e4b41fca533afa49db9256c18c0255c800"
+  ],
+  "Quality\\r68qa\\r6report.cjs": [
+    "0d65f3cfbb0e46543356df7fef402a17aa981b4595e0c1f0a62d82d2843079f7",
+    "6b57df760d83382e6d2c5a8d5a36c6adf1477636763dc9c61ff7712c297a6628"
+  ],
+  "Quality\\r68qa\\r6report.template.html": [
+    "566758546ddd2e41287d46bda3d9e5c0c5c20f40d76b0d733de525df85c09fa7",
+    "0463f151b50db35b9a9c90212a7eb41fb2259d5da774765a964c00dd2fcf3198"
+  ],
+  "Quality\\r68qa\\r6retrace.cjs": [
+    "6d9bef89279e0b43b973a167be1e20236f268c3e66918ddf69000c1808a34bb8",
+    "3506d28b86a22e8e579462fd1a302c0b55f4c0842fd3b44be1303417bbdc0bc3"
+  ],
+  "Quality\\r68qa\\r6settings.cjs": [
+    "8a9563fa7784499348063fc42ace2061295dec1478a4607cb9be0089ebd7b909",
+    "bf5378449c63de9e0613128bfcd7e863b412d2c3d4d6cd77e0d13f6352336b6f"
+  ],
+  "Quality\\r68qa\\r6space.cjs": [
+    "7e599dce855093bf32c7a64fbd29fe20acb3f3f97a51041e80397f9643ddfe0b",
+    "8792aff200f5c665faa4cf2d746af69dfd9930de37675ae393a6d7caad615c31"
+  ],
+  "Quality\\r68qa\\r6suite-adapt.cjs": [
+    "594b12c8dd816a8b2c41a4810c8e0da786b4482542dc3c5f923b1a330903c74e",
+    "f03fb1f613bae1297266a4a1687f18a26836ccfe46169371d19107134bf8d226"
+  ],
+  "Quality\\r68qa\\r6suite-audit.cjs": [
+    "0ce133c9e91e2709b865255f07f086cdfb9ba026b14d5ce2fdfbedc75d9bdf0c",
+    "fda07dfeb347cedc5190a56b8c4744041421e17bab9440d01fb5664f07d57ab5"
+  ],
+  "Quality\\r68qa\\r6suite-capture.cjs": [
+    "90a512a14d1271ec419d90cfc241de8f138f37b9e215a6cf98faa9d52dca4d6e",
+    "90a512a14d1271ec419d90cfc241de8f138f37b9e215a6cf98faa9d52dca4d6e"
+  ],
+  "Quality\\r68qa\\r6suite-fire.cjs": [
+    "5c17704bf9f53eea505ea515e87e5275e157fd8fef387110fe00ead231120ba5",
+    "eb1a2c9a9ba1075c78b396e7344d70a5cf19a78b4d835b3fe06102428c861293"
+  ],
+  "Quality\\r68qa\\r6suite-guard.cjs": [
+    "99bc13d03ff895c07baa22c7243ce513f615fff7b9dabd9bcbd0dee1f708969b",
+    "99bc13d03ff895c07baa22c7243ce513f615fff7b9dabd9bcbd0dee1f708969b"
+  ],
+  "Quality\\r68qa\\r6suite-ledger.cjs": [
+    "0e6ac98602d651a1c725d2a248733516c7a59ce884b6427a2fcd0c48225d1561",
+    "0e6ac98602d651a1c725d2a248733516c7a59ce884b6427a2fcd0c48225d1561"
+  ],
+  "Quality\\r68qa\\r6suite-parity.cjs": [
+    "9b678eedd8e7fba863f5e29c2abf190ff3f42b1d618c297c36a04558e93ef8ff",
+    "5af34c1c8bb233dbf83d99f1972fb1c6b6f80cf533c19af67e6d0b7c84f74908"
+  ],
+  "Quality\\r68qa\\r6suite-paths.cjs": [
+    "06839e6d35bf55b47403f8cd1ff8bba8815bdeefbba23bb9703afa75134bcc3c",
+    "2a04691960c2f274cd357f32072701449dc39fba3dad64fa65fe0a1a7432a353"
+  ],
+  "Quality\\r68qa\\r6suite-pose.cjs": [
+    "8bc64c8f90694dd8e3bfe490c461a71708750628013c620bcf35247635e59da7",
+    "e987881b3ccc31bd7ca0704b4126cf09e936a7f00fb2df57fc3e238c6dbb7cba"
+  ],
+  "Quality\\r68qa\\r6suite-post.cjs": [
+    "391b637420ad7fef834373c50bf4ff81baa8e3845b9e8c1e3fc76d704869442a",
+    "391b637420ad7fef834373c50bf4ff81baa8e3845b9e8c1e3fc76d704869442a"
+  ],
+  "Quality\\r68qa\\r6suite-recover.cjs": [
+    "eca6c46d506bcaf84ae962800b7730ef285bcbf5898de0b16d9f9f5f00c38353",
+    "eca6c46d506bcaf84ae962800b7730ef285bcbf5898de0b16d9f9f5f00c38353"
+  ],
+  "Quality\\r68qa\\r6suite-replay.cjs": [
+    "343b534b4fd8ca4de0a586985629cb3b505abee575a1ffa666bc01a8346992f3",
+    "5ebd8f69d37d4c3ae201bca7491a163f974c3d5e39066d16d6336a8171792d12"
+  ],
+  "Quality\\r68qa\\r6suite-report.cjs": [
+    "267b929eef0dcd101b1059966452ca14168a01b45f319b41330e8244325c4f81",
+    "267b929eef0dcd101b1059966452ca14168a01b45f319b41330e8244325c4f81"
+  ],
+  "Quality\\r68qa\\r6suite-route.cjs": [
+    "e3483cabab5c864f5d6641240f4dac3ffd3804f818f1fbb269e7cccfe07b0bae",
+    "8ebd3ab061db28e217c0e45e4425b4479e77faad0cdcd05a7a505e2036c62114"
+  ],
+  "Quality\\r68qa\\r6suite-soak.cjs": [
+    "687dc398f7da37763fa8e71c675ec34464811d0c041d82578caa2b6e074d83ae",
+    "c468a5bc53a37b9da989738ecc84af2570a74085dd732e08a2ff5be577e29073"
+  ],
+  "Quality\\r68qa\\r6suite-sun.cjs": [
+    "6a1028471ed4c29686c1c8b71d6dca536ea36575fbed5f9be88978d0e6aa3bcf",
+    "6a1028471ed4c29686c1c8b71d6dca536ea36575fbed5f9be88978d0e6aa3bcf"
+  ],
+  "Quality\\r68qa\\r6suite-tapes.cjs": [
+    "dc2ee84fa964c152ff063d5bf6910e2f32c67a6a2f185acfd56d220c10d5079f",
+    "dc2ee84fa964c152ff063d5bf6910e2f32c67a6a2f185acfd56d220c10d5079f"
+  ],
+  "Quality\\r68qa\\r6suite.cjs": [
+    "ce5fc582d528a2b9a93bffd38d55b06e026f0de1d19a5fb39bad2a80c4cccf42",
+    "c8a309cc8ff13a6c20f76cc8df974e05c90124bdf384533f85a3bc2ad519774d"
+  ]
+}
