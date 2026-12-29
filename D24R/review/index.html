@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>归途 · 双溪河的第一夜｜同局对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#142c28;color:#fff5db;font:15px/1.6 "Microsoft YaHei",sans-serif}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}button:disabled{cursor:wait;opacity:.6}button:focus-visible{outline:2px solid #f5d495;outline-offset:3px}button:hover{filter:brightness(1.13)}[hidden]{display:none!important}
+main{position:relative;min-height:100svh;display:grid;align-items:center;isolation:isolate;padding:5vh 8vw}
+img{position:absolute;right:0;top:0;height:100%;width:79%;object-fit:cover;object-position:53% 50%;z-index:-2}
+main:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#10241f 21%,#112721f4 31%,#12201f80 46%,transparent 67%),linear-gradient(0deg,#132b22c9,transparent 30%)}
+aside{width:clamp(354px,37vw,450px)}.edition{display:flex;align-items:center;gap:14px;letter-spacing:.21em;font-size:13px;color:#ecce8a}.edition:before{content:'';width:40px;height:1px;background:currentColor}
+h1{font:900 clamp(64px,7.8vw,130px)/1.12 KaiTi,STKaiti,serif;letter-spacing:.1em;margin:2vh 0 .5vh -.05em}h2{font:700 23px/1.6 SimSun,serif;letter-spacing:.17em;margin:0 0 4vh}
+nav{display:grid;border-block:1px solid #f7deb947;grid-template-columns:1fr 1fr;gap:7px;padding:11px 0}
+nav button{display:flex;align-items:center;gap:11px;text-align:left;padding:9px 12px;font-weight:600;white-space:nowrap}nav i{font:italic 17px Georgia;color:#e5cf9e96}nav button:hover{background:#e7cf941f}nav [aria-pressed=true]{background:#eec2752b;color:#f8d68f;box-shadow:inset 2px 0 #efbf70}nav [aria-pressed=true] i{color:inherit}
+p{font-size:14px;margin:2.3vh 0;line-height:1.8;color:#efe9da;min-height:3.6em}.go{display:flex;gap:10px}.go button{border-radius:4px;font-weight:700;flex:1;white-space:nowrap;border:1px solid #ffebbc94;padding:13px 4px;background:#10241ec2}.go #play{background:#f5d38e;color:#302614;flex:1.2}
+footer{font-size:12px;color:#dddcc9;margin-top:2vh}kbd{font:inherit;padding:0 .4em;border:1px solid #f6dfb18a;border-radius:3px}
+header{display:flex;gap:10px;align-items:center;padding:0 12px;height:46px;font-size:13px}header strong{color:#f3d394;white-space:nowrap}header button{border:1px solid #fff1c34a;padding:4px 11px;border-radius:4px;white-space:nowrap}header button:hover{background:#28463a}#swap{color:#192f27;background:#f9d590;font-weight:700}output{flex:1;text-align:center}#frame{display:grid;position:fixed;inset:46px 0 0;place-items:center}iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#notice{position:absolute;top:10%;max-width:85%;padding:7px 13px;pointer-events:none;background:#142c28ee;color:#fff5dd;font-size:13px;border-radius:5px}
+@media(max-width:920px){main{padding:4vh 5vw}aside{width:min(420px,50vw)}nav button{padding:7px;font-size:14px}header{gap:5px;padding:0 6px;font-size:12px}header button{padding:4px 7px}#label{display:none}}
+@media(max-width:720px){header{font-size:11px;padding:0 4px;gap:4px}header button{padding:5px}output{visibility:hidden;font-size:0}nav button{font-size:13px;gap:5px}p{font-size:13px}.go button{font-size:13px}}
+@media(max-width:640px) and (orientation:portrait){main{align-items:end;padding:25vh 6vw 5vh}aside{width:100%}img{width:100%;height:50%;object-position:60% 0}main:before{background:linear-gradient(0deg,#112720 51%,#10241fca 65%,transparent 80%)}h1{font-size:58px}h2{font-size:19px;margin-bottom:2vh}}
+@media(max-height:555px){main{padding:10px 4vw}h1{font-size:42px;margin:0}h2{font-size:16px;margin-bottom:6px}nav{padding:4px 0;gap:3px}nav button{padding:5px}p{margin:6px 0;font-size:12px}.go button{padding:7px}footer{margin-top:5px;font-size:11px}.edition{font-size:11px}}
+</style>
+<main id="home"><img alt="" src="data:image/jpeg;base64,@FIELD@">
+<aside><div class="edition">双溪河的第一夜　/　D2.4</div>
+<h1>归途</h1><h2>同局对照试玩</h2>
+<nav aria-label="起点"><button data-scene="story"><i>01</i>从断渠醒来</button><button data-scene="board"><i>02</i>渡口告示牌</button><button data-scene="desk"><i>03</i>秤房桌边</button><button data-scene="yard"><i>04</i>晒谷院</button></nav>
+<p id="description"></p>
+<div class="go"><button id="play">B　修复版 R　→</button><button id="old">A　原版 W</button></div>
+<footer>按 <kbd>J</kbd> 切换同一局。每个版本、每个起点单独保存，原游戏存档不变。</footer>
+</aside></main>
+<section id="game" hidden>
+<header><button id="exit">‹ 起点</button><strong id="mode"></strong><span id="label"></span><output id="info"></output><button id="demo">演示起身</button><button id="swap"></button><button id="again">重载</button></header>
+<div id="frame"></div><div id="notice" hidden></div></section>
+<script>
+const $=id=>document.getElementById(id),pages=/*PACKED*/;
+const notes={
+ story:'从完整章节开始。按 Z 起身，WASD 移动，点击画面后转动鼠标，F 互动，M 打开手记。',
+ board:'点「演示起身」重放伏低、起身前进和后退。按 J 在同一步比较两版。点击画面可接手操作。',
+ desk:'伏在桌旁，先按 J 对照同一机位下的角色，再用方向键环顾，或按 C 蹲起去找路单。',
+ yard:'沿着柴房看向院内，观察狼兵巡逻、察觉与转身。右键瞄准，左键射击，按 Esc 释放鼠标。'
+};
+let scene='story',version='R',bank='chapter',current=null,epoch=0,timer=0;
+const choices=Array.from(document.querySelectorAll('nav button'));
+function choose(key){
+ scene=key;$('description').textContent=notes[key];
+ for(const b of choices)b.setAttribute('aria-pressed',b.dataset.scene===key)
+}
+for(const b of choices)b.onclick=()=>choose(b.dataset.scene);
+function notice(msg,ms=2700){
+ clearTimeout(timer);$('notice').hidden=!msg;$('notice').textContent=msg;
+ if(ms)timer=setTimeout(()=>$('notice').hidden=true,ms)
+}
+function stop(){
+ epoch++;current?.stop?.();current=null;$('frame').replaceChildren();notice('')
+}
+function swap(){
+ if(!current)return;
+ const data=current.collect();
+ if(data.refuse){notice(data.refuse);return}
+ launch(version==='R'?'W':'R',data)
+}
+function status(tick,replay){
+ const text=tick===null?'点击画面转镜　/　Esc 放开鼠标　/　M 手记':
+  (replay?'起身演示 '+tick+' / 55':'同局第 '+tick+' 步')+'　·　点击画面继续';
+ $('info').textContent=text;
+ if(innerWidth<=720)notice(tick===null?'':text,0)
+}
+async function launch(v,data=null){
+ stop();const ticket=epoch,box=$('frame');
+ version=v;$('home').hidden=true;$('game').hidden=false;$('demo').hidden=scene!=='board';
+ $('label').textContent=choices.find(b=>b.dataset.scene===scene).textContent.slice(2);
+ $('mode').textContent=v==='R'?'B · 修复版 R':'A · 原版 W';
+ $('swap').textContent=v==='R'?'J　切至 A':'J　切至 B';
+ $('swap').disabled=true;$('demo').disabled=true;status(null);
+ box.textContent='正在进入双溪河…';
+ try{
+  const raw=atob(pages[v]),blob=new Blob([Uint8Array.from(raw,c=>c.charCodeAt(0))]);
+  const html=await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  if(epoch!==ticket)return;
+  const f=document.createElement('iframe');f.title='归途 · 双溪河';
+  Object.assign(f.dataset,{scene,bank});f.transfer=data;f.swap=swap;f.status=status;
+  f.openChapter=id=>{scene='story';bank=id;launch(version)};
+  f.tabIndex=0;f.style.visibility='hidden';
+  f.onload=()=>{
+   if(ticket!==epoch)return;
+   if(!f.collect||!f.contentDocument?.querySelector('#loading[hidden]')){box.textContent='游戏未能启动，请检查浏览器是否支持 WebGL。';return}
+   current=f;$('swap').disabled=false;$('demo').disabled=false;
+   f.style.visibility='visible';if(box.firstChild!==f)box.firstChild.remove();
+   f.focus();f.contentWindow.focus()
+  };
+  f.srcdoc=html;box.appendChild(f)
+ }catch(err){box.textContent='载入失败，请用新版 Chrome 或 Edge 打开。'+err.message}
+}
+for(const button of document.querySelectorAll('header button'))button.onmousedown=e=>e.preventDefault();
+$('play').onclick=()=>launch('R');$('old').onclick=()=>launch('W');
+$('swap').onclick=swap;$('demo').onclick=()=>launch(version,{run:true});
+$('again').onclick=()=>launch(version);
+$('exit').onclick=()=>{stop();bank='chapter';$('game').hidden=true;$('home').hidden=false;choose(scene)};
+window.addEventListener('keydown',e=>{if(e.code==='KeyJ'&&!e.repeat&&!e.altKey&&!e.ctrlKey&&!e.metaKey)swap()});
+choose(scene)
+</script></html>
