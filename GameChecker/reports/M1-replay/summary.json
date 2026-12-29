@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "adapter": "animwar",
+  "label": "M1-replay",
+  "createdAt": "2026-12-28T14:01:37.586Z",
+  "name": "归途 · 双溪河的第一夜",
+  "mode": "replay",
+  "source": "M1",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar",
+  "replayCommand": "node GameChecker/cli.cjs replay animwar --from M1-replay",
+  "driverSha256": "2e89207431c0c95ce6bbe1ae6548626d081bc1005597072766b332cf5f7bca45",
+  "errors": [],
+  "results": [
+    {
+      "id": "capture-vault-D1",
+      "title": "录像核对 · 柴房往返翻窗",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "suite": "capture-vault",
+      "expected": {
+        "count": 1,
+        "idsSha256": "4ac60acd210e17a669099d01e24cc38a9beb9069b9eed207a11ebd7152e14daf"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "landing/in",
+          "ok": true,
+          "step": 36,
+          "message": "落点或越窗持续时间异常",
+          "detail": {
+            "越窗帧数": 28,
+            "落点": -20.76
+          }
+        },
+        {
+          "id": "turn/in",
+          "ok": true,
+          "step": 1,
+          "message": "镜头突转 0°",
+          "detail": {
+            "最大转角": 0,
+            "上限不含": 16,
+            "峰值帧": 1
+          }
+        },
+        {
+          "id": "landing/out",
+          "ok": true,
+          "step": 72,
+          "message": "落点或越窗持续时间异常",
+          "detail": {
+            "越窗帧数": 28,
+            "落点": -23.28
+          }
+        },
+        {
+          "id": "turn/out",
+          "ok": false,
+          "step": 37,
+          "message": "镜头突转 180°",
+          "detail": {
+            "最大转角": 180,
+            "上限不含": 16,
+            "峰值帧": 37
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/vault-D1.json",
+      "durationMs": 3629,
+      "checkerSha256": "2e89207431c0c95ce6bbe1ae6548626d081bc1005597072766b332cf5f7bca45",
+      "command": "node GameChecker/cli.cjs replay animwar --from M1-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-vault-TPS",
+      "title": "录像核对 · 柴房往返翻窗",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "suite": "capture-vault",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "landing/in",
+          "ok": true,
+          "step": 36,
+          "message": "落点或越窗持续时间异常",
+          "detail": {
+            "越窗帧数": 28,
+            "落点": -20.76
+          }
+        },
+        {
+          "id": "turn/in",
+          "ok": true,
+          "step": 6,
+          "message": "镜头突转 5.8311°",
+          "detail": {
+            "最大转角": 5.8311,
+            "上限不含": 16,
+            "峰值帧": 6
+          }
+        },
+        {
+          "id": "landing/out",
+          "ok": true,
+          "step": 72,
+          "message": "落点或越窗持续时间异常",
+          "detail": {
+            "越窗帧数": 28,
+            "落点": -23.28
+          }
+        },
+        {
+          "id": "turn/out",
+          "ok": true,
+          "step": 42,
+          "message": "镜头突转 6.0341°",
+          "detail": {
+            "最大转角": 6.0341,
+            "上限不含": 16,
+            "峰值帧": 42
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/vault-TPS.json",
+      "durationMs": 3644,
+      "checkerSha256": "2e89207431c0c95ce6bbe1ae6548626d081bc1005597072766b332cf5f7bca45",
+      "command": "node GameChecker/cli.cjs replay animwar --from M1-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-back-D1",
+      "title": "录像核对 · 朝镜头冲刺",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "suite": "capture-back",
+      "expected": {
+        "count": 1,
+        "idsSha256": "9fb8bfcc7e3f502dc60022f8f4ad7d8ec98db8c9932f7494fcf4a890e3293cb2"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "distance",
+          "ok": true,
+          "detail": 5.175999999999998,
+          "step": 30,
+          "message": "冲刺距离不足"
+        },
+        {
+          "id": "direction",
+          "ok": false,
+          "step": 30,
+          "message": "身体朝向偏离位移 180°",
+          "detail": {
+            "朝向误差": 180,
+            "上限不含": 8
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/back-D1.json",
+      "durationMs": 2346,
+      "checkerSha256": "2e89207431c0c95ce6bbe1ae6548626d081bc1005597072766b332cf5f7bca45",
+      "command": "node GameChecker/cli.cjs replay animwar --from M1-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-back-TPS",
+      "title": "录像核对 · 朝镜头冲刺",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "suite": "capture-back",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "distance",
+          "ok": true,
+          "detail": 5.175999999999998,
+          "step": 30,
+          "message": "冲刺距离不足"
+        },
+        {
+          "id": "direction",
+          "ok": true,
+          "step": 30,
+          "message": "身体朝向偏离位移 0°",
+          "detail": {
+            "朝向误差": 0,
+            "上限不含": 8
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/back-TPS.json",
+      "durationMs": 2206,
+      "checkerSha256": "2e89207431c0c95ce6bbe1ae6548626d081bc1005597072766b332cf5f7bca45",
+      "command": "node GameChecker/cli.cjs replay animwar --from M1-replay",
+      "exitCode": 0
+    }
+  ],
+  "recordings": [
+    {
+      "group": "vault",
+      "title": "柴房往返翻窗",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "video": "movies/vault-D1.mp4",
+      "tape": "tapes/vault-D1.json",
+      "notes": "指定起点，预热 12 步。键盘实输，30 Hz 固定步进，保留界面，静音。",
+      "frameCount": 72
+    },
+    {
+      "group": "vault",
+      "title": "柴房往返翻窗",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "video": "movies/vault-TPS.mp4",
+      "tape": "tapes/vault-TPS.json",
+      "notes": "指定起点，预热 12 步。键盘实输，30 Hz 固定步进，保留界面，静音。",
+      "frameCount": 72
+    },
+    {
+      "group": "back",
+      "title": "朝镜头冲刺",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "video": "movies/back-D1.mp4",
+      "tape": "tapes/back-D1.json",
+      "notes": "指定起点，预热 12 步。键盘实输，30 Hz 固定步进，保留界面，静音。",
+      "frameCount": 35
+    },
+    {
+      "group": "back",
+      "title": "朝镜头冲刺",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "video": "movies/back-TPS.mp4",
+      "tape": "tapes/back-TPS.json",
+      "notes": "指定起点，预热 12 步。键盘实输，30 Hz 固定步进，保留界面，静音。",
+      "frameCount": 35
+    }
+  ],
+  "limitations": [
+    "两段键盘录像均为指定起点。录制检查与动作矩阵有重叠，不能相加当作独立缺陷数。",
+    "C 的桥下占位使用旧版 90 步触发器，候选使用战事时钟。比较安全条件，未作帧时序等价推断。",
+    "本轮未运行全套保护、地图遍历、独立试玩、实机音频、移动端或长时性能测试。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "仅核对本次重放的输入、所采状态和异常位置。未重跑专项套件。 已逐步匹配 214 帧，未比较像素。",
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 6,
+      "total": 6
+    },
+    "history": {
+      "detected": 2,
+      "total": 6
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 6,
+      "currentTotal": 6,
+      "historicalTriggers": 2,
+      "historicalExpected": 2
+    }
+  },
+  "finishedAt": "2026-12-28T14:01:49.936Z"
+}

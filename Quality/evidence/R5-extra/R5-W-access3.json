@@ -1,0 +1,32 @@
+{
+  "id": "R5-W-access3",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/access3.cjs",
+  "scriptSha": "fa2ce86a48523c26e6d4058f7859dcb98bf472844f85218ac41fa1c594484787",
+  "args": [
+    "R5-W-tips8",
+    "Quality/evidence/Q0-wolf/river.html",
+    "8"
+  ],
+  "started": "2026-12-29T04:09:41.876Z",
+  "ended": "2026-12-29T04:09:53.929Z",
+  "code": 1,
+  "log": "Quality/evidence/R5-extra/R5-W-access3.log",
+  "logSha": "2664dab4bb0f4a7020a6c9607d2dff7eaf95be21324fb88c09d221488c61ed41",
+  "output": "Quality/evidence/R5-W-tips8/checks.json",
+  "digest": "03d0fc68739ed4292ce9acc05078b64fe033711b911f6639ddb9c475bdafbc16",
+  "total": 3,
+  "passed": 0,
+  "failed": [
+    "turn-first",
+    "retry-no-target",
+    "exit-camera"
+  ]
+}

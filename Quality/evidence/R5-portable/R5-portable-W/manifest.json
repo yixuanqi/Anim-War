@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "files": {
+    "report.html": "273bccad46831a7f9314700122d129439b0229312edbcf966603082d4930bff0",
+    "summary.json": "d5ade83b2c85735cc45860a276de25f77c52515c17783ab45b7bd0a5041ebedf",
+    "tapes/chapter-W-loss.json": "1073dc1ab4a9b9a9e428807871348575f183585c2db1f4b0605a258af428c02d",
+    "tapes/chapter-W.json": "3167ee8ac385791f36df22ad0ffb27bd2f5ed3093ea2967f7e074594139700b9"
+  }
+}

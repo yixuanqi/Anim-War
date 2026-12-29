@@ -1,0 +1,64 @@
+{
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "driver": "60d4a36abd1f8ced455b8911b3fdb97d318eb36ef652c0e46e3c25ea768d8050",
+  "checks": [
+    {
+      "id": "camera/desk",
+      "ok": false,
+      "detail": {
+        "hidden": true,
+        "paperCenterInFrame": false,
+        "visibleAfterTurn": true,
+        "roadAt25": true
+      }
+    },
+    {
+      "id": "camera/bank",
+      "ok": false,
+      "detail": {
+        "hidden": true,
+        "visibleAfterMove": true,
+        "stationaryHiddenTicks": 45,
+        "stationaryTicks": 45,
+        "visibleAfterWaitAndMove": true
+      }
+    },
+    {
+      "id": "camera/door",
+      "ok": true,
+      "detail": {
+        "ticks": 433,
+        "overlaps": 0,
+        "hits": [
+          "table",
+          "wall"
+        ],
+        "maxZ": 4.24817,
+        "originalEnd": "dead",
+        "alternateEndZ": 5.46222,
+        "alternateEndHP": 2.668
+      }
+    },
+    {
+      "id": "sight/explanation",
+      "ok": false,
+      "detail": "失 联　 /　16:05\n枪声停在了双溪河\n\n枪声从木桥北岗传来。桥下两边是敞的，转弯时会从桥桩间露出来。\n\n本局 · 回到 15:52\n从断渠重来\n断渠出发\n仅走两岸\n断桥试走\nD2.4-TPS　·　西桥暮色　 /　过河后仍可自由折返"
+    },
+    {
+      "id": "water/energy",
+      "ok": false,
+      "detail": [
+        {
+          "tick": 1470,
+          "energy": 71.1318,
+          "status": "站立　左臂负伤\n湿冷 · 走动费力"
+        },
+        {
+          "tick": 1650,
+          "energy": 58.1954,
+          "status": "站立　左臂负伤\n湿冷 · 走动费力"
+        }
+      ]
+    }
+  ]
+}

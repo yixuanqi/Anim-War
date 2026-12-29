@@ -1,0 +1,28 @@
+{
+  "id": "R5-W-church-probe",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/church-probe.cjs",
+  "scriptSha": "1100438b116ddab0998c2bfc1bd53a43c9773457011a2f751a4be7df1d77f74a",
+  "args": [
+    "R5-W-church",
+    "Quality/evidence/Q0-wolf/river.html",
+    "0"
+  ],
+  "started": "2026-12-29T04:09:53.998Z",
+  "ended": "2026-12-29T04:10:00.713Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-W-church-probe.log",
+  "logSha": "181151813195b9ea49e35f0deb78d185abda5098ef1d43c608a6b349f763875d",
+  "output": "Quality/evidence/R5-W-church/camera.json",
+  "digest": "48621a09c8136a0f414f650551c568081f072bba2507281329eee674e46ac0f4",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}

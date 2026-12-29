@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "id": "thrust-v0302",
+  "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+  "driverSha256": "8bbdd89eed912fc9c6f7dd2db37357dc76a9a9072938bb76fb3c9d0645059841",
+  "fps": 5,
+  "steps": 12,
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "seed": null,
+  "fixture": {
+    "storage": "empty",
+    "fault": null,
+    "clockMs": [
+      100,
+      100
+    ]
+  },
+  "inputs": [
+    {
+      "step": 2,
+      "action": "down",
+      "code": "Escape"
+    },
+    {
+      "step": 2,
+      "action": "up",
+      "code": "Escape"
+    },
+    {
+      "step": 3,
+      "action": "down",
+      "code": "Enter"
+    },
+    {
+      "step": 3,
+      "action": "up",
+      "code": "Enter"
+    },
+    {
+      "step": 10,
+      "action": "down",
+      "code": "KeyW"
+    },
+    {
+      "step": 12,
+      "action": "up",
+      "code": "KeyW"
+    }
+  ],
+  "samples": [
+    {
+      "step": 1,
+      "state": {
+        "stage": "intro",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": null,
+        "position": null,
+        "throttle": null,
+        "recoveries": null,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "state": {
+        "stage": "menu",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": null,
+        "position": null,
+        "throttle": null,
+        "recoveries": null,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "state": {
+        "stage": "enter",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": null,
+        "position": null,
+        "throttle": null,
+        "recoveries": null,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "state": {
+        "stage": "enter",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": null,
+        "position": null,
+        "throttle": null,
+        "recoveries": null,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "state": {
+        "stage": "enter",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": null,
+        "position": null,
+        "throttle": null,
+        "recoveries": null,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "state": {
+        "stage": "enter",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": null,
+        "position": null,
+        "throttle": null,
+        "recoveries": null,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 7,
+      "state": {
+        "stage": "enter",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": null,
+        "position": null,
+        "throttle": null,
+        "recoveries": null,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 8,
+      "state": {
+        "stage": "flight",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": 0,
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "throttle": 0,
+        "recoveries": 0,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:guide:1",
+          "astra:research:1:field:migrated"
+        ]
+      }
+    },
+    {
+      "step": 9,
+      "state": {
+        "stage": "flight",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": 12,
+        "position": [
+          -0.0000012911533051481424,
+          2.9855851369574323e-7,
+          -0.023004153436011435
+        ],
+        "throttle": 0,
+        "recoveries": 0,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:discovery:1:see:belt",
+          "astra:guide:1",
+          "astra:research:1:field:migrated",
+          "astra:safe:1",
+          "astra:trail:2"
+        ]
+      }
+    },
+    {
+      "step": 10,
+      "state": {
+        "stage": "flight",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": 36,
+        "position": [
+          -0.000011229010877831693,
+          0.000002596133418698458,
+          -0.11781393433731473
+        ],
+        "throttle": 1,
+        "recoveries": 0,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:discovery:1:see:belt",
+          "astra:guide:1",
+          "astra:research:1:field:migrated",
+          "astra:safe:1",
+          "astra:trail:2"
+        ]
+      }
+    },
+    {
+      "step": 11,
+      "state": {
+        "stage": "flight",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": 60,
+        "position": [
+          -0.000029407150708626454,
+          0.000006796824002178203,
+          -0.37843041455746435
+        ],
+        "throttle": 1,
+        "recoveries": 0,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:discovery:1:see:belt",
+          "astra:guide:1",
+          "astra:research:1:field:migrated",
+          "astra:safe:1",
+          "astra:trail:2"
+        ]
+      }
+    },
+    {
+      "step": 12,
+      "state": {
+        "stage": "flight",
+        "selected": "startFlight",
+        "rendering": true,
+        "tick": 84,
+        "position": [
+          -0.00005644047085899777,
+          0.000013037703823217439,
+          -0.7330897589205548
+        ],
+        "throttle": 0,
+        "recoveries": 0,
+        "paused": false,
+        "anchor": null,
+        "anchorTick": null,
+        "keys": [
+          "astra:discovery:1:see:belt",
+          "astra:guide:1",
+          "astra:research:1:field:migrated",
+          "astra:safe:1",
+          "astra:trail:2"
+        ]
+      }
+    }
+  ],
+  "issues": []
+}

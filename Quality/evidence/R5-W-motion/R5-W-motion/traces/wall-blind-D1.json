@@ -1,0 +1,2818 @@
+{
+  "id": "wall-blind-D1",
+  "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+  "driverHash": "573a613e33be8e7ab6a54aa684499adf5a266d1d954840dfe9211ff1fe998b5a",
+  "scene": {
+    "group": "wall-blind",
+    "title": "墙角斜入 · 留出样本",
+    "variant": "holdout",
+    "expected": [
+      "wall/reticle",
+      "wall/context",
+      "wall/fire",
+      "wall/rest",
+      "wall/charge"
+    ],
+    "required": [
+      "wall/ammo",
+      "wall/sprint",
+      "wall/draw",
+      "wall/ads",
+      "wall/sightline",
+      "wall/fire",
+      "wall/release",
+      "wall/rest",
+      "wall/charge",
+      "wall/restore"
+    ],
+    "fixture": {
+      "x": -25.3,
+      "z": 2.38,
+      "yaw": 1.5457963267948966,
+      "view": 1.5457963267948966,
+      "pitch": 0.1,
+      "stance": 0,
+      "prone": 0,
+      "crouch": 0
+    },
+    "warmup": 12,
+    "steps": 57,
+    "inputs": [
+      {
+        "step": 1,
+        "code": "KeyW",
+        "action": "down"
+      },
+      {
+        "step": 1,
+        "code": "ShiftLeft",
+        "action": "down"
+      },
+      {
+        "step": 13,
+        "code": "ShiftLeft",
+        "action": "up"
+      },
+      {
+        "step": 13,
+        "code": "KeyV",
+        "action": "down"
+      },
+      {
+        "step": 13,
+        "code": "KeyV",
+        "action": "up"
+      },
+      {
+        "step": 14,
+        "button": "right",
+        "action": "down"
+      },
+      {
+        "step": 21,
+        "code": "KeyW",
+        "action": "up"
+      },
+      {
+        "step": 27,
+        "button": "left",
+        "action": "down"
+      },
+      {
+        "step": 30,
+        "button": "left",
+        "action": "up"
+      },
+      {
+        "step": 32,
+        "button": "right",
+        "action": "up"
+      }
+    ],
+    "plan": {
+      "fire": 27,
+      "aim": 14,
+      "finish": 32,
+      "side": false,
+      "reverse": false
+    }
+  },
+  "viewport": {
+    "width": 896,
+    "height": 504
+  },
+  "seed": 38293,
+  "dt": 0.03333333333333333,
+  "observations": [
+    {
+      "输入": "KeyW down ShiftLeft down",
+      "实收": [
+        [
+          12,
+          "KeyW",
+          true
+        ],
+        [
+          12,
+          "ShiftLeft",
+          true
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3fdff75ffc547d7177cbb7bf64f963d1d1f81ff5308833db85ed9b9431f33c6b",
+      "观测摘要": "3fdff75ffc547d7177cbb7bf64f963d1d1f81ff5308833db85ed9b9431f33c6b",
+      "首次异常": [],
+      "tick": 13,
+      "x": -25.1876,
+      "z": 2.3828,
+      "run": 0.2,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.6806,
+          0.6481,
+          2.9086
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -25.055,
+          1.482,
+          3.0703
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "29f73df079f6446cab9baa0aee778cf30364c55e98473370f28d22d29bc3ae50",
+      "观测摘要": "29f73df079f6446cab9baa0aee778cf30364c55e98473370f28d22d29bc3ae50",
+      "首次异常": [],
+      "tick": 14,
+      "x": -25.0589,
+      "z": 2.386,
+      "run": 0.4,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.5408,
+          0.6469,
+          2.9023
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -25.0148,
+          1.5009,
+          3.0703
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "91dc51e5e557cfc55dfbeae107deb95ef735399dfd106a149330499365376389",
+      "观测摘要": "91dc51e5e557cfc55dfbeae107deb95ef735399dfd106a149330499365376389",
+      "首次异常": [],
+      "tick": 15,
+      "x": -24.9137,
+      "z": 2.3897,
+      "run": 0.6,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.3689,
+          0.6392,
+          2.8877
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.975,
+          1.5312,
+          3.0703
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a4d43abb8c88aa15d9a575d290de4b95dcceb1195a2765fc15173e2f1a90d742",
+      "观测摘要": "a4d43abb8c88aa15d9a575d290de4b95dcceb1195a2765fc15173e2f1a90d742",
+      "首次异常": [],
+      "tick": 16,
+      "x": -24.7522,
+      "z": 2.3937,
+      "run": 0.8,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.1583,
+          0.6209,
+          2.8634
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.9388,
+          1.5708,
+          3.0703
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "d91d4b7d084ab55df1c3ab9246a9f101d766cd0f8be78a3e6a3ce3369c24ffcb",
+      "观测摘要": "d91d4b7d084ab55df1c3ab9246a9f101d766cd0f8be78a3e6a3ce3369c24ffcb",
+      "首次异常": [],
+      "tick": 17,
+      "x": -24.5742,
+      "z": 2.3981,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.9233,
+          0.5908,
+          2.8409
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.9001,
+          1.6029,
+          3.0703
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ccee4015b42a014089b7396b3d29c077ae0fc565777e17f5fa3b092797516d0c",
+      "观测摘要": "ccee4015b42a014089b7396b3d29c077ae0fc565777e17f5fa3b092797516d0c",
+      "首次异常": [],
+      "tick": 18,
+      "x": -24.3963,
+      "z": 2.4026,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.7008,
+          0.5518,
+          2.8351
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.85,
+          1.6129,
+          3.0703
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "f98ec9081e05e874ebfcca0701221d7addfb9b6f8ee1e2038bf55c961755f59a",
+      "观测摘要": "f98ec9081e05e874ebfcca0701221d7addfb9b6f8ee1e2038bf55c961755f59a",
+      "首次异常": [],
+      "tick": 19,
+      "x": -24.2183,
+      "z": 2.407,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.5028,
+          0.5044,
+          2.8532
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.773,
+          1.5913,
+          3.0703
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a4a4425cf8c657f22d994225fb02cde1b19ee5f3bc3d161bc4772eeb26ec4303",
+      "观测摘要": "a4a4425cf8c657f22d994225fb02cde1b19ee5f3bc3d161bc4772eeb26ec4303",
+      "首次异常": [],
+      "tick": 20,
+      "x": -24.0404,
+      "z": 2.4115,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.3379,
+          0.4579,
+          2.8949
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.7603,
+          1.6176,
+          3.0857
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "d24b5056b9925951c9824ddac9e0e21b90e0850404ca423ab4b6b5e17cc0399d",
+      "观测摘要": "d24b5056b9925951c9824ddac9e0e21b90e0850404ca423ab4b6b5e17cc0399d",
+      "首次异常": [],
+      "tick": 21,
+      "x": -23.8624,
+      "z": 2.4159,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.208,
+          0.4295,
+          2.9492
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.7603,
+          1.6495,
+          3.1027
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "cc85cd6ea19acc0444cbe42d1d768bc8aec62010da761e986965730c314ffc6d",
+      "观测摘要": "cc85cd6ea19acc0444cbe42d1d768bc8aec62010da761e986965730c314ffc6d",
+      "首次异常": [],
+      "tick": 22,
+      "x": -23.6845,
+      "z": 2.4204,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.1055,
+          0.4335,
+          2.9998
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.7603,
+          1.6824,
+          3.1163
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "59b5dd6605721f932b716d1ac260beed8b4610d15f9de2c296ca98c10d7b5565",
+      "观测摘要": "59b5dd6605721f932b716d1ac260beed8b4610d15f9de2c296ca98c10d7b5565",
+      "首次异常": [],
+      "tick": 23,
+      "x": -23.5066,
+      "z": 2.4248,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.0157,
+          0.469,
+          3.0338
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.7603,
+          1.7186,
+          3.125
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a0864b5948be0f9556a791bfd080568f2061aa83d4ee9f79b38c427991eddcd6",
+      "观测摘要": "a0864b5948be0f9556a791bfd080568f2061aa83d4ee9f79b38c427991eddcd6",
+      "首次异常": [],
+      "tick": 24,
+      "x": -23.3286,
+      "z": 2.4293,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.9205,
+          0.5173,
+          3.0468
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.7603,
+          1.7569,
+          3.1287
+        ]
+      }
+    },
+    {
+      "输入": "ShiftLeft up KeyV down KeyV up",
+      "实收": [
+        [
+          24,
+          "ShiftLeft",
+          false
+        ],
+        [
+          24,
+          "KeyV",
+          true
+        ],
+        [
+          24,
+          "KeyV",
+          false
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e42280ff2cab46c69cff1ed7806b17e5930ab608add545eedb537487dfead716",
+      "观测摘要": "e42280ff2cab46c69cff1ed7806b17e5930ab608add545eedb537487dfead716",
+      "首次异常": [],
+      "tick": 25,
+      "x": -23.1671,
+      "z": 2.4333,
+      "run": 0.8,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.6812,
+          0.5268,
+          2.8714
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.7603,
+          1.8021,
+          3.0978
+        ]
+      }
+    },
+    {
+      "输入": "right down",
+      "实收": [
+        [
+          25,
+          "aim",
+          true
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "67ed7a48472e9411593890ad96307b101e64f94b868099e625b72d1ef8237732",
+      "观测摘要": "67ed7a48472e9411593890ad96307b101e64f94b868099e625b72d1ef8237732",
+      "首次异常": [],
+      "tick": 26,
+      "x": -23.0315,
+      "z": 2.4367,
+      "run": 0.6,
+      "armed": true,
+      "aim": 0.2,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.6049,
+          0.6479,
+          2.9864
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "trunk",
+        "point": [
+          -24.7603,
+          1.8435,
+          3.2235
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3b9c3a166a46d6753934cbc70ae98fced0d31fdeaaae6bed9afb1b158bec736f",
+      "观测摘要": "3b9c3a166a46d6753934cbc70ae98fced0d31fdeaaae6bed9afb1b158bec736f",
+      "首次异常": [],
+      "tick": 27,
+      "x": -22.9197,
+      "z": 2.4395,
+      "run": 0.4,
+      "armed": true,
+      "aim": 0.4,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.3652,
+          0.7247,
+          2.9074
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.8095,
+          2.9697
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ba4f5e45d88c77acf1f9b83ba89ca165f0649aa25893359ac2177eced7c372a4",
+      "观测摘要": "ba4f5e45d88c77acf1f9b83ba89ca165f0649aa25893359ac2177eced7c372a4",
+      "首次异常": [],
+      "tick": 28,
+      "x": -22.8296,
+      "z": 2.4418,
+      "run": 0.2,
+      "armed": true,
+      "aim": 0.6,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1362,
+          0.7921,
+          2.8285
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.8173,
+          3.4564
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "8b67c5fd78def7a679b634ec0413b0061c44740ab40dd9fd881aef1b293e4305",
+      "观测摘要": "8b67c5fd78def7a679b634ec0413b0061c44740ab40dd9fd881aef1b293e4305",
+      "首次异常": [],
+      "tick": 29,
+      "x": -22.759,
+      "z": 2.4435,
+      "run": 0,
+      "armed": true,
+      "aim": 0.8,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.9404,
+          0.8569,
+          2.7664
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.9404,
+          0.8569,
+          2.7664
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ba8aebcbde20d426fba2d542dcf511d88c95b09603b34e196339940d6f0a26e0",
+      "观测摘要": "ba8aebcbde20d426fba2d542dcf511d88c95b09603b34e196339940d6f0a26e0",
+      "首次异常": [
+        "受阻状态与准星标记不一致",
+        "枪口受阻时仍提示靠近窗洞"
+      ],
+      "tick": 30,
+      "x": -22.6947,
+      "z": 2.4451,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7748,
+          0.9093,
+          2.7272
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.1562,
+          2.9783
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3d4e82eec0f136a4f54aa16f0c11a7145e15986d2db672b83223cb4dd2094313",
+      "观测摘要": "3d4e82eec0f136a4f54aa16f0c11a7145e15986d2db672b83223cb4dd2094313",
+      "首次异常": [],
+      "tick": 31,
+      "x": -22.6304,
+      "z": 2.4468,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6577,
+          0.9322,
+          2.7079
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3388,
+          3.1428
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e3600111ea32204abb76c96c22af7e9186abc48b172b675a2e7a8416fa063279",
+      "观测摘要": "e3600111ea32204abb76c96c22af7e9186abc48b172b675a2e7a8416fa063279",
+      "首次异常": [],
+      "tick": 32,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6336,
+          0.9466,
+          2.7039
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3705,
+          3.1672
+        ]
+      }
+    },
+    {
+      "输入": "KeyW up",
+      "实收": [
+        [
+          32,
+          "KeyW",
+          false
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a529ca1c232ca0eefaed24f65734585da7f51bc080cafb822de3672c1fe87a10",
+      "观测摘要": "a529ca1c232ca0eefaed24f65734585da7f51bc080cafb822de3672c1fe87a10",
+      "首次异常": [],
+      "tick": 33,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6275,
+          0.9558,
+          2.7098
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3809,
+          3.1765
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "8220135aaaaa10f5da9f0a9db89efdbeb3b0fb83dcd972f383c30326483bdba0",
+      "观测摘要": "8220135aaaaa10f5da9f0a9db89efdbeb3b0fb83dcd972f383c30326483bdba0",
+      "首次异常": [],
+      "tick": 34,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6302,
+          0.9614,
+          2.7213
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3814,
+          3.1798
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "c2ebbd03505926c0f676f2039fbb66387421301b062ded3e45e4dbe58beda5b2",
+      "观测摘要": "c2ebbd03505926c0f676f2039fbb66387421301b062ded3e45e4dbe58beda5b2",
+      "首次异常": [],
+      "tick": 35,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.637,
+          0.97,
+          2.7343
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3796,
+          3.1797
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e5e229152a5a26b2b3ac53fe97e48430d7fb4939a486428d62aeae3923699aa4",
+      "观测摘要": "e5e229152a5a26b2b3ac53fe97e48430d7fb4939a486428d62aeae3923699aa4",
+      "首次异常": [],
+      "tick": 36,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6455,
+          0.9846,
+          2.7475
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3795,
+          3.1782
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a4eb90b97af94806f9e7d1780d5e31ee95e951596362aca368a6222d29233df3",
+      "观测摘要": "a4eb90b97af94806f9e7d1780d5e31ee95e951596362aca368a6222d29233df3",
+      "首次异常": [],
+      "tick": 37,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.653,
+          0.9988,
+          2.7584
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.38,
+          3.1762
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "02d5facfb90dcba9e7986f36bb7385a8c16f2ac7751ffa29f70198ab1165692a",
+      "观测摘要": "02d5facfb90dcba9e7986f36bb7385a8c16f2ac7751ffa29f70198ab1165692a",
+      "首次异常": [],
+      "tick": 38,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6585,
+          1.0092,
+          2.7667
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3804,
+          3.1749
+        ]
+      }
+    },
+    {
+      "输入": "left down",
+      "实收": [
+        [
+          38,
+          "look",
+          0,
+          0
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "6b7cfb43c02ec50b10e3b8166c94e649113c6a53ca19f6631042dafa408bc506",
+      "观测摘要": "6b7cfb43c02ec50b10e3b8166c94e649113c6a53ca19f6631042dafa408bc506",
+      "首次异常": [
+        "扣动扳机这一拍没有正常开火"
+      ],
+      "tick": 39,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6617,
+          1.0148,
+          2.771
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3804,
+          3.1739
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "30d2ec4147de7b8040f127dd7816d48efaa26e0ee8a96473f0ed7c9ce24f16ec",
+      "观测摘要": "30d2ec4147de7b8040f127dd7816d48efaa26e0ee8a96473f0ed7c9ce24f16ec",
+      "首次异常": [],
+      "tick": 40,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6625,
+          1.0161,
+          2.7712
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3803,
+          3.1731
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "898ec0ed4c2e493f066ccdda75e071b8432be1cfb3689bc7db6256ad345bfe09",
+      "观测摘要": "898ec0ed4c2e493f066ccdda75e071b8432be1cfb3689bc7db6256ad345bfe09",
+      "首次异常": [],
+      "tick": 41,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6634,
+          1.017,
+          2.7719
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.38,
+          3.1726
+        ]
+      }
+    },
+    {
+      "输入": "left up",
+      "实收": [
+        [
+          41,
+          "look",
+          0,
+          0
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e7139c79f978eec987374ebb5f998e992729b7ef856dab35d74621587888942a",
+      "观测摘要": "e7139c79f978eec987374ebb5f998e992729b7ef856dab35d74621587888942a",
+      "首次异常": [],
+      "tick": 42,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6656,
+          1.0202,
+          2.7761
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3796,
+          3.1725
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "9bd615fc42b13fd018dc374a2cbe389a86e313fbc5c8fcfe2d09bd6c07608192",
+      "观测摘要": "9bd615fc42b13fd018dc374a2cbe389a86e313fbc5c8fcfe2d09bd6c07608192",
+      "首次异常": [],
+      "tick": 43,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6678,
+          1.0232,
+          2.7801
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3791,
+          3.1725
+        ]
+      }
+    },
+    {
+      "输入": "right up",
+      "实收": [
+        [
+          43,
+          "aim",
+          false
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "1d0a167a3f7ff37b49b9e57b9c5fa909d6047200d99f76542176fac3f940355b",
+      "观测摘要": "1d0a167a3f7ff37b49b9e57b9c5fa909d6047200d99f76542176fac3f940355b",
+      "首次异常": [],
+      "tick": 44,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.8,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6638,
+          1.0213,
+          2.7656
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3821,
+          3.1174
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "09aa86f243845c4e4a1d510d267b72a946960538e5867d13582825f2812d1077",
+      "观测摘要": "09aa86f243845c4e4a1d510d267b72a946960538e5867d13582825f2812d1077",
+      "首次异常": [],
+      "tick": 45,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.6,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6666,
+          1.0125,
+          2.7397
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3745,
+          3.0611
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "1fbc94ceebbbd9109a2355cbf7ca4991d98fa525de2e1618ce73d3d0c7982b43",
+      "观测摘要": "1fbc94ceebbbd9109a2355cbf7ca4991d98fa525de2e1618ce73d3d0c7982b43",
+      "首次异常": [],
+      "tick": 46,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.4,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6896,
+          0.9908,
+          2.7178
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.338,
+          2.8176
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "160d85b707e7cec62f689d7c7bd804cd5d1695ece669b0c51b9a915d88cb7555",
+      "观测摘要": "160d85b707e7cec62f689d7c7bd804cd5d1695ece669b0c51b9a915d88cb7555",
+      "首次异常": [],
+      "tick": 47,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.2,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7409,
+          0.9449,
+          2.7127
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          0.9893,
+          2.7335
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "b2b81b83db870c01990d5a86a5f51937f32e5ac291a0a578312f3090f63375a2",
+      "观测摘要": "b2b81b83db870c01990d5a86a5f51937f32e5ac291a0a578312f3090f63375a2",
+      "首次异常": [],
+      "tick": 48,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.8292,
+          0.8628,
+          2.7236
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          0.8782,
+          2.7287
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "7d8a68a9dbdba21c409f26a60b44a324d819c5f38bfb7c89dbab9b3be806a106",
+      "观测摘要": "7d8a68a9dbdba21c409f26a60b44a324d819c5f38bfb7c89dbab9b3be806a106",
+      "首次异常": [],
+      "tick": 49,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.9044,
+          0.7967,
+          2.7598
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -21.9044,
+          0.7967,
+          2.7598
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "66b3a65291029293f068129cb794189aa61c764abff0041bd9248d09e25e3e61",
+      "观测摘要": "66b3a65291029293f068129cb794189aa61c764abff0041bd9248d09e25e3e61",
+      "首次异常": [],
+      "tick": 50,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.9615,
+          0.7331,
+          2.8059
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -21.9615,
+          0.7331,
+          2.8059
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a9bfa479fa2cfc2db96b574f33465b7532ee748e5a19bfa86938ef9df2b9d12d",
+      "观测摘要": "a9bfa479fa2cfc2db96b574f33465b7532ee748e5a19bfa86938ef9df2b9d12d",
+      "首次异常": [],
+      "tick": 51,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.0056,
+          0.6817,
+          2.8493
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.0056,
+          0.6817,
+          2.8493
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "254c8ffc5c0a3405c4e1b297efd683c36eb5e58039f1a832f7093b43308e2517",
+      "观测摘要": "254c8ffc5c0a3405c4e1b297efd683c36eb5e58039f1a832f7093b43308e2517",
+      "首次异常": [],
+      "tick": 52,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.0396,
+          0.645,
+          2.8839
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.0396,
+          0.645,
+          2.8839
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a4288afb7eda21b30948a226414c07e2d3f006a91eac04549a7f942ac51353ef",
+      "观测摘要": "a4288afb7eda21b30948a226414c07e2d3f006a91eac04549a7f942ac51353ef",
+      "首次异常": [],
+      "tick": 53,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.0652,
+          0.6194,
+          2.9094
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.0652,
+          0.6194,
+          2.9094
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ce6239f5adc7a16e8a7ebab28ff8c95679dfeee59ee5e31e02187c62ae5829df",
+      "观测摘要": "ce6239f5adc7a16e8a7ebab28ff8c95679dfeee59ee5e31e02187c62ae5829df",
+      "首次异常": [
+        "松键后仍在瞄准或准星没有消失"
+      ],
+      "tick": 54,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.0839,
+          0.6008,
+          2.9287
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.0839,
+          0.6008,
+          2.9287
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "fc09a07d04be2481f18e6d2ac1aaac14a9c40023d285a2fb794c15a980c47a53",
+      "观测摘要": "fc09a07d04be2481f18e6d2ac1aaac14a9c40023d285a2fb794c15a980c47a53",
+      "首次异常": [],
+      "tick": 55,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.0972,
+          0.5878,
+          2.9426
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.0972,
+          0.5878,
+          2.9426
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "22bebe3a390a99dabfa4bbf1646b3e7cc434f28a5470ea044f6508fa4d28e9e3",
+      "观测摘要": "22bebe3a390a99dabfa4bbf1646b3e7cc434f28a5470ea044f6508fa4d28e9e3",
+      "首次异常": [],
+      "tick": 56,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1065,
+          0.5794,
+          2.9525
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1065,
+          0.5794,
+          2.9525
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "c4f0c2db8f7b31c8d9396c338dd9ba6942770168a3c89b900c2d1ab79bd25c1f",
+      "观测摘要": "c4f0c2db8f7b31c8d9396c338dd9ba6942770168a3c89b900c2d1ab79bd25c1f",
+      "首次异常": [],
+      "tick": 57,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1131,
+          0.5744,
+          2.9597
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1131,
+          0.5744,
+          2.9597
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "d704e8fe64d9ee8927288fbfd9dbdecea9e84b91eaf447ab94d62ea798d864cf",
+      "观测摘要": "d704e8fe64d9ee8927288fbfd9dbdecea9e84b91eaf447ab94d62ea798d864cf",
+      "首次异常": [],
+      "tick": 58,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.118,
+          0.5715,
+          2.9652
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.118,
+          0.5715,
+          2.9652
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "0fbe06db4567919028eec0c76e675567549fe6656f44c27579e7431812b6767b",
+      "观测摘要": "0fbe06db4567919028eec0c76e675567549fe6656f44c27579e7431812b6767b",
+      "首次异常": [],
+      "tick": 59,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1218,
+          0.5702,
+          2.9695
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1218,
+          0.5702,
+          2.9695
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "c616228138ee4bf104ff7dfd1b46551f77e3a7e783e6352422090f1958970787",
+      "观测摘要": "c616228138ee4bf104ff7dfd1b46551f77e3a7e783e6352422090f1958970787",
+      "首次异常": [],
+      "tick": 60,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1243,
+          0.5705,
+          2.9724
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1243,
+          0.5705,
+          2.9724
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a9299e858a73e3b61b8b295056acbf2b0e4d5b57ba600f6298adf0bcafc8a6fa",
+      "观测摘要": "a9299e858a73e3b61b8b295056acbf2b0e4d5b57ba600f6298adf0bcafc8a6fa",
+      "首次异常": [],
+      "tick": 61,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1258,
+          0.5724,
+          2.9743
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1258,
+          0.5724,
+          2.9743
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "46baa2640462d8e608620dfcbe243b29d121019a3cbab0bcb409364d6ad5908c",
+      "观测摘要": "46baa2640462d8e608620dfcbe243b29d121019a3cbab0bcb409364d6ad5908c",
+      "首次异常": [],
+      "tick": 62,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1268,
+          0.5751,
+          2.9756
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1268,
+          0.5751,
+          2.9756
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "78061d3ec26f2e329ba93d8b9bcdb26154915da89e45e08a3b54f07f2619f136",
+      "观测摘要": "78061d3ec26f2e329ba93d8b9bcdb26154915da89e45e08a3b54f07f2619f136",
+      "首次异常": [],
+      "tick": 63,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1276,
+          0.578,
+          2.9767
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1276,
+          0.578,
+          2.9767
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "9158c0ecae13eb163c66c5ea54eda868a79b87e065bc9c03b9c106eaa1b73b98",
+      "观测摘要": "9158c0ecae13eb163c66c5ea54eda868a79b87e065bc9c03b9c106eaa1b73b98",
+      "首次异常": [],
+      "tick": 64,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1282,
+          0.5813,
+          2.9776
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1282,
+          0.5813,
+          2.9776
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "b5e2dd045f583f2d1b93ffd8ec7e8786763126db9803090953ad323330f58a92",
+      "观测摘要": "b5e2dd045f583f2d1b93ffd8ec7e8786763126db9803090953ad323330f58a92",
+      "首次异常": [],
+      "tick": 65,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1285,
+          0.5852,
+          2.9781
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1285,
+          0.5852,
+          2.9781
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "86decf47f85d2761c5e3ec9d1b4cea27ff0fb5eab7064b955f790be06dbbb79e",
+      "观测摘要": "86decf47f85d2761c5e3ec9d1b4cea27ff0fb5eab7064b955f790be06dbbb79e",
+      "首次异常": [],
+      "tick": 66,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1286,
+          0.5896,
+          2.9784
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1286,
+          0.5896,
+          2.9784
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "24dccd46b7ea5c996ac67067bee36e180da6363c4d4116b2a97a5411845db75a",
+      "观测摘要": "24dccd46b7ea5c996ac67067bee36e180da6363c4d4116b2a97a5411845db75a",
+      "首次异常": [],
+      "tick": 67,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1286,
+          0.5942,
+          2.9785
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1286,
+          0.5942,
+          2.9785
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ce0e9ecfed85019a60ab362333cf00f2f275883b9fe1121c4d0debb0d7dd7b4b",
+      "观测摘要": "ce0e9ecfed85019a60ab362333cf00f2f275883b9fe1121c4d0debb0d7dd7b4b",
+      "首次异常": [],
+      "tick": 68,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1286,
+          0.5987,
+          2.9787
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1286,
+          0.5987,
+          2.9787
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "75170d21c1e3deba73ff71ac2ed2823dc334286a5f91bda213e13d52aa90ccc2",
+      "观测摘要": "75170d21c1e3deba73ff71ac2ed2823dc334286a5f91bda213e13d52aa90ccc2",
+      "首次异常": [
+        "一次完整操作应只开火一次并消耗一发"
+      ],
+      "tick": 69,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.1286,
+          0.6031,
+          2.9789
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.1286,
+          0.6031,
+          2.9789
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "wall/ammo",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 57,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": [
+            4,
+            4,
+            0,
+            "手枪　4 / 0"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/sprint",
+      "ok": true,
+      "step": 12,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 12,
+          "detail": [
+            1,
+            -23.3286,
+            2.4293
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/draw",
+      "ok": true,
+      "step": 13,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 13,
+          "detail": true
+        }
+      }
+    },
+    {
+      "id": "wall/ads",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 13,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            true,
+            true,
+            true,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/warning",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 9,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            {
+              "muzzle": [
+                -21.6585,
+                1.0092,
+                2.7667
+              ],
+              "near": true,
+              "aim": "wall",
+              "hit": "wall",
+              "point": [
+                -21.87,
+                1.3804,
+                3.1749
+              ]
+            },
+            "枪口受阻 · 离墙角太近了"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/reticle",
+      "ok": false,
+      "step": 18,
+      "message": "受阻状态与准星标记不一致",
+      "detail": {
+        "采样次数": 9,
+        "异常次数": 9,
+        "首次异常": {
+          "step": 18,
+          "detail": [
+            true,
+            false
+          ],
+          "message": "受阻状态与准星标记不一致"
+        },
+        "末次异常步": 26,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            true,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/context",
+      "ok": false,
+      "step": 18,
+      "message": "枪口受阻时仍提示靠近窗洞",
+      "detail": {
+        "采样次数": 9,
+        "异常次数": 9,
+        "首次异常": {
+          "step": 18,
+          "detail": [
+            "枪口受阻 · 离墙角太近了",
+            "对准窗洞正中，再靠近一点"
+          ],
+          "message": "枪口受阻时仍提示靠近窗洞"
+        },
+        "末次异常步": 26,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            "枪口受阻 · 离墙角太近了",
+            "对准窗洞正中，再靠近一点"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/sightline",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": {
+            "muzzle": [
+              -21.6585,
+              1.0092,
+              2.7667
+            ],
+            "near": true,
+            "aim": "wall",
+            "hit": "wall",
+            "point": [
+              -21.87,
+              1.3804,
+              3.1749
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "wall/fire",
+      "ok": false,
+      "step": 27,
+      "message": "扣动扳机这一拍没有正常开火",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 1,
+        "首次异常": {
+          "step": 27,
+          "detail": [
+            true,
+            0,
+            0,
+            0
+          ],
+          "message": "扣动扳机这一拍没有正常开火"
+        },
+        "末次异常步": 27,
+        "末次采样": {
+          "step": 27,
+          "detail": [
+            true,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/release",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 26,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": false
+        }
+      }
+    },
+    {
+      "id": "wall/rest",
+      "ok": false,
+      "step": 42,
+      "message": "松键后仍在瞄准或准星没有消失",
+      "detail": {
+        "采样次数": 16,
+        "异常次数": 16,
+        "首次异常": {
+          "step": 42,
+          "detail": [
+            0,
+            true
+          ],
+          "message": "松键后仍在瞄准或准星没有消失"
+        },
+        "末次异常步": 57,
+        "末次采样": {
+          "step": 57,
+          "detail": [
+            0,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/charge",
+      "ok": false,
+      "step": 57,
+      "message": "一次完整操作应只开火一次并消耗一发",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 1,
+        "首次异常": {
+          "step": 57,
+          "detail": [
+            0,
+            4,
+            4
+          ],
+          "message": "一次完整操作应只开火一次并消耗一发"
+        },
+        "末次异常步": 57,
+        "末次采样": {
+          "step": 57,
+          "detail": [
+            0,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/restore",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": "对准窗洞正中，再靠近一点"
+        }
+      }
+    },
+    {
+      "id": "monitor/parity",
+      "ok": true,
+      "step": 57,
+      "detail": {
+        "开关监测一致步数": 57,
+        "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+      }
+    }
+  ],
+  "capture": "状态轨迹，未录制画面"
+}

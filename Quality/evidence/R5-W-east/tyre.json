@@ -1,0 +1,78 @@
+{
+ "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+ "driver": "7f5bbd321d756c9b716457bfa9d0d3ef39fba29d3eba3cf122b4a295047fcb34",
+ "checks": [
+  {
+   "id": "B52/wheel1",
+   "gap": -0.088301,
+   "logical": -0.089755,
+   "ok": false
+  },
+  {
+   "id": "B52/wheel2",
+   "gap": -0.087151,
+   "logical": -0.088814,
+   "ok": false
+  },
+  {
+   "id": "B52/wheel3",
+   "gap": -0.096993,
+   "logical": -0.097814,
+   "ok": false
+  },
+  {
+   "id": "B52/wheel4",
+   "gap": -0.095797,
+   "logical": -0.096794,
+   "ok": false
+  },
+  {
+   "id": "B53/wheel1",
+   "gap": -0.088301,
+   "logical": -0.089755,
+   "ok": false
+  },
+  {
+   "id": "B53/wheel2",
+   "gap": -0.087151,
+   "logical": -0.088814,
+   "ok": false
+  },
+  {
+   "id": "B53/wheel3",
+   "gap": -0.096993,
+   "logical": -0.097814,
+   "ok": false
+  },
+  {
+   "id": "B53/wheel4",
+   "gap": -0.095797,
+   "logical": -0.096794,
+   "ok": false
+  },
+  {
+   "id": "B54/wheel1",
+   "gap": -0.088301,
+   "logical": -0.089755,
+   "ok": false
+  },
+  {
+   "id": "B54/wheel2",
+   "gap": -0.087151,
+   "logical": -0.088814,
+   "ok": false
+  },
+  {
+   "id": "B54/wheel3",
+   "gap": -0.096993,
+   "logical": -0.097814,
+   "ok": false
+  },
+  {
+   "id": "B54/wheel4",
+   "gap": -0.095797,
+   "logical": -0.096794,
+   "ok": false
+  }
+ ]
+}

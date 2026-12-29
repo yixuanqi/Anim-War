@@ -1,0 +1,73 @@
+{
+  "stage": "W",
+  "tag": "Q0-wolf",
+  "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+  "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "job": "wolf",
+  "args": [],
+  "started": "2026-12-29T01:17:59.464Z",
+  "bindings": [],
+  "codes": [
+    {
+      "name": "tps-wolf",
+      "code": 1,
+      "seconds": 2.578
+    },
+    {
+      "name": "tps-clearance",
+      "code": 1,
+      "seconds": 5.199
+    },
+    {
+      "name": "tps-terrain",
+      "code": 1,
+      "seconds": 2.117
+    },
+    {
+      "name": "wolf",
+      "code": 0,
+      "seconds": 2.943
+    },
+    {
+      "name": "clearance",
+      "code": 0,
+      "seconds": 5.29
+    },
+    {
+      "name": "terrain",
+      "code": 0,
+      "seconds": 2.538
+    },
+    {
+      "name": "long",
+      "code": 0,
+      "seconds": 15.656
+    },
+    {
+      "name": "launch",
+      "code": 0,
+      "seconds": 14.329
+    },
+    {
+      "name": "crew24",
+      "code": 0,
+      "seconds": 3.891
+    },
+    {
+      "name": "d-steps",
+      "code": 0,
+      "seconds": 3.114
+    },
+    {
+      "name": "preview",
+      "code": 0,
+      "seconds": 0.466
+    },
+    {
+      "name": "d-preview",
+      "code": 0,
+      "seconds": 5.796
+    }
+  ],
+  "ended": "2026-12-29T01:19:03.767Z"
+}

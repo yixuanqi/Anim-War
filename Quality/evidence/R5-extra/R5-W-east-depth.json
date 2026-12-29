@@ -1,0 +1,27 @@
+{
+  "id": "R5-W-east-depth",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/east-depth.cjs",
+  "scriptSha": "4ba84f082b12983546bbb0469a36ec03de012a0641b498d3bf5f93134cc9e78c",
+  "args": [
+    "R5-W-east",
+    "Quality/evidence/Q0-wolf/river.html"
+  ],
+  "started": "2026-12-29T04:10:10.426Z",
+  "ended": "2026-12-29T04:10:16.849Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-W-east-depth.log",
+  "logSha": "6edbc031846e8581013beb1dc8893ef12b38444b9200eeaa13dbaaffaacf5cd9",
+  "output": "Quality/evidence/R5-W-east/east.json",
+  "digest": "838116fbfaa5809b62e625853f94239e75da02e88924c193d2909a7657d4a912",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}

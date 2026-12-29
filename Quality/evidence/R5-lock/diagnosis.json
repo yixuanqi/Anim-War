@@ -1,0 +1,786 @@
+{
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "source": "f5c844fdaed4444e188dc96fe5286b6ae023bbd786e0cca69a7a1ce2773b6081",
+  "driver": "dc25746eceea6e9b7ab892ca99dd6012177c6dc897b01c5cc486c4155b94a8ff",
+  "initialFailure": {
+    "index": 207,
+    "spec": {
+      "location": "east",
+      "pose": "prone",
+      "gear": "pistol",
+      "delay": 26,
+      "device": "mouse",
+      "seed": 620261229,
+      "phase": "mutate",
+      "boundary": 2,
+      "actions": [
+        {
+          "op": "rise",
+          "frames": 26
+        },
+        {
+          "op": "pistol",
+          "frames": 26
+        },
+        {
+          "op": "use",
+          "frames": 9
+        },
+        {
+          "op": "pause",
+          "frames": 1
+        },
+        {
+          "op": "shoot",
+          "frames": 7
+        },
+        {
+          "op": "shoot",
+          "frames": 7
+        },
+        {
+          "op": "use",
+          "frames": 2
+        }
+      ]
+    },
+    "invariant": "Error: 探索初态必须无用户激活且未锁鼠标\n    at run (http://m6.invalid/index.html:20757:76)\n    at <anonymous>:1:35"
+  },
+  "rows": [
+    {
+      "version": "W",
+      "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "denied": false,
+      "index": 207,
+      "spec": {
+        "location": "east",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "pause",
+            "frames": 1
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 2
+          }
+        ]
+      },
+      "shots": [
+        [
+          62,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          69,
+          "",
+          1,
+          1
+        ]
+      ],
+      "ammo": 3
+    },
+    {
+      "version": "W",
+      "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "denied": false,
+      "index": 717,
+      "spec": {
+        "location": "board",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "right",
+            "frames": 9
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 9
+          },
+          {
+            "op": "use",
+            "frames": 9
+          }
+        ]
+      },
+      "shots": [
+        [
+          66,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "",
+          1,
+          1
+        ]
+      ],
+      "ammo": 3
+    },
+    {
+      "version": "W",
+      "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "denied": false,
+      "index": 1365,
+      "spec": {
+        "location": "fruit",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 33
+          }
+        ]
+      },
+      "shots": [
+        [
+          61,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "",
+          1,
+          1
+        ]
+      ],
+      "ammo": 3
+    },
+    {
+      "version": "W",
+      "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "denied": true,
+      "index": 207,
+      "spec": {
+        "location": "east",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "pause",
+            "frames": 1
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 2
+          }
+        ]
+      },
+      "shots": [
+        [
+          62,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          69,
+          "recapture",
+          0,
+          0
+        ]
+      ],
+      "ammo": 4
+    },
+    {
+      "version": "W",
+      "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "denied": true,
+      "index": 717,
+      "spec": {
+        "location": "board",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "right",
+            "frames": 9
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 9
+          },
+          {
+            "op": "use",
+            "frames": 9
+          }
+        ]
+      },
+      "shots": [
+        [
+          66,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "recapture",
+          0,
+          0
+        ]
+      ],
+      "ammo": 4
+    },
+    {
+      "version": "W",
+      "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "denied": true,
+      "index": 1365,
+      "spec": {
+        "location": "fruit",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 33
+          }
+        ]
+      },
+      "shots": [
+        [
+          61,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "recapture",
+          0,
+          0
+        ]
+      ],
+      "ammo": 4
+    },
+    {
+      "version": "R",
+      "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "denied": false,
+      "index": 207,
+      "spec": {
+        "location": "east",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "pause",
+            "frames": 1
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 2
+          }
+        ]
+      },
+      "shots": [
+        [
+          62,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          69,
+          "",
+          1,
+          1
+        ]
+      ],
+      "ammo": 3
+    },
+    {
+      "version": "R",
+      "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "denied": false,
+      "index": 717,
+      "spec": {
+        "location": "board",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "right",
+            "frames": 9
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 9
+          },
+          {
+            "op": "use",
+            "frames": 9
+          }
+        ]
+      },
+      "shots": [
+        [
+          66,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "",
+          1,
+          1
+        ]
+      ],
+      "ammo": 3
+    },
+    {
+      "version": "R",
+      "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "denied": false,
+      "index": 1365,
+      "spec": {
+        "location": "fruit",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 33
+          }
+        ]
+      },
+      "shots": [
+        [
+          61,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "",
+          1,
+          1
+        ]
+      ],
+      "ammo": 3
+    },
+    {
+      "version": "R",
+      "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "denied": true,
+      "index": 207,
+      "spec": {
+        "location": "east",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "pause",
+            "frames": 1
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 2
+          }
+        ]
+      },
+      "shots": [
+        [
+          62,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          69,
+          "recapture",
+          0,
+          0
+        ]
+      ],
+      "ammo": 4
+    },
+    {
+      "version": "R",
+      "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "denied": true,
+      "index": 717,
+      "spec": {
+        "location": "board",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "right",
+            "frames": 9
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "shoot",
+            "frames": 9
+          },
+          {
+            "op": "use",
+            "frames": 9
+          }
+        ]
+      },
+      "shots": [
+        [
+          66,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "recapture",
+          0,
+          0
+        ]
+      ],
+      "ammo": 4
+    },
+    {
+      "version": "R",
+      "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "denied": true,
+      "index": 1365,
+      "spec": {
+        "location": "fruit",
+        "pose": "prone",
+        "gear": "pistol",
+        "delay": 26,
+        "device": "mouse",
+        "seed": 620261229,
+        "phase": "mutate",
+        "boundary": 2,
+        "actions": [
+          {
+            "op": "rise",
+            "frames": 26
+          },
+          {
+            "op": "pistol",
+            "frames": 26
+          },
+          {
+            "op": "use",
+            "frames": 9
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "wait",
+            "frames": 5
+          },
+          {
+            "op": "shoot",
+            "frames": 7
+          },
+          {
+            "op": "use",
+            "frames": 33
+          }
+        ]
+      },
+      "shots": [
+        [
+          61,
+          "recapture",
+          0,
+          0
+        ],
+        [
+          73,
+          "recapture",
+          0,
+          0
+        ]
+      ],
+      "ammo": 4
+    }
+  ]
+}

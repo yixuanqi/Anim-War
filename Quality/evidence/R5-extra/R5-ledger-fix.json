@@ -1,0 +1,29 @@
+{
+  "id": "R5-ledger-fix",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/ledger-fix.cjs",
+  "scriptSha": "7f96846ce74e3d34e7cd7a208613497ecf1658bcff57a6797f40c8091c599fc4",
+  "args": [
+    "R5-pouch",
+    "D24R/dist/river.html",
+    "4",
+    "B"
+  ],
+  "started": "2026-12-29T04:10:19.515Z",
+  "ended": "2026-12-29T04:10:27.193Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-ledger-fix.log",
+  "logSha": "3747bb75abeaa7535cff8bb7615a785f21d07943dd28c97fd780704b6bd85888",
+  "output": "Quality/evidence/R5-pouch/checks.json",
+  "digest": "37e8713399ed29c00a9d742b3242d66f045a337577ed846123833591a84abf14",
+  "total": 6,
+  "passed": 6,
+  "failed": []
+}

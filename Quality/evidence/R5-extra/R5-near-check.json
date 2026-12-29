@@ -1,0 +1,26 @@
+{
+  "id": "R5-near-check",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/near-check.cjs",
+  "scriptSha": "ce1e3451928ba7a109951a6a6d7d81d7f3bb24fa522534b8996d7114d20fb963",
+  "args": [
+    "R5-near"
+  ],
+  "started": "2026-12-29T04:08:36.586Z",
+  "ended": "2026-12-29T04:08:37.499Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-near-check.log",
+  "logSha": "56205cb5125aad859409147ee79d82e0f46a2bc94114eb8bf21a15e3f294ba75",
+  "output": "Quality/evidence/R5-near/checks.json",
+  "digest": "19c616fd441cd8beb733536093ad229090dfebe4e80a201951765129ffd4704d",
+  "total": 2,
+  "passed": 2,
+  "failed": []
+}

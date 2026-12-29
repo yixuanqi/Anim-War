@@ -1,0 +1,1597 @@
+{
+  "rows": [
+    {
+      "id": "empty-marker",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "after": [
+        null,
+        "A270",
+        null,
+        null
+      ],
+      "opened": [
+        null,
+        "A270",
+        null,
+        null
+      ],
+      "reopenTip": "最近记录异常，已找到另一份有效记录",
+      "label": "继续 · 15:43",
+      "loaded": "A270",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "empty-data",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "after": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "opened": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "reopenTip": "",
+      "label": "",
+      "loaded": null,
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "empty-ok",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": false
+        }
+      ],
+      "tip": "",
+      "before": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "after": [
+        "0",
+        "A270",
+        null,
+        null
+      ],
+      "opened": [
+        "0",
+        "A270",
+        null,
+        null
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:43",
+      "loaded": "A270",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "pair-marker",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        "1",
+        "A90",
+        "A180",
+        null
+      ],
+      "after": [
+        "1",
+        "A270",
+        "A180",
+        null
+      ],
+      "opened": [
+        "1",
+        "A270",
+        "A180",
+        null
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:42",
+      "loaded": "A180",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "pair-data",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        "1",
+        "A90",
+        "A180",
+        null
+      ],
+      "after": [
+        "1",
+        "A90",
+        "A180",
+        null
+      ],
+      "opened": [
+        "1",
+        "A90",
+        "A180",
+        null
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:42",
+      "loaded": "A180",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "missing-marker",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        null,
+        null,
+        "A180",
+        null
+      ],
+      "after": [
+        null,
+        "A270",
+        "A180",
+        null
+      ],
+      "opened": [
+        null,
+        "A270",
+        "A180",
+        null
+      ],
+      "reopenTip": "最近记录异常，已找到另一份有效记录",
+      "label": "继续 · 15:43",
+      "loaded": "A270",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "missing-ok",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": false
+        }
+      ],
+      "tip": "",
+      "before": [
+        null,
+        null,
+        "A180",
+        null
+      ],
+      "after": [
+        "0",
+        "A270",
+        "A180",
+        null
+      ],
+      "opened": [
+        "0",
+        "A270",
+        "A180",
+        null
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:43",
+      "loaded": "A270",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "broken-marker",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽1",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        "1",
+        "A90",
+        "损坏",
+        null
+      ],
+      "after": [
+        "1",
+        "A90",
+        "A270",
+        null
+      ],
+      "opened": [
+        "1",
+        "A90",
+        "A270",
+        null
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:43",
+      "loaded": "A270",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "broken-ok",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽1",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": false
+        }
+      ],
+      "tip": "",
+      "before": [
+        "1",
+        "A90",
+        "损坏",
+        null
+      ],
+      "after": [
+        "1",
+        "A90",
+        "A270",
+        null
+      ],
+      "opened": [
+        "1",
+        "A90",
+        "A270",
+        null
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:43",
+      "loaded": "A270",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "backup",
+      "step": 270,
+      "writes": [
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        "1",
+        "A90",
+        "A180",
+        null
+      ],
+      "after": [
+        "1",
+        "A270",
+        "A180",
+        null
+      ],
+      "opened": [
+        "1",
+        "A270",
+        "损坏",
+        null
+      ],
+      "reopenTip": "最近记录异常，已找到另一份有效记录",
+      "label": "继续 · 15:43",
+      "loaded": "A270",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "history-denied",
+      "step": 270,
+      "writes": [
+        {
+          "name": "历史",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        "1",
+        "B90",
+        "B180",
+        "A180"
+      ],
+      "after": [
+        "1",
+        "B90",
+        "B180",
+        "A180"
+      ],
+      "opened": [
+        "1",
+        "B90",
+        "B180",
+        "A180"
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:42",
+      "loaded": "B180",
+      "historyLabel": "历史存档 · 15:42",
+      "history": "A180",
+      "readOnly": true
+    },
+    {
+      "id": "history-data",
+      "step": 270,
+      "writes": [
+        {
+          "name": "历史",
+          "denied": false
+        },
+        {
+          "name": "槽0",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        "1",
+        "B90",
+        "B180",
+        "A180"
+      ],
+      "after": [
+        "1",
+        "B90",
+        "B180",
+        "B180"
+      ],
+      "opened": [
+        "1",
+        "B90",
+        "B180",
+        "B180"
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:42",
+      "loaded": "B180",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "history-marker",
+      "step": 270,
+      "writes": [
+        {
+          "name": "历史",
+          "denied": false
+        },
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": true
+        }
+      ],
+      "tip": "记录失败，存储空间不足或写入被拒绝",
+      "before": [
+        "1",
+        "B90",
+        "B180",
+        "A180"
+      ],
+      "after": [
+        "1",
+        "C270",
+        "B180",
+        "B180"
+      ],
+      "opened": [
+        "1",
+        "C270",
+        "B180",
+        "B180"
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:42",
+      "loaded": "B180",
+      "historyLabel": "",
+      "history": null,
+      "readOnly": true
+    },
+    {
+      "id": "history-ok",
+      "step": 270,
+      "writes": [
+        {
+          "name": "历史",
+          "denied": false
+        },
+        {
+          "name": "槽0",
+          "denied": false
+        },
+        {
+          "name": "主键",
+          "denied": false
+        }
+      ],
+      "tip": "",
+      "before": [
+        "1",
+        "B90",
+        "B180",
+        "A180"
+      ],
+      "after": [
+        "0",
+        "C270",
+        "B180",
+        "B180"
+      ],
+      "opened": [
+        "0",
+        "C270",
+        "B180",
+        "B180"
+      ],
+      "reopenTip": "",
+      "label": "继续 · 15:43",
+      "loaded": "C270",
+      "historyLabel": "历史存档 · 15:42",
+      "history": "B180",
+      "readOnly": true
+    }
+  ],
+  "tabs": [
+    {
+      "id": "serial",
+      "events": [
+        {
+          "tick": 360,
+          "tip": "",
+          "before": [
+            "1",
+            "A90",
+            "A270",
+            null
+          ],
+          "after": [
+            "0",
+            "A360",
+            "A270",
+            null
+          ]
+        }
+      ],
+      "opened": [
+        "0",
+        "A360",
+        "A270",
+        null
+      ],
+      "label": "继续 · 15:44",
+      "loaded": "A360"
+    },
+    {
+      "id": "stale",
+      "events": [
+        {
+          "tick": 180,
+          "tip": "",
+          "before": [
+            "1",
+            "A90",
+            "A270",
+            null
+          ],
+          "after": [
+            "0",
+            "A180",
+            "A270",
+            null
+          ]
+        }
+      ],
+      "opened": [
+        "0",
+        "A180",
+        "A270",
+        null
+      ],
+      "label": "继续 · 15:42",
+      "loaded": "A180"
+    },
+    {
+      "id": "twice",
+      "events": [
+        {
+          "tick": 180,
+          "tip": "",
+          "before": [
+            "1",
+            "A90",
+            "A270",
+            null
+          ],
+          "after": [
+            "0",
+            "A180",
+            "A270",
+            null
+          ]
+        },
+        {
+          "tick": 181,
+          "tip": "",
+          "before": [
+            "0",
+            "A180",
+            "A270",
+            null
+          ],
+          "after": [
+            "1",
+            "A180",
+            "A181",
+            null
+          ]
+        }
+      ],
+      "opened": [
+        "1",
+        "A180",
+        "A181",
+        null
+      ],
+      "label": "继续 · 15:42",
+      "loaded": "A181"
+    }
+  ],
+  "version": "TPS",
+  "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+  "browser": "159.0.8154.113",
+  "checks": [
+    {
+      "id": "reload/empty-marker",
+      "message": "首次拒写主键，应为 无继续入口，实际 A270",
+      "step": 270,
+      "ok": false,
+      "detail": {
+        "target": "无继续入口",
+        "label": "",
+        "row": {
+          "id": "empty-marker",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "after": [
+            null,
+            "A270",
+            null,
+            null
+          ],
+          "opened": [
+            null,
+            "A270",
+            null,
+            null
+          ],
+          "reopenTip": "最近记录异常，已找到另一份有效记录",
+          "label": "继续 · 15:43",
+          "loaded": "A270",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/empty-data",
+      "message": "首次拒写内容，应为 无继续入口，实际 无继续入口",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "无继续入口",
+        "label": "",
+        "row": {
+          "id": "empty-data",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "after": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "opened": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "reopenTip": "",
+          "label": "",
+          "loaded": null,
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/empty-ok",
+      "message": "首次保存成功，应为 A270，实际 A270",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "A270",
+        "label": "继续 · 15:43",
+        "row": {
+          "id": "empty-ok",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": false
+            }
+          ],
+          "tip": "",
+          "before": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "after": [
+            "0",
+            "A270",
+            null,
+            null
+          ],
+          "opened": [
+            "0",
+            "A270",
+            null,
+            null
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:43",
+          "loaded": "A270",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/pair-marker",
+      "message": "双槽正常，拒写主键，应为 A180，实际 A180",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "A180",
+        "label": "继续 · 15:42",
+        "row": {
+          "id": "pair-marker",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            "1",
+            "A90",
+            "A180",
+            null
+          ],
+          "after": [
+            "1",
+            "A270",
+            "A180",
+            null
+          ],
+          "opened": [
+            "1",
+            "A270",
+            "A180",
+            null
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:42",
+          "loaded": "A180",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/pair-data",
+      "message": "双槽正常，拒写内容，应为 A180，实际 A180",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "A180",
+        "label": "继续 · 15:42",
+        "row": {
+          "id": "pair-data",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            "1",
+            "A90",
+            "A180",
+            null
+          ],
+          "after": [
+            "1",
+            "A90",
+            "A180",
+            null
+          ],
+          "opened": [
+            "1",
+            "A90",
+            "A180",
+            null
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:42",
+          "loaded": "A180",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/missing-marker",
+      "message": "从无主键的槽 1 恢复，拒写主键，应为 A180，实际 A270",
+      "step": 270,
+      "ok": false,
+      "detail": {
+        "target": "A180",
+        "label": "继续 · 15:42",
+        "row": {
+          "id": "missing-marker",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            null,
+            null,
+            "A180",
+            null
+          ],
+          "after": [
+            null,
+            "A270",
+            "A180",
+            null
+          ],
+          "opened": [
+            null,
+            "A270",
+            "A180",
+            null
+          ],
+          "reopenTip": "最近记录异常，已找到另一份有效记录",
+          "label": "继续 · 15:43",
+          "loaded": "A270",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/missing-ok",
+      "message": "从无主键的槽 1 恢复，保存成功，应为 A270，实际 A270",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "A270",
+        "label": "继续 · 15:43",
+        "row": {
+          "id": "missing-ok",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": false
+            }
+          ],
+          "tip": "",
+          "before": [
+            null,
+            null,
+            "A180",
+            null
+          ],
+          "after": [
+            "0",
+            "A270",
+            "A180",
+            null
+          ],
+          "opened": [
+            "0",
+            "A270",
+            "A180",
+            null
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:43",
+          "loaded": "A270",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/broken-marker",
+      "message": "从坏主槽回退至槽 0，拒写主键，应为 A90，实际 A270",
+      "step": 270,
+      "ok": false,
+      "detail": {
+        "target": "A90",
+        "label": "继续 · 15:41",
+        "row": {
+          "id": "broken-marker",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽1",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            "1",
+            "A90",
+            "损坏",
+            null
+          ],
+          "after": [
+            "1",
+            "A90",
+            "A270",
+            null
+          ],
+          "opened": [
+            "1",
+            "A90",
+            "A270",
+            null
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:43",
+          "loaded": "A270",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/broken-ok",
+      "message": "从坏主槽回退至槽 0，保存成功，应为 A270，实际 A270",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "A270",
+        "label": "继续 · 15:43",
+        "row": {
+          "id": "broken-ok",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽1",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": false
+            }
+          ],
+          "tip": "",
+          "before": [
+            "1",
+            "A90",
+            "损坏",
+            null
+          ],
+          "after": [
+            "1",
+            "A90",
+            "A270",
+            null
+          ],
+          "opened": [
+            "1",
+            "A90",
+            "A270",
+            null
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:43",
+          "loaded": "A270",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/backup",
+      "message": "拒写主键后再损坏最新槽，应为 A90，实际 A270",
+      "step": 270,
+      "ok": false,
+      "detail": {
+        "target": "A90",
+        "label": "继续 · 15:41",
+        "row": {
+          "id": "backup",
+          "step": 270,
+          "writes": [
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            "1",
+            "A90",
+            "A180",
+            null
+          ],
+          "after": [
+            "1",
+            "A270",
+            "A180",
+            null
+          ],
+          "opened": [
+            "1",
+            "A270",
+            "损坏",
+            null
+          ],
+          "reopenTip": "最近记录异常，已找到另一份有效记录",
+          "label": "继续 · 15:43",
+          "loaded": "A270",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/history-denied",
+      "message": "第三局拒写历史，应为 B180 / 历史 A180，实际 B180 / 历史 A180",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "B180 / 历史 A180",
+        "label": "继续 · 15:42",
+        "row": {
+          "id": "history-denied",
+          "step": 270,
+          "writes": [
+            {
+              "name": "历史",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            "1",
+            "B90",
+            "B180",
+            "A180"
+          ],
+          "after": [
+            "1",
+            "B90",
+            "B180",
+            "A180"
+          ],
+          "opened": [
+            "1",
+            "B90",
+            "B180",
+            "A180"
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:42",
+          "loaded": "B180",
+          "historyLabel": "历史存档 · 15:42",
+          "history": "A180",
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/history-data",
+      "message": "第三局拒写内容，应为 B180 / 历史 A180，实际 B180 / 历史 无",
+      "step": 270,
+      "ok": false,
+      "detail": {
+        "target": "B180 / 历史 A180",
+        "label": "继续 · 15:42",
+        "row": {
+          "id": "history-data",
+          "step": 270,
+          "writes": [
+            {
+              "name": "历史",
+              "denied": false
+            },
+            {
+              "name": "槽0",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            "1",
+            "B90",
+            "B180",
+            "A180"
+          ],
+          "after": [
+            "1",
+            "B90",
+            "B180",
+            "B180"
+          ],
+          "opened": [
+            "1",
+            "B90",
+            "B180",
+            "B180"
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:42",
+          "loaded": "B180",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/history-marker",
+      "message": "第三局拒写主键，应为 B180 / 历史 A180，实际 B180 / 历史 无",
+      "step": 270,
+      "ok": false,
+      "detail": {
+        "target": "B180 / 历史 A180",
+        "label": "继续 · 15:42",
+        "row": {
+          "id": "history-marker",
+          "step": 270,
+          "writes": [
+            {
+              "name": "历史",
+              "denied": false
+            },
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": true
+            }
+          ],
+          "tip": "记录失败，存储空间不足或写入被拒绝",
+          "before": [
+            "1",
+            "B90",
+            "B180",
+            "A180"
+          ],
+          "after": [
+            "1",
+            "C270",
+            "B180",
+            "B180"
+          ],
+          "opened": [
+            "1",
+            "C270",
+            "B180",
+            "B180"
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:42",
+          "loaded": "B180",
+          "historyLabel": "",
+          "history": null,
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "reload/history-ok",
+      "message": "第三局保存成功，应为 C270 / 历史 B180，实际 C270 / 历史 B180",
+      "step": 270,
+      "ok": true,
+      "detail": {
+        "target": "C270 / 历史 B180",
+        "label": "继续 · 15:43",
+        "row": {
+          "id": "history-ok",
+          "step": 270,
+          "writes": [
+            {
+              "name": "历史",
+              "denied": false
+            },
+            {
+              "name": "槽0",
+              "denied": false
+            },
+            {
+              "name": "主键",
+              "denied": false
+            }
+          ],
+          "tip": "",
+          "before": [
+            "1",
+            "B90",
+            "B180",
+            "A180"
+          ],
+          "after": [
+            "0",
+            "C270",
+            "B180",
+            "B180"
+          ],
+          "opened": [
+            "0",
+            "C270",
+            "B180",
+            "B180"
+          ],
+          "reopenTip": "",
+          "label": "继续 · 15:43",
+          "loaded": "C270",
+          "historyLabel": "历史存档 · 15:42",
+          "history": "B180",
+          "readOnly": true
+        }
+      }
+    },
+    {
+      "id": "tabs/serial",
+      "message": "第二页打开最新进度后保存，应从 A360 继续，实际 A360，保留 A270",
+      "step": 360,
+      "ok": true,
+      "detail": {
+        "id": "serial",
+        "events": [
+          {
+            "tick": 360,
+            "tip": "",
+            "before": [
+              "1",
+              "A90",
+              "A270",
+              null
+            ],
+            "after": [
+              "0",
+              "A360",
+              "A270",
+              null
+            ]
+          }
+        ],
+        "opened": [
+          "0",
+          "A360",
+          "A270",
+          null
+        ],
+        "label": "继续 · 15:44",
+        "loaded": "A360"
+      }
+    },
+    {
+      "id": "tabs/stale",
+      "message": "旧页面在第 180 步暂停，应从 A270 继续，实际 A180，保留 A270",
+      "step": 180,
+      "ok": false,
+      "detail": {
+        "id": "stale",
+        "events": [
+          {
+            "tick": 180,
+            "tip": "",
+            "before": [
+              "1",
+              "A90",
+              "A270",
+              null
+            ],
+            "after": [
+              "0",
+              "A180",
+              "A270",
+              null
+            ]
+          }
+        ],
+        "opened": [
+          "0",
+          "A180",
+          "A270",
+          null
+        ],
+        "label": "继续 · 15:42",
+        "loaded": "A180"
+      }
+    },
+    {
+      "id": "tabs/twice",
+      "message": "旧页面再前进一步并暂停，应从 A270 继续，实际 A181，两槽均无 A270",
+      "step": 181,
+      "ok": false,
+      "detail": {
+        "id": "twice",
+        "events": [
+          {
+            "tick": 180,
+            "tip": "",
+            "before": [
+              "1",
+              "A90",
+              "A270",
+              null
+            ],
+            "after": [
+              "0",
+              "A180",
+              "A270",
+              null
+            ]
+          },
+          {
+            "tick": 181,
+            "tip": "",
+            "before": [
+              "0",
+              "A180",
+              "A270",
+              null
+            ],
+            "after": [
+              "1",
+              "A180",
+              "A181",
+              null
+            ]
+          }
+        ],
+        "opened": [
+          "1",
+          "A180",
+          "A181",
+          null
+        ],
+        "label": "继续 · 15:42",
+        "loaded": "A181"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "empty-marker",
+      "title": "首次拒写主键",
+      "step": 270,
+      "expected": "无继续入口",
+      "actual": "A270",
+      "ok": false
+    },
+    {
+      "id": "empty-data",
+      "title": "首次拒写内容",
+      "step": 270,
+      "expected": "无继续入口",
+      "actual": "无继续入口",
+      "ok": true
+    },
+    {
+      "id": "empty-ok",
+      "title": "首次保存成功",
+      "step": 270,
+      "expected": "A270",
+      "actual": "A270",
+      "ok": true
+    },
+    {
+      "id": "pair-marker",
+      "title": "双槽正常，拒写主键",
+      "step": 270,
+      "expected": "A180",
+      "actual": "A180",
+      "ok": true
+    },
+    {
+      "id": "pair-data",
+      "title": "双槽正常，拒写内容",
+      "step": 270,
+      "expected": "A180",
+      "actual": "A180",
+      "ok": true
+    },
+    {
+      "id": "missing-marker",
+      "title": "从无主键的槽 1 恢复，拒写主键",
+      "step": 270,
+      "expected": "A180",
+      "actual": "A270",
+      "ok": false
+    },
+    {
+      "id": "missing-ok",
+      "title": "从无主键的槽 1 恢复，保存成功",
+      "step": 270,
+      "expected": "A270",
+      "actual": "A270",
+      "ok": true
+    },
+    {
+      "id": "broken-marker",
+      "title": "从坏主槽回退至槽 0，拒写主键",
+      "step": 270,
+      "expected": "A90",
+      "actual": "A270",
+      "ok": false
+    },
+    {
+      "id": "broken-ok",
+      "title": "从坏主槽回退至槽 0，保存成功",
+      "step": 270,
+      "expected": "A270",
+      "actual": "A270",
+      "ok": true
+    },
+    {
+      "id": "backup",
+      "title": "拒写主键后再损坏最新槽",
+      "step": 270,
+      "expected": "A90",
+      "actual": "A270",
+      "ok": false
+    },
+    {
+      "id": "history-denied",
+      "title": "第三局拒写历史",
+      "step": 270,
+      "expected": "B180 / 历史 A180",
+      "actual": "B180 / 历史 A180",
+      "ok": true
+    },
+    {
+      "id": "history-data",
+      "title": "第三局拒写内容",
+      "step": 270,
+      "expected": "B180 / 历史 A180",
+      "actual": "B180 / 历史 无",
+      "ok": false
+    },
+    {
+      "id": "history-marker",
+      "title": "第三局拒写主键",
+      "step": 270,
+      "expected": "B180 / 历史 A180",
+      "actual": "B180 / 历史 无",
+      "ok": false
+    },
+    {
+      "id": "history-ok",
+      "title": "第三局保存成功",
+      "step": 270,
+      "expected": "C270 / 历史 B180",
+      "actual": "C270 / 历史 B180",
+      "ok": true
+    },
+    {
+      "id": "serial",
+      "title": "第二页打开最新进度后保存",
+      "step": 360,
+      "expected": "A360",
+      "actual": "A360，保留 A270",
+      "ok": true
+    },
+    {
+      "id": "stale",
+      "title": "旧页面在第 180 步暂停",
+      "step": 180,
+      "expected": "A270",
+      "actual": "A180，保留 A270",
+      "ok": false
+    },
+    {
+      "id": "twice",
+      "title": "旧页面再前进一步并暂停",
+      "step": 181,
+      "expected": "A270",
+      "actual": "A181，两槽均无 A270",
+      "ok": false
+    }
+  ]
+}

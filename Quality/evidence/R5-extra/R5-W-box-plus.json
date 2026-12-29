@@ -1,0 +1,30 @@
+{
+  "id": "R5-W-box-plus",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/box-plus.cjs",
+  "scriptSha": "fc8f97fd17a0a5d13838689c27b659d32c7f6603ecdecafae8d4a20ca094c9e8",
+  "args": [
+    "R5-W-boxaligned",
+    "Quality/evidence/Q0-wolf/river.html"
+  ],
+  "started": "2026-12-29T04:12:07.953Z",
+  "ended": "2026-12-29T04:16:33.780Z",
+  "code": 1,
+  "log": "Quality/evidence/R5-extra/R5-W-box-plus.log",
+  "logSha": "824eb7f21619e71ca026790569125d0fec9431833d07f0b96d6378c78acca7fe",
+  "output": "Quality/evidence/R5-W-boxaligned/box.json",
+  "digest": "b2a9ab17ec0d984daf14ad68fe3e7ffc51430c5c075802d749f8179241af46e4",
+  "total": 3,
+  "passed": 1,
+  "failed": [
+    "meds-original",
+    "meds-retry"
+  ]
+}

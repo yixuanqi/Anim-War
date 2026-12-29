@@ -1,0 +1,39 @@
+{
+  "stage": "R",
+  "tag": "R5-W-m1",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "job": "m1",
+  "args": [],
+  "started": "2026-12-29T04:14:50.037Z",
+  "bindings": [
+    {
+      "rel": "animwar/suites.cjs",
+      "from": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "to": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+    },
+    {
+      "rel": "animwar-m2/driver.cjs",
+      "from": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "to": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+    },
+    {
+      "rel": "animwar-m2/protect.cjs",
+      "from": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "to": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+    }
+  ],
+  "codes": [
+    {
+      "name": "run",
+      "code": 0,
+      "seconds": 64.727
+    },
+    {
+      "name": "replay",
+      "code": 0,
+      "seconds": 15.432
+    }
+  ],
+  "ended": "2026-12-29T04:16:10.616Z"
+}

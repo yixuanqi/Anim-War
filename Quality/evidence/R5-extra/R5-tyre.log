@@ -1,0 +1,6 @@
+12 12 [
+  { id: 'B52/wheel1', gap: 0.001454, logical: 0, ok: true },
+  { id: 'B52/wheel2', gap: 0.001663, logical: 0, ok: true },
+  { id: 'B52/wheel3', gap: 0.000821, logical: 0, ok: true },
+  { id: 'B52/wheel4', gap: 0.000996, logical: 0, ok: true }
+]

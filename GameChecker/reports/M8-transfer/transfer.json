@@ -1,0 +1,316 @@
+{
+  "started": "2026-12-29T01:02:45.358Z",
+  "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+  "platform": "win32 10.0.19045 x64",
+  "isolation": "Separate temp roots. Bundled Playwright. Restricted Node reads. Offline browser routes. Verification with only cli + core + reports.",
+  "projects": {
+    "astra": {
+      "packMs": 115,
+      "preflight": {
+        "version": "1.0.0",
+        "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+        "node": "v24.15.0",
+        "playwright": "1.62.1",
+        "local": true,
+        "browser": "159.0.8154.113",
+        "webgl2": true,
+        "ffmpeg": false,
+        "adapter": "astra",
+        "groups": [
+          "voyage",
+          "thrust"
+        ],
+        "scenes": 4,
+        "game": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056"
+      },
+      "permissions": {
+        "originalChecker": false,
+        "sourceHtml": false,
+        "referencePlaywright": false,
+        "kitCli": true
+      },
+      "adapter": {
+        "lines": 99,
+        "nonBlank": 96,
+        "bytes": 6577,
+        "sha256": "0d2d55960921ce7e878a5f206eba70dec4c18d7d2b5a49d1bd23c34f21689bf8"
+      },
+      "preflightMs": 794,
+      "runMs": 17712,
+      "replayMs": 17602,
+      "pairMs": 194,
+      "pair": {
+        "adapter": "astra",
+        "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+        "driver": "b7d20c2bf36c59d02712c55f4ffddeea66cc8581beb9048d58b8e62293a901a5",
+        "hashes": {
+          "voyage-v0302": "3d1c380c208a342785bc6cc2b896f7ec85ff8843cade0bfc9e4bf5ccc3df559d",
+          "voyage-shifted": "1ef417a7b71321973dc9b821c102f737b443e461fe589cec8cdf900ccc9476bb",
+          "thrust-v0302": "cd63330c0410107152454f2c3bc893584ba88d12e47ff166f8ab5d1bb85e2d16",
+          "thrust-lost-key": "9ebd31fc195134c579688a4d06fd762cdf729137c78dc9844d5bc1f273a976f2"
+        },
+        "triggers": {
+          "voyage-v0302": [],
+          "voyage-shifted": [
+            [
+              "anchor-stable",
+              21
+            ],
+            [
+              "resume-position",
+              28
+            ]
+          ],
+          "thrust-v0302": [],
+          "thrust-lost-key": [
+            [
+              "engine",
+              10
+            ],
+            [
+              "displacement",
+              11
+            ]
+          ]
+        },
+        "frames": 82,
+        "inputs": 36,
+        "matched": true
+      },
+      "checks": [
+        {
+          "label": "M8-ASTRA",
+          "stats": {
+            "currentPassed": 24,
+            "currentTotal": 24,
+            "historicalTriggers": 4,
+            "historicalExpected": 4
+          },
+          "verifyMs": 65,
+          "reviewMs": 1515,
+          "offlineMs": 67,
+          "reportSha256": "b39688a7e02167c4547fbac30f527540e0a64e0dbdbac456a5c47d8ea49263a8",
+          "manifestSha256": "4e36e7dbacb2026bb540691d2ea0cc4c992585f94118cac00c25e737e702d99e",
+          "bytes": 8383217
+        },
+        {
+          "label": "M8-ASTRA-replay",
+          "stats": {
+            "currentPassed": 24,
+            "currentTotal": 24,
+            "historicalTriggers": 4,
+            "historicalExpected": 4
+          },
+          "verifyMs": 64,
+          "reviewMs": 1492,
+          "offlineMs": 64,
+          "reportSha256": "6e462d0c4512fa151de9dbe36731aee3ca9a9759ff7b8e5301056b8237ef8003",
+          "manifestSha256": "cfaf326c363d1ef765438e5b8b298bdcae31e367e699915065216298c687bb59",
+          "bytes": 8383903
+        }
+      ]
+    },
+    "animwar-m8": {
+      "packMs": 165,
+      "preflight": {
+        "version": "1.0.0",
+        "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+        "node": "v24.15.0",
+        "playwright": "1.62.1",
+        "local": true,
+        "browser": "159.0.8154.113",
+        "webgl2": true,
+        "ffmpeg": false,
+        "adapter": "animwar-m8",
+        "groups": [
+          "chapter"
+        ],
+        "scenes": 2,
+        "game": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf"
+      },
+      "permissions": {
+        "originalChecker": false,
+        "sourceHtml": false,
+        "referencePlaywright": false,
+        "kitCli": true
+      },
+      "adapter": {
+        "lines": 79,
+        "nonBlank": 75,
+        "bytes": 4426,
+        "sha256": "3eb69e35472a480689fe3dbe56e0bde82960f392036b981998afdd865553bcc3"
+      },
+      "preflightMs": 667,
+      "runMs": 4546,
+      "replayMs": 4420,
+      "pairMs": 85,
+      "pair": {
+        "adapter": "animwar-m8",
+        "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+        "driver": "cec5ce02541580161a4d4715999973c17fe6412703f98e639b82567457a120cf",
+        "hashes": {
+          "chapter-W": "6801b4f03f5a8ee69e6e3bc9ef30964d5f5086a8377a6bb106714101d0ac9882",
+          "chapter-W-loss": "9b913c3e74f05cdf3312129a8de321e1097437fc848796a3c606672b1351d8ca"
+        },
+        "triggers": {
+          "chapter-W": [],
+          "chapter-W-loss": [
+            [
+              "progress",
+              8
+            ]
+          ]
+        },
+        "frames": 20,
+        "inputs": 28,
+        "matched": true
+      },
+      "checks": [
+        {
+          "label": "M8-W",
+          "stats": {
+            "currentPassed": 5,
+            "currentTotal": 5,
+            "historicalTriggers": 1,
+            "historicalExpected": 1
+          },
+          "verifyMs": 55,
+          "reviewMs": 1243,
+          "offlineMs": 52,
+          "reportSha256": "e10cb10c53384f4563a1529916cf7850ed4e1f87a621803493354d16cf505291",
+          "manifestSha256": "1ea616594e1dc10ae8433cae6c39f3391607d3b7d25bb05b6533f48ce853bd8d",
+          "bytes": 1906864
+        },
+        {
+          "label": "M8-W-replay",
+          "stats": {
+            "currentPassed": 5,
+            "currentTotal": 5,
+            "historicalTriggers": 1,
+            "historicalExpected": 1
+          },
+          "verifyMs": 53,
+          "reviewMs": 1293,
+          "offlineMs": 56,
+          "reportSha256": "dcd71a42a18bf40bbcd2c9563571d19103187fd866f1b4beb133ce4c443bd803",
+          "manifestSha256": "47b9860861cd81e1ca00106b5cde6adc253d6ee5ab689cb3f711af7796431626",
+          "bytes": 1907002
+        }
+      ]
+    },
+    "stars": {
+      "packMs": 158,
+      "preflight": {
+        "version": "1.0.0",
+        "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+        "node": "v24.15.0",
+        "playwright": "1.62.1",
+        "local": true,
+        "browser": "159.0.8154.113",
+        "webgl2": true,
+        "ffmpeg": false,
+        "adapter": "stars",
+        "groups": [
+          "stars"
+        ],
+        "scenes": 2,
+        "game": "a082b14db16fc974f198a3523ec5598dafc668faf5bb3f03a5044158e48f5712"
+      },
+      "permissions": {
+        "originalChecker": false,
+        "sourceHtml": false,
+        "referencePlaywright": false,
+        "kitCli": true
+      },
+      "adapter": {
+        "lines": 62,
+        "nonBlank": 57,
+        "bytes": 2848,
+        "sha256": "7709a997a448139fc62081a5c7ee64ebf7026b14b36674bc234e495724f7caad"
+      },
+      "preflightMs": 682,
+      "runMs": 1294,
+      "replayMs": 1243,
+      "pairMs": 73,
+      "pair": {
+        "adapter": "stars",
+        "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+        "driver": "74cd693191de8ea8edbda356abddd2621269f159263189215332def8787f1f1d",
+        "hashes": {
+          "stars-normal": "c7f5694971e118345acfaf0bff60a487e5059f24fad278f82f6b7948585e39b4",
+          "stars-drop-enter": "c37369159b287091e00b89d0ccdd26dcc80ed5f8aebdbad76d748033f34e1000"
+        },
+        "triggers": {
+          "stars-normal": [],
+          "stars-drop-enter": [
+            [
+              "enter",
+              4
+            ]
+          ]
+        },
+        "frames": 10,
+        "inputs": 8,
+        "matched": true
+      },
+      "checks": [
+        {
+          "label": "M8-template",
+          "stats": {
+            "currentPassed": 3,
+            "currentTotal": 3,
+            "historicalTriggers": 1,
+            "historicalExpected": 1
+          },
+          "verifyMs": 54,
+          "reviewMs": 1271,
+          "offlineMs": 58,
+          "reportSha256": "c95a15567b0e8f7656d175ba15adca8c0ccc74ce8c69aae0ca2e4c5ddbf75ee7",
+          "manifestSha256": "834c258e9d3d913498c89917eb1d685523c4386fefc584770c6eec48aad27c45",
+          "bytes": 202040
+        },
+        {
+          "label": "M8-template-replay",
+          "stats": {
+            "currentPassed": 3,
+            "currentTotal": 3,
+            "historicalTriggers": 1,
+            "historicalExpected": 1
+          },
+          "verifyMs": 56,
+          "reviewMs": 1291,
+          "offlineMs": 60,
+          "reportSha256": "ff0bf72ea1b9fba442be5f380fe12deccdad4350530a5fcaa1dbedc748ccbd78",
+          "manifestSha256": "a8581a21dc4b3576c049463830c33361bc7b74b60c7ddda2a6b5fade51e791aa",
+          "bytes": 202234
+        }
+      ]
+    }
+  },
+  "negative": [
+    {
+      "adapter": "astra",
+      "from": "M8-W",
+      "exitCode": 2,
+      "reason": "适配器不一致",
+      "noOutput": true
+    },
+    {
+      "adapter": "animwar-m8",
+      "from": "M8-ASTRA",
+      "exitCode": 2,
+      "reason": "适配器不一致",
+      "noOutput": true
+    }
+  ],
+  "distribution": {
+    "zip": "GameChecker-M8-ASTRA.zip",
+    "ms": 1798,
+    "sha256": "71e1f60ef09958e9149029dbcd3f3c4434ac32aa5d8c5493894b45ad03a9650e",
+    "bytes": 3214541,
+    "files": 150
+  },
+  "contractTests": 6,
+  "finished": "2026-12-29T01:03:47.951Z",
+  "durationMs": 62593
+}

@@ -1,0 +1,7 @@
+387 102.40000152587888 {"full":1468,"partial":34,"outside":46,"min":-0.000874,"max":0.007727,"minLogical":-0.002091,"maxLogical":0.006371,"maxTop":1.440839,"maxAxleError":8.881784197001252e-16,"maxBoxError":0,"initial":[0.001454,0.001663,0.000821,0.000996]} {
+  samples: true,
+  ground: true,
+  logical: true,
+  clearance: true,
+  centres: true
+}

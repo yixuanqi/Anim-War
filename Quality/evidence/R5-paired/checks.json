@@ -1,0 +1,186 @@
+{
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "driver": "1bfa8578f196e35851729c9a1d6a4acb45804242fccc28ae7b204b1f8d433c3b",
+  "browser": "159.0.8154.113",
+  "checks": [
+    {
+      "id": "conflict/earlier",
+      "ok": true,
+      "detail": {
+        "start": {
+          "head": "0",
+          "run": "mjuohtjk-1-cclz8b6hix",
+          "tick": 18,
+          "ticks": [
+            18,
+            null,
+            null
+          ],
+          "note": "D2.4-R　·　西桥暮色　 /　安全时自动记录",
+          "hash": "87d662c706f87972a4904947a113909a483e3cefb329e900ac47734ced509ddd"
+        },
+        "next": {
+          "head": "0",
+          "run": "mjuohtjk-1-cclz8b6hix",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "D2.4-R　·　西桥暮色　 /　安全时自动记录",
+          "hash": "e8b99fa784d1c952bf3fb116dddef185e1bef8960b8e4d2bcb27889c39585b72"
+        },
+        "prior": {
+          "head": "0",
+          "run": "mjuohtjk-1-cclz8b6hix",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "e8b99fa784d1c952bf3fb116dddef185e1bef8960b8e4d2bcb27889c39585b72"
+        },
+        "retry": {
+          "head": "0",
+          "run": "mjuohtjk-1-cclz8b6hix",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "e8b99fa784d1c952bf3fb116dddef185e1bef8960b8e4d2bcb27889c39585b72"
+        }
+      }
+    },
+    {
+      "id": "conflict/later",
+      "ok": true,
+      "detail": {
+        "start": {
+          "head": "0",
+          "run": "mjuohtjk-1-hc43j6hw",
+          "tick": 18,
+          "ticks": [
+            18,
+            null,
+            null
+          ],
+          "note": "D2.4-R　·　西桥暮色　 /　安全时自动记录",
+          "hash": "16587e6f9892b069ab33acbea7401b746977144c309547370c349fcdb2b3b3d5"
+        },
+        "next": {
+          "head": "0",
+          "run": "mjuohtjk-1-hc43j6hw",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "D2.4-R　·　西桥暮色　 /　安全时自动记录",
+          "hash": "3bbc39ad08c1bef53890d7f36bc446468b033471df1f7fc2e8c6f7229790a982"
+        },
+        "prior": {
+          "head": "0",
+          "run": "mjuohtjk-1-hc43j6hw",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "3bbc39ad08c1bef53890d7f36bc446468b033471df1f7fc2e8c6f7229790a982"
+        },
+        "retry": {
+          "head": "0",
+          "run": "mjuohtjk-1-hc43j6hw",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "3bbc39ad08c1bef53890d7f36bc446468b033471df1f7fc2e8c6f7229790a982"
+        }
+      }
+    },
+    {
+      "id": "conflict/another",
+      "ok": true,
+      "detail": {
+        "start": {
+          "head": "0",
+          "run": "mjuohtjk-1-s5cm5ppwq4p",
+          "tick": 18,
+          "ticks": [
+            18,
+            null,
+            null
+          ],
+          "note": "D2.4-R　·　西桥暮色　 /　安全时自动记录",
+          "hash": "d786ee4a8aa10937faf654e26572d53fa2928715f2561cb5d5e3bdb55b88c4b0"
+        },
+        "next": {
+          "head": "0",
+          "run": "mjuohu5s-2-7jhaiv34vpa",
+          "tick": 48,
+          "ticks": [
+            48,
+            18,
+            18
+          ],
+          "note": "D2.4-R　·　西桥暮色　 /　安全时自动记录",
+          "hash": "44958cdc9cf2b40727d5a61365112f7f6e7c9428a35e552970740464eb60c3eb"
+        },
+        "prior": {
+          "head": "0",
+          "run": "mjuohu5s-2-7jhaiv34vpa",
+          "tick": 48,
+          "ticks": [
+            48,
+            18,
+            18
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "44958cdc9cf2b40727d5a61365112f7f6e7c9428a35e552970740464eb60c3eb"
+        },
+        "retry": {
+          "head": "0",
+          "run": "mjuohu5s-2-7jhaiv34vpa",
+          "tick": 48,
+          "ticks": [
+            48,
+            18,
+            18
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "44958cdc9cf2b40727d5a61365112f7f6e7c9428a35e552970740464eb60c3eb"
+        }
+      }
+    },
+    {
+      "id": "board/late",
+      "ok": true,
+      "detail": {
+        "id": "late",
+        "ok": true,
+        "first": null,
+        "worst": null,
+        "retreat": 1.5609600000000015,
+        "retry": 0.07466666666666555,
+        "clear": true,
+        "immobile": false,
+        "escaped": false,
+        "groups": [],
+        "actual": "Z 等 21 步，Z + W 4 步 · 无重叠，直接后退 1.561 m，已经退出"
+      }
+    }
+  ]
+}

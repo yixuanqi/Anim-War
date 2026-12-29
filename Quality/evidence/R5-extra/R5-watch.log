@@ -1,0 +1,8 @@
+TPS-alert 158 [ [ 0, 0, 'duty' ], [ 42, 21, 'notice' ], [ 64, 32, 'contact' ] ]
+TPS-patrol 230 [ [ 90, 284, 'duty' ] ]
+W-alert 158 [ [ 0, 0, 'duty' ], [ 42, 21, 'notice' ], [ 64, 32, 'contact' ] ]
+W-patrol 230 [ [ 90, 284, 'duty' ] ]
+R-alert 158 [ [ 0, 0, 'duty' ], [ 42, 21, 'notice' ], [ 64, 32, 'contact' ] ]
+R-patrol 230 [ [ 90, 284, 'duty' ] ]
+alert { total: 158, unchanged: 0, sameModes: 158 }
+patrol { total: 230, unchanged: 24, sameModes: 230 }

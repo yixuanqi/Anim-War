@@ -1,0 +1,2857 @@
+{
+  "schema": 1,
+  "id": "clear-D1",
+  "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+  "driverSha256": "063f11e5a429382efb07f1e846ad6cea9a2a3f8a92f831e0ee8f1efa4ce7336a",
+  "fps": 30,
+  "steps": 60,
+  "viewport": {
+    "width": 896,
+    "height": 504
+  },
+  "seed": 38293,
+  "fixture": {
+    "x": -25.3,
+    "z": 2.38,
+    "yaw": -1.5707963267948966,
+    "view": -1.5707963267948966,
+    "pitch": 0.1,
+    "stance": 0,
+    "prone": 0,
+    "crouch": 0
+  },
+  "inputs": [
+    {
+      "step": 1,
+      "action": "down",
+      "code": "KeyW"
+    },
+    {
+      "step": 1,
+      "action": "down",
+      "code": "ShiftLeft"
+    },
+    {
+      "step": 13,
+      "action": "up",
+      "code": "ShiftLeft"
+    },
+    {
+      "step": 13,
+      "action": "down",
+      "code": "KeyV"
+    },
+    {
+      "step": 13,
+      "action": "up",
+      "code": "KeyV"
+    },
+    {
+      "step": 14,
+      "action": "down",
+      "button": "right"
+    },
+    {
+      "step": 21,
+      "action": "up",
+      "code": "KeyW"
+    },
+    {
+      "step": 21,
+      "action": "down",
+      "code": "KeyD"
+    },
+    {
+      "step": 30,
+      "action": "up",
+      "code": "KeyD"
+    },
+    {
+      "step": 30,
+      "action": "down",
+      "code": "Space"
+    },
+    {
+      "step": 30,
+      "action": "up",
+      "code": "Space"
+    },
+    {
+      "step": 35,
+      "action": "up",
+      "button": "right"
+    }
+  ],
+  "samples": [
+    {
+      "step": 1,
+      "state": {
+        "输入": "KeyW down ShiftLeft down",
+        "实收": [
+          [
+            12,
+            "KeyW",
+            true
+          ],
+          [
+            12,
+            "ShiftLeft",
+            true
+          ]
+        ],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "426eb9e2c118497e0cdaf545ad8c4589ca037afe3013119e65a7d66fe4e452eb",
+        "观测摘要": "426eb9e2c118497e0cdaf545ad8c4589ca037afe3013119e65a7d66fe4e452eb",
+        "首次异常": [],
+        "tick": 13,
+        "x": -25.4124,
+        "z": 2.38,
+        "run": 0.2,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -25.9325,
+            0.6482,
+            1.867
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.0092,
+            0.7775,
+            1.5799
+          ]
+        }
+      }
+    },
+    {
+      "step": 2,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "62a1f83aa8b249fd2e5d74922673d6119ef78dfafb52b5c438be2e973564d8ee",
+        "观测摘要": "62a1f83aa8b249fd2e5d74922673d6119ef78dfafb52b5c438be2e973564d8ee",
+        "首次异常": [],
+        "tick": 14,
+        "x": -25.5412,
+        "z": 2.38,
+        "run": 0.4,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -26.072,
+            0.6472,
+            1.8769
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.4473,
+            0.7962,
+            1.5702
+          ]
+        }
+      }
+    },
+    {
+      "step": 3,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "161ec96e8084dbc7a2a128987212f6b1b5fc8e42da4abbd227e9ce93090e9488",
+        "观测摘要": "161ec96e8084dbc7a2a128987212f6b1b5fc8e42da4abbd227e9ce93090e9488",
+        "首次异常": [],
+        "tick": 15,
+        "x": -25.6864,
+        "z": 2.38,
+        "run": 0.6,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -26.2435,
+            0.6399,
+            1.8957
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.4473,
+            0.811,
+            1.5732
+          ]
+        }
+      }
+    },
+    {
+      "step": 4,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "c26b3b9146836ea4c1b1632cecd748f68f973187dc8e2bc20db12578409fe12f",
+        "观测摘要": "c26b3b9146836ea4c1b1632cecd748f68f973187dc8e2bc20db12578409fe12f",
+        "首次异常": [],
+        "tick": 16,
+        "x": -25.848,
+        "z": 2.38,
+        "run": 0.8,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -26.4534,
+            0.622,
+            1.9253
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.4473,
+            0.8277,
+            1.5766
+          ]
+        }
+      }
+    },
+    {
+      "step": 5,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "32a1533f6dc8483dde0338adfc5f2a07fed7eef31be7dca5107fd60874316962",
+        "观测摘要": "32a1533f6dc8483dde0338adfc5f2a07fed7eef31be7dca5107fd60874316962",
+        "首次异常": [],
+        "tick": 17,
+        "x": -26.026,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -26.6878,
+            0.5925,
+            1.9536
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.4473,
+            0.8461,
+            1.5804
+          ]
+        }
+      }
+    },
+    {
+      "step": 6,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "acee9e23b8738f0c36c5c8b6cae794875b0222295294365e135066e0f493be7b",
+        "观测摘要": "acee9e23b8738f0c36c5c8b6cae794875b0222295294365e135066e0f493be7b",
+        "首次异常": [],
+        "tick": 18,
+        "x": -26.204,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -26.9101,
+            0.5543,
+            1.965
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.4473,
+            0.8647,
+            1.5841
+          ]
+        }
+      }
+    },
+    {
+      "step": 7,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "cc4051c9be481ea4b8567d14bf86efe6afbffee5d90ec4a66a1095387c9dbc55",
+        "观测摘要": "cc4051c9be481ea4b8567d14bf86efe6afbffee5d90ec4a66a1095387c9dbc55",
+        "首次异常": [],
+        "tick": 19,
+        "x": -26.382,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -27.1085,
+            0.5078,
+            1.9518
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.4621,
+            0.8249,
+            1.6037
+          ]
+        }
+      }
+    },
+    {
+      "step": 8,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "dfa586f69bc2d0072d0ccc4abc3c078e44898711554a97ebc827fd77cc6d6850",
+        "观测摘要": "dfa586f69bc2d0072d0ccc4abc3c078e44898711554a97ebc827fd77cc6d6850",
+        "首次异常": [],
+        "tick": 20,
+        "x": -26.56,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -27.2743,
+            0.4623,
+            1.9143
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.4503,
+            0.8402,
+            1.7614
+          ]
+        }
+      }
+    },
+    {
+      "step": 9,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "7c35355557c06976ee27794352d19ad7efaab2e7cb6afe395d5471205389e258",
+        "观测摘要": "7c35355557c06976ee27794352d19ad7efaab2e7cb6afe395d5471205389e258",
+        "首次异常": [],
+        "tick": 21,
+        "x": -26.738,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -27.4056,
+            0.4351,
+            1.8632
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.4563,
+            0.8572,
+            1.7337
+          ]
+        }
+      }
+    },
+    {
+      "step": 10,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "fab7509901b02d2ffced4b2e147102080aa20bda88200506b73592c306e030e8",
+        "观测摘要": "fab7509901b02d2ffced4b2e147102080aa20bda88200506b73592c306e030e8",
+        "首次异常": [],
+        "tick": 22,
+        "x": -26.916,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -27.5093,
+            0.4405,
+            1.8152
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.461,
+            0.8759,
+            1.7062
+          ]
+        }
+      }
+    },
+    {
+      "step": 11,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "cffe3178258e3d13e3b69e632a5624430eb306fde9e3027ca22257fafedf2fd2",
+        "观测摘要": "cffe3178258e3d13e3b69e632a5624430eb306fde9e3027ca22257fafedf2fd2",
+        "首次异常": [],
+        "tick": 23,
+        "x": -27.094,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -27.5999,
+            0.4777,
+            1.7835
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.8873,
+            0.9161,
+            1.6744
+          ]
+        }
+      }
+    },
+    {
+      "step": 12,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "dd50c334372c1390c093da45547053878ef4c99ddc7143685db0ffe1a70f2aaf",
+        "观测摘要": "dd50c334372c1390c093da45547053878ef4c99ddc7143685db0ffe1a70f2aaf",
+        "首次异常": [],
+        "tick": 24,
+        "x": -27.272,
+        "z": 2.38,
+        "run": 1,
+        "armed": false,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": false,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -27.6954,
+            0.5278,
+            1.7729
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.8873,
+            0.9358,
+            1.6478
+          ]
+        }
+      }
+    },
+    {
+      "step": 13,
+      "state": {
+        "输入": "ShiftLeft up KeyV down KeyV up",
+        "实收": [
+          [
+            24,
+            "ShiftLeft",
+            false
+          ],
+          [
+            24,
+            "KeyV",
+            true
+          ],
+          [
+            24,
+            "KeyV",
+            false
+          ]
+        ],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "47bcc50344b20c0d65d68a35e70f7f06f1ff665beec4af7b09d86ccce0eee204",
+        "观测摘要": "47bcc50344b20c0d65d68a35e70f7f06f1ff665beec4af7b09d86ccce0eee204",
+        "首次异常": [],
+        "tick": 25,
+        "x": -27.4336,
+        "z": 2.38,
+        "run": 0.8,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -27.9303,
+            0.5392,
+            1.9542
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.8873,
+            0.9538,
+            1.6237
+          ]
+        }
+      }
+    },
+    {
+      "step": 14,
+      "state": {
+        "输入": "right down",
+        "实收": [
+          [
+            25,
+            "aim",
+            true
+          ]
+        ],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "32ee13b5d2c54fa22968bb57170f15cf97094eb1854f3b0cc60f287bb85eaa52",
+        "观测摘要": "32ee13b5d2c54fa22968bb57170f15cf97094eb1854f3b0cc60f287bb85eaa52",
+        "首次异常": [],
+        "tick": 26,
+        "x": -27.5692,
+        "z": 2.38,
+        "run": 0.6,
+        "armed": true,
+        "aim": 0.2,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -28.0094,
+            0.662,
+            1.8411
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9458,
+            0.9633,
+            1.4856
+          ]
+        }
+      }
+    },
+    {
+      "step": 15,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "ba9fa99586914971e6e383764111b9d926a7cbfcd1bcbb46d9aac1308264d3f5",
+        "观测摘要": "ba9fa99586914971e6e383764111b9d926a7cbfcd1bcbb46d9aac1308264d3f5",
+        "首次异常": [],
+        "tick": 27,
+        "x": -27.681,
+        "z": 2.38,
+        "run": 0.4,
+        "armed": true,
+        "aim": 0.4,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -28.247,
+            0.7403,
+            1.9261
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -37.0606,
+            0.9645,
+            1.3595
+          ]
+        }
+      }
+    },
+    {
+      "step": 16,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "fb090b080d23d6f19487853d02999519a0987b266a1c13aba1799e03c9385c7b",
+        "观测摘要": "fb090b080d23d6f19487853d02999519a0987b266a1c13aba1799e03c9385c7b",
+        "首次异常": [],
+        "tick": 28,
+        "x": -27.7712,
+        "z": 2.38,
+        "run": 0.2,
+        "armed": true,
+        "aim": 0.6,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -28.474,
+            0.809,
+            2.0107
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -37.1538,
+            0.9655,
+            1.2335
+          ]
+        }
+      }
+    },
+    {
+      "step": 17,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "c76a37f89f06ffd968a48000c9951e71d2d9c77dc1fe72c52f18455e1de8aa37",
+        "观测摘要": "c76a37f89f06ffd968a48000c9951e71d2d9c77dc1fe72c52f18455e1de8aa37",
+        "首次异常": [],
+        "tick": 29,
+        "x": -27.8418,
+        "z": 2.38,
+        "run": 0,
+        "armed": true,
+        "aim": 0.8,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "枪口受阻 · 离近处掩体太近了",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -28.6682,
+            0.8749,
+            2.0777
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.7995,
+            0.9617,
+            1.1559
+          ]
+        }
+      }
+    },
+    {
+      "step": 18,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "50c3ce3ca6fe8dd94d4bb9cc4f06e3df140ba6d7f6e61ae443455d926af8097c",
+        "观测摘要": "50c3ce3ca6fe8dd94d4bb9cc4f06e3df140ba6d7f6e61ae443455d926af8097c",
+        "首次异常": [
+          "受阻状态与准星标记不一致"
+        ],
+        "tick": 30,
+        "x": -27.9061,
+        "z": 2.38,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "枪口受阻 · 离近处掩体太近了",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -28.8328,
+            0.9283,
+            2.121
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.8717,
+            0.9651,
+            1.0383
+          ]
+        }
+      }
+    },
+    {
+      "step": 19,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "4ea91fefaf0592958ee6df90ffbf9466609cd18228c3e2af11af68521160077a",
+        "观测摘要": "4ea91fefaf0592958ee6df90ffbf9466609cd18228c3e2af11af68521160077a",
+        "首次异常": [],
+        "tick": 31,
+        "x": -27.9705,
+        "z": 2.38,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "枪口受阻 · 离近处掩体太近了",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -28.9494,
+            0.9522,
+            2.1432
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9386,
+            0.9673,
+            1.0394
+          ]
+        }
+      }
+    },
+    {
+      "step": 20,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "36f86652fc3c68ef2c78ea3bf9a881f8263775f7dcf577662ddeefd616242df2",
+        "观测摘要": "36f86652fc3c68ef2c78ea3bf9a881f8263775f7dcf577662ddeefd616242df2",
+        "首次异常": [],
+        "tick": 32,
+        "x": -28.0348,
+        "z": 2.38,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0376,
+            0.9678,
+            2.1495
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0133,
+            0.9813
+          ]
+        }
+      }
+    },
+    {
+      "step": 21,
+      "state": {
+        "输入": "KeyW up KeyD down",
+        "实收": [
+          [
+            32,
+            "KeyW",
+            false
+          ],
+          [
+            32,
+            "KeyD",
+            true
+          ]
+        ],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "3a6fbebee4b9f131ed6766fea0c1f84742c5679ba03889dc030daf6834addc7a",
+        "观测摘要": "3a6fbebee4b9f131ed6766fea0c1f84742c5679ba03889dc030daf6834addc7a",
+        "首次异常": [],
+        "tick": 33,
+        "x": -28.0348,
+        "z": 2.3157,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0383,
+            0.9647,
+            2.0628
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0133,
+            0.917
+          ]
+        }
+      }
+    },
+    {
+      "step": 22,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "fd6d0efbf14f1c0878c10c7d4ed4819a5ee11758c0312d7a9730670772046c44",
+        "观测摘要": "fd6d0efbf14f1c0878c10c7d4ed4819a5ee11758c0312d7a9730670772046c44",
+        "首次异常": [],
+        "tick": 34,
+        "x": -28.0348,
+        "z": 2.2514,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0396,
+            0.9543,
+            1.9949
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0133,
+            0.8527
+          ]
+        }
+      }
+    },
+    {
+      "step": 23,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "1b0e8ce2a3b12c9f82680618c779961cc659efb7fb41c90eca8a5a5f921eb62a",
+        "观测摘要": "1b0e8ce2a3b12c9f82680618c779961cc659efb7fb41c90eca8a5a5f921eb62a",
+        "首次异常": [],
+        "tick": 35,
+        "x": -28.0348,
+        "z": 2.187,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0383,
+            0.9355,
+            1.9235
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0134,
+            0.7883
+          ]
+        }
+      }
+    },
+    {
+      "step": 24,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "a5568c6a8f52d047829fcf3fde32bc77e822d160f6ad445a8c2bd7d1e1dd90d2",
+        "观测摘要": "a5568c6a8f52d047829fcf3fde32bc77e822d160f6ad445a8c2bd7d1e1dd90d2",
+        "首次异常": [],
+        "tick": 36,
+        "x": -28.0348,
+        "z": 2.1227,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0352,
+            0.9168,
+            1.8486
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0134,
+            0.724
+          ]
+        }
+      }
+    },
+    {
+      "step": 25,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "ea11cd33faac020f34ac4d7d922a44c544cbfb2fe16ff07f1228fe55064ae2ad",
+        "观测摘要": "ea11cd33faac020f34ac4d7d922a44c544cbfb2fe16ff07f1228fe55064ae2ad",
+        "首次异常": [],
+        "tick": 37,
+        "x": -28.0348,
+        "z": 2.0584,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0305,
+            0.9055,
+            1.77
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0134,
+            0.6597
+          ]
+        }
+      }
+    },
+    {
+      "step": 26,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "4713b7a2f3bb15f4d74705936b4d3ad9ee6572408a563d6b3e88d343e185b97f",
+        "观测摘要": "4713b7a2f3bb15f4d74705936b4d3ad9ee6572408a563d6b3e88d343e185b97f",
+        "首次异常": [],
+        "tick": 38,
+        "x": -28.0348,
+        "z": 1.9941,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0248,
+            0.9049,
+            1.6893
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0134,
+            0.5954
+          ]
+        }
+      }
+    },
+    {
+      "step": 27,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "be3fd18162f9c79e3bd5271b70d5861bc6b70e84dc4b92d616aa0bdb56e0b5dc",
+        "观测摘要": "be3fd18162f9c79e3bd5271b70d5861bc6b70e84dc4b92d616aa0bdb56e0b5dc",
+        "首次异常": [],
+        "tick": 39,
+        "x": -28.0348,
+        "z": 1.9298,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0197,
+            0.9133,
+            1.6099
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0134,
+            0.5311
+          ]
+        }
+      }
+    },
+    {
+      "step": 28,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "678f21a61479c59128b85b63ebc2acce7ae397cc2827d842c73fc73939245a96",
+        "观测摘要": "678f21a61479c59128b85b63ebc2acce7ae397cc2827d842c73fc73939245a96",
+        "首次异常": [],
+        "tick": 40,
+        "x": -28.0348,
+        "z": 1.8654,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0157,
+            0.9269,
+            1.5336
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0135,
+            0.4667
+          ]
+        }
+      }
+    },
+    {
+      "step": 29,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "54badae23229b6da5bcb07a8fae2993f7b7235ae9d04019fef0fdb8849bab618",
+        "观测摘要": "54badae23229b6da5bcb07a8fae2993f7b7235ae9d04019fef0fdb8849bab618",
+        "首次异常": [],
+        "tick": 41,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 4,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "「过河，到白石教堂。」……这是最后的口令。",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　4 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0113,
+            0.9432,
+            1.457
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9835,
+            1.0135,
+            0.4024
+          ]
+        }
+      }
+    },
+    {
+      "step": 30,
+      "state": {
+        "输入": "KeyD up Space down Space up",
+        "实收": [
+          [
+            41,
+            "KeyD",
+            false
+          ],
+          [
+            41,
+            "Space",
+            true
+          ],
+          [
+            41,
+            "Space",
+            false
+          ]
+        ],
+        "本步事件": [
+          [
+            41,
+            "pistol",
+            {
+              "muzzle": [
+                -29.011325170605474,
+                0.9431637353619264,
+                1.4570344210446542
+              ],
+              "aim": "bank",
+              "hit": "bank",
+              "near": false
+            }
+          ],
+          [
+            41,
+            "hear",
+            {
+              "who": "oak",
+              "what": "gun",
+              "x": -27,
+              "z": 3
+            }
+          ],
+          [
+            42,
+            "grainDown",
+            "oak"
+          ]
+        ],
+        "身体碰撞": false,
+        "对照摘要": "67c964a72d786d081b1d40d14b045f01c402eb353d16e79e70c4a7978e567e7d",
+        "观测摘要": "67c964a72d786d081b1d40d14b045f01c402eb353d16e79e70c4a7978e567e7d",
+        "首次异常": [
+          "冷却期间下一枪预警与上一枪结果冲突"
+        ],
+        "tick": 42,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0.4267,
+        "ammo": 3,
+        "shots": [
+          {
+            "muzzle": [
+              -29.0113,
+              0.9432,
+              1.457
+            ],
+            "near": false,
+            "aim": "bank",
+            "hit": "bank"
+          }
+        ],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "枪口受阻 · 离近处掩体太近了",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.8778,
+            1.0915,
+            1.4841
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -38.2645,
+            1.3656,
+            0.4495
+          ]
+        }
+      }
+    },
+    {
+      "step": 31,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "713c4ea411641f26831cc8904f5e6e2dc29937c69f81530426d6e96ead288b67",
+        "观测摘要": "713c4ea411641f26831cc8904f5e6e2dc29937c69f81530426d6e96ead288b67",
+        "首次异常": [],
+        "tick": 43,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0.3933,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.9015,
+            1.0845,
+            1.4763
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -38.2469,
+            1.2979,
+            0.4024
+          ]
+        }
+      }
+    },
+    {
+      "step": 32,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "bd54ff07d649a0516e05b5218e33c650e06ad9a628c30e3875a4f38e16362459",
+        "观测摘要": "bd54ff07d649a0516e05b5218e33c650e06ad9a628c30e3875a4f38e16362459",
+        "首次异常": [],
+        "tick": 44,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0.36,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.9276,
+            1.0717,
+            1.4779
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -37.8021,
+            1.2265,
+            0.4024
+          ]
+        }
+      }
+    },
+    {
+      "step": 33,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "ac509ae6b7732b30770effe8c0ec78e495204da07f68054e748dc3c64fccd3bd",
+        "观测摘要": "ac509ae6b7732b30770effe8c0ec78e495204da07f68054e748dc3c64fccd3bd",
+        "首次异常": [],
+        "tick": 45,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0.3267,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "枪口受阻 · 离近处掩体太近了",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.9551,
+            1.0576,
+            1.4851
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -37.3739,
+            1.1255,
+            0.454
+          ]
+        }
+      }
+    },
+    {
+      "step": 34,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "6cf9ed5ca8edcfa11207a15de3821ba491ec9e410b5073a4e9c0e0e91a9b02fa",
+        "观测摘要": "6cf9ed5ca8edcfa11207a15de3821ba491ec9e410b5073a4e9c0e0e91a9b02fa",
+        "首次异常": [],
+        "tick": 46,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 1,
+        "held": true,
+        "yaw": 0,
+        "cool": 0.2933,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.982,
+            1.0424,
+            1.4883
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -37.3491,
+            1.0708,
+            0.4024
+          ]
+        }
+      }
+    },
+    {
+      "step": 35,
+      "state": {
+        "输入": "right up",
+        "实收": [
+          [
+            46,
+            "aim",
+            false
+          ]
+        ],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "728bc8785aeba3d7ede1b84395923983f0e2783685773d5054b6a431acb7cefb",
+        "观测摘要": "728bc8785aeba3d7ede1b84395923983f0e2783685773d5054b6a431acb7cefb",
+        "首次异常": [],
+        "tick": 47,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0.8,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.26,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0111,
+            1.0251,
+            1.4993
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9804,
+            1.0138,
+            0.5285
+          ]
+        }
+      }
+    },
+    {
+      "step": 36,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "47d12783b02bdbb39a13ab3f3495a51e1e88d81cd241476c1aba8aa9f4e18d1a",
+        "观测摘要": "47d12783b02bdbb39a13ab3f3495a51e1e88d81cd241476c1aba8aa9f4e18d1a",
+        "首次异常": [],
+        "tick": 48,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0.6,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.2267,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -29.0043,
+            1.028,
+            1.5206
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9774,
+            1.0141,
+            0.6546
+          ]
+        }
+      }
+    },
+    {
+      "step": 37,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "f8b0d3612218a4506a629e279a4747afde52d01fa70e0964c9128b44a36298fe",
+        "观测摘要": "f8b0d3612218a4506a629e279a4747afde52d01fa70e0964c9128b44a36298fe",
+        "首次异常": [],
+        "tick": 49,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0.4,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.1933,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.9801,
+            1.0113,
+            1.5427
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9744,
+            1.0144,
+            0.7807
+          ]
+        }
+      }
+    },
+    {
+      "step": 38,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "426c265777b85018c3056e93bf8327084259796feb1fe066b7152465573bc8ba",
+        "观测摘要": "426c265777b85018c3056e93bf8327084259796feb1fe066b7152465573bc8ba",
+        "首次异常": [],
+        "tick": 50,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0.2,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.16,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.9302,
+            0.9624,
+            1.5551
+          ],
+          "near": false,
+          "aim": "bank",
+          "hit": "",
+          "point": [
+            -36.9714,
+            1.0147,
+            0.9067
+          ]
+        }
+      }
+    },
+    {
+      "step": 39,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "8f5958791e7e3423cfe575cbc3632ab7d32f4a9fe4ee86064b3f083f49d41d03",
+        "观测摘要": "8f5958791e7e3423cfe575cbc3632ab7d32f4a9fe4ee86064b3f083f49d41d03",
+        "首次异常": [],
+        "tick": 51,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.1267,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.843,
+            0.8771,
+            1.5489
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.98,
+            0.9662,
+            1.0586
+          ]
+        }
+      }
+    },
+    {
+      "step": 40,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "3d170640536b8ab4a94810dfd91546550464e30f6ab3df46daaf9be8895feeec",
+        "观测摘要": "3d170640536b8ab4a94810dfd91546550464e30f6ab3df46daaf9be8895feeec",
+        "首次异常": [],
+        "tick": 52,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.0933,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.7684,
+            0.8135,
+            1.5109
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9763,
+            0.963,
+            1.0567
+          ]
+        }
+      }
+    },
+    {
+      "step": 41,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "b8aceba4d95d3db0adff76fb9cdf44cdb06710d3a7a92701718651a84dde0659",
+        "观测摘要": "b8aceba4d95d3db0adff76fb9cdf44cdb06710d3a7a92701718651a84dde0659",
+        "首次异常": [],
+        "tick": 53,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.06,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.7117,
+            0.7546,
+            1.4597
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9735,
+            0.96,
+            1.0542
+          ]
+        }
+      }
+    },
+    {
+      "step": 42,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "a5c23f61ccb541307852d2f972060c71c64215e45212c7df4480b44b70d1df22",
+        "观测摘要": "a5c23f61ccb541307852d2f972060c71c64215e45212c7df4480b44b70d1df22",
+        "首次异常": [],
+        "tick": 54,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0.0267,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.6682,
+            0.7062,
+            1.413
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9713,
+            0.9576,
+            1.0518
+          ]
+        }
+      }
+    },
+    {
+      "step": 43,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "5697016eef9a5b5203d621eb18b7da704d5c3afded123077f5883d7ff7a392fe",
+        "观测摘要": "5697016eef9a5b5203d621eb18b7da704d5c3afded123077f5883d7ff7a392fe",
+        "首次异常": [],
+        "tick": 55,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.6353,
+            0.6701,
+            1.3783
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9697,
+            0.9558,
+            1.0501
+          ]
+        }
+      }
+    },
+    {
+      "step": 44,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "5d706c8d65c98d8fa11efca9bd8107ace9190c8345648402aa0e38d11698f9da",
+        "观测摘要": "5d706c8d65c98d8fa11efca9bd8107ace9190c8345648402aa0e38d11698f9da",
+        "首次异常": [],
+        "tick": 56,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.6111,
+            0.645,
+            1.354
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9894,
+            0.9553,
+            1.0481
+          ]
+        }
+      }
+    },
+    {
+      "step": 45,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "87e5bf2dc8c46fdb41c1ebdd6428f4e192ea81d744ac4396cd012dc60d695a31",
+        "观测摘要": "87e5bf2dc8c46fdb41c1ebdd6428f4e192ea81d744ac4396cd012dc60d695a31",
+        "首次异常": [
+          "松键后仍在瞄准或准星没有消失"
+        ],
+        "tick": 57,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5936,
+            0.6276,
+            1.3355
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9886,
+            0.9545,
+            1.0472
+          ]
+        }
+      }
+    },
+    {
+      "step": 46,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "7bae81d8daa51fc47971522de9c4aa228c93d3104917430c7e88e3abf983e8b1",
+        "观测摘要": "7bae81d8daa51fc47971522de9c4aa228c93d3104917430c7e88e3abf983e8b1",
+        "首次异常": [],
+        "tick": 58,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5807,
+            0.616,
+            1.321
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9879,
+            0.954,
+            1.0465
+          ]
+        }
+      }
+    },
+    {
+      "step": 47,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "2cf51f02884c4eb309427847cce63a63ed8b0ccc2bdae41d1485f89c7daa6988",
+        "观测摘要": "2cf51f02884c4eb309427847cce63a63ed8b0ccc2bdae41d1485f89c7daa6988",
+        "首次异常": [],
+        "tick": 59,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5712,
+            0.6084,
+            1.3101
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9875,
+            0.9536,
+            1.046
+          ]
+        }
+      }
+    },
+    {
+      "step": 48,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "0dd6d851f9309838e5bc71c6186a85291cd6e3d1731ae753082bfce6137ed66a",
+        "观测摘要": "0dd6d851f9309838e5bc71c6186a85291cd6e3d1731ae753082bfce6137ed66a",
+        "首次异常": [],
+        "tick": 60,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5646,
+            0.604,
+            1.3023
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9872,
+            0.9534,
+            1.0457
+          ]
+        }
+      }
+    },
+    {
+      "step": 49,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "7ffffe324416766fcc1004f14d9690434e3e621075302b36884473118ee5abce",
+        "观测摘要": "7ffffe324416766fcc1004f14d9690434e3e621075302b36884473118ee5abce",
+        "首次异常": [],
+        "tick": 61,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5601,
+            0.6024,
+            1.297
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.987,
+            0.9533,
+            1.0454
+          ]
+        }
+      }
+    },
+    {
+      "step": 50,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "3ad048572d6d78e6d7a94dcd705578175dd3be8fb3e08e60452ec9c2711d2dde",
+        "观测摘要": "3ad048572d6d78e6d7a94dcd705578175dd3be8fb3e08e60452ec9c2711d2dde",
+        "首次异常": [],
+        "tick": 62,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5569,
+            0.6026,
+            1.2932
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9868,
+            0.9533,
+            1.0452
+          ]
+        }
+      }
+    },
+    {
+      "step": 51,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "c982b92711cb78b86d22de211fb5724dbdb95933573fe04974892d37701274d3",
+        "观测摘要": "c982b92711cb78b86d22de211fb5724dbdb95933573fe04974892d37701274d3",
+        "首次异常": [],
+        "tick": 63,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5546,
+            0.6038,
+            1.2902
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9867,
+            0.9534,
+            1.0451
+          ]
+        }
+      }
+    },
+    {
+      "step": 52,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "436edb7290cda2eb1b0f87cdb6b9176664a515219324f22edd51fe7e4e4eea4c",
+        "观测摘要": "436edb7290cda2eb1b0f87cdb6b9176664a515219324f22edd51fe7e4e4eea4c",
+        "首次异常": [],
+        "tick": 64,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5528,
+            0.6058,
+            1.288
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9866,
+            0.9535,
+            1.045
+          ]
+        }
+      }
+    },
+    {
+      "step": 53,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "b257b08fcb6569ef4072347b0750b866c017552a7ce71d5200510ac4e8d3ffbb",
+        "观测摘要": "b257b08fcb6569ef4072347b0750b866c017552a7ce71d5200510ac4e8d3ffbb",
+        "首次异常": [],
+        "tick": 65,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5517,
+            0.6088,
+            1.2865
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9866,
+            0.9536,
+            1.0449
+          ]
+        }
+      }
+    },
+    {
+      "step": 54,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "2ae76d33f95efda6237c84ee3221e6e68db80dca4061f7c668da8bea09053d5f",
+        "观测摘要": "2ae76d33f95efda6237c84ee3221e6e68db80dca4061f7c668da8bea09053d5f",
+        "首次异常": [],
+        "tick": 66,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5511,
+            0.6126,
+            1.2855
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9865,
+            0.9538,
+            1.0449
+          ]
+        }
+      }
+    },
+    {
+      "step": 55,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "2478c18c6a85f81933b5868a59ef556df2ded17eccbde39a0c236b4f3ef13d3c",
+        "观测摘要": "2478c18c6a85f81933b5868a59ef556df2ded17eccbde39a0c236b4f3ef13d3c",
+        "首次异常": [],
+        "tick": 67,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5507,
+            0.6166,
+            1.2849
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9865,
+            0.954,
+            1.0448
+          ]
+        }
+      }
+    },
+    {
+      "step": 56,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "9c4952b101ad14ed72a04b53b90dc864384ccf1f78942cdaa4862f229855afd9",
+        "观测摘要": "9c4952b101ad14ed72a04b53b90dc864384ccf1f78942cdaa4862f229855afd9",
+        "首次异常": [],
+        "tick": 68,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5504,
+            0.6208,
+            1.2844
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9865,
+            0.9542,
+            1.0448
+          ]
+        }
+      }
+    },
+    {
+      "step": 57,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "0fcc8a24cf6f7b27d51c09035f3137e251ceefcc149864e6cde6eac35229d69a",
+        "观测摘要": "0fcc8a24cf6f7b27d51c09035f3137e251ceefcc149864e6cde6eac35229d69a",
+        "首次异常": [],
+        "tick": 69,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5502,
+            0.625,
+            1.2839
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9865,
+            0.9544,
+            1.0448
+          ]
+        }
+      }
+    },
+    {
+      "step": 58,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "898b9a3d8bc235c4a802f1b918ff4d6d6a85b7b82455439016fe0610ea72ccf2",
+        "观测摘要": "898b9a3d8bc235c4a802f1b918ff4d6d6a85b7b82455439016fe0610ea72ccf2",
+        "首次异常": [],
+        "tick": 70,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5501,
+            0.6293,
+            1.2836
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9865,
+            0.9546,
+            1.0448
+          ]
+        }
+      }
+    },
+    {
+      "step": 59,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "8160edb5f0a9dcef48c22b0f72c417e4bd3d007e39af4541000df2805620313a",
+        "观测摘要": "8160edb5f0a9dcef48c22b0f72c417e4bd3d007e39af4541000df2805620313a",
+        "首次异常": [],
+        "tick": 71,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5502,
+            0.6339,
+            1.2835
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9865,
+            0.9548,
+            1.0448
+          ]
+        }
+      }
+    },
+    {
+      "step": 60,
+      "state": {
+        "输入": "—",
+        "实收": [],
+        "本步事件": [],
+        "身体碰撞": false,
+        "对照摘要": "5e6cbda6f0daec68f90107369cf53ed291f98dea419c6c631989e91244dddfde",
+        "观测摘要": "5e6cbda6f0daec68f90107369cf53ed291f98dea419c6c631989e91244dddfde",
+        "首次异常": [],
+        "tick": 72,
+        "x": -28.0348,
+        "z": 1.8011,
+        "run": 0,
+        "armed": true,
+        "aim": 0,
+        "held": false,
+        "yaw": 0,
+        "cool": 0,
+        "ammo": 3,
+        "shots": [],
+        "ret": true,
+        "blocked": false,
+        "tip": "击中掩体",
+        "command": "",
+        "warning": "",
+        "mag": "手枪　3 / 0",
+        "ray": {
+          "muzzle": [
+            -28.5503,
+            0.6384,
+            1.2835
+          ],
+          "near": true,
+          "aim": "bank",
+          "hit": "bank",
+          "point": [
+            -36.9865,
+            0.955,
+            1.0448
+          ]
+        }
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "wall/reticle",
+      "step": 18,
+      "message": "受阻状态与准星标记不一致"
+    },
+    {
+      "id": "wall/cooldown",
+      "step": 30,
+      "message": "冷却期间下一枪预警与上一枪结果冲突"
+    },
+    {
+      "id": "wall/rest",
+      "step": 45,
+      "message": "松键后仍在瞄准或准星没有消失"
+    }
+  ]
+}

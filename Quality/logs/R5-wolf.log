@@ -1,0 +1,20 @@
+river 2950702 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe
+river 2934715 35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a
+9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe 638e340dbae2252189f8be8e97263fce31a71f89b3cb40e5fae26193a0f768ac [ [ 'notice', 2 ], [ 'confirm', 13 ], [ 'shot', 39 ] ] 0 [] []
+wolf 0
+E:\0qyx\dev\0Idea\0Game\AnimWar\Quality\evidence\R5-wolf\clearance.json 3600 [] []
+clearance 0
+E:\0qyx\dev\0Idea\0Game\AnimWar\Quality\evidence\R5-wolf\terrain.json 49 15064 [] []
+terrain 0
+E:\0qyx\dev\0Idea\0Game\AnimWar\Quality\evidence\R5-wolf\long.json 18980 [] []
+long 0
+30 []
+launch 0
+evidence/haul/crew.json 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe {"frames":15150,"failed":0,"faults":[]} [] []
+crew24 0
+evidence/bridge/steps.json 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe {"events":[["early",{"tick":1302,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"「过河，到白石教堂。」……这是最后的口令。","job":"到侧门传话","side":"south"}],["fight",{"tick":15240,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"停止等候 · 18:29","job":"到侧门传话","side":"south"},true],["approach",{"tick":18350,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"停止等候 · 19:03","job":"开窗望桥面","side":"south"},true],["bank",{"tick":18540,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"停止等候 · 19:06","job":"察看柳滩","side":"south"},true],["gap",{"tick":18910,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"broken","wait":0,"hold":false,"tip":"木梁掉进水里了。沿布桩能下水，想保干得绕东桥。","job":"到侧门传话","side":"south"},true],["view",{"tick":18600,"x":-55.17859788380761,"z":-28.34507444968057,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"回到 19:03","job":"离窗传话","side":"south"},true],["wide",{"tick":18609,"x":-55.17859788380761,"z":-28.34507444968057,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"回到 19:03","job":"离窗传话","side":"south"},true],["on",{"tick":18650,"x":-43.71882370389981,"z":-42.37847146342977,"hp":52,"layer":"timber","phase":"open","wait":0,"hold":false,"tip":"回到 19:03","job":"离窗传话","side":"south"},true],["warn",{"tick":18720,"x":-43.71882370389981,"z":-42.37847146342977,"hp":52,"layer":"timber","phase":"warning","wait":0,"hold":false,"tip":"桥板在裂！沿桥走到岸上，或原路退回","job":"到侧门传话","side":"south"},true],["hold",{"tick":18915,"x":-43.71882370389981,"z":-42.37847146342977,"hp":52,"layer":"timber","phase":"warning","wait":0,"hold":false,"tip":"桥板在裂！沿桥走到岸上，或原路退回","job":"到侧门传话","side":"south"},true]],"exits":{"KeyS":{"tick":19398,"x":-43.64178287754098,"z":-24.458637069354317,"hp":52,"layer":"land","phase":"broken","wait":0,"hold":false,"tip":"木梁掉进水里了。沿布桩能下水，想保干得绕东桥。","job":"察看柳滩","side":"south"},"KeyW":{"tick":19398,"x":-43.79586453025863,"z":-60.29830585750522,"hp":52,"layer":"land","phase":"broken","wait":0,"hold":false,"tip":"身后木梁落水。已经到了北岸，教堂在坡上。","job":"察看柳滩","side":"north"}}} [] []
+d-steps 0
+bridge 2981690 695967afc15e800064fde07335babfd4fc531c1869695cba9478967ef1810d0b
+preview 0
+695967afc15e800064fde07335babfd4fc531c1869695cba9478967ef1810d0b 18 []
+d-preview 0

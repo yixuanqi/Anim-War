@@ -1,0 +1,290 @@
+{
+  "schema": 1,
+  "id": "chapter-W",
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "driverSha256": "cec5ce02541580161a4d4715999973c17fe6412703f98e639b82567457a120cf",
+  "fps": 5,
+  "steps": 10,
+  "viewport": {
+    "width": 960,
+    "height": 600
+  },
+  "seed": null,
+  "fixture": {
+    "reload": 8,
+    "removeLatest": false
+  },
+  "inputs": [
+    {
+      "step": 2,
+      "action": "down",
+      "code": "Enter"
+    },
+    {
+      "step": 2,
+      "action": "up",
+      "code": "Enter"
+    },
+    {
+      "step": 3,
+      "action": "down",
+      "code": "KeyM"
+    },
+    {
+      "step": 3,
+      "action": "up",
+      "code": "KeyM"
+    },
+    {
+      "step": 4,
+      "action": "down",
+      "code": "KeyM"
+    },
+    {
+      "step": 4,
+      "action": "up",
+      "code": "KeyM"
+    },
+    {
+      "step": 4,
+      "action": "down",
+      "code": "KeyW"
+    },
+    {
+      "step": 7,
+      "action": "up",
+      "code": "KeyW"
+    },
+    {
+      "step": 7,
+      "action": "down",
+      "code": "KeyM"
+    },
+    {
+      "step": 7,
+      "action": "up",
+      "code": "KeyM"
+    },
+    {
+      "step": 9,
+      "action": "down",
+      "code": "Enter"
+    },
+    {
+      "step": 9,
+      "action": "up",
+      "code": "Enter"
+    },
+    {
+      "step": 10,
+      "action": "down",
+      "code": "KeyM"
+    },
+    {
+      "step": 10,
+      "action": "up",
+      "code": "KeyM"
+    }
+  ],
+  "samples": [
+    {
+      "step": 1,
+      "state": {
+        "screen": "new",
+        "head": null,
+        "ticks": [
+          null,
+          null
+        ],
+        "tick": null,
+        "x": null,
+        "z": null,
+        "sameRun": false,
+        "localKeys": [],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 2,
+      "state": {
+        "screen": "play",
+        "head": null,
+        "ticks": [
+          null,
+          null
+        ],
+        "tick": null,
+        "x": null,
+        "z": null,
+        "sameRun": false,
+        "localKeys": [],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 3,
+      "state": {
+        "screen": "back",
+        "head": "0",
+        "ticks": [
+          0,
+          null
+        ],
+        "tick": 0,
+        "x": 6.42,
+        "z": 34,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0"
+        ],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 4,
+      "state": {
+        "screen": "play",
+        "head": "0",
+        "ticks": [
+          0,
+          null
+        ],
+        "tick": 0,
+        "x": 6.42,
+        "z": 34,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0"
+        ],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 5,
+      "state": {
+        "screen": "play",
+        "head": "0",
+        "ticks": [
+          0,
+          null
+        ],
+        "tick": 0,
+        "x": 6.42,
+        "z": 34,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0"
+        ],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 6,
+      "state": {
+        "screen": "play",
+        "head": "0",
+        "ticks": [
+          0,
+          null
+        ],
+        "tick": 0,
+        "x": 6.42,
+        "z": 34,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0"
+        ],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 7,
+      "state": {
+        "screen": "back",
+        "head": "1",
+        "ticks": [
+          0,
+          18
+        ],
+        "tick": 18,
+        "x": 6.3195775749777425,
+        "z": 33.335545835626945,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+        ],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 8,
+      "state": {
+        "screen": "load",
+        "head": "1",
+        "ticks": [
+          0,
+          18
+        ],
+        "tick": 18,
+        "x": 6.3195775749777425,
+        "z": 33.335545835626945,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+        ],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 9,
+      "state": {
+        "screen": "play",
+        "head": "1",
+        "ticks": [
+          0,
+          18
+        ],
+        "tick": 18,
+        "x": 6.3195775749777425,
+        "z": 33.335545835626945,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+        ],
+        "sessionCount": 0
+      }
+    },
+    {
+      "step": 10,
+      "state": {
+        "screen": "back",
+        "head": "0",
+        "ticks": [
+          18,
+          18
+        ],
+        "tick": 18,
+        "x": 6.3195775749777425,
+        "z": 33.335545835626945,
+        "sameRun": true,
+        "localKeys": [
+          "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+          "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+        ],
+        "sessionCount": 0
+      }
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "R5-access3",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/access3.cjs",
+  "scriptSha": "fa2ce86a48523c26e6d4058f7859dcb98bf472844f85218ac41fa1c594484787",
+  "args": [
+    "R5-tips8",
+    "D24R/dist/river.html",
+    "8"
+  ],
+  "started": "2026-12-29T04:08:37.511Z",
+  "ended": "2026-12-29T04:08:54.210Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-access3.log",
+  "logSha": "3f6860ab526e785c850507f458cd2111949d51c72432f2b10e053ce5cc646a1b",
+  "output": "Quality/evidence/R5-tips8/checks.json",
+  "digest": "919ad14cddbe554c17e714890418b244c9efd76411d0d823b86200f5e2f5c7af",
+  "total": 3,
+  "passed": 3,
+  "failed": []
+}

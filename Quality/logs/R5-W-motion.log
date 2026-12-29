@@ -1,0 +1,43 @@
+river 2950702 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe
+animation-d1 · 动作与控制
+animation-tps · 动作与控制
+bridge-c · 西桥事件与占用保护
+bridge-tps · 西桥事件与占用保护
+feedback-tps · 情境提示与射击反馈
+input-tps · 输入与焦点恢复（虚拟指针锁）
+continuity-tps · 重开、续档与剧情连续性
+layers-tps · 地层、动作与弹道
+TPS · make.py
+TPS · qa/protect.py river --label m29c4b1b85
+TPS · qa/protect_check.py m29c4b1b85-river
+连续观测 · wall-blind · D1
+连续观测 · wall-blind · TPS
+连续观测 · windowEdge · D1
+连续观测 · windowEdge · TPS
+连续观测 · windowLater · D1
+连续观测 · windowLater · TPS
+连续观测 · windowNew · D1
+连续观测 · windowNew · TPS
+连续观测 · four · TPS
+连续观测 · stride · D1
+连续观测 · stride · TPS
+wall-D1 · 52 帧 · 10 条输入 · 5 项触发
+wall-TPS · 52 帧 · 10 条输入 · 0 项触发
+window-D1 · 100 帧 · 12 条输入 · 3 项触发
+window-TPS · 100 帧 · 12 条输入 · 0 项触发
+wall-shift-D1 · 55 帧 · 10 条输入 · 5 项触发
+wall-shift-TPS · 55 帧 · 10 条输入 · 0 项触发
+clear-D1 · 60 帧 · 12 条输入 · 3 项触发
+clear-TPS · 60 帧 · 12 条输入 · 0 项触发
+pass {"suite":{"currentPassed":354,"currentTotal":354,"historicalTriggers":54,"historicalExpected":54},"capture":{"currentPassed":67,"currentTotal":67,"historicalTriggers":16,"historicalExpected":16}} E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-bGvA3y\GameChecker\reports\R5-W-motion\report.html
+run 0
+wall-D1 · 52 帧 · 10 条输入 · 5 项触发
+wall-TPS · 52 帧 · 10 条输入 · 0 项触发
+window-D1 · 100 帧 · 12 条输入 · 3 项触发
+window-TPS · 100 帧 · 12 条输入 · 0 项触发
+wall-shift-D1 · 55 帧 · 10 条输入 · 5 项触发
+wall-shift-TPS · 55 帧 · 10 条输入 · 0 项触发
+clear-D1 · 60 帧 · 12 条输入 · 3 项触发
+clear-TPS · 60 帧 · 12 条输入 · 0 项触发
+pass {"suite":{"currentPassed":0,"currentTotal":0,"historicalTriggers":0,"historicalExpected":0},"capture":{"currentPassed":67,"currentTotal":67,"historicalTriggers":16,"historicalExpected":16}} E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-bGvA3y\GameChecker\reports\R5-W-motion-replay\report.html
+replay 0

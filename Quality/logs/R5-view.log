@@ -1,0 +1,91 @@
+river 2950702 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe
+river 2934715 35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a
+W · 20 分钟长测 · M5-soak-1798515772091-W
+{"quality":1,"ratio":1,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 (0x00002D05) Direct3D11 vs_5_0 ps_5_0, D3D11)","canvas":[1920,1080],"viewport":[1920,1080],"dpr":1}
+6 s · queue · 330 帧 · P95 16.8 ms
+31 s · contact · 190 帧 · P95 16.8 ms
+61 s · contact · 190 帧 · P95 16.8 ms
+92 s · contact · 190 帧 · P95 16.8 ms
+123 s · contact · 189 帧 · P95 16.8 ms
+153 s · contact · 190 帧 · P95 16.8 ms
+184 s · contact · 189 帧 · P95 16.8 ms
+215 s · contact · 190 帧 · P95 16.8 ms
+245 s · contact · 190 帧 · P95 16.8 ms
+276 s · contact · 189 帧 · P95 16.8 ms
+307 s · contact · 189 帧 · P95 16.8 ms
+337 s · contact · 190 帧 · P95 16.8 ms
+368 s · contact · 190 帧 · P95 16.8 ms
+399 s · contact · 190 帧 · P95 16.8 ms
+429 s · contact · 190 帧 · P95 16.8 ms
+460 s · contact · 189 帧 · P95 16.8 ms
+491 s · contact · 189 帧 · P95 16.8 ms
+521 s · contact · 189 帧 · P95 16.8 ms
+552 s · contact · 189 帧 · P95 16.8 ms
+583 s · contact · 190 帧 · P95 16.8 ms
+613 s · contact · 189 帧 · P95 16.8 ms
+644 s · contact · 190 帧 · P95 16.8 ms
+675 s · contact · 190 帧 · P95 16.8 ms
+706 s · contact · 190 帧 · P95 16.8 ms
+736 s · contact · 189 帧 · P95 16.8 ms
+767 s · contact · 189 帧 · P95 16.8 ms
+798 s · contact · 189 帧 · P95 16.8 ms
+828 s · contact · 190 帧 · P95 16.8 ms
+859 s · contact · 190 帧 · P95 16.8 ms
+890 s · contact · 190 帧 · P95 16.8 ms
+920 s · contact · 189 帧 · P95 16.8 ms
+951 s · contact · 189 帧 · P95 16.8 ms
+981 s · contact · 189 帧 · P95 16.8 ms
+1012 s · contact · 189 帧 · P95 16.8 ms
+1043 s · contact · 190 帧 · P95 16.8 ms
+1074 s · contact · 190 帧 · P95 16.8 ms
+1104 s · contact · 189 帧 · P95 16.8 ms
+1135 s · contact · 190 帧 · P95 16.8 ms
+1166 s · contact · 189 帧 · P95 16.8 ms
+1196 s · contact · 189 帧 · P95 16.8 ms
+OK 235 段 · 72102 帧 · E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-cwHr75\GameChecker\reports\M5-soak-1798515772091-W
+soak-w · 20 分钟连续运行
+soak-w · 2/2
+performance-w · 桌面与 CPU 降速
+W · 首次进入与稳态
+W · 十次重开
+W · 仅计帧、增加计时、额外编码分别采集
+W · 页面就绪后 CPU 4 倍降速
+performance-w · 4/4
+performance-tps · 桌面与 CPU 降速
+TPS · 首次进入与稳态
+TPS · 十次重开
+TPS · 仅计帧、增加计时、额外编码分别采集
+TPS · 页面就绪后 CPU 4 倍降速
+performance-tps · 4/4
+visual-w · 画面与界面
+W · 画面与界面 1280×720
+W · 画面与界面 390×844
+W · 画面与界面 320×640
+W · 画面与界面 844×390
+visual-w · 40/40
+visual-tps · 画面与界面
+TPS · 画面与界面 1280×720
+TPS · 画面与界面 390×844
+TPS · 画面与界面 320×640
+TPS · 画面与界面 844×390
+visual-tps · 37/40
+audio-w · 事件与音频总线
+音频 · W · 正常实射
+音频 · W · 静音实射
+音频 · W · 切页与音频中断恢复后实射
+音频 · W · 远处的西桥预警
+音频 · W · 西桥预警
+音频 · W · 静音西桥预警
+音频 · W · 预警响起后切换静音
+audio-w · 16/16
+audio-tps · 事件与音频总线
+音频 · TPS · 正常实射
+音频 · TPS · 静音实射
+音频 · TPS · 切页与音频中断恢复后实射
+音频 · TPS · 远处的西桥预警
+音频 · TPS · 西桥预警
+音频 · TPS · 静音西桥预警
+音频 · TPS · 预警响起后切换静音
+audio-tps · 15/16
+fail {"suite":{"currentPassed":118,"currentTotal":122,"historicalTriggers":0,"historicalExpected":0},"capture":{"currentPassed":0,"currentTotal":0,"historicalTriggers":0,"historicalExpected":0}} E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-cwHr75\GameChecker\reports\R5-view\report.html
+run 1

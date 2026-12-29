@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "files": {
+    "report.html": "264178d5749ec2e6e014ce4b665f77eca94a0de2dee9ce4756ab831e6b22a304",
+    "summary.json": "90a73fb5fb662d343719d71d6586d5eb13498322a3cda001ea49b42f88718fa3",
+    "tapes/stars-drop-enter.json": "1aea5252a1a95e903f517e0fe299f278571499b03c96cee54535ec8e4ef2ad4a",
+    "tapes/stars-normal.json": "4062ea864bbad6f118a8d905c15892e7e0eac4f3c912c08e4e5e127d98cb55bd"
+  }
+}

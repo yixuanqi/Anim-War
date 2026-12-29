@@ -1,0 +1,1415 @@
+{
+  "schema": 1,
+  "adapter": "astra",
+  "label": "M8-ASTRA-replay",
+  "createdAt": "2026-12-29T01:03:06.464Z",
+  "name": "ASTRA · 星海漫游",
+  "mode": "replay",
+  "source": "M8-ASTRA",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113"
+  },
+  "runCommand": "node GameChecker/cli.cjs run astra",
+  "replayCommand": "node GameChecker/cli.cjs replay astra --from M8-ASTRA-replay",
+  "driverSha256": "b7d20c2bf36c59d02712c55f4ffddeea66cc8581beb9048d58b8e62293a901a5",
+  "errors": [],
+  "results": [
+    {
+      "id": "capture-voyage-v0302",
+      "title": "录像核对 · 安全航迹与续航",
+      "version": "v0302",
+      "kind": "current",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "suite": "capture-voyage",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "webgl",
+          "step": 29,
+          "message": "画面已初始化且 WebGL 2 上下文有效",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 12,
+            "position": [
+              -0.00023218053624696143,
+              0.00005327194828057504,
+              -5.2062989233696175
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "storage-scope",
+          "step": 29,
+          "message": "仅有本游戏的存储键",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 12,
+            "position": [
+              -0.00023218053624696143,
+              0.00005327194828057504,
+              -5.2062989233696175
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "new",
+          "step": 1,
+          "message": "新档无历史航迹",
+          "ok": true,
+          "detail": {
+            "stage": "intro",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "menu",
+          "step": 2,
+          "message": "跳过片头后可开始探索",
+          "ok": true,
+          "detail": {
+            "stage": "menu",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "start",
+          "step": 8,
+          "message": "新飞行从原点静推力接管",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:guide:1",
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "engine",
+          "step": 10,
+          "message": "收到推进键后主引擎产生推力",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 36,
+            "position": [
+              -0.000011229010877831693,
+              0.000002596133418698458,
+              -0.11781393433731473
+            ],
+            "throttle": 1,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "displacement",
+          "step": 11,
+          "message": "连续两个 200 ms 窗口的前进距离增加超过 0.05 u",
+          "ok": true,
+          "detail": {
+            "first": 0.09480978090130329,
+            "second": 0.2606164802201496
+          }
+        },
+        {
+          "id": "release",
+          "step": 18,
+          "message": "松开按键回到零推力",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "coast",
+          "step": 18,
+          "message": "松开后仍按惯性前进",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "persist",
+          "step": 19,
+          "message": "暂停写入偏离起点的安全航迹",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": true,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "pause",
+          "step": 20,
+          "message": "暂停期间物理步与位置不变",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": true,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "anchor-stable",
+          "step": 21,
+          "message": "重载前后保存的安全位置一致",
+          "ok": true,
+          "detail": {
+            "saved": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "loaded": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ]
+          }
+        },
+        {
+          "id": "continue",
+          "step": 22,
+          "message": "刷新后默认选中继续航行",
+          "ok": true,
+          "detail": {
+            "stage": "menu",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "recovered",
+          "step": 28,
+          "message": "正常恢复一次且引擎未误启动",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 0,
+            "position": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "resume-position",
+          "step": 28,
+          "message": "接管瞬间与刷新前安全位置的距离小于 0.01",
+          "ok": true,
+          "detail": {
+            "saved": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "restored": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ]
+          }
+        },
+        {
+          "id": "resumed-ticks",
+          "step": 29,
+          "message": "恢复后飞行继续推进",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 12,
+            "position": [
+              -0.00023218053624696143,
+              0.00005327194828057504,
+              -5.2062989233696175
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/voyage-v0302.json",
+      "durationMs": 7926,
+      "checkerSha256": "b7d20c2bf36c59d02712c55f4ffddeea66cc8581beb9048d58b8e62293a901a5",
+      "command": "node GameChecker/cli.cjs replay astra --from M8-ASTRA-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-voyage-shifted",
+      "title": "录像核对 · 安全航迹与续航",
+      "version": "shifted",
+      "kind": "history",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "suite": "capture-voyage",
+      "expected": {
+        "count": 2,
+        "idsSha256": "756ae4a91869d5a6fe56aceffe4a34366a32432654f5b1c926ffa6f573ea8136"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "webgl",
+          "step": 29,
+          "message": "画面已初始化且 WebGL 2 上下文有效",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 12,
+            "position": [
+              -0.0002321166188711748,
+              0.00005326104079848371,
+              -3.9562988215635455
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "storage-scope",
+          "step": 29,
+          "message": "仅有本游戏的存储键",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 12,
+            "position": [
+              -0.0002321166188711748,
+              0.00005326104079848371,
+              -3.9562988215635455
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "new",
+          "step": 1,
+          "message": "新档无历史航迹",
+          "ok": true,
+          "detail": {
+            "stage": "intro",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "menu",
+          "step": 2,
+          "message": "跳过片头后可开始探索",
+          "ok": true,
+          "detail": {
+            "stage": "menu",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "start",
+          "step": 8,
+          "message": "新飞行从原点静推力接管",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:guide:1",
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "engine",
+          "step": 10,
+          "message": "收到推进键后主引擎产生推力",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 36,
+            "position": [
+              -0.000011229010877831693,
+              0.000002596133418698458,
+              -0.11781393433731473
+            ],
+            "throttle": 1,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "displacement",
+          "step": 11,
+          "message": "连续两个 200 ms 窗口的前进距离增加超过 0.05 u",
+          "ok": true,
+          "detail": {
+            "first": 0.09480978090130329,
+            "second": 0.2606164802201496
+          }
+        },
+        {
+          "id": "release",
+          "step": 18,
+          "message": "松开按键回到零推力",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "coast",
+          "step": 18,
+          "message": "松开后仍按惯性前进",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "persist",
+          "step": 19,
+          "message": "暂停写入偏离起点的安全航迹",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": true,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "pause",
+          "step": 20,
+          "message": "暂停期间物理步与位置不变",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 228,
+            "position": [
+              -0.0003137290444918444,
+              0.00007167865079519553,
+              -7.465651192907055
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": true,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "anchor-stable",
+          "step": 21,
+          "message": "重载前后保存的安全位置一致",
+          "ok": false,
+          "detail": {
+            "saved": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "loaded": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ]
+          }
+        },
+        {
+          "id": "continue",
+          "step": 22,
+          "message": "刷新后默认选中继续航行",
+          "ok": true,
+          "detail": {
+            "stage": "menu",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "recovered",
+          "step": 28,
+          "message": "正常恢复一次且引擎未误启动",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 0,
+            "position": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "resume-position",
+          "step": 28,
+          "message": "接管瞬间与刷新前安全位置的距离小于 0.01",
+          "ok": false,
+          "detail": {
+            "saved": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -4.5491999176157
+            ],
+            "restored": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ]
+          }
+        },
+        {
+          "id": "resumed-ticks",
+          "step": 29,
+          "message": "恢复后飞行继续推进",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "continueFlight",
+            "rendering": true,
+            "tick": 12,
+            "position": [
+              -0.0002321166188711748,
+              0.00005326104079848371,
+              -3.9562988215635455
+            ],
+            "throttle": 0,
+            "recoveries": 1,
+            "paused": false,
+            "anchor": [
+              -0.0002071288186803594,
+              0.000047580126209680106,
+              -3.2991999176156996
+            ],
+            "anchorTick": 180,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/voyage-shifted.json",
+      "durationMs": 4613,
+      "checkerSha256": "b7d20c2bf36c59d02712c55f4ffddeea66cc8581beb9048d58b8e62293a901a5",
+      "command": "node GameChecker/cli.cjs replay astra --from M8-ASTRA-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-thrust-v0302",
+      "title": "录像核对 · 推进与松键",
+      "version": "v0302",
+      "kind": "current",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "suite": "capture-thrust",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "webgl",
+          "step": 12,
+          "message": "画面已初始化且 WebGL 2 上下文有效",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 84,
+            "position": [
+              -0.00005644047085899777,
+              0.000013037703823217439,
+              -0.7330897589205548
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "storage-scope",
+          "step": 12,
+          "message": "仅有本游戏的存储键",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 84,
+            "position": [
+              -0.00005644047085899777,
+              0.000013037703823217439,
+              -0.7330897589205548
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "new",
+          "step": 1,
+          "message": "新档无历史航迹",
+          "ok": true,
+          "detail": {
+            "stage": "intro",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "menu",
+          "step": 2,
+          "message": "跳过片头后可开始探索",
+          "ok": true,
+          "detail": {
+            "stage": "menu",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "start",
+          "step": 8,
+          "message": "新飞行从原点静推力接管",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:guide:1",
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "engine",
+          "step": 10,
+          "message": "收到推进键后主引擎产生推力",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 36,
+            "position": [
+              -0.000011229010877831693,
+              0.000002596133418698458,
+              -0.11781393433731473
+            ],
+            "throttle": 1,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "displacement",
+          "step": 11,
+          "message": "连续两个 200 ms 窗口的前进距离增加超过 0.05 u",
+          "ok": true,
+          "detail": {
+            "first": 0.09480978090130329,
+            "second": 0.2606164802201496
+          }
+        },
+        {
+          "id": "release",
+          "step": 12,
+          "message": "松开按键回到零推力",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 84,
+            "position": [
+              -0.00005644047085899777,
+              0.000013037703823217439,
+              -0.7330897589205548
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/thrust-v0302.json",
+      "durationMs": 2169,
+      "checkerSha256": "b7d20c2bf36c59d02712c55f4ffddeea66cc8581beb9048d58b8e62293a901a5",
+      "command": "node GameChecker/cli.cjs replay astra --from M8-ASTRA-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-thrust-lost-key",
+      "title": "录像核对 · 推进与松键",
+      "version": "lost-key",
+      "kind": "history",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "suite": "capture-thrust",
+      "expected": {
+        "count": 2,
+        "idsSha256": "e8a1a5da4d1daccafecb13031768c09b11429237d0fa080a992953fefec82a3d"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "webgl",
+          "step": 12,
+          "message": "画面已初始化且 WebGL 2 上下文有效",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 84,
+            "position": [
+              -0.00006336366181601804,
+              0.000014646139358010602,
+              -0.16120368393293358
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "storage-scope",
+          "step": 12,
+          "message": "仅有本游戏的存储键",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 84,
+            "position": [
+              -0.00006336366181601804,
+              0.000014646139358010602,
+              -0.16120368393293358
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "new",
+          "step": 1,
+          "message": "新档无历史航迹",
+          "ok": true,
+          "detail": {
+            "stage": "intro",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "menu",
+          "step": 2,
+          "message": "跳过片头后可开始探索",
+          "ok": true,
+          "detail": {
+            "stage": "menu",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": null,
+            "position": null,
+            "throttle": null,
+            "recoveries": null,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "start",
+          "step": 8,
+          "message": "新飞行从原点静推力接管",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 0,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:guide:1",
+              "astra:research:1:field:migrated"
+            ]
+          }
+        },
+        {
+          "id": "engine",
+          "step": 10,
+          "message": "收到推进键后主引擎产生推力",
+          "ok": false,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 36,
+            "position": [
+              -0.000011626328140859586,
+              0.0000026880536870795563,
+              -0.06903739106402255
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        },
+        {
+          "id": "displacement",
+          "step": 11,
+          "message": "连续两个 200 ms 窗口的前进距离增加超过 0.05 u",
+          "ok": false,
+          "detail": {
+            "first": 0.04603323762801112,
+            "second": 0.04606650114572386
+          }
+        },
+        {
+          "id": "release",
+          "step": 12,
+          "message": "松开按键回到零推力",
+          "ok": true,
+          "detail": {
+            "stage": "flight",
+            "selected": "startFlight",
+            "rendering": true,
+            "tick": 84,
+            "position": [
+              -0.00006336366181601804,
+              0.000014646139358010602,
+              -0.16120368393293358
+            ],
+            "throttle": 0,
+            "recoveries": 0,
+            "paused": false,
+            "anchor": null,
+            "anchorTick": null,
+            "keys": [
+              "astra:discovery:1:see:belt",
+              "astra:guide:1",
+              "astra:research:1:field:migrated",
+              "astra:safe:1",
+              "astra:trail:2"
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/thrust-lost-key.json",
+      "durationMs": 2134,
+      "checkerSha256": "b7d20c2bf36c59d02712c55f4ffddeea66cc8581beb9048d58b8e62293a901a5",
+      "command": "node GameChecker/cli.cjs replay astra --from M8-ASTRA-replay",
+      "exitCode": 0
+    }
+  ],
+  "recordings": [
+    {
+      "group": "voyage",
+      "title": "安全航迹与续航",
+      "version": "v0302",
+      "kind": "current",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "tape": "tapes/voyage-v0302.json",
+      "notes": "第 19 步暂停保存，第 21 步刷新。对照组仅在新文档加载时将安全航迹 Z 增加 1.25。",
+      "frameCount": 29
+    },
+    {
+      "group": "voyage",
+      "title": "安全航迹与续航",
+      "version": "shifted",
+      "kind": "history",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "tape": "tapes/voyage-shifted.json",
+      "notes": "第 19 步暂停保存，第 21 步刷新。对照组仅在新文档加载时将安全航迹 Z 增加 1.25。",
+      "frameCount": 29
+    },
+    {
+      "group": "thrust",
+      "title": "推进与松键",
+      "version": "v0302",
+      "kind": "current",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "tape": "tapes/thrust-v0302.json",
+      "notes": "第 10 步按 W。对照组在浏览器捕获阶段吞掉推进按键，输入录像仍须收到该事件。",
+      "frameCount": 12
+    },
+    {
+      "group": "thrust",
+      "title": "推进与松键",
+      "version": "lost-key",
+      "kind": "history",
+      "sha256": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+      "tape": "tapes/thrust-lost-key.json",
+      "notes": "第 10 步按 W。对照组在浏览器捕获阶段吞掉推进按键，输入录像仍须收到该事件。",
+      "frameCount": 12
+    }
+  ],
+  "limitations": [
+    "用 100 ms 的浏览器时钟步长采样，未测真实帧率、音质、触控或长期科研进度。未启用角色骨骼与步行碰撞规则。",
+    "固定步进的图像采样不能用于测定实机帧率。",
+    "未发现 FFmpeg，已保留可逐帧查看的内嵌图像序列。"
+  ],
+  "caption": "仅核对本次重放的输入、所采状态和异常位置。未重跑专项套件。 已逐步匹配 82 帧，未比较像素。",
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 24,
+      "total": 24
+    },
+    "history": {
+      "detected": 4,
+      "total": 24
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 24,
+      "currentTotal": 24,
+      "historicalTriggers": 4,
+      "historicalExpected": 4
+    }
+  },
+  "finishedAt": "2026-12-29T01:03:23.702Z"
+}

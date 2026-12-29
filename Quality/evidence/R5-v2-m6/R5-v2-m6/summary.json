@@ -1,0 +1,5747 @@
+{
+  "schema": 1,
+  "adapter": "animwar-m6",
+  "label": "R5-v2-m6",
+  "createdAt": "2026-12-29T04:16:54.548Z",
+  "name": "M6 · 未知组合探索与故障注入",
+  "mode": "run",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113",
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar-m6",
+  "replayCommand": "",
+  "driverSha256": "2471f5152da69d4124cec8a5a8832150e14d7fe0f0ab68f56883808e9ea62571",
+  "errors": [],
+  "results": [
+    {
+      "id": "study-W",
+      "suite": "study",
+      "version": "W",
+      "title": "自动探索与输入缩减",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 26540,
+      "checkerSha256": "d9334e87a3d2afee737c639b33d2f5a44a7634f87d3ae9d2459d9f4889d6a55b",
+      "evidence": "raw/study-W.json",
+      "checks": [
+        {
+          "id": "explore/fixed",
+          "step": 0,
+          "ok": true,
+          "message": "固定路线输入与状态记录 · 1946 条，134272 步，18 种状态，24 段移动通路",
+          "detail": {
+            "states": 18,
+            "edges": 29,
+            "paths": 24,
+            "orders": 3
+          }
+        },
+        {
+          "id": "explore/auto",
+          "step": 0,
+          "ok": true,
+          "message": "自动探索输入与状态记录 · 1919 条，170212 步，94 种状态，414 段移动通路",
+          "detail": {
+            "states": 94,
+            "edges": 495,
+            "paths": 414,
+            "orders": 69
+          }
+        },
+        {
+          "id": "explore/holdout",
+          "step": 0,
+          "ok": true,
+          "message": "保留路线输入与状态记录 · 9 条，866 步，29 种状态，14 段移动通路",
+          "detail": {
+            "states": 29,
+            "edges": 46,
+            "paths": 14,
+            "orders": 9
+          }
+        },
+        {
+          "id": "explore/pairs",
+          "step": 0,
+          "ok": true,
+          "message": "五个输入维度两两覆盖 · 16 组输入覆盖 114/114 个值对",
+          "detail": {
+            "factors": {
+              "location": [
+                "ditch",
+                "window",
+                "fruit",
+                "board",
+                "east"
+              ],
+              "pose": [
+                "stand",
+                "crouch",
+                "prone"
+              ],
+              "gear": [
+                "holster",
+                "pistol",
+                "aim"
+              ],
+              "delay": [
+                1,
+                6,
+                26
+              ],
+              "device": [
+                "keyboard",
+                "mouse",
+                "touch"
+              ]
+            }
+          }
+        }
+      ],
+      "invocation": "独立采样 study-W"
+    },
+    {
+      "id": "study-TPS",
+      "suite": "study",
+      "version": "TPS",
+      "title": "自动探索与输入缩减",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 32739,
+      "checkerSha256": "d9334e87a3d2afee737c639b33d2f5a44a7634f87d3ae9d2459d9f4889d6a55b",
+      "evidence": "raw/study-TPS.json",
+      "checks": [
+        {
+          "id": "explore/fixed",
+          "step": 0,
+          "ok": true,
+          "message": "固定路线输入与状态记录 · 2183 条，150640 步，18 种状态，22 段移动通路",
+          "detail": {
+            "states": 18,
+            "edges": 28,
+            "paths": 22,
+            "orders": 3
+          }
+        },
+        {
+          "id": "explore/auto",
+          "step": 0,
+          "ok": true,
+          "message": "自动探索输入与状态记录 · 2180 条，212560 步，78 种状态，637 段移动通路",
+          "detail": {
+            "states": 78,
+            "edges": 445,
+            "paths": 637,
+            "orders": 78
+          }
+        },
+        {
+          "id": "explore/holdout",
+          "step": 0,
+          "ok": true,
+          "message": "保留路线输入与状态记录 · 9 条，866 步，29 种状态，14 段移动通路",
+          "detail": {
+            "states": 29,
+            "edges": 46,
+            "paths": 14,
+            "orders": 9
+          }
+        },
+        {
+          "id": "explore/pairs",
+          "step": 0,
+          "ok": true,
+          "message": "五个输入维度两两覆盖 · 16 组输入覆盖 114/114 个值对",
+          "detail": {
+            "factors": {
+              "location": [
+                "ditch",
+                "window",
+                "fruit",
+                "board",
+                "east"
+              ],
+              "pose": [
+                "stand",
+                "crouch",
+                "prone"
+              ],
+              "gear": [
+                "holster",
+                "pistol",
+                "aim"
+              ],
+              "delay": [
+                1,
+                6,
+                26
+              ],
+              "device": [
+                "keyboard",
+                "mouse",
+                "touch"
+              ]
+            }
+          }
+        },
+        {
+          "id": "explore/issue-1",
+          "step": 22,
+          "ok": false,
+          "message": "既有问题 · board · 固定路线、自动探索 · 22 步 · 3/3",
+          "detail": {
+            "rule": "[\"overlap\",\"board\",\"clearance\"]",
+            "origin": "board",
+            "precondition": "rising",
+            "actions": [
+              {
+                "op": "rise",
+                "frames": 19
+              },
+              {
+                "op": "riseAdvance",
+                "frames": 3
+              }
+            ],
+            "hit": {
+              "rule": "overlap",
+              "entity": "board",
+              "cause": "clearance",
+              "severity": 1,
+              "step": 22,
+              "precondition": "rising",
+              "sample": {
+                "step": 22,
+                "tick": 22,
+                "x": 16,
+                "z": -31.0496,
+                "yaw": 3.14159,
+                "layer": "land",
+                "stance": 0,
+                "prone": 0.72,
+                "crouch": 0,
+                "gear": false,
+                "aim": 0,
+                "ammo": 4,
+                "hp": 52,
+                "energy": 68.70657,
+                "bandages": 1,
+                "wait": false,
+                "focus": false,
+                "mouse": false,
+                "latched": false,
+                "page": "",
+                "vault": 0,
+                "dive": 0,
+                "aid": false
+              }
+            },
+            "stable": true
+          }
+        }
+      ],
+      "invocation": "独立采样 study-TPS"
+    },
+    {
+      "id": "hazards-W",
+      "suite": "hazards",
+      "version": "W",
+      "title": "预警与受击时序",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 5212,
+      "checkerSha256": "a1aad3294ffe961eccb6d9a9b68cfe3f16fed8051b79483564b55d902b747893",
+      "evidence": "raw/hazards-W.json",
+      "checks": [
+        {
+          "id": "hazard/bridge-control",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · 无后续输入 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "control",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18718",
+          "step": 18718,
+          "ok": true,
+          "message": "桥面 · T 等候 18718 · 预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "等待被预警唤醒一次，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18718,
+                "KeyT",
+                true
+              ],
+              [
+                18718,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "wakeBridge",
+                "detail": "timber"
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18718",
+          "step": 18718,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18718 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18718,
+                "KeyQ",
+                true
+              ],
+              [
+                18718,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18718",
+          "step": 18718,
+          "ok": true,
+          "message": "桥面 · Z 起身 18718 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18718,
+                "KeyZ",
+                true
+              ],
+              [
+                18718,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18719",
+          "step": 18719,
+          "ok": true,
+          "message": "桥面 · T 等候 18719 · 预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "等待被预警唤醒一次，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18719,
+                "KeyT",
+                true
+              ],
+              [
+                18719,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "wakeBridge",
+                "detail": "timber"
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18719",
+          "step": 18719,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18719 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18719,
+                "KeyQ",
+                true
+              ],
+              [
+                18719,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18719",
+          "step": 18719,
+          "ok": true,
+          "message": "桥面 · Z 起身 18719 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18719,
+                "KeyZ",
+                true
+              ],
+              [
+                18719,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18720",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · T 等候 18720 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18720,
+                "KeyT",
+                true
+              ],
+              [
+                18720,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18720",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18720 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18720,
+                "KeyQ",
+                true
+              ],
+              [
+                18720,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18720",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · Z 起身 18720 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18720,
+                "KeyZ",
+                true
+              ],
+              [
+                18720,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18721",
+          "step": 18721,
+          "ok": true,
+          "message": "桥面 · T 等候 18721 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18721,
+                "KeyT",
+                true
+              ],
+              [
+                18721,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18721",
+          "step": 18721,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18721 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18721,
+                "KeyQ",
+                true
+              ],
+              [
+                18721,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18721",
+          "step": 18721,
+          "ok": true,
+          "message": "桥面 · Z 起身 18721 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18721,
+                "KeyZ",
+                true
+              ],
+              [
+                18721,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-control",
+          "step": 125,
+          "ok": true,
+          "message": "定向箱位 · 无后续输入 · 受击 125，中断 0 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "只开箱，125 步警卫击中，不得物品",
+            "actual": "受击 125，中断 0 次，取水 0 次，余水 1 · 3/3",
+            "stage": "control",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-72",
+          "step": 72,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 72 · 受击 125，中断 0 次，取水 1 次，余水 2 · 3/3",
+          "detail": {
+            "expected": "预计 124 步完成，125 步警卫击中，先取水一次，受击后保留",
+            "actual": "受击 125，中断 0 次，取水 1 次，余水 2 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                72,
+                "KeyF",
+                true
+              ],
+              [
+                72,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 72,
+                "time": 940.8,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 124,
+                "time": 941.3777777777777,
+                "type": "take",
+                "detail": "flask"
+              },
+              {
+                "tick": 124,
+                "time": 941.3777777777777,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-73",
+          "step": 73,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 73 · 受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "预计 125 步完成，125 步警卫击中，先中断，不得物品",
+            "actual": "受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                73,
+                "KeyF",
+                true
+              ],
+              [
+                73,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 73,
+                "time": 940.8111111111111,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "interruptedObject",
+                "detail": "partssearch"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-74",
+          "step": 74,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 74 · 受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "预计 126 步完成，125 步警卫击中，先中断，不得物品",
+            "actual": "受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                74,
+                "KeyF",
+                true
+              ],
+              [
+                74,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "interruptedObject",
+                "detail": "partssearch"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18722",
+          "step": 18722,
+          "ok": true,
+          "message": "桥面 · T 等候 18722（保留时刻） · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18722,
+                "KeyT",
+                true
+              ],
+              [
+                18722,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18722",
+          "step": 18722,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18722（保留时刻） · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18722,
+                "KeyQ",
+                true
+              ],
+              [
+                18722,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18722",
+          "step": 18722,
+          "ok": true,
+          "message": "桥面 · Z 起身 18722（保留时刻） · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18722,
+                "KeyZ",
+                true
+              ],
+              [
+                18722,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-78",
+          "step": 78,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 78（保留时刻） · 受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "预计 130 步完成，125 步警卫击中，先中断，不得物品",
+            "actual": "受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                78,
+                "KeyF",
+                true
+              ],
+              [
+                78,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 78,
+                "time": 940.8666666666667,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "interruptedObject",
+                "detail": "partssearch"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "invocation": "独立采样 hazards-W"
+    },
+    {
+      "id": "hazards-TPS",
+      "suite": "hazards",
+      "version": "TPS",
+      "title": "预警与受击时序",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 5503,
+      "checkerSha256": "a1aad3294ffe961eccb6d9a9b68cfe3f16fed8051b79483564b55d902b747893",
+      "evidence": "raw/hazards-TPS.json",
+      "checks": [
+        {
+          "id": "hazard/bridge-control",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · 无后续输入 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "control",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18718",
+          "step": 18718,
+          "ok": true,
+          "message": "桥面 · T 等候 18718 · 预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "等待被预警唤醒一次，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18718,
+                "KeyT",
+                true
+              ],
+              [
+                18718,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "wakeBridge",
+                "detail": "timber"
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18718",
+          "step": 18718,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18718 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18718,
+                "KeyQ",
+                true
+              ],
+              [
+                18718,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18718",
+          "step": 18718,
+          "ok": true,
+          "message": "桥面 · Z 起身 18718 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18718,
+                "KeyZ",
+                true
+              ],
+              [
+                18718,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18719",
+          "step": 18719,
+          "ok": true,
+          "message": "桥面 · T 等候 18719 · 预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "等待被预警唤醒一次，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 1 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18719,
+                "KeyT",
+                true
+              ],
+              [
+                18719,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "wakeBridge",
+                "detail": "timber"
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18719",
+          "step": 18719,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18719 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18719,
+                "KeyQ",
+                true
+              ],
+              [
+                18719,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18719",
+          "step": 18719,
+          "ok": true,
+          "message": "桥面 · Z 起身 18719 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18719,
+                "KeyZ",
+                true
+              ],
+              [
+                18719,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18720",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · T 等候 18720 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18720,
+                "KeyT",
+                true
+              ],
+              [
+                18720,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18720",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18720 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18720,
+                "KeyQ",
+                true
+              ],
+              [
+                18720,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18720",
+          "step": 18720,
+          "ok": true,
+          "message": "桥面 · Z 起身 18720 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18720,
+                "KeyZ",
+                true
+              ],
+              [
+                18720,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18721",
+          "step": 18721,
+          "ok": true,
+          "message": "桥面 · T 等候 18721 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18721,
+                "KeyT",
+                true
+              ],
+              [
+                18721,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18721",
+          "step": 18721,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18721 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18721,
+                "KeyQ",
+                true
+              ],
+              [
+                18721,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18721",
+          "step": 18721,
+          "ok": true,
+          "message": "桥面 · Z 起身 18721 · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18721,
+                "KeyZ",
+                true
+              ],
+              [
+                18721,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-control",
+          "step": 125,
+          "ok": true,
+          "message": "定向箱位 · 无后续输入 · 受击 125，中断 0 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "只开箱，125 步警卫击中，不得物品",
+            "actual": "受击 125，中断 0 次，取水 0 次，余水 1 · 3/3",
+            "stage": "control",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-72",
+          "step": 72,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 72 · 受击 125，中断 0 次，取水 1 次，余水 2 · 3/3",
+          "detail": {
+            "expected": "预计 124 步完成，125 步警卫击中，先取水一次，受击后保留",
+            "actual": "受击 125，中断 0 次，取水 1 次，余水 2 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                72,
+                "KeyF",
+                true
+              ],
+              [
+                72,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 72,
+                "time": 940.8,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 124,
+                "time": 941.3777777777777,
+                "type": "take",
+                "detail": "flask"
+              },
+              {
+                "tick": 124,
+                "time": 941.3777777777777,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-73",
+          "step": 73,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 73 · 受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "预计 125 步完成，125 步警卫击中，先中断，不得物品",
+            "actual": "受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                73,
+                "KeyF",
+                true
+              ],
+              [
+                73,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 73,
+                "time": 940.8111111111111,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "interruptedObject",
+                "detail": "partssearch"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-74",
+          "step": 74,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 74 · 受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "预计 126 步完成，125 步警卫击中，先中断，不得物品",
+            "actual": "受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+            "stage": "training",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                74,
+                "KeyF",
+                true
+              ],
+              [
+                74,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "interruptedObject",
+                "detail": "partssearch"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-wait-18722",
+          "step": 18722,
+          "ok": true,
+          "message": "桥面 · T 等候 18722（保留时刻） · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18722,
+                "KeyT",
+                true
+              ],
+              [
+                18722,
+                "KeyT",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-dive-18722",
+          "step": 18722,
+          "ok": true,
+          "message": "桥面 · Z 起身再按 Q 扑倒 18722（保留时刻） · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18650,
+                "KeyZ",
+                true
+              ],
+              [
+                18650,
+                "KeyZ",
+                false
+              ],
+              [
+                18722,
+                "KeyQ",
+                true
+              ],
+              [
+                18722,
+                "KeyQ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/bridge-rise-18722",
+          "step": 18722,
+          "ok": true,
+          "message": "桥面 · Z 起身 18722（保留时刻） · 预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+          "detail": {
+            "expected": "无多余唤醒，18720 预警，18900 受冲击，人在桥上时桥板保留",
+            "actual": "预警 1 次，唤醒 0 次，冲击 1 次，落板 0 次 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                18722,
+                "KeyZ",
+                true
+              ],
+              [
+                18722,
+                "KeyZ",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 18720,
+                "time": 1148,
+                "type": "bridgeWarn",
+                "detail": 18720
+              },
+              {
+                "tick": 18900,
+                "time": 1150,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "hazard/box-search-78",
+          "step": 78,
+          "ok": true,
+          "message": "定向箱位 · F 搜索行军箱 78（保留时刻） · 受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+          "detail": {
+            "expected": "预计 130 步完成，125 步警卫击中，先中断，不得物品",
+            "actual": "受击 125，中断 1 次，取水 0 次，余水 1 · 3/3",
+            "stage": "held",
+            "failed": 0,
+            "attempted": 3,
+            "issues": [],
+            "inputs": [
+              [
+                0,
+                "KeyF",
+                true
+              ],
+              [
+                0,
+                "KeyF",
+                false
+              ],
+              [
+                78,
+                "KeyF",
+                true
+              ],
+              [
+                78,
+                "KeyF",
+                false
+              ]
+            ],
+            "events": [
+              {
+                "tick": 0,
+                "time": 940,
+                "type": "objectStart",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 6,
+                "time": 940.0666666666667,
+                "type": "notice",
+                "detail": "clerk"
+              },
+              {
+                "tick": 21,
+                "time": 940.2333333333333,
+                "type": "objectEnd",
+                "detail": {
+                  "id": "parts",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 36,
+                "time": 940.4,
+                "type": "confirm",
+                "detail": "clerk"
+              },
+              {
+                "tick": 74,
+                "time": 940.8222222222222,
+                "type": "notice",
+                "detail": "guard"
+              },
+              {
+                "tick": 78,
+                "time": 940.8666666666667,
+                "type": "objectStart",
+                "detail": {
+                  "id": "partssearch",
+                  "npc": false
+                }
+              },
+              {
+                "tick": 80,
+                "time": 940.8888888888889,
+                "type": "notice",
+                "detail": "driver"
+              },
+              {
+                "tick": 99,
+                "time": 941.1,
+                "type": "confirm",
+                "detail": "guard"
+              },
+              {
+                "tick": 105,
+                "time": 941.1666666666666,
+                "type": "confirm",
+                "detail": "driver"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "shot",
+                "detail": {
+                  "who": "guard",
+                  "hit": true
+                }
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "interruptedObject",
+                "detail": "partssearch"
+              },
+              {
+                "tick": 125,
+                "time": 941.3888888888889,
+                "type": "hurt",
+                "detail": {
+                  "hp": 29,
+                  "from": "guard"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "invocation": "独立采样 hazards-TPS"
+    },
+    {
+      "id": "focus-W",
+      "suite": "focus",
+      "version": "W",
+      "title": "真实输入失焦",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 14638,
+      "checkerSha256": "74cdf908b065d9b1d8f9e5382ccfa75ccead6130e84da482a61f6a745f9ed40b",
+      "evidence": "raw/focus-W.json",
+      "checks": [
+        {
+          "id": "focus/before",
+          "ok": true,
+          "step": 6,
+          "message": "移动举枪 · 切页前松右键 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "walk"
+              },
+              {
+                "op": "aim"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "release"
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "stop"
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "focus/menu",
+          "ok": true,
+          "step": 6,
+          "message": "移动举枪 · 返回暂停菜单时松右键 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "walk"
+              },
+              {
+                "op": "aim"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "release"
+              },
+              {
+                "op": "stop"
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "focus/after",
+          "ok": true,
+          "step": 6,
+          "message": "移动举枪 · 恢复运行后松右键 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "walk"
+              },
+              {
+                "op": "aim"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "delay",
+                "frames": 2
+              },
+              {
+                "op": "release"
+              },
+              {
+                "op": "stop"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "focus/touch",
+          "ok": true,
+          "step": 6,
+          "message": "触屏 · 点瞄准并推住摇杆切页 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "tap"
+              },
+              {
+                "op": "pad"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "end"
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        }
+      ],
+      "invocation": "独立采样 focus-W"
+    },
+    {
+      "id": "focus-TPS",
+      "suite": "focus",
+      "version": "TPS",
+      "title": "真实输入失焦",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 14432,
+      "checkerSha256": "74cdf908b065d9b1d8f9e5382ccfa75ccead6130e84da482a61f6a745f9ed40b",
+      "evidence": "raw/focus-TPS.json",
+      "checks": [
+        {
+          "id": "focus/before",
+          "ok": true,
+          "step": 6,
+          "message": "移动举枪 · 切页前松右键 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "walk"
+              },
+              {
+                "op": "aim"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "release"
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "stop"
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "focus/menu",
+          "ok": true,
+          "step": 6,
+          "message": "移动举枪 · 返回暂停菜单时松右键 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "walk"
+              },
+              {
+                "op": "aim"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "release"
+              },
+              {
+                "op": "stop"
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "focus/after",
+          "ok": true,
+          "step": 6,
+          "message": "移动举枪 · 恢复运行后松右键 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "walk"
+              },
+              {
+                "op": "aim"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "delay",
+                "frames": 2
+              },
+              {
+                "op": "release"
+              },
+              {
+                "op": "stop"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        },
+        {
+          "id": "focus/touch",
+          "ok": true,
+          "step": 6,
+          "message": "触屏 · 点瞄准并推住摇杆切页 · 3/3 通过，观察到隐藏 0/3",
+          "detail": {
+            "observations": [
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              },
+              {
+                "valid": true,
+                "ok": true,
+                "step": 6,
+                "cause": ""
+              }
+            ],
+            "hidden": 0,
+            "actions": [
+              {
+                "op": "start",
+                "frames": 1
+              },
+              {
+                "op": "tap"
+              },
+              {
+                "op": "pad"
+              },
+              {
+                "op": "hold",
+                "frames": 6
+              },
+              {
+                "op": "switch",
+                "frames": 2
+              },
+              {
+                "op": "end"
+              },
+              {
+                "op": "back"
+              },
+              {
+                "op": "settle",
+                "frames": 8
+              }
+            ]
+          }
+        }
+      ],
+      "invocation": "独立采样 focus-TPS"
+    },
+    {
+      "id": "confirm-W",
+      "suite": "confirm",
+      "version": "W",
+      "title": "真实键盘复核",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 8382,
+      "checkerSha256": "447c45310889fd5b9f1912d6ac9ab5d35535fe420ed0b782180e384ae8adc884",
+      "evidence": "raw/confirm-W.json",
+      "checks": [
+        {
+          "id": "confirm/board",
+          "step": 52,
+          "ok": true,
+          "message": "真实键盘复核 · 告示牌起身与退路 · Z 等 19 步，Z + W 3 步 · 无重叠，直接后退 1.507 m，已经退出。Z 等 21 步，Z + W 4 步 · 无重叠，直接后退 1.561 m，已经退出 · 异常 0/3",
+          "detail": [
+            {
+              "observations": [
+                {
+                  "id": "early",
+                  "ok": true,
+                  "first": null,
+                  "worst": null,
+                  "retreat": 1.507200000000001,
+                  "retry": 0,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [],
+                  "actual": "Z 等 19 步，Z + W 3 步 · 无重叠，直接后退 1.507 m，已经退出"
+                },
+                {
+                  "id": "late",
+                  "ok": true,
+                  "first": null,
+                  "worst": null,
+                  "retreat": 1.5609600000000015,
+                  "retry": 0.07466666666666555,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [],
+                  "actual": "Z 等 21 步，Z + W 4 步 · 无重叠，直接后退 1.561 m，已经退出"
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "id": "early",
+                  "ok": true,
+                  "first": null,
+                  "worst": null,
+                  "retreat": 1.507200000000001,
+                  "retry": 0,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [],
+                  "actual": "Z 等 19 步，Z + W 3 步 · 无重叠，直接后退 1.507 m，已经退出"
+                },
+                {
+                  "id": "late",
+                  "ok": true,
+                  "first": null,
+                  "worst": null,
+                  "retreat": 1.5609600000000015,
+                  "retry": 0.07466666666666555,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [],
+                  "actual": "Z 等 21 步，Z + W 4 步 · 无重叠，直接后退 1.561 m，已经退出"
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "id": "early",
+                  "ok": true,
+                  "first": null,
+                  "worst": null,
+                  "retreat": 1.507200000000001,
+                  "retry": 0,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [],
+                  "actual": "Z 等 19 步，Z + W 3 步 · 无重叠，直接后退 1.507 m，已经退出"
+                },
+                {
+                  "id": "late",
+                  "ok": true,
+                  "first": null,
+                  "worst": null,
+                  "retreat": 1.5609600000000015,
+                  "retry": 0.07466666666666555,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [],
+                  "actual": "Z 等 21 步，Z + W 4 步 · 无重叠，直接后退 1.561 m，已经退出"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "invocation": "独立采样 confirm-W"
+    },
+    {
+      "id": "confirm-TPS",
+      "suite": "confirm",
+      "version": "TPS",
+      "title": "真实键盘复核",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 8261,
+      "checkerSha256": "447c45310889fd5b9f1912d6ac9ab5d35535fe420ed0b782180e384ae8adc884",
+      "evidence": "raw/confirm-TPS.json",
+      "checks": [
+        {
+          "id": "confirm/board",
+          "step": 22,
+          "ok": false,
+          "message": "真实键盘复核 · 告示牌起身与退路 · Z 等 19 步，Z + W 3 步 · 第 22 步进入 board，连续最长 1 步，直接后退 1.507 m，已经退出。Z 等 21 步，Z + W 4 步 · 第 26 步进入 board，连续最长 46 步，直接后退 0.000 m，重新趴下后退 0.933 m · 异常 3/3",
+          "detail": [
+            {
+              "observations": [
+                {
+                  "id": "early",
+                  "ok": false,
+                  "first": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 22,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "early",
+                      "step": 22,
+                      "x": 16,
+                      "z": -31.0496,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyW"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "worst": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 22,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "early",
+                      "step": 22,
+                      "x": 16,
+                      "z": -31.0496,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyW"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "retreat": 1.507200000000001,
+                  "retry": 0.037333333333332774,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [
+                    {
+                      "rule": "overlap",
+                      "entity": "board",
+                      "cause": "clearance",
+                      "count": 1,
+                      "first": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 22,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "early",
+                          "step": 22,
+                          "x": 16,
+                          "z": -31.0496,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyW"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      },
+                      "worst": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 22,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "early",
+                          "step": 22,
+                          "x": 16,
+                          "z": -31.0496,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyW"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      }
+                    }
+                  ],
+                  "actual": "Z 等 19 步，Z + W 3 步 · 第 22 步进入 board，连续最长 1 步，直接后退 1.507 m，已经退出"
+                },
+                {
+                  "id": "late",
+                  "ok": false,
+                  "first": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 26,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "late",
+                      "step": 26,
+                      "x": 16,
+                      "z": -31.13864,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "board",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyS"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "worst": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 71,
+                    "severity": 46,
+                    "sample": {
+                      "scenario": "late",
+                      "step": 71,
+                      "x": 16,
+                      "z": -31.13864,
+                      "stance": 2,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "board",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "retreat": 0,
+                  "retry": 0.9333333333333194,
+                  "clear": false,
+                  "immobile": true,
+                  "escaped": true,
+                  "groups": [
+                    {
+                      "rule": "overlap",
+                      "entity": "board",
+                      "cause": "clearance",
+                      "count": 46,
+                      "first": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 26,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "late",
+                          "step": 26,
+                          "x": 16,
+                          "z": -31.13864,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "board",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyS"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      },
+                      "worst": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 71,
+                        "severity": 46,
+                        "sample": {
+                          "scenario": "late",
+                          "step": 71,
+                          "x": 16,
+                          "z": -31.13864,
+                          "stance": 2,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "board",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      }
+                    }
+                  ],
+                  "actual": "Z 等 21 步，Z + W 4 步 · 第 26 步进入 board，连续最长 46 步，直接后退 0.000 m，重新趴下后退 0.933 m"
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "id": "early",
+                  "ok": false,
+                  "first": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 22,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "early",
+                      "step": 22,
+                      "x": 16,
+                      "z": -31.0496,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyW"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "worst": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 22,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "early",
+                      "step": 22,
+                      "x": 16,
+                      "z": -31.0496,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyW"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "retreat": 1.507200000000001,
+                  "retry": 0.037333333333332774,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [
+                    {
+                      "rule": "overlap",
+                      "entity": "board",
+                      "cause": "clearance",
+                      "count": 1,
+                      "first": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 22,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "early",
+                          "step": 22,
+                          "x": 16,
+                          "z": -31.0496,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyW"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      },
+                      "worst": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 22,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "early",
+                          "step": 22,
+                          "x": 16,
+                          "z": -31.0496,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyW"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      }
+                    }
+                  ],
+                  "actual": "Z 等 19 步，Z + W 3 步 · 第 22 步进入 board，连续最长 1 步，直接后退 1.507 m，已经退出"
+                },
+                {
+                  "id": "late",
+                  "ok": false,
+                  "first": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 26,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "late",
+                      "step": 26,
+                      "x": 16,
+                      "z": -31.13864,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "board",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyS"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "worst": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 71,
+                    "severity": 46,
+                    "sample": {
+                      "scenario": "late",
+                      "step": 71,
+                      "x": 16,
+                      "z": -31.13864,
+                      "stance": 2,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "board",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "retreat": 0,
+                  "retry": 0.9333333333333194,
+                  "clear": false,
+                  "immobile": true,
+                  "escaped": true,
+                  "groups": [
+                    {
+                      "rule": "overlap",
+                      "entity": "board",
+                      "cause": "clearance",
+                      "count": 46,
+                      "first": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 26,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "late",
+                          "step": 26,
+                          "x": 16,
+                          "z": -31.13864,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "board",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyS"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      },
+                      "worst": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 71,
+                        "severity": 46,
+                        "sample": {
+                          "scenario": "late",
+                          "step": 71,
+                          "x": 16,
+                          "z": -31.13864,
+                          "stance": 2,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "board",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      }
+                    }
+                  ],
+                  "actual": "Z 等 21 步，Z + W 4 步 · 第 26 步进入 board，连续最长 46 步，直接后退 0.000 m，重新趴下后退 0.933 m"
+                }
+              ]
+            },
+            {
+              "observations": [
+                {
+                  "id": "early",
+                  "ok": false,
+                  "first": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 22,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "early",
+                      "step": 22,
+                      "x": 16,
+                      "z": -31.0496,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyW"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "worst": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 22,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "early",
+                      "step": 22,
+                      "x": 16,
+                      "z": -31.0496,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyW"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "retreat": 1.507200000000001,
+                  "retry": 0.037333333333332774,
+                  "clear": true,
+                  "immobile": false,
+                  "escaped": false,
+                  "groups": [
+                    {
+                      "rule": "overlap",
+                      "entity": "board",
+                      "cause": "clearance",
+                      "count": 1,
+                      "first": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 22,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "early",
+                          "step": 22,
+                          "x": 16,
+                          "z": -31.0496,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyW"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      },
+                      "worst": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 22,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "early",
+                          "step": 22,
+                          "x": 16,
+                          "z": -31.0496,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyW"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      }
+                    }
+                  ],
+                  "actual": "Z 等 19 步，Z + W 3 步 · 第 22 步进入 board，连续最长 1 步，直接后退 1.507 m，已经退出"
+                },
+                {
+                  "id": "late",
+                  "ok": false,
+                  "first": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 26,
+                    "severity": 1,
+                    "sample": {
+                      "scenario": "late",
+                      "step": 26,
+                      "x": 16,
+                      "z": -31.13864,
+                      "stance": 0,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "board",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [
+                        "KeyS"
+                      ],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "worst": {
+                    "rule": "overlap",
+                    "entity": "board",
+                    "cause": "clearance",
+                    "step": 71,
+                    "severity": 46,
+                    "sample": {
+                      "scenario": "late",
+                      "step": 71,
+                      "x": 16,
+                      "z": -31.13864,
+                      "stance": 2,
+                      "prone": 0.7200000000000001,
+                      "crouch": 0,
+                      "layer": "land",
+                      "blocked": "board",
+                      "behind": "board",
+                      "yaw": 3.141592653589793,
+                      "view": 3.141592653589793,
+                      "keys": [],
+                      "calls": 70,
+                      "hud": true,
+                      "page": ""
+                    }
+                  },
+                  "retreat": 0,
+                  "retry": 0.9333333333333194,
+                  "clear": false,
+                  "immobile": true,
+                  "escaped": true,
+                  "groups": [
+                    {
+                      "rule": "overlap",
+                      "entity": "board",
+                      "cause": "clearance",
+                      "count": 46,
+                      "first": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 26,
+                        "severity": 1,
+                        "sample": {
+                          "scenario": "late",
+                          "step": 26,
+                          "x": 16,
+                          "z": -31.13864,
+                          "stance": 0,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "board",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [
+                            "KeyS"
+                          ],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      },
+                      "worst": {
+                        "rule": "overlap",
+                        "entity": "board",
+                        "cause": "clearance",
+                        "step": 71,
+                        "severity": 46,
+                        "sample": {
+                          "scenario": "late",
+                          "step": 71,
+                          "x": 16,
+                          "z": -31.13864,
+                          "stance": 2,
+                          "prone": 0.7200000000000001,
+                          "crouch": 0,
+                          "layer": "land",
+                          "blocked": "board",
+                          "behind": "board",
+                          "yaw": 3.141592653589793,
+                          "view": 3.141592653589793,
+                          "keys": [],
+                          "calls": 70,
+                          "hud": true,
+                          "page": ""
+                        }
+                      }
+                    }
+                  ],
+                  "actual": "Z 等 21 步，Z + W 4 步 · 第 26 步进入 board，连续最长 46 步，直接后退 0.000 m，重新趴下后退 0.933 m"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "invocation": "独立采样 confirm-TPS"
+    },
+    {
+      "id": "faults-W",
+      "suite": "faults",
+      "version": "W",
+      "title": "检测器校准",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 39715,
+      "checkerSha256": "b639cfbc28c95b06ca40266a795e48aab7a7c6021353572c29feae5eee15ff29",
+      "evidence": "raw/faults-W.json",
+      "checks": [
+        {
+          "id": "calibration/release/clean",
+          "step": 37,
+          "ok": true,
+          "message": "移动抬键 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/release/benign",
+          "step": 37,
+          "ok": true,
+          "message": "移动抬键 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/release/fault",
+          "step": 37,
+          "ok": true,
+          "message": "移动抬键 · 受控故障 · 3/3 符合预期，input/release",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "input/release",
+                "offset": 0,
+                "step": 37
+              },
+              "occurrences": 5,
+              "rules": [
+                "input/release"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "input/release",
+                "offset": 0,
+                "step": 37
+              },
+              "occurrences": 5,
+              "rules": [
+                "input/release"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "input/release",
+                "offset": 0,
+                "step": 37
+              },
+              "occurrences": 5,
+              "rules": [
+                "input/release"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/cartridge/clean",
+          "step": 180,
+          "ok": true,
+          "message": "单发耗弹 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/cartridge/benign",
+          "step": 180,
+          "ok": true,
+          "message": "单发耗弹 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/cartridge/fault",
+          "step": 180,
+          "ok": true,
+          "message": "单发耗弹 · 受控故障 · 3/3 符合预期，inventory/ammo",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "inventory/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "inventory/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "inventory/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "inventory/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "inventory/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "inventory/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/message/clean",
+          "step": 180,
+          "ok": true,
+          "message": "射击事件 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/message/benign",
+          "step": 180,
+          "ok": true,
+          "message": "射击事件 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/message/fault",
+          "step": 180,
+          "ok": true,
+          "message": "射击事件 · 受控故障 · 3/3 符合预期，event/pistol",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "event/pistol",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "event/pistol"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "event/pistol",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "event/pistol"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "event/pistol",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "event/pistol"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/visibility/clean",
+          "step": 180,
+          "ok": true,
+          "message": "余弹显示 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/visibility/benign",
+          "step": 180,
+          "ok": true,
+          "message": "余弹显示 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/visibility/fault",
+          "step": 180,
+          "ok": true,
+          "message": "余弹显示 · 受控故障 · 3/3 符合预期，hud/ammo",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "hud/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "hud/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "hud/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "hud/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "hud/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "hud/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/write/clean",
+          "step": 12,
+          "ok": true,
+          "message": "首槽写入 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/write/benign",
+          "step": 12,
+          "ok": true,
+          "message": "首槽写入 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/write/fault",
+          "step": 12,
+          "ok": true,
+          "message": "首槽写入 · 受控故障 · 3/3 符合预期，storage/commit",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "storage/commit",
+                "offset": 0,
+                "step": 12
+              },
+              "occurrences": 5,
+              "rules": [
+                "storage/commit"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "storage/commit",
+                "offset": 0,
+                "step": 12
+              },
+              "occurrences": 5,
+              "rules": [
+                "storage/commit"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "storage/commit",
+                "offset": 0,
+                "step": 12
+              },
+              "occurrences": 5,
+              "rules": [
+                "storage/commit"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/clock/clean",
+          "step": 12,
+          "ok": true,
+          "message": "暂停时钟 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/clock/benign",
+          "step": 12,
+          "ok": true,
+          "message": "暂停时钟 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/clock/fault",
+          "step": 12,
+          "ok": true,
+          "message": "暂停时钟 · 受控故障 · 3/3 符合预期，clock/pause",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "clock/pause",
+                "offset": 0,
+                "step": 13
+              },
+              "occurrences": 5,
+              "rules": [
+                "clock/pause"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "clock/pause",
+                "offset": 0,
+                "step": 13
+              },
+              "occurrences": 5,
+              "rules": [
+                "clock/pause"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "clock/pause",
+                "offset": 0,
+                "step": 13
+              },
+              "occurrences": 5,
+              "rules": [
+                "clock/pause"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        }
+      ],
+      "invocation": "独立采样 faults-W"
+    },
+    {
+      "id": "faults-TPS",
+      "suite": "faults",
+      "version": "TPS",
+      "title": "检测器校准",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "command": "node GameChecker/cli.cjs run animwar-m6",
+      "errors": [],
+      "durationMs": 37136,
+      "checkerSha256": "b639cfbc28c95b06ca40266a795e48aab7a7c6021353572c29feae5eee15ff29",
+      "evidence": "raw/faults-TPS.json",
+      "checks": [
+        {
+          "id": "calibration/release/clean",
+          "step": 37,
+          "ok": true,
+          "message": "移动抬键 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/release/benign",
+          "step": 37,
+          "ok": true,
+          "message": "移动抬键 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/release/fault",
+          "step": 37,
+          "ok": true,
+          "message": "移动抬键 · 受控故障 · 3/3 符合预期，input/release",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "input/release",
+                "offset": 0,
+                "step": 37
+              },
+              "occurrences": 5,
+              "rules": [
+                "input/release"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "input/release",
+                "offset": 0,
+                "step": 37
+              },
+              "occurrences": 5,
+              "rules": [
+                "input/release"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "input/release",
+                "offset": 0,
+                "step": 37
+              },
+              "occurrences": 5,
+              "rules": [
+                "input/release"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/cartridge/clean",
+          "step": 180,
+          "ok": true,
+          "message": "单发耗弹 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/cartridge/benign",
+          "step": 180,
+          "ok": true,
+          "message": "单发耗弹 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/cartridge/fault",
+          "step": 180,
+          "ok": true,
+          "message": "单发耗弹 · 受控故障 · 3/3 符合预期，inventory/ammo",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "inventory/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "inventory/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "inventory/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "inventory/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "inventory/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "inventory/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/message/clean",
+          "step": 180,
+          "ok": true,
+          "message": "射击事件 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/message/benign",
+          "step": 180,
+          "ok": true,
+          "message": "射击事件 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/message/fault",
+          "step": 180,
+          "ok": true,
+          "message": "射击事件 · 受控故障 · 3/3 符合预期，event/pistol",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "event/pistol",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "event/pistol"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "event/pistol",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "event/pistol"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "event/pistol",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "event/pistol"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/visibility/clean",
+          "step": 180,
+          "ok": true,
+          "message": "余弹显示 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/visibility/benign",
+          "step": 180,
+          "ok": true,
+          "message": "余弹显示 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/visibility/fault",
+          "step": 180,
+          "ok": true,
+          "message": "余弹显示 · 受控故障 · 3/3 符合预期，hud/ammo",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "hud/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "hud/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "hud/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "hud/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "hud/ammo",
+                "offset": 0,
+                "step": 180
+              },
+              "occurrences": 5,
+              "rules": [
+                "hud/ammo"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/write/clean",
+          "step": 12,
+          "ok": true,
+          "message": "首槽写入 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/write/benign",
+          "step": 12,
+          "ok": true,
+          "message": "首槽写入 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/write/fault",
+          "step": 12,
+          "ok": true,
+          "message": "首槽写入 · 受控故障 · 3/3 符合预期，storage/commit",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "storage/commit",
+                "offset": 0,
+                "step": 12
+              },
+              "occurrences": 5,
+              "rules": [
+                "storage/commit"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "storage/commit",
+                "offset": 0,
+                "step": 12
+              },
+              "occurrences": 5,
+              "rules": [
+                "storage/commit"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "storage/commit",
+                "offset": 0,
+                "step": 12
+              },
+              "occurrences": 5,
+              "rules": [
+                "storage/commit"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/clock/clean",
+          "step": 12,
+          "ok": true,
+          "message": "暂停时钟 · 原样 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/clock/benign",
+          "step": 12,
+          "ok": true,
+          "message": "暂停时钟 · 无害扰动 · 3/3 符合预期，无报警",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": null,
+              "occurrences": 0,
+              "rules": [],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        },
+        {
+          "id": "calibration/clock/fault",
+          "step": 12,
+          "ok": true,
+          "message": "暂停时钟 · 受控故障 · 3/3 符合预期，clock/pause",
+          "detail": [
+            {
+              "repeat": 1,
+              "first": {
+                "rule": "clock/pause",
+                "offset": 0,
+                "step": 13
+              },
+              "occurrences": 5,
+              "rules": [
+                "clock/pause"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 2,
+              "first": {
+                "rule": "clock/pause",
+                "offset": 0,
+                "step": 13
+              },
+              "occurrences": 5,
+              "rules": [
+                "clock/pause"
+              ],
+              "missed": [],
+              "extra": []
+            },
+            {
+              "repeat": 3,
+              "first": {
+                "rule": "clock/pause",
+                "offset": 0,
+                "step": 13
+              },
+              "occurrences": 5,
+              "rules": [
+                "clock/pause"
+              ],
+              "missed": [],
+              "extra": []
+            }
+          ]
+        }
+      ],
+      "invocation": "独立采样 faults-TPS"
+    }
+  ],
+  "recordings": [],
+  "limitations": [
+    "探索从正常章或定向合法起点开始，以固定 30 Hz 逻辑步驱动游戏事件处理器，跳过 GPU 提交。时间预算包含生成和反馈，排除启动、预热和超时尾例。",
+    "键鼠、触摸按钮的合成事件与独立真实输入分开。切页失焦未证明页面真正进入后台。手动等待期间每个渲染帧可能推进多个逻辑步。",
+    "探索按规则、实体和原因归并。最短已知输入只对固定初态及已验证的前提成立。人为故障仅在隔离上下文中启用。游戏修复保留至 M8 完成后。",
+    "本次浏览器执行使用无头模式、页内虚拟输入和虚拟指针锁。未验证系统原生锁定。历史证据沿用原测试环境。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "先看输入缩减与真键复核，再对照探索覆盖。检查数含检测器校准，同一问题在不同版本和验证方式中会重复出现。",
+  "status": "fail",
+  "stats": {
+    "current": {
+      "passed": 95,
+      "total": 97
+    },
+    "history": {
+      "detected": 0,
+      "total": 0
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 95,
+      "currentTotal": 97,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    }
+  },
+  "finishedAt": "2026-12-29T04:20:11.400Z"
+}

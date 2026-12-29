@@ -1,0 +1,14 @@
+river 2945111 ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf
+river 2934715 35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a
+bridge-c · 西桥 A06、A07 旧版复现
+bridge-w · 西桥时序与占用保护
+steps-w · 正常章节存档与双向离桥
+guard-w · 合法存档与损坏状态拒绝
+continuity-w · 重开、续档与剧情连续性
+transport24-w · 运输、交接、等待与跨日一致性
+routes-w · F04 原输入与六条剧情分支
+M4 · W · 断桥时序、占位与逐步差异
+M4 · W · 粮袋、人物、见闻与物资收支
+M4 · W · 读写失败与跨局恢复
+fail {"suite":{"currentPassed":354,"currentTotal":355,"historicalTriggers":2,"historicalExpected":2},"capture":{"currentPassed":0,"currentTotal":0,"historicalTriggers":0,"historicalExpected":0}} E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-4DlY4X\GameChecker\reports\R5-W-world\report.html
+run 1

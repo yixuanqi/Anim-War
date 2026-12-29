@@ -1,0 +1,59 @@
+{
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "chrome": "159.0.8154.113",
+  "errors": [],
+  "ticks": 1800,
+  "frames": 3600,
+  "wallCount": 60,
+  "observed": {
+    "guard": 3600,
+    "driver": 3600,
+    "man": 3600,
+    "oak": 3600,
+    "clerk": 3600,
+    "patient": 3600,
+    "west24": 3600,
+    "east24": 3600,
+    "check24": 3600,
+    "receive24": 3600,
+    "north24": 3600
+  },
+  "hits": {},
+  "patient": {
+    "tail": {
+      "minGround": 0.29358944024568784,
+      "belowGroundFrames": 0,
+      "point": [
+        -4.419616886485629,
+        0.29358944024568784,
+        5.041658126837985
+      ],
+      "frame": 743,
+      "tick": 372
+    },
+    "head": {
+      "minGround": 0.16433538365381728,
+      "belowGroundFrames": 0,
+      "point": [
+        -4.84249183765173,
+        0.16433538365381728,
+        3.8359172107510973
+      ],
+      "frame": 743,
+      "tick": 372
+    }
+  },
+  "nearPairs": {
+    "man/oak": {
+      "gap": 1.312369535160767,
+      "tick": 349,
+      "frame": 697
+    },
+    "man/patient": {
+      "gap": 1.293951195225044,
+      "tick": 832,
+      "frame": 1663
+    }
+  },
+  "failures": []
+}

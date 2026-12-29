@@ -1,0 +1,20 @@
+river 2945111 ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf
+river 2934715 35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a
+W · 画面与界面 1280×720
+W · 画面与界面 390×844
+W · 画面与界面 320×640
+W · 画面与界面 844×390
+visual 37/40 [
+  'visual/narrow/text-fruit',
+  'visual/narrow/text-release',
+  'visual/narrow/text-warning'
+]
+音频 · W · 正常实射
+音频 · W · 静音实射
+音频 · W · 切页与音频中断恢复后实射
+音频 · W · 远处的西桥预警
+音频 · W · 西桥预警
+音频 · W · 静音西桥预警
+音频 · W · 预警响起后切换静音
+audio 15/16 [ 'audio/toggle/residual' ]
+av 1

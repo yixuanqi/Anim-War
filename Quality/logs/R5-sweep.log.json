@@ -1,0 +1,9 @@
+{
+  "tag": "R5-sweep",
+  "stage": "R",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "start": "2026-12-29T04:15:53.196Z",
+  "finished": "2026-12-29T04:16:10.296Z",
+  "code": 2,
+  "output": "1e123fab6a49c3ac6e79e60cc66be96516aaef495dd3ab0bfc8a1ee2b6661526"
+}

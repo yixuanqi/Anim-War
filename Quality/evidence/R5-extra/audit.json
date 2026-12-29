@@ -1,0 +1,428 @@
+{
+  "prefix": "R5",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "hash": {
+    "R": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+    "W": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+    "TPS": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a"
+  },
+  "jobs": [
+    {
+      "id": "R5-box-plus",
+      "version": "R",
+      "task": "box-plus",
+      "output": "Quality/evidence/R5-boxaligned/box.json",
+      "digest": "6d20ebafd8a750dee10b3564415276126ceefafb660d7fb56c65c4b41991d67e",
+      "total": 3,
+      "passed": 3,
+      "failed": []
+    },
+    {
+      "id": "R5-W-box-plus",
+      "version": "W",
+      "task": "box-plus",
+      "output": "Quality/evidence/R5-W-boxaligned/box.json",
+      "digest": "b2a9ab17ec0d984daf14ad68fe3e7ffc51430c5c075802d749f8179241af46e4",
+      "total": 3,
+      "passed": 1,
+      "failed": [
+        "meds-original",
+        "meds-retry"
+      ]
+    },
+    {
+      "id": "R5-paired",
+      "version": "R",
+      "task": "paired",
+      "output": "Quality/evidence/R5-paired/checks.json",
+      "digest": "cfff9712f83b29448ad08aa2bdda4d14b82107a43db7c67f7c6b3ab64317d8f8",
+      "total": 4,
+      "passed": 4,
+      "failed": []
+    },
+    {
+      "id": "R5-camera-probe",
+      "version": "R",
+      "task": "camera-probe",
+      "output": "Quality/evidence/R5-camera/camera.json",
+      "digest": "eea61f6a5af194e9f80e32c570a1136094287a337353d9b0c5f279fc0dd8b37d",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-sight-probe",
+      "version": "R",
+      "task": "sight-probe",
+      "output": "Quality/evidence/R5-sight/sight.json",
+      "digest": "342e4fb44ac3d4add8ac56e503c035e879258ccaed2c21af29a3d727d2fc3a20",
+      "total": 5,
+      "passed": 5,
+      "failed": []
+    },
+    {
+      "id": "R5-near",
+      "version": "R",
+      "task": "near",
+      "output": "Quality/evidence/R5-near/camera.json",
+      "digest": "458b5bcd821ceeee653aef42b67749a11feb2b7f9ae7deeb6f2533f2e7c994de",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-near-check",
+      "version": "R",
+      "task": "near-check",
+      "output": "Quality/evidence/R5-near/checks.json",
+      "digest": "19c616fd441cd8beb733536093ad229090dfebe4e80a201951765129ffd4704d",
+      "total": 2,
+      "passed": 2,
+      "failed": []
+    },
+    {
+      "id": "R5-access3",
+      "version": "R",
+      "task": "access3",
+      "output": "Quality/evidence/R5-tips8/checks.json",
+      "digest": "919ad14cddbe554c17e714890418b244c9efd76411d0d823b86200f5e2f5c7af",
+      "total": 3,
+      "passed": 3,
+      "failed": []
+    },
+    {
+      "id": "R5-church-probe",
+      "version": "R",
+      "task": "church-probe",
+      "output": "Quality/evidence/R5-church/camera.json",
+      "digest": "2d0fc32bb408e9ef919272384fca274997d5d602dc7b22f86a08c200aa669d32",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-W-paired",
+      "version": "W",
+      "task": "paired",
+      "output": "Quality/evidence/R5-W-paired/checks.json",
+      "digest": "34f59e74f2e29bb417b6a31bff51bf5768116246ec549b983f7e373f86851f34",
+      "total": 4,
+      "passed": 0,
+      "failed": [
+        "conflict/earlier",
+        "conflict/later",
+        "conflict/another",
+        "board/late"
+      ]
+    },
+    {
+      "id": "R5-W-camera-probe",
+      "version": "W",
+      "task": "camera-probe",
+      "output": "Quality/evidence/R5-W-camera/camera.json",
+      "digest": "e45b8c6fe3133a2c5eb5bd27983080f0487cc715ebb3cc5512e4449ebe228b0a",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-W-sight-probe",
+      "version": "W",
+      "task": "sight-probe",
+      "output": "Quality/evidence/R5-W-sight/sight.json",
+      "digest": "dd08e6fafaf8281ffb1073d8a0f366d20672c07fa44d58d4630b3c5af764822e",
+      "total": 5,
+      "passed": 5,
+      "failed": []
+    },
+    {
+      "id": "R5-W-near",
+      "version": "W",
+      "task": "near",
+      "output": "Quality/evidence/R5-W-near/camera.json",
+      "digest": "975a5846128b807ddaae7c4188a6e5c3cf338f5e8ec48758b3ce2a8dcf985af4",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-W-near-check",
+      "version": "W",
+      "task": "near-check",
+      "output": "Quality/evidence/R5-W-near/checks.json",
+      "digest": "74b1ad96f4f3fbfef598df2b94bd18fcf0f9380aa7f3e69a96dbb717edf0d107",
+      "total": 2,
+      "passed": 0,
+      "failed": [
+        "hay/exit",
+        "hay/hold"
+      ]
+    },
+    {
+      "id": "R5-W-access3",
+      "version": "W",
+      "task": "access3",
+      "output": "Quality/evidence/R5-W-tips8/checks.json",
+      "digest": "03d0fc68739ed4292ce9acc05078b64fe033711b911f6639ddb9c475bdafbc16",
+      "total": 3,
+      "passed": 0,
+      "failed": [
+        "turn-first",
+        "retry-no-target",
+        "exit-camera"
+      ]
+    },
+    {
+      "id": "R5-W-church-probe",
+      "version": "W",
+      "task": "church-probe",
+      "output": "Quality/evidence/R5-W-church/camera.json",
+      "digest": "48621a09c8136a0f414f650551c568081f072bba2507281329eee674e46ac0f4",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-east-depth",
+      "version": "R",
+      "task": "east-depth",
+      "output": "Quality/evidence/R5-east/east.json",
+      "digest": "53d919b71f60ba49d4b9a6ce4d8054aecf8efd7ef048ca2547c019d60f262fbe",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-tyre",
+      "version": "R",
+      "task": "tyre",
+      "output": "Quality/evidence/R5-east/tyre.json",
+      "digest": "844717a9047a909812903ddf64ac77f816c71ba30ad98fe275f63253971388dc",
+      "total": 12,
+      "passed": 12,
+      "failed": []
+    },
+    {
+      "id": "R5-wheel",
+      "version": "R",
+      "task": "wheel",
+      "output": "Quality/evidence/R5-wheel/wheel.json",
+      "digest": "8b1de669e313fc6fbd60bff0b456be828876f4d84a34acf9c1bb47dcd58e7536",
+      "total": 5,
+      "passed": 5,
+      "failed": []
+    },
+    {
+      "id": "R5-W-east-depth",
+      "version": "W",
+      "task": "east-depth",
+      "output": "Quality/evidence/R5-W-east/east.json",
+      "digest": "838116fbfaa5809b62e625853f94239e75da02e88924c193d2909a7657d4a912",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-W-tyre",
+      "version": "W",
+      "task": "tyre",
+      "output": "Quality/evidence/R5-W-east/tyre.json",
+      "digest": "e8dd7111016e38e7e9229c9630a785a6ee798f60befdb4f4be141599370d787e",
+      "total": 12,
+      "passed": 0,
+      "failed": [
+        "B52/wheel1",
+        "B52/wheel2",
+        "B52/wheel3",
+        "B52/wheel4",
+        "B53/wheel1",
+        "B53/wheel2",
+        "B53/wheel3",
+        "B53/wheel4",
+        "B54/wheel1",
+        "B54/wheel2",
+        "B54/wheel3",
+        "B54/wheel4"
+      ]
+    },
+    {
+      "id": "R5-W-wheel",
+      "version": "W",
+      "task": "wheel",
+      "output": "Quality/evidence/R5-W-wheel/wheel.json",
+      "digest": "c75002a6aad9b7e5e6bfa127b9c49338153d81fa7ecea59e695a5030bdf2159f",
+      "total": 5,
+      "passed": 3,
+      "failed": [
+        "ground",
+        "logical"
+      ]
+    },
+    {
+      "id": "R5-ledger-fix",
+      "version": "R",
+      "task": "ledger-fix",
+      "output": "Quality/evidence/R5-pouch/checks.json",
+      "digest": "37e8713399ed29c00a9d742b3242d66f045a337577ed846123833591a84abf14",
+      "total": 6,
+      "passed": 6,
+      "failed": []
+    },
+    {
+      "id": "R5-bag-release2",
+      "version": "R",
+      "task": "bag-release2",
+      "output": "Quality/evidence/R5-plain2/result.json",
+      "digest": "a943ebb5f27fe56f83da36ed9dd895038b89662f4a0f69603f602ee75f66fea4",
+      "total": 2,
+      "passed": 2,
+      "failed": []
+    },
+    {
+      "id": "R5-bag-film",
+      "version": "R",
+      "task": "bag-film",
+      "output": "Quality/evidence/R5-film/result.json",
+      "digest": "4734f718c48402dc06d8fc498a7947c9ef9f5fa56a457ea752a43cc68e422540",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-W-ledger-fix",
+      "version": "W",
+      "task": "ledger-fix",
+      "output": "Quality/evidence/R5-W-pouch/checks.json",
+      "digest": "3b22bc0de90945fe14eb20c487dffc9e33975f2a0e2956dcc3a36e22f1567fe8",
+      "total": 6,
+      "passed": 4,
+      "failed": [
+        "B17",
+        "B35"
+      ]
+    },
+    {
+      "id": "R5-W-bag-release2",
+      "version": "W",
+      "task": "bag-release2",
+      "output": "Quality/evidence/R5-W-plain2/result.json",
+      "digest": "9d35cffafe22126339a6bbff89db9f727a8e65e3168afa1541497dc68d28015e",
+      "total": 2,
+      "passed": 0,
+      "failed": [
+        "release/17",
+        "release/35"
+      ]
+    },
+    {
+      "id": "R5-W-bag-film",
+      "version": "W",
+      "task": "bag-film",
+      "output": "Quality/evidence/R5-W-film/result.json",
+      "digest": "1cbd03b62b98f5e56c7ac38792d36ce627aa2c31b60a0abca1c1761ff4c3af25",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-watch",
+      "version": "R",
+      "task": "watch",
+      "output": "Quality/evidence/R5-watch/clips.json",
+      "digest": "0ef6c22259458ea58e5a608b5705526ebc1e619e863c33578b53a961d8b54d73",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-W-proof",
+      "version": "W",
+      "task": "proof",
+      "output": "GameChecker/reports/R5-W-proof/proof.json",
+      "digest": "c3ad2a4878235f4a3ed96d74acfd4999123958acc34fcfa74daba54c5a7a2a70",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-W-meter",
+      "version": "W",
+      "task": "meter",
+      "output": "GameChecker/reports/R5-W-meter/meter.json",
+      "digest": "8003efdc1b43fe09f761198465c5005e0182e3200a2045dbd590a37ed913fa52",
+      "total": 0,
+      "passed": 0,
+      "failed": []
+    },
+    {
+      "id": "R5-experience",
+      "version": "R",
+      "task": "experience",
+      "output": "Quality/evidence/R5-experience/checks.json",
+      "digest": "0bc5cbd9f69b82b674d3566fb1b34abca59609407772dbf285f39e44205da2d0",
+      "total": 5,
+      "passed": 5,
+      "failed": []
+    },
+    {
+      "id": "R5-W-experience",
+      "version": "W",
+      "task": "experience",
+      "output": "Quality/evidence/R5-W-experience/checks.json",
+      "digest": "77952ede60ab188c0c3eda76e0fe50315fc69013d8940aa2393c2ed46efa4b3c",
+      "total": 5,
+      "passed": 1,
+      "failed": [
+        "camera/desk",
+        "camera/bank",
+        "sight/explanation",
+        "water/energy"
+      ]
+    }
+  ],
+  "oldControls": [
+    {
+      "id": "before",
+      "ok": true,
+      "message": "早到组向前走 210 步，越过桥中段"
+    },
+    {
+      "id": "after",
+      "ok": true,
+      "message": "晚到组在同一落脚点走 210 步，停在缺口南侧并出现绕路提示"
+    },
+    {
+      "id": "other",
+      "ok": true,
+      "message": "晚到后看布条并经浅滩过河，保留湿冷状态"
+    },
+    {
+      "id": "wet",
+      "ok": true,
+      "message": "在水中静止仍耗精力，家书显示数值下降"
+    },
+    {
+      "id": "dry",
+      "ok": true,
+      "message": "在岸边静止可恢复精力，家书显示数值上升"
+    },
+    {
+      "id": "back",
+      "ok": true,
+      "message": "到达岔路后可继续行动，原局经浅滩回到南岸，保留到达记录"
+    },
+    {
+      "id": "version",
+      "ok": false,
+      "message": "原版标题与教堂外页脚，D2.4-TPS → D2.4-D1，不一致 3/3",
+      "step": 2539
+    }
+  ],
+  "failed": []
+}

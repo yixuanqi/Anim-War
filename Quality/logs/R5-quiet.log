@@ -1,0 +1,9 @@
+river 2950702 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe
+river 2934715 35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a
+{"quality":1,"ratio":1,"renderer":"ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 (0x00002D05) Direct3D11 vs_5_0 ps_5_0, D3D11)","canvas":[1920,1080],"viewport":[1920,1080],"dpr":1}
+6 s · queue · 330 帧 · P95 16.8 ms
+31 s · contact · 190 帧 · P95 16.8 ms
+61 s · contact · 189 帧 · P95 16.8 ms
+92 s · contact · 189 帧 · P95 16.8 ms
+OK 18 段 · 5520 帧 · E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-azzLPc\GameChecker\reports\R5-quiet
+quiet 0

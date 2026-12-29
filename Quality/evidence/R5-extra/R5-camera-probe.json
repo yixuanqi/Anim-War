@@ -1,0 +1,27 @@
+{
+  "id": "R5-camera-probe",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/camera-probe.cjs",
+  "scriptSha": "9b57c113d0b3e1511cbe892033021b2647db57f61d0f57ec34487afc38556da0",
+  "args": [
+    "R5-camera",
+    "D24R/dist/river.html"
+  ],
+  "started": "2026-12-29T04:08:08.083Z",
+  "ended": "2026-12-29T04:08:22.722Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-camera-probe.log",
+  "logSha": "02d341e1a382213824f49dc28d9e80bc1691e48af701bd47800ca24fd8a4127c",
+  "output": "Quality/evidence/R5-camera/camera.json",
+  "digest": "eea61f6a5af194e9f80e32c570a1136094287a337353d9b0c5f279fc0dd8b37d",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}

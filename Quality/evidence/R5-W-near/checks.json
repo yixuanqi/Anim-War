@@ -1,0 +1,26 @@
+{
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "driver": "ce1e3451928ba7a109951a6a6d7d81d7f3bb24fa522534b8996d7114d20fb963",
+  "checks": [
+    {
+      "id": "hay/exit",
+      "ok": false,
+      "at": false,
+      "exit": true,
+      "distance": 1.59006,
+      "seen": 45,
+      "total": 57,
+      "overlap": 0
+    },
+    {
+      "id": "hay/hold",
+      "ok": false,
+      "at": false,
+      "exit": true,
+      "distance": 1.59006,
+      "seen": 0,
+      "total": 45,
+      "overlap": 0
+    }
+  ]
+}

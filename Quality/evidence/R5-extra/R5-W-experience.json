@@ -1,0 +1,34 @@
+{
+  "id": "R5-W-experience",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/experience.cjs",
+  "scriptSha": "60d4a36abd1f8ced455b8911b3fdb97d318eb36ef652c0e46e3c25ea768d8050",
+  "args": [
+    "R5-W-experience",
+    "R5-W-camera",
+    "R5-W-sight",
+    "R5-W-proof"
+  ],
+  "started": "2026-12-29T04:16:54.622Z",
+  "ended": "2026-12-29T04:16:54.676Z",
+  "code": 1,
+  "log": "Quality/evidence/R5-extra/R5-W-experience.log",
+  "logSha": "da59b918a98f98ef39c3e3353c9449cb44176f68f765a8d1a97860b3f35b887d",
+  "output": "Quality/evidence/R5-W-experience/checks.json",
+  "digest": "77952ede60ab188c0c3eda76e0fe50315fc69013d8940aa2393c2ed46efa4b3c",
+  "total": 5,
+  "passed": 1,
+  "failed": [
+    "camera/desk",
+    "camera/bank",
+    "sight/explanation",
+    "water/energy"
+  ]
+}

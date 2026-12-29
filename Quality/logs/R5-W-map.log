@@ -1,0 +1,15 @@
+river 2945111 ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf
+river 2934715 35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a
+tuck24-b · 贴边趴下、转向与退出
+tuck24-w · 贴边趴下、转向与退出
+retreat24-w · 后退脱离与退路提示
+layers-w · 地层、动作与弹道
+posts-w · 四处哨位与返岗
+M3 · W · 起身净空与脱离
+M3 · W · 侧移进入 · 12 个位置 × 3 种角度
+M3 · W · 通路、层级与退路
+M3 · W · 感知、遮挡与传令
+M3 · W · 实墙两侧 · 净空、退出与直视
+M3 · W · 分层连通图与贴边复现
+fail {"suite":{"currentPassed":381,"currentTotal":416,"historicalTriggers":37,"historicalExpected":37},"capture":{"currentPassed":0,"currentTotal":0,"historicalTriggers":0,"historicalExpected":0}} E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-b98aLN\GameChecker\reports\R5-W-map\report.html
+run 1

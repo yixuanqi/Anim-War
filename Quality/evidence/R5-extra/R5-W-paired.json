@@ -1,0 +1,32 @@
+{
+  "id": "R5-W-paired",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/paired.cjs",
+  "scriptSha": "1bfa8578f196e35851729c9a1d6a4acb45804242fccc28ae7b204b1f8d433c3b",
+  "args": [
+    "R5-W-paired",
+    "Quality/evidence/Q0-wolf/river.html"
+  ],
+  "started": "2026-12-29T04:09:00.035Z",
+  "ended": "2026-12-29T04:09:22.035Z",
+  "code": 1,
+  "log": "Quality/evidence/R5-extra/R5-W-paired.log",
+  "logSha": "1628d703b320fadeafa1f9155e775a1090ddd4b87cc7b017e11fb2c36f315ce3",
+  "output": "Quality/evidence/R5-W-paired/checks.json",
+  "digest": "34f59e74f2e29bb417b6a31bff51bf5768116246ec549b983f7e373f86851f34",
+  "total": 4,
+  "passed": 0,
+  "failed": [
+    "conflict/earlier",
+    "conflict/later",
+    "conflict/another",
+    "board/late"
+  ]
+}

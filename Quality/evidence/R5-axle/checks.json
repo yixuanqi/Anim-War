@@ -1,0 +1,378 @@
+{
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "driver": "d6f0a6d114d3fdbe4d5e0114a4111459f615e1dfa61eb2fe20a3adcb9047a607",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "errors": [],
+  "cases": [
+    {
+      "version": "R",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "observed": "413bc8f3d83533722e8ba9a1dfc4087792c08c8bbc13cf984c2b8a2a83ac0b21",
+      "file": "R.png",
+      "digest": "1ea26662bc0e1c8d4dbc5dd4716c990dfc2ff4bb39210bd4ce343a1fad6048fa",
+      "rows": [
+        {
+          "key": "new",
+          "tick": 18,
+          "time": "15:40",
+          "phase": "parked"
+        },
+        {
+          "key": "b",
+          "tick": 156,
+          "time": "15:41",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 2886,
+          "time": "16:12",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 5616,
+          "time": "16:42",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 8346,
+          "time": "17:12",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 11076,
+          "time": "17:43",
+          "phase": "depart"
+        },
+        {
+          "key": "t",
+          "tick": 13806,
+          "time": "18:13",
+          "phase": "crossing"
+        },
+        {
+          "key": "t",
+          "tick": 16536,
+          "time": "18:43",
+          "phase": "well"
+        }
+      ],
+      "tick": 16536,
+      "time": "18:43",
+      "phase": "well",
+      "vehicles": [
+        {
+          "name": "河谷运输队 · 粮车",
+          "bodyLow": 1.485,
+          "bodyCount": 2920,
+          "samples": [
+            {
+              "index": 1,
+              "vertices": 652,
+              "hub": [
+                -2.09831,
+                0.599359,
+                -1.054678
+              ],
+              "low": -0.16014,
+              "top": 1.358857,
+              "bodyAboveHubCentre": 0.885641,
+              "bodyAboveHubSphere": 0.395804
+            },
+            {
+              "index": 2,
+              "vertices": 652,
+              "hub": [
+                2.101727,
+                0.596043,
+                -1.05302
+              ],
+              "low": -0.163456,
+              "top": 1.355542,
+              "bodyAboveHubCentre": 0.888957,
+              "bodyAboveHubSphere": 0.399119
+            },
+            {
+              "index": 3,
+              "vertices": 652,
+              "hub": [
+                -2.098307,
+                0.599092,
+                1.205455
+              ],
+              "low": -0.160406,
+              "top": 1.358591,
+              "bodyAboveHubCentre": 0.885908,
+              "bodyAboveHubSphere": 0.39607
+            },
+            {
+              "index": 4,
+              "vertices": 652,
+              "hub": [
+                2.101623,
+                0.605355,
+                1.202324
+              ],
+              "low": -0.154144,
+              "top": 1.364854,
+              "bodyAboveHubCentre": 0.879645,
+              "bodyAboveHubSphere": 0.389807
+            }
+          ]
+        },
+        {
+          "name": "雁口续运车",
+          "bodyLow": 1.485,
+          "bodyCount": 13420,
+          "samples": [
+            {
+              "index": 1,
+              "vertices": 652,
+              "hub": [
+                -2.097675,
+                0.623393,
+                -1.071291
+              ],
+              "low": -0.141055,
+              "top": 1.387842,
+              "bodyAboveHubCentre": 0.861607,
+              "bodyAboveHubSphere": 0.371769
+            },
+            {
+              "index": 2,
+              "vertices": 652,
+              "hub": [
+                2.102409,
+                0.618864,
+                -1.069191
+              ],
+              "low": -0.145585,
+              "top": 1.383312,
+              "bodyAboveHubCentre": 0.866136,
+              "bodyAboveHubSphere": 0.376299
+            },
+            {
+              "index": 3,
+              "vertices": 652,
+              "hub": [
+                -2.097501,
+                0.613935,
+                1.193095
+              ],
+              "low": -0.150513,
+              "top": 1.378383,
+              "bodyAboveHubCentre": 0.871065,
+              "bodyAboveHubSphere": 0.381227
+            },
+            {
+              "index": 4,
+              "vertices": 652,
+              "hub": [
+                2.102408,
+                0.61889,
+                1.190797
+              ],
+              "low": -0.145558,
+              "top": 1.383338,
+              "bodyAboveHubCentre": 0.86611,
+              "bodyAboveHubSphere": 0.376272
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "W",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "observed": "539fdc66b3afeb3658813d7890dada0c31e626a97ff9d13e9c24ef93a5631875",
+      "file": "W.png",
+      "digest": "18ee0e490ccdc7dd04036e08d5cd55946c26ea13d767f9d5b1fd6f031becacdd",
+      "rows": [
+        {
+          "key": "new",
+          "tick": 18,
+          "time": "15:40",
+          "phase": "parked"
+        },
+        {
+          "key": "b",
+          "tick": 156,
+          "time": "15:41",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 2886,
+          "time": "16:12",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 5616,
+          "time": "16:42",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 8346,
+          "time": "17:12",
+          "phase": "parked"
+        },
+        {
+          "key": "t",
+          "tick": 11076,
+          "time": "17:43",
+          "phase": "depart"
+        },
+        {
+          "key": "t",
+          "tick": 13806,
+          "time": "18:13",
+          "phase": "crossing"
+        },
+        {
+          "key": "t",
+          "tick": 16536,
+          "time": "18:43",
+          "phase": "well"
+        }
+      ],
+      "tick": 16536,
+      "time": "18:43",
+      "phase": "well",
+      "vehicles": [
+        {
+          "name": "河谷运输队 · 粮车",
+          "bodyLow": 1.485,
+          "bodyCount": 2920,
+          "samples": [
+            {
+              "index": 1,
+              "vertices": 652,
+              "hub": [
+                -2.09831,
+                0.599359,
+                -1.054678
+              ],
+              "low": -0.16014,
+              "top": 1.358857,
+              "bodyAboveHubCentre": 0.885641,
+              "bodyAboveHubSphere": 0.395804
+            },
+            {
+              "index": 2,
+              "vertices": 652,
+              "hub": [
+                2.101727,
+                0.596043,
+                -1.05302
+              ],
+              "low": -0.163456,
+              "top": 1.355542,
+              "bodyAboveHubCentre": 0.888957,
+              "bodyAboveHubSphere": 0.399119
+            },
+            {
+              "index": 3,
+              "vertices": 652,
+              "hub": [
+                -2.098307,
+                0.599092,
+                1.205455
+              ],
+              "low": -0.160406,
+              "top": 1.358591,
+              "bodyAboveHubCentre": 0.885908,
+              "bodyAboveHubSphere": 0.39607
+            },
+            {
+              "index": 4,
+              "vertices": 652,
+              "hub": [
+                2.101623,
+                0.605355,
+                1.202324
+              ],
+              "low": -0.154144,
+              "top": 1.364854,
+              "bodyAboveHubCentre": 0.879645,
+              "bodyAboveHubSphere": 0.389807
+            }
+          ]
+        },
+        {
+          "name": "雁口续运车",
+          "bodyLow": 1.485,
+          "bodyCount": 13420,
+          "samples": [
+            {
+              "index": 1,
+              "vertices": 652,
+              "hub": [
+                -2.097734,
+                0.626603,
+                -1.07278
+              ],
+              "low": -0.137845,
+              "top": 1.391052,
+              "bodyAboveHubCentre": 0.858397,
+              "bodyAboveHubSphere": 0.368559
+            },
+            {
+              "index": 2,
+              "vertices": 652,
+              "hub": [
+                2.102334,
+                0.622928,
+                -1.071075
+              ],
+              "low": -0.14152,
+              "top": 1.387376,
+              "bodyAboveHubCentre": 0.862072,
+              "bodyAboveHubSphere": 0.372234
+            },
+            {
+              "index": 3,
+              "vertices": 652,
+              "hub": [
+                -2.097426,
+                0.609835,
+                1.194996
+              ],
+              "low": -0.154613,
+              "top": 1.374283,
+              "bodyAboveHubCentre": 0.875165,
+              "bodyAboveHubSphere": 0.385327
+            },
+            {
+              "index": 4,
+              "vertices": 652,
+              "hub": [
+                2.102466,
+                0.615716,
+                1.192269
+              ],
+              "low": -0.148733,
+              "top": 1.380164,
+              "bodyAboveHubCentre": 0.869284,
+              "bodyAboveHubSphere": 0.379447
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "axle/body-reaches-hubs",
+      "ok": false,
+      "message": "非车轮网格至少应延伸到轮毂包围球的高度。正间隙证实缺少接到轮毂的结构。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "normal": {
+   "tick": 19020,
+   "phase": "open",
+   "north": "help",
+   "ammo": 4,
+   "hp": 52
+  },
+  "occupied": {
+   "tick": 90,
+   "phase": "broken",
+   "solid": false
+  }
+ },
+ "observations": [
+  "chapter still open",
+  "fall over occupied ford"
+ ],
+ "failures": []
+}

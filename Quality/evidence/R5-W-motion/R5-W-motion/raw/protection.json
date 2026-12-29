@@ -1,0 +1,2442 @@
+{
+  "schema": 1,
+  "record": {
+    "id": "m29c4b1b85",
+    "started": "2026-12-29T04:08:49.865Z",
+    "commands": [
+      {
+        "args": [
+          "make.py"
+        ],
+        "exitCode": 0
+      },
+      {
+        "args": [
+          "qa/protect.py",
+          "river",
+          "--label",
+          "m29c4b1b85"
+        ],
+        "exitCode": 0
+      },
+      {
+        "args": [
+          "qa/protect_check.py",
+          "m29c4b1b85-river"
+        ],
+        "exitCode": 0
+      }
+    ],
+    "elapsedMs": 215890
+  },
+  "dependencies": {
+    "qa/protect.py": "0b0aea00aebedf1bcce1847316e983331d667b1d067a61cffffa45a0e4d20e3f",
+    "qa/protect_check.py": "dc0bf3050ea4ab611d15ec0da25c92b0de742760774f3dc310ce5a20e1179d7d",
+    "motion/extra.js": "569311228d86b845b782143d12ddf7657d96f1ed249ca92544022a0aa4e1615c",
+    "motion/check.js": "35dd5b242fa605492995c7568f30525b22b536b611294455cd4f414e4cc7a7fe",
+    "M71/tests/gate.py": "b8a51bf08fe7e6a3f1972bd5cbceae4cf15566f1983a3b35a77f2f74af599659"
+  },
+  "meta": {
+    "label": "m29c4b1b85-river",
+    "file": "dist/river.html",
+    "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+    "node": "v24.15.0",
+    "python": "3.13.9",
+    "expectedKey": "animwar.shuangxi.d24.tps.banks.chapter.D",
+    "full": true,
+    "banks": false,
+    "plan": [
+      "raw",
+      "suites",
+      "inventory",
+      "art",
+      "clearance",
+      "core",
+      "smoke",
+      "start",
+      "routes",
+      "routes-careful",
+      "pose",
+      "goods",
+      "details",
+      "gaps",
+      "perch",
+      "duty",
+      "lines",
+      "scene",
+      "body",
+      "zones",
+      "inject",
+      "live",
+      "workers",
+      "matrix",
+      "thresholds",
+      "parity",
+      "interaction-0",
+      "interaction-1",
+      "interaction-2"
+    ],
+    "results": {
+      "raw-world": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/suites.cjs"
+        ],
+        "seconds": 16.86,
+        "exit": 1,
+        "diagnosticOnly": true
+      },
+      "raw-art": {
+        "cwd": "game/art",
+        "cmd": [
+          "node",
+          "audit.cjs",
+          "../dist/shuangxi.html",
+          "../../reports/raw-art.json"
+        ],
+        "seconds": 0.17,
+        "exit": 1,
+        "diagnosticOnly": true
+      },
+      "suites": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/suites.cjs"
+        ],
+        "seconds": 15.33,
+        "exit": 0
+      },
+      "inventory": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/inventory.cjs"
+        ],
+        "seconds": 1.09,
+        "exit": 0
+      },
+      "art": {
+        "cwd": "game/art",
+        "cmd": [
+          "node",
+          "audit.cjs",
+          "../dist/shuangxi.html",
+          "../../reports/art.json"
+        ],
+        "seconds": 0.25,
+        "exit": 0
+      },
+      "clearance": {
+        "cwd": "game/art",
+        "cmd": [
+          "node",
+          "clearance.cjs",
+          "dist",
+          "../../reports/geometry.json"
+        ],
+        "seconds": 0.17,
+        "exit": 0
+      },
+      "core": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/m6-core.cjs",
+          "dist/shuangxi.html",
+          "../reports/core.json"
+        ],
+        "seconds": 2.51,
+        "exit": 0
+      },
+      "smoke": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/smoke.cjs"
+        ],
+        "seconds": 5.42,
+        "exit": 0
+      },
+      "start": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/start.cjs"
+        ],
+        "seconds": 5.6,
+        "exit": 0
+      },
+      "routes": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/routes.cjs",
+          "D"
+        ],
+        "seconds": 3.23,
+        "exit": 0
+      },
+      "routes-careful": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/routes-careful.cjs",
+          "D"
+        ],
+        "seconds": 2.85,
+        "exit": 0
+      },
+      "pose": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/pose.cjs"
+        ],
+        "seconds": 2.34,
+        "exit": 0
+      },
+      "goods": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/goods.cjs"
+        ],
+        "seconds": 3.19,
+        "exit": 0
+      },
+      "details": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/details.cjs"
+        ],
+        "seconds": 2.66,
+        "exit": 0
+      },
+      "gaps": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/gaps.cjs"
+        ],
+        "seconds": 2.3,
+        "exit": 0
+      },
+      "perch": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/perch.cjs"
+        ],
+        "seconds": 3.84,
+        "exit": 0
+      },
+      "duty": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/duty.cjs"
+        ],
+        "seconds": 6.57,
+        "exit": 0
+      },
+      "lines": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/lines.cjs"
+        ],
+        "seconds": 2.67,
+        "exit": 0
+      },
+      "scene": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/scene.cjs",
+          "<stage>\\A\\dist\\shuangxi.html"
+        ],
+        "seconds": 3.62,
+        "exit": 0
+      },
+      "body": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/body.cjs"
+        ],
+        "seconds": 7.24,
+        "exit": 0
+      },
+      "zones": {
+        "cwd": "game/art",
+        "cmd": [
+          "node",
+          "zones.cjs",
+          "../dist/shuangxi.html",
+          "../../reports/zones"
+        ],
+        "seconds": 10.88,
+        "exit": 0
+      },
+      "inject": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/inject.cjs"
+        ],
+        "seconds": 0.55,
+        "exit": 0
+      },
+      "live": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/live.cjs"
+        ],
+        "seconds": 2.92,
+        "exit": 0
+      },
+      "workers": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/workers.cjs"
+        ],
+        "seconds": 7.73,
+        "exit": 0
+      },
+      "matrix": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/run.cjs",
+          "B"
+        ],
+        "seconds": 10.26,
+        "exit": 0
+      },
+      "thresholds": {
+        "cwd": ".",
+        "cmd": [
+          "<python>",
+          "-B",
+          "-c",
+          "import sys;sys.path.insert(0,'tests');import gate;r=gate.validate('B');print(r['frames']);assert r['sha256']=='9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe'"
+        ],
+        "seconds": 0.08,
+        "exit": 0
+      },
+      "parity": {
+        "cwd": ".",
+        "cmd": [
+          "node",
+          "tests/parity.cjs"
+        ],
+        "seconds": 58.66,
+        "exit": 0
+      },
+      "interaction-0": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/m6-motion.cjs",
+          "dist/shuangxi.html",
+          "--stance=0",
+          "--video"
+        ],
+        "seconds": 8.22,
+        "exit": 0
+      },
+      "interaction-1": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/m6-motion.cjs",
+          "dist/shuangxi.html",
+          "--stance=1",
+          "--video"
+        ],
+        "seconds": 6.38,
+        "exit": 0
+      },
+      "interaction-2": {
+        "cwd": "game",
+        "cmd": [
+          "node",
+          "qa/sx/m6-motion.cjs",
+          "dist/shuangxi.html",
+          "--stance=2",
+          "--video"
+        ],
+        "seconds": 3.17,
+        "exit": 0
+      }
+    },
+    "complete": true,
+    "raw-world": {
+      "m6-core": {
+        "n": 60,
+        "bad": [
+          {
+            "name": "save namespace",
+            "pass": false
+          },
+          {
+            "name": "departed",
+            "pass": false
+          }
+        ]
+      },
+      "details": {
+        "n": 21,
+        "bad": []
+      },
+      "pose": {
+        "n": 20,
+        "bad": []
+      },
+      "duty": {
+        "n": 33,
+        "bad": [
+          {
+            "key": "normal/normalSpeed vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5544,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                5773,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6089,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6581,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10800,
+                "depart",
+                12
+              ],
+              [
+                11136,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          },
+          {
+            "key": "normal/oneWait vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5544,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                5773,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6089,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6581,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10800,
+                "depart",
+                12
+              ],
+              [
+                11136,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          },
+          {
+            "key": "normal/segmented vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5544,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                5773,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6089,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6581,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10800,
+                "depart",
+                12
+              ],
+              [
+                11136,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          },
+          {
+            "key": "normal/resume vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5544,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                5773,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6089,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6581,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10800,
+                "depart",
+                12
+              ],
+              [
+                11136,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          },
+          {
+            "key": "delayed/normalSpeed vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5370,
+                "hear",
+                {
+                  "who": "man",
+                  "what": "fixture-clatter",
+                  "x": -6,
+                  "z": 3
+                }
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5670,
+                "resume",
+                "man"
+              ],
+              [
+                5814,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                6043,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6359,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6851,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10740,
+                "hear",
+                {
+                  "who": "oak",
+                  "what": "fixture-clatter",
+                  "x": -3,
+                  "z": 3
+                }
+              ],
+              [
+                11040,
+                "resume",
+                "oak"
+              ],
+              [
+                11040,
+                "depart",
+                12
+              ],
+              [
+                11376,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          },
+          {
+            "key": "delayed/oneWait vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5370,
+                "hear",
+                {
+                  "who": "man",
+                  "what": "fixture-clatter",
+                  "x": -6,
+                  "z": 3
+                }
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5670,
+                "resume",
+                "man"
+              ],
+              [
+                5814,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                6043,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6359,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6851,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10740,
+                "hear",
+                {
+                  "who": "oak",
+                  "what": "fixture-clatter",
+                  "x": -3,
+                  "z": 3
+                }
+              ],
+              [
+                11040,
+                "resume",
+                "oak"
+              ],
+              [
+                11040,
+                "depart",
+                12
+              ],
+              [
+                11376,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          },
+          {
+            "key": "delayed/segmented vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5370,
+                "hear",
+                {
+                  "who": "man",
+                  "what": "fixture-clatter",
+                  "x": -6,
+                  "z": 3
+                }
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5670,
+                "resume",
+                "man"
+              ],
+              [
+                5814,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                6043,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6359,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6851,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10740,
+                "hear",
+                {
+                  "who": "oak",
+                  "what": "fixture-clatter",
+                  "x": -3,
+                  "z": 3
+                }
+              ],
+              [
+                11040,
+                "resume",
+                "oak"
+              ],
+              [
+                11040,
+                "depart",
+                12
+              ],
+              [
+                11376,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          },
+          {
+            "key": "delayed/resume vehicle cannot leave early or without driver",
+            "evidence": [
+              [
+                2133,
+                "foodGone",
+                "oak"
+              ],
+              [
+                5370,
+                "hear",
+                {
+                  "who": "man",
+                  "what": "fixture-clatter",
+                  "x": -6,
+                  "z": 3
+                }
+              ],
+              [
+                5542,
+                "toolDown",
+                "石榴"
+              ],
+              [
+                5670,
+                "resume",
+                "man"
+              ],
+              [
+                5814,
+                "hammer",
+                "小心钉子"
+              ],
+              [
+                6043,
+                "doorOff",
+                [
+                  "man",
+                  "oak"
+                ]
+              ],
+              [
+                6359,
+                "patientLift",
+                "patient"
+              ],
+              [
+                6851,
+                "patientSafe",
+                "patient"
+              ],
+              [
+                10465,
+                "ledger",
+                "回秤房"
+              ],
+              [
+                10740,
+                "hear",
+                {
+                  "who": "oak",
+                  "what": "fixture-clatter",
+                  "x": -3,
+                  "z": 3
+                }
+              ],
+              [
+                11040,
+                "resume",
+                "oak"
+              ],
+              [
+                11040,
+                "depart",
+                12
+              ],
+              [
+                11376,
+                "yardExit",
+                [
+                  "driver",
+                  "oak"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": {
+        "n": 6,
+        "bad": []
+      },
+      "goods": {
+        "n": 23,
+        "bad": []
+      },
+      "start": {
+        "n": 22,
+        "bad": [
+          "west road all the way to fence",
+          "east edge",
+          "end with no kill"
+        ]
+      },
+      "lines": {
+        "n": 79,
+        "bad": []
+      },
+      "perch": {
+        "n": 23,
+        "bad": [
+          {
+            "name": "west prone through departure",
+            "ok": false,
+            "info": []
+          },
+          {
+            "name": "middle prone through departure",
+            "ok": false,
+            "info": []
+          },
+          {
+            "name": "east prone through departure",
+            "ok": false,
+            "info": []
+          }
+        ]
+      },
+      "routes": {
+        "n": 5,
+        "bad": [
+          "ending",
+          "route trace changed"
+        ]
+      },
+      "routes-careful": {
+        "n": 5,
+        "bad": [
+          "ending",
+          "route trace changed"
+        ]
+      }
+    },
+    "sourceUnchangedSinceStart": true,
+    "failures": []
+  },
+  "cert": {
+    "candidate": "dist/river.html",
+    "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+    "scope": "banks",
+    "atVerificationMatchesDist": true,
+    "executions": {
+      "suites": 0,
+      "inventory": 0,
+      "art": 0,
+      "clearance": 0,
+      "core": 0,
+      "smoke": 0,
+      "start": 0,
+      "routes": 0,
+      "routes-careful": 0,
+      "pose": 0,
+      "goods": 0,
+      "details": 0,
+      "gaps": 0,
+      "perch": 0,
+      "duty": 0,
+      "lines": 0,
+      "scene": 0,
+      "body": 0,
+      "zones": 0,
+      "inject": 0,
+      "live": 0,
+      "workers": 0,
+      "matrix": 0,
+      "thresholds": 0,
+      "parity": 0,
+      "interaction-0": 0,
+      "interaction-1": 0,
+      "interaction-2": 0
+    },
+    "nodeChecks": {
+      "m6-core": 60,
+      "details": 21,
+      "pose": 20,
+      "duty": 33,
+      "gaps": 6,
+      "goods": 23,
+      "start": 22,
+      "lines": 79,
+      "perch": 23,
+      "routes": 5,
+      "routes-careful": 5
+    },
+    "orchard": [
+      23.66922703746163,
+      1.3508090244548454,
+      11.134427282852434,
+      4.5791879651503375
+    ],
+    "routes": {
+      "routes": [
+        {
+          "name": "orchard",
+          "path": [
+            [
+              37.58,
+              34,
+              202,
+              52,
+              0
+            ],
+            [
+              37.73,
+              20.11,
+              345,
+              52,
+              0
+            ],
+            [
+              34.39,
+              18.78,
+              385,
+              52,
+              0
+            ],
+            [
+              34.3,
+              -12.9,
+              715,
+              52,
+              0
+            ],
+            [
+              "none",
+              34.3,
+              -12.9,
+              715,
+              52,
+              0
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "15:47",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": false,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": [
+            [
+              366,
+              "overheard",
+              {
+                "who": "clerk",
+                "tag": "weigh"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "west",
+          "path": [
+            [
+              6.4,
+              36.3,
+              50,
+              52,
+              0
+            ],
+            [
+              -25.9,
+              36.4,
+              233,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              15.09,
+              542,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              6.67,
+              850,
+              52,
+              2
+            ],
+            [
+              -26.05,
+              6.67,
+              850,
+              52,
+              2
+            ],
+            [
+              -34.07,
+              6.6,
+              1157,
+              52,
+              2
+            ],
+            [
+              -34.23,
+              -12.84,
+              1901,
+              52,
+              2
+            ],
+            [
+              "none",
+              -34.23,
+              -12.84,
+              1901,
+              52,
+              2
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "16:01",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": false,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": []
+        },
+        {
+          "name": "coat",
+          "path": [
+            [
+              6.4,
+              36.3,
+              50,
+              52,
+              0
+            ],
+            [
+              -25.9,
+              36.4,
+              233,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              15.09,
+              542,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              6.67,
+              850,
+              52,
+              2
+            ],
+            [
+              -26.05,
+              0.39,
+              1090,
+              52,
+              2
+            ],
+            [
+              -23.61,
+              0.12,
+              1184,
+              52,
+              2
+            ],
+            [
+              "window",
+              -23.61,
+              0.12,
+              1184,
+              52,
+              2
+            ],
+            [
+              -20.68,
+              3.14,
+              1298,
+              52,
+              1
+            ],
+            [
+              "coat",
+              -20.68,
+              3.14,
+              1298,
+              52,
+              1
+            ],
+            [
+              -20.8,
+              0.17,
+              1370,
+              52,
+              1
+            ],
+            [
+              "window",
+              -20.8,
+              0.17,
+              1370,
+              52,
+              1
+            ],
+            [
+              -25.92,
+              0,
+              1473,
+              52,
+              1
+            ],
+            [
+              -26.05,
+              6.44,
+              1629,
+              52,
+              1
+            ],
+            [
+              -34.08,
+              6.6,
+              1799,
+              52,
+              1
+            ],
+            [
+              -34.23,
+              -12.87,
+              2129,
+              52,
+              1
+            ],
+            [
+              "none",
+              -34.23,
+              -12.87,
+              2129,
+              52,
+              1
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "16:03",
+          "bag": {
+            "coat": true,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": false,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": []
+        },
+        {
+          "name": "window",
+          "path": [
+            [
+              18.76,
+              31.03,
+              340,
+              52,
+              2
+            ],
+            [
+              18.9,
+              22.15,
+              578,
+              52,
+              2
+            ],
+            [
+              18.9,
+              9.16,
+              926,
+              52,
+              2
+            ],
+            [
+              18.85,
+              2.96,
+              1092,
+              52,
+              2
+            ],
+            [
+              "gauze",
+              18.85,
+              2.96,
+              1092,
+              52,
+              2
+            ],
+            [
+              18.99,
+              1.47,
+              1132,
+              52,
+              2
+            ],
+            [
+              20.57,
+              1.2,
+              1175,
+              52,
+              2
+            ],
+            [
+              "ledger",
+              20.57,
+              1.2,
+              1175,
+              52,
+              2
+            ],
+            [
+              18.14,
+              1.93,
+              1300,
+              52,
+              2
+            ],
+            [
+              18,
+              6.15,
+              1413,
+              52,
+              2
+            ],
+            [
+              24.84,
+              6.3,
+              1596,
+              52,
+              2
+            ],
+            [
+              24.97,
+              -12.48,
+              2099,
+              52,
+              2
+            ],
+            [
+              "none",
+              24.97,
+              -12.48,
+              2099,
+              52,
+              2
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "16:03",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": true,
+            "water": 1,
+            "roll": 2,
+            "flask": false,
+            "gauze": true,
+            "clean": true,
+            "foodGone": false,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": [
+            [
+              444,
+              "overheard",
+              {
+                "who": "clerk",
+                "tag": "weigh"
+              }
+            ],
+            [
+              942,
+              "overheard",
+              {
+                "who": "driver",
+                "tag": "schedule"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "ditch",
+          "path": [
+            [
+              5.33,
+              28.32,
+              155,
+              52,
+              2
+            ],
+            [
+              5.33,
+              28.32,
+              13594,
+              52,
+              2
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "18:11",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": true,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": [
+            [
+              192,
+              "witness",
+              "bag"
+            ],
+            [
+              774,
+              "witness",
+              "clerk"
+            ],
+            [
+              936,
+              "witness",
+              "drink"
+            ],
+            [
+              2133,
+              "foodGone",
+              "oak"
+            ],
+            [
+              5910,
+              "witness",
+              "hinge"
+            ],
+            [
+              6126,
+              "witness",
+              "litter"
+            ],
+            [
+              10800,
+              "depart",
+              12
+            ],
+            [
+              10824,
+              "witness",
+              "departure"
+            ],
+            [
+              11136,
+              "yardExit",
+              [
+                "driver",
+                "oak"
+              ]
+            ]
+          ]
+        }
+      ],
+      "routes-careful": [
+        {
+          "name": "orchard",
+          "path": [
+            [
+              37.58,
+              34,
+              202,
+              52,
+              0
+            ],
+            [
+              37.73,
+              20.11,
+              345,
+              52,
+              0
+            ],
+            [
+              34.39,
+              18.78,
+              385,
+              52,
+              0
+            ],
+            [
+              34.3,
+              -12.9,
+              715,
+              52,
+              0
+            ],
+            [
+              "none",
+              34.3,
+              -12.9,
+              715,
+              52,
+              0
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "15:47",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": false,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": [
+            [
+              366,
+              "overheard",
+              {
+                "who": "clerk",
+                "tag": "weigh"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "west",
+          "path": [
+            [
+              6.4,
+              36.3,
+              50,
+              52,
+              0
+            ],
+            [
+              -25.9,
+              36.4,
+              233,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              23.11,
+              429,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              6.67,
+              1059,
+              52,
+              2
+            ],
+            [
+              -26.05,
+              6.67,
+              1059,
+              52,
+              2
+            ],
+            [
+              -34.07,
+              6.6,
+              1366,
+              52,
+              2
+            ],
+            [
+              -34.23,
+              -12.84,
+              2110,
+              52,
+              2
+            ],
+            [
+              "none",
+              -34.23,
+              -12.84,
+              2110,
+              52,
+              2
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "16:03",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": false,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": []
+        },
+        {
+          "name": "coat",
+          "path": [
+            [
+              6.4,
+              36.3,
+              50,
+              52,
+              0
+            ],
+            [
+              -25.9,
+              36.4,
+              233,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              23.11,
+              429,
+              52,
+              0
+            ],
+            [
+              -26.05,
+              6.67,
+              1059,
+              52,
+              2
+            ],
+            [
+              -26.05,
+              0.4,
+              1299,
+              52,
+              2
+            ],
+            [
+              -23.61,
+              0.12,
+              1393,
+              52,
+              2
+            ],
+            [
+              "window",
+              -23.61,
+              0.12,
+              1393,
+              52,
+              2
+            ],
+            [
+              -20.68,
+              3.14,
+              1507,
+              52,
+              1
+            ],
+            [
+              "coat",
+              -20.68,
+              3.14,
+              1507,
+              52,
+              1
+            ],
+            [
+              -20.8,
+              0.17,
+              1579,
+              52,
+              1
+            ],
+            [
+              "window",
+              -20.8,
+              0.17,
+              1579,
+              52,
+              1
+            ],
+            [
+              -25.92,
+              0,
+              1682,
+              52,
+              1
+            ],
+            [
+              -26.05,
+              6.44,
+              1838,
+              52,
+              1
+            ],
+            [
+              -34.1,
+              6.6,
+              2033,
+              52,
+              1
+            ],
+            [
+              -34.23,
+              -12.85,
+              2504,
+              52,
+              1
+            ],
+            [
+              "none",
+              -34.23,
+              -12.85,
+              2504,
+              52,
+              1
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "16:07",
+          "bag": {
+            "coat": true,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": true,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": [
+            [
+              2133,
+              "foodGone",
+              "oak"
+            ]
+          ]
+        },
+        {
+          "name": "window",
+          "path": [
+            [
+              18.76,
+              31.03,
+              340,
+              52,
+              2
+            ],
+            [
+              18.9,
+              22.15,
+              578,
+              52,
+              2
+            ],
+            [
+              18.9,
+              9.16,
+              926,
+              52,
+              2
+            ],
+            [
+              18.85,
+              2.96,
+              1092,
+              52,
+              2
+            ],
+            [
+              "gauze",
+              18.85,
+              2.96,
+              1092,
+              52,
+              2
+            ],
+            [
+              18.99,
+              1.47,
+              1132,
+              52,
+              2
+            ],
+            [
+              20.57,
+              1.2,
+              1175,
+              52,
+              2
+            ],
+            [
+              "ledger",
+              20.57,
+              1.2,
+              1175,
+              52,
+              2
+            ],
+            [
+              18.14,
+              1.93,
+              1300,
+              52,
+              2
+            ],
+            [
+              18,
+              6.15,
+              1413,
+              52,
+              2
+            ],
+            [
+              24.84,
+              6.3,
+              1596,
+              52,
+              2
+            ],
+            [
+              24.97,
+              -12.48,
+              2099,
+              52,
+              2
+            ],
+            [
+              "none",
+              24.97,
+              -12.48,
+              2099,
+              52,
+              2
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "16:03",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": true,
+            "water": 1,
+            "roll": 2,
+            "flask": false,
+            "gauze": true,
+            "clean": true,
+            "foodGone": false,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": [
+            [
+              444,
+              "overheard",
+              {
+                "who": "clerk",
+                "tag": "weigh"
+              }
+            ],
+            [
+              942,
+              "overheard",
+              {
+                "who": "driver",
+                "tag": "schedule"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "ditch",
+          "path": [
+            [
+              5.33,
+              28.32,
+              155,
+              52,
+              2
+            ],
+            [
+              5.33,
+              28.32,
+              13594,
+              52,
+              2
+            ]
+          ],
+          "trouble": [],
+          "page": "",
+          "at": "18:11",
+          "bag": {
+            "coat": false,
+            "letter": true,
+            "food": false,
+            "road": false,
+            "water": 1,
+            "roll": 1,
+            "flask": false,
+            "gauze": false,
+            "clean": false,
+            "foodGone": true,
+            "ate": false,
+            "wrapping": false
+          },
+          "hp": 52,
+          "ammo": 4,
+          "history": [
+            [
+              192,
+              "witness",
+              "bag"
+            ],
+            [
+              774,
+              "witness",
+              "clerk"
+            ],
+            [
+              936,
+              "witness",
+              "drink"
+            ],
+            [
+              2133,
+              "foodGone",
+              "oak"
+            ],
+            [
+              5910,
+              "witness",
+              "hinge"
+            ],
+            [
+              6126,
+              "witness",
+              "litter"
+            ],
+            [
+              10800,
+              "depart",
+              12
+            ],
+            [
+              10824,
+              "witness",
+              "departure"
+            ],
+            [
+              11136,
+              "yardExit",
+              [
+                "driver",
+                "oak"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "convoy": {
+      "node": {
+        "normal": {
+          "tick": 11610,
+          "phase": "approach",
+          "x": 62.28664309934498,
+          "z": -3.68268573350247,
+          "depart": 10800,
+          "yardExit": 11136,
+          "riders": [
+            "driver",
+            "oak"
+          ]
+        },
+        "delayed": {
+          "tick": 11610,
+          "phase": "approach",
+          "x": 52.16016143678254,
+          "z": 4.574120339676146,
+          "depart": 11040,
+          "yardExit": 11376,
+          "riders": [
+            "driver",
+            "oak"
+          ]
+        },
+        "noDriver": {
+          "tick": 11610,
+          "phase": "parked",
+          "x": 0,
+          "z": 0,
+          "depart": null,
+          "yardExit": null,
+          "riders": []
+        }
+      },
+      "chrome": {
+        "normal": {
+          "tick": 11610,
+          "phase": "approach",
+          "x": 62.28664309934498,
+          "z": -3.68268573350247,
+          "depart": 10800,
+          "yardExit": 11136,
+          "riders": [
+            "driver",
+            "oak"
+          ]
+        },
+        "delayed": {
+          "tick": 11610,
+          "phase": "approach",
+          "x": 52.16016143678254,
+          "z": 4.574120339676146,
+          "depart": 11040,
+          "yardExit": 11376,
+          "riders": [
+            "driver",
+            "oak"
+          ]
+        },
+        "noDriver": {
+          "tick": 11610,
+          "phase": "parked",
+          "x": 0,
+          "z": 0,
+          "depart": null,
+          "yardExit": null,
+          "riders": []
+        }
+      }
+    },
+    "browser": "159.0.8154.113",
+    "startChecks": 26,
+    "coreChecks": 61,
+    "bodyFrames": 612,
+    "art": [
+      "triangles after quantization",
+      "strict Sculta parts",
+      "placement coverage",
+      "GLB headers, node counts, world bounds and metre scale",
+      "closed seam <= 10mm",
+      "monotonic sliding and 3.3m clearance",
+      "meds pivot",
+      "meds lid sweep and roof clearance",
+      "meds stowed contents fit",
+      "meds hatch clear when open",
+      "parts pivot",
+      "parts lid sweep and roof clearance",
+      "parts stowed contents fit",
+      "parts hatch clear when open",
+      "01b added solids aligned to visible assets",
+      "inline only",
+      "private storage",
+      "no capture seam",
+      "runtime exact GSAP bundle",
+      "code and geometry inline"
+    ],
+    "geometryRays": 615,
+    "zones": [
+      "interactions only",
+      "house",
+      "barn",
+      "garage",
+      "square"
+    ],
+    "interactions": [
+      {
+        "stance": 0,
+        "checks": 72,
+        "frames": 305
+      },
+      {
+        "stance": 1,
+        "checks": 72,
+        "frames": 305
+      },
+      {
+        "stance": 2,
+        "checks": 57,
+        "frames": 53
+      }
+    ],
+    "matrixFrames": 273885,
+    "groups": {
+      "terrain": {
+        "frames": 2067,
+        "failed": 0
+      },
+      "matrix": {
+        "frames": 118512,
+        "failed": 0
+      },
+      "world": {
+        "frames": 145500,
+        "failed": 0
+      },
+      "GSAP": {
+        "frames": 1326,
+        "failed": 0
+      },
+      "input": {
+        "frames": 1200,
+        "failed": 0
+      },
+      "stress": {
+        "frames": 5280,
+        "failed": 0
+      }
+    },
+    "actors": {
+      "hero": 38673,
+      "guard": 21575,
+      "driver": 19223,
+      "man": 25733,
+      "oak": 24263,
+      "clerk": 18173,
+      "patient": 14183,
+      "west24": 19223,
+      "east24": 19223,
+      "check24": 19223,
+      "receive24": 20357,
+      "north24": 14813,
+      "relay24": 19223
+    },
+    "failures": 0,
+    "transitions": 2850,
+    "loops": 186,
+    "motionAsserts": 220,
+    "detectedFaults": [
+      "neck.gap",
+      "face.buried",
+      "arm.length",
+      "leg.length",
+      "hand.snap",
+      "pistol",
+      "rifle",
+      "hip.open",
+      "glove.missing",
+      "tool",
+      "skull.socket",
+      "boot.buried",
+      "arm.stretch"
+    ],
+    "workers": {
+      "frames": 328944,
+      "switches": 12,
+      "failed": 0,
+      "liveShots": 3
+    },
+    "live": {
+      "hz": [
+        20,
+        30,
+        60,
+        120
+      ],
+      "clips": 13
+    },
+    "withinCandidateParity": {
+      "matchedSamples": 24325,
+      "versions": {
+        "raw": {
+          "namespace": "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "steps": 24087,
+          "checks": 24416,
+          "renderedSteps": 7072,
+          "scenes": 55,
+          "traceSha256": "36e5227c25835084aa74bb1cabffcf9f43d05c597302ceb25ae8eee5a6c2a0d2",
+          "gun": {
+            "shots": 6,
+            "visible": 6,
+            "flashFrames": 26,
+            "delay": []
+          },
+          "hud": {
+            "samples": 3600,
+            "warnings": 990
+          },
+          "toggles": 0
+        },
+        "AB-A": {
+          "namespace": "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "steps": 24087,
+          "checks": 24416,
+          "renderedSteps": 7072,
+          "scenes": 55,
+          "traceSha256": "36e5227c25835084aa74bb1cabffcf9f43d05c597302ceb25ae8eee5a6c2a0d2",
+          "gun": {
+            "shots": 6,
+            "visible": 6,
+            "flashFrames": 26,
+            "delay": []
+          },
+          "hud": {
+            "samples": 3600,
+            "warnings": 990
+          },
+          "toggles": 0
+        },
+        "AB-B": {
+          "namespace": "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "steps": 24087,
+          "checks": 24416,
+          "renderedSteps": 7072,
+          "scenes": 55,
+          "traceSha256": "36e5227c25835084aa74bb1cabffcf9f43d05c597302ceb25ae8eee5a6c2a0d2",
+          "gun": {
+            "shots": 6,
+            "visible": 6,
+            "flashFrames": 26,
+            "delay": []
+          },
+          "hud": {
+            "samples": 3600,
+            "warnings": 990
+          },
+          "toggles": 0
+        },
+        "AB-switch": {
+          "namespace": "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "steps": 24087,
+          "checks": 24508,
+          "renderedSteps": 7072,
+          "scenes": 55,
+          "traceSha256": "36e5227c25835084aa74bb1cabffcf9f43d05c597302ceb25ae8eee5a6c2a0d2",
+          "gun": {
+            "shots": 6,
+            "visible": 6,
+            "flashFrames": 26,
+            "delay": []
+          },
+          "hud": {
+            "samples": 3600,
+            "warnings": 990
+          },
+          "toggles": 74
+        },
+        "B": {
+          "namespace": "animwar.shuangxi.d24.tps.banks.chapter.D",
+          "steps": 24087,
+          "checks": 24416,
+          "renderedSteps": 7072,
+          "scenes": 55,
+          "traceSha256": "36e5227c25835084aa74bb1cabffcf9f43d05c597302ceb25ae8eee5a6c2a0d2",
+          "gun": {
+            "shots": 6,
+            "visible": 6,
+            "flashFrames": 26,
+            "delay": []
+          },
+          "hud": {
+            "samples": 3600,
+            "warnings": 990
+          },
+          "toggles": 0
+        }
+      },
+      "switches": 74,
+      "pistol": 8
+    }
+  },
+  "fixtureSha256": "344163f802a1695df81290bd1dfd6f86218fa68fc60e6bb227b944ee1a824826",
+  "thresholdOutput": "273885",
+  "rawArtFailure": "AssertionError [ERR_ASSERTION]: private storage",
+  "rawDigests": {
+    "summary": "b158f672695debb7dfc97e4f08b90bb218144e6c42c2919291fc3a73c3cb7200",
+    "verified": "246b4088c17df421eb804693204a0e5ce22e2bed28300c41368d524b79924d2f",
+    "fixture": "c8bd143a783ac9e347ba24299731e3ee4b649b96b2ba5db214296357c79ef32e"
+  }
+}

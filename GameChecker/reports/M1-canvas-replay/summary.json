@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "adapter": "canvas",
+  "label": "M1-canvas-replay",
+  "createdAt": "2026-12-28T14:01:02.768Z",
+  "name": "轨道试验 · Canvas 2D",
+  "mode": "replay",
+  "source": "M1-canvas",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113"
+  },
+  "runCommand": "node GameChecker/cli.cjs run canvas",
+  "replayCommand": "node GameChecker/cli.cjs replay canvas --from M1-canvas-replay",
+  "driverSha256": "2d8505ffc22b7d8fcdfcff33423473d878390ba2e6eddbd863ac187d646b8ddb",
+  "errors": [],
+  "results": [
+    {
+      "id": "capture-track-canvas",
+      "title": "录像核对 · 行驶与停车",
+      "version": "canvas",
+      "kind": "current",
+      "sha256": "1c16e3f8397f72593051499b5d0fcfb272cd478b6e1aa145d96e9b8958698be3",
+      "suite": "capture-track",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "move",
+          "step": 5,
+          "ok": true,
+          "detail": {
+            "里程": 154,
+            "车灯": false,
+            "行进": true
+          },
+          "message": "按键未启动车辆"
+        },
+        {
+          "id": "stop",
+          "step": 6,
+          "ok": true,
+          "detail": {
+            "里程": 154,
+            "车灯": false,
+            "行进": false
+          },
+          "message": "停车后出现位移"
+        },
+        {
+          "id": "lamp",
+          "step": 9,
+          "ok": true,
+          "detail": {
+            "里程": 154,
+            "车灯": true,
+            "行进": false
+          },
+          "message": "车灯未点亮"
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/track-canvas.json",
+      "durationMs": 1111,
+      "checkerSha256": "2d8505ffc22b7d8fcdfcff33423473d878390ba2e6eddbd863ac187d646b8ddb",
+      "command": "node GameChecker/cli.cjs replay canvas --from M1-canvas-replay",
+      "exitCode": 0
+    }
+  ],
+  "recordings": [
+    {
+      "group": "track",
+      "title": "行驶与停车",
+      "version": "canvas",
+      "kind": "current",
+      "sha256": "1c16e3f8397f72593051499b5d0fcfb272cd478b6e1aa145d96e9b8958698be3",
+      "video": "movies/track-canvas.mp4",
+      "tape": "tapes/track-canvas.json",
+      "notes": "浏览器时钟每步推进 50 毫秒，直接读取可见状态文字。",
+      "frameCount": 18
+    }
+  ],
+  "limitations": [
+    "用于验证接入契约的独立小场景。未验证第二款完整游戏。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "仅核对本次重放的输入、所采状态和异常位置。未重跑专项套件。 已逐步匹配 18 帧，未比较像素。",
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 3,
+      "total": 3
+    },
+    "history": {
+      "detected": 0,
+      "total": 0
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 3,
+      "currentTotal": 3,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    }
+  },
+  "finishedAt": "2026-12-28T14:01:04.207Z"
+}

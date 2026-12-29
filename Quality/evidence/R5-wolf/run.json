@@ -1,0 +1,58 @@
+{
+  "stage": "R",
+  "tag": "R5-wolf",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "job": "wolf",
+  "args": [],
+  "started": "2026-12-29T04:16:38.030Z",
+  "bindings": [],
+  "codes": [
+    {
+      "name": "wolf",
+      "code": 0,
+      "seconds": 1.92
+    },
+    {
+      "name": "clearance",
+      "code": 0,
+      "seconds": 4.604
+    },
+    {
+      "name": "terrain",
+      "code": 0,
+      "seconds": 1.956
+    },
+    {
+      "name": "long",
+      "code": 0,
+      "seconds": 15.289
+    },
+    {
+      "name": "launch",
+      "code": 0,
+      "seconds": 14.177
+    },
+    {
+      "name": "crew24",
+      "code": 0,
+      "seconds": 3.837
+    },
+    {
+      "name": "d-steps",
+      "code": 0,
+      "seconds": 2.964
+    },
+    {
+      "name": "preview",
+      "code": 0,
+      "seconds": 0.457
+    },
+    {
+      "name": "d-preview",
+      "code": 0,
+      "seconds": 5.21
+    }
+  ],
+  "ended": "2026-12-29T04:17:28.556Z"
+}

@@ -1,0 +1,78 @@
+{
+ "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+ "driver": "7f5bbd321d756c9b716457bfa9d0d3ef39fba29d3eba3cf122b4a295047fcb34",
+ "checks": [
+  {
+   "id": "B52/wheel1",
+   "gap": 0.001454,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B52/wheel2",
+   "gap": 0.001663,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B52/wheel3",
+   "gap": 0.000821,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B52/wheel4",
+   "gap": 0.000996,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B53/wheel1",
+   "gap": 0.001454,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B53/wheel2",
+   "gap": 0.001663,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B53/wheel3",
+   "gap": 0.000821,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B53/wheel4",
+   "gap": 0.000996,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B54/wheel1",
+   "gap": 0.001454,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B54/wheel2",
+   "gap": 0.001663,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B54/wheel3",
+   "gap": 0.000821,
+   "logical": 0,
+   "ok": true
+  },
+  {
+   "id": "B54/wheel4",
+   "gap": 0.000996,
+   "logical": 0,
+   "ok": true
+  }
+ ]
+}

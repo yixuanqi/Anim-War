@@ -1,0 +1,29 @@
+{
+  "id": "R5-experience",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/experience.cjs",
+  "scriptSha": "60d4a36abd1f8ced455b8911b3fdb97d318eb36ef652c0e46e3c25ea768d8050",
+  "args": [
+    "R5-experience",
+    "R5-camera",
+    "R5-sight",
+    "R5-proof"
+  ],
+  "started": "2026-12-29T04:16:54.550Z",
+  "ended": "2026-12-29T04:16:54.602Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-experience.log",
+  "logSha": "8f10a6453175ac00b52c2bd3ae94795e80ee1343535bf63c1399e109850b1219",
+  "output": "Quality/evidence/R5-experience/checks.json",
+  "digest": "0bc5cbd9f69b82b674d3566fb1b34abca59609407772dbf285f39e44205da2d0",
+  "total": 5,
+  "passed": 5,
+  "failed": []
+}

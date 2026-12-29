@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "adapter": "stars",
+  "label": "M8-template-replay",
+  "createdAt": "2026-12-29T01:03:43.456Z",
+  "name": "收集星光 · 接入示例",
+  "mode": "replay",
+  "source": "M8-template",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113"
+  },
+  "runCommand": "node GameChecker/cli.cjs run stars",
+  "replayCommand": "node GameChecker/cli.cjs replay stars --from M8-template-replay",
+  "driverSha256": "74cd693191de8ea8edbda356abddd2621269f159263189215332def8787f1f1d",
+  "errors": [],
+  "results": [
+    {
+      "id": "capture-stars-normal",
+      "title": "录像核对 · 收集两颗星光",
+      "version": "normal",
+      "kind": "current",
+      "sha256": "a082b14db16fc974f198a3523ec5598dafc668faf5bb3f03a5044158e48f5712",
+      "suite": "capture-stars",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "fresh",
+          "ok": true,
+          "step": 1,
+          "message": "空格松开前应为零分且无存档",
+          "detail": {
+            "expected": {
+              "score": "0",
+              "saved": null
+            },
+            "actual": {
+              "visible": true,
+              "score": "0",
+              "saved": null
+            }
+          }
+        },
+        {
+          "id": "space",
+          "ok": true,
+          "step": 3,
+          "message": "空格松开后应显示并保存 1 分",
+          "detail": {
+            "expected": {
+              "score": "1",
+              "saved": "1"
+            },
+            "actual": {
+              "visible": true,
+              "score": "1",
+              "saved": "1"
+            }
+          }
+        },
+        {
+          "id": "enter",
+          "ok": true,
+          "step": 4,
+          "message": "回车应使显示值与存档同时变为 2 分",
+          "detail": {
+            "expected": {
+              "score": "2",
+              "saved": "2"
+            },
+            "actual": {
+              "visible": true,
+              "score": "2",
+              "saved": "2"
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/stars-normal.json",
+      "durationMs": 540,
+      "checkerSha256": "74cd693191de8ea8edbda356abddd2621269f159263189215332def8787f1f1d",
+      "command": "node GameChecker/cli.cjs replay stars --from M8-template-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-stars-drop-enter",
+      "title": "录像核对 · 收集两颗星光",
+      "version": "drop-enter",
+      "kind": "history",
+      "sha256": "a082b14db16fc974f198a3523ec5598dafc668faf5bb3f03a5044158e48f5712",
+      "suite": "capture-stars",
+      "expected": {
+        "count": 1,
+        "idsSha256": "cc6ef73f8d40b61531775068e0afa4c134e6fe028af320073121338d2be5b5ee"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "fresh",
+          "ok": true,
+          "step": 1,
+          "message": "空格松开前应为零分且无存档",
+          "detail": {
+            "expected": {
+              "score": "0",
+              "saved": null
+            },
+            "actual": {
+              "visible": true,
+              "score": "0",
+              "saved": null
+            }
+          }
+        },
+        {
+          "id": "space",
+          "ok": true,
+          "step": 3,
+          "message": "空格松开后应显示并保存 1 分",
+          "detail": {
+            "expected": {
+              "score": "1",
+              "saved": "1"
+            },
+            "actual": {
+              "visible": true,
+              "score": "1",
+              "saved": "1"
+            }
+          }
+        },
+        {
+          "id": "enter",
+          "ok": false,
+          "step": 4,
+          "message": "回车应使显示值与存档同时变为 2 分",
+          "detail": {
+            "expected": {
+              "score": "2",
+              "saved": "2"
+            },
+            "actual": {
+              "visible": true,
+              "score": "1",
+              "saved": "1"
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/stars-drop-enter.json",
+      "durationMs": 198,
+      "checkerSha256": "74cd693191de8ea8edbda356abddd2621269f159263189215332def8787f1f1d",
+      "command": "node GameChecker/cli.cjs replay stars --from M8-template-replay",
+      "exitCode": 0
+    }
+  ],
+  "recordings": [
+    {
+      "group": "stars",
+      "title": "收集两颗星光",
+      "version": "normal",
+      "kind": "current",
+      "sha256": "a082b14db16fc974f198a3523ec5598dafc668faf5bb3f03a5044158e48f5712",
+      "tape": "tapes/stars-normal.json",
+      "notes": "空格和回车应各触发一次按钮。",
+      "frameCount": 5
+    },
+    {
+      "group": "stars",
+      "title": "收集两颗星光",
+      "version": "drop-enter",
+      "kind": "history",
+      "sha256": "a082b14db16fc974f198a3523ec5598dafc668faf5bb3f03a5044158e48f5712",
+      "tape": "tapes/stars-drop-enter.json",
+      "notes": "人工故障对照，仅取消回车的默认操作。",
+      "frameCount": 5
+    }
+  ],
+  "limitations": [
+    "固定步进的图像采样不能用于测定实机帧率。",
+    "未发现 FFmpeg，已保留可逐帧查看的内嵌图像序列。"
+  ],
+  "caption": "仅核对本次重放的输入、所采状态和异常位置。未重跑专项套件。 已逐步匹配 10 帧，未比较像素。",
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 3,
+      "total": 3
+    },
+    "history": {
+      "detected": 1,
+      "total": 3
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 3,
+      "currentTotal": 3,
+      "historicalTriggers": 1,
+      "historicalExpected": 1
+    }
+  },
+  "finishedAt": "2026-12-29T01:03:44.446Z"
+}

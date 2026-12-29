@@ -1,0 +1,26 @@
+{
+  "id": "R5-wheel",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/evidence/R5-extra/R5-wheel.cjs",
+  "scriptSha": "61f13309d6afd829bf9f8c8dd85940471d46f4ca5ec51e0c133145513b4b5d19",
+  "args": [
+    "R5-wheel"
+  ],
+  "started": "2026-12-29T04:10:07.516Z",
+  "ended": "2026-12-29T04:10:10.414Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-wheel.log",
+  "logSha": "b585b0597171681500bed1f237ba68113b0fc8bf9019ded2c3a1dd07fcdb8107",
+  "output": "Quality/evidence/R5-wheel/wheel.json",
+  "digest": "8b1de669e313fc6fbd60bff0b456be828876f4d84a34acf9c1bb47dcd58e7536",
+  "total": 5,
+  "passed": 5,
+  "failed": []
+}

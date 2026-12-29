@@ -1,0 +1,792 @@
+{
+  "q": "Q0",
+  "digest": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+  "suites": [
+    {
+      "job": "m1",
+      "total": 252,
+      "passed": 252,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/Q0-W-m1/Q0-W-m1/report.html",
+      "hash": "9e54bae8cac717945d8670cbaf8229187141c6b8090c629f014cfaedddbe9e38",
+      "recordings": 4
+    },
+    {
+      "job": "m2",
+      "total": 421,
+      "passed": 421,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/Q0-W-motion/Q0-W-motion/report.html",
+      "hash": "7257c73b447761691656587013fa893a8ef3600def509c54b3c4d85179c0b6f4",
+      "recordings": 8
+    },
+    {
+      "job": "m3-w",
+      "total": 416,
+      "passed": 381,
+      "failed": 35,
+      "fail": [
+        {
+          "id": "sign-rise/clearance",
+          "step": 32,
+          "message": "姿态切换时身体不得嵌入障碍"
+        },
+        {
+          "id": "sign-rise/retreat",
+          "step": 82,
+          "message": "直接后退 30 步应脱离标牌"
+        },
+        {
+          "id": "side/3",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/4",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/5",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/6",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/7",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/8",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/9",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/10",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/11",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/12",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/13",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/14",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/15",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/16",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/17",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/18",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/19",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/20",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/21",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/22",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/23",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/24",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/25",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/26",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/27",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/28",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/29",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/30",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/31",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/32",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/33",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/34",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        },
+        {
+          "id": "side/35",
+          "step": 57,
+          "message": "侧移后起身，身体不能嵌入障碍且应能直接退出"
+        }
+      ],
+      "report": "GameChecker/reports/Q0-m3-w/report.html",
+      "hash": "f12b07971419217bdcb98120631d7bd270a5937744f275fbf1730f3837b5eda4"
+    },
+    {
+      "job": "m4",
+      "total": 355,
+      "passed": 354,
+      "failed": 1,
+      "fail": [
+        {
+          "id": "save:first-denied:commit",
+          "step": 270,
+          "message": "首次提交主键被拒 · 失败的首次提交不应作为可继续的存档"
+        }
+      ],
+      "report": "GameChecker/reports/Q0-m4/report.html",
+      "hash": "d76028c63845039317956d02e5f52193e934f95e948fe937341ad0fcedb4e03a"
+    },
+    {
+      "job": "m4-restore",
+      "total": 51,
+      "passed": 36,
+      "failed": 15,
+      "fail": [
+        {
+          "id": "pages/pause",
+          "step": 66,
+          "message": "双页键鼠复验 · 旧页两次暂停后保留较新进度，应继续第 66 步，实际3/3 异常 · 第 24 步 → 第 36 步，双槽 36 / 24"
+        },
+        {
+          "id": "reload/empty-marker",
+          "step": 270,
+          "message": "首次拒写主键，应为 无继续入口，实际 A270"
+        },
+        {
+          "id": "reload/missing-marker",
+          "step": 270,
+          "message": "从无主键的槽 1 恢复，拒写主键，应为 A180，实际 A270"
+        },
+        {
+          "id": "reload/broken-marker",
+          "step": 270,
+          "message": "从坏主槽回退至槽 0，拒写主键，应为 A90，实际 A270"
+        },
+        {
+          "id": "reload/backup",
+          "step": 270,
+          "message": "拒写主键后再损坏最新槽，应为 A90，实际 A270"
+        },
+        {
+          "id": "reload/history-data",
+          "step": 270,
+          "message": "第三局拒写内容，应为 B180 / 历史 A180，实际 B180 / 历史 无"
+        },
+        {
+          "id": "reload/history-marker",
+          "step": 270,
+          "message": "第三局拒写主键，应为 B180 / 历史 A180，实际 B180 / 历史 无"
+        },
+        {
+          "id": "tabs/stale",
+          "step": 180,
+          "message": "旧页面在第 180 步暂停，应从 A270 继续，实际 A180，保留 A270"
+        },
+        {
+          "id": "tabs/twice",
+          "step": 181,
+          "message": "旧页面再前进一步并暂停，应从 A270 继续，实际 A181，两槽均无 A270"
+        },
+        {
+          "id": "integrity:water",
+          "step": 180,
+          "message": "注入 · 水量为负，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 饮用后水 -2，精力 100 · 同一步暂停改写备用槽"
+        },
+        {
+          "id": "integrity:roll",
+          "step": 180,
+          "message": "注入 · 未取净纱多出一卷，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 绷带 2 · 同一步暂停改写备用槽"
+        },
+        {
+          "id": "integrity:energy",
+          "step": 180,
+          "message": "注入 · 精力超过上限，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 精力 101，推进一步后 99.97 · 同一步暂停改写备用槽"
+        },
+        {
+          "id": "integrity:bank",
+          "step": 180,
+          "message": "注入 · 南岸断渠记为北岸，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 死亡页预览称已过河 · 同一步暂停改写备用槽"
+        },
+        {
+          "id": "integrity:premature",
+          "step": 180,
+          "message": "注入 · 提前写入引擎声，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 手记有引擎声 · 同一步暂停改写备用槽"
+        },
+        {
+          "id": "integrity:forgotten",
+          "step": 32760,
+          "message": "注入 · 已听见却删除手记，预期 提示恢复 · 槽 0 · 32759 步，实测 槽 1 · 32760 步 · 手记无引擎声 · 同一步暂停改写备用槽"
+        }
+      ],
+      "report": "GameChecker/reports/Q0-m4-restore/report.html",
+      "hash": "6c43582423c398d6188e1511d09705b6ed19d709c614c11c3ccf0d2405c71088"
+    },
+    {
+      "job": "view",
+      "total": 62,
+      "passed": 58,
+      "failed": 4,
+      "fail": [
+        {
+          "id": "visual/narrow/text-fruit",
+          "step": 1,
+          "message": "320×640 · 落果交互可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 0/3，最大损失 9.7%，遮挡「好」"
+        },
+        {
+          "id": "visual/narrow/text-release",
+          "step": 14,
+          "message": "320×640 · 窗洞提示可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 0/3，最大损失 8.9%，遮挡「近」"
+        },
+        {
+          "id": "visual/narrow/text-warning",
+          "step": 18720,
+          "message": "320×640 · 断桥预警可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 0/3，最大损失 6.5%，遮挡「头」"
+        },
+        {
+          "id": "audio/toggle/residual",
+          "step": 18720,
+          "message": "预警响起后切换静音 · 静音后残留，240 ms 静音，后续 4 段，峰值 -18.17 dBFS"
+        }
+      ],
+      "report": "GameChecker/reports/Q0-view/report.html",
+      "hash": "32a1ffa91403ac64ce6b2f42b66f594bb5785b3c95fcec01bbcbdb24ef99bd89"
+    },
+    {
+      "job": "m6",
+      "total": 49,
+      "passed": 47,
+      "failed": 2,
+      "fail": [
+        {
+          "id": "explore/issue-1",
+          "step": 22,
+          "message": "既有问题 · board · 固定路线、自动探索 · 22 步 · 3/3"
+        },
+        {
+          "id": "confirm/board",
+          "step": 22,
+          "message": "真实键盘复核 · 告示牌起身与退路 · Z 等 19 步，Z + W 3 步 · 第 22 步进入 board，连续最长 1 步，直接后退 1.507 m，已经退出。Z 等 21 步，Z + W 4 步 · 第 26 步进入 board，连续最长 46 步，直接后退 0.000 m，重新趴下后退 0.933 m · 异常 3/3"
+        }
+      ],
+      "report": "GameChecker/reports/Q0-m6/report.html",
+      "hash": "65aa6242109a5369a4392279beda7ef5d2235f07bd45cff0f281a90a057fa76a"
+    },
+    {
+      "job": "m8",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/Q0-W-m8/Q0-W-m8/report.html",
+      "hash": "16a1fdff9f1fc3fb435fa1dc64113d1e01b2d8d8112808a3ecbf5466eca718bf",
+      "recordings": 2
+    },
+    {
+      "job": "score",
+      "total": 19,
+      "passed": 16,
+      "failed": 3,
+      "fail": [
+        {
+          "id": "version",
+          "step": 2539,
+          "message": "原版标题与教堂外页脚，D2.4-TPS → D2.4-D1，不一致 3/3"
+        },
+        {
+          "id": "meds-original"
+        },
+        {
+          "id": "meds-retry"
+        }
+      ],
+      "report": "Quality/evidence/Q0-score/checks.json",
+      "hash": "91fbd260e90ad36f5ad3bbc3948e466ccae126f567b5416e72369043e6da0893"
+    }
+  ],
+  "extras": [
+    {
+      "job": "paired",
+      "total": 4,
+      "passed": 0,
+      "failed": 4,
+      "fail": [
+        {
+          "id": "conflict/earlier"
+        },
+        {
+          "id": "conflict/later"
+        },
+        {
+          "id": "conflict/another"
+        },
+        {
+          "id": "board/late"
+        }
+      ],
+      "report": "Quality/evidence/Q0-paired/checks.json",
+      "hash": "8a987fef7b84fde1664b5de72de833f119e62c754a39130c7314b8bea21b5304"
+    },
+    {
+      "job": "experience",
+      "total": 5,
+      "passed": 1,
+      "failed": 4,
+      "fail": [
+        {
+          "id": "camera/desk"
+        },
+        {
+          "id": "camera/bank"
+        },
+        {
+          "id": "sight/explanation"
+        },
+        {
+          "id": "water/energy"
+        }
+      ],
+      "report": "Quality/evidence/Q0-experience/checks.json",
+      "hash": "77952ede60ab188c0c3eda76e0fe50315fc69013d8940aa2393c2ed46efa4b3c"
+    }
+  ],
+  "controls": [
+    {
+      "tag": "Q0-m4-restore",
+      "version": "TPS",
+      "total": 51,
+      "passed": 36
+    },
+    {
+      "tag": "Q0-view",
+      "version": "TPS",
+      "total": 60,
+      "passed": 56
+    },
+    {
+      "tag": "Q0-m6",
+      "version": "TPS",
+      "total": 49,
+      "passed": 47
+    },
+    {
+      "tag": "Q0-m1",
+      "version": "TPS",
+      "passed": 252,
+      "total": 252
+    },
+    {
+      "tag": "Q0-m2",
+      "version": "TPS",
+      "passed": 421,
+      "total": 421
+    },
+    {
+      "tag": "Q0-m3",
+      "version": "TPS",
+      "passed": 381,
+      "total": 416
+    },
+    {
+      "tag": "Q0-m4-tps",
+      "version": "TPS",
+      "passed": 354,
+      "total": 355
+    }
+  ],
+  "guard": {
+    "matrix": 273885,
+    "workers": 328944,
+    "rays": 615,
+    "commands": 28,
+    "assertions": 297
+  },
+  "wolf": {
+    "events": [
+      [
+        "notice",
+        2
+      ],
+      [
+        "confirm",
+        13
+      ],
+      [
+        "shot",
+        39
+      ]
+    ],
+    "metrics": [
+      {
+        "name": "idle 30",
+        "pass": true,
+        "metric": 0.01
+      },
+      {
+        "name": "travel 30",
+        "pass": true,
+        "metric": [
+          1.48,
+          1.48
+        ]
+      },
+      {
+        "name": "head jitter 30",
+        "pass": true,
+        "metric": 0.00403
+      },
+      {
+        "name": "pivot 30",
+        "pass": true,
+        "metric": 11.93662
+      },
+      {
+        "name": "stance 30",
+        "pass": true,
+        "metric": 0.96667
+      },
+      {
+        "name": "foot lift 30",
+        "pass": true,
+        "metric": 0.0305
+      },
+      {
+        "name": "redraw 30",
+        "pass": true,
+        "metric": 0
+      },
+      {
+        "name": "idle 60",
+        "pass": true,
+        "metric": 0.01
+      },
+      {
+        "name": "travel 60",
+        "pass": true,
+        "metric": [
+          1.48,
+          1.48
+        ]
+      },
+      {
+        "name": "head jitter 60",
+        "pass": true,
+        "metric": 0.00104
+      },
+      {
+        "name": "pivot 60",
+        "pass": true,
+        "metric": 5.96831
+      },
+      {
+        "name": "stance 60",
+        "pass": true,
+        "metric": 0.98889
+      },
+      {
+        "name": "foot lift 60",
+        "pass": true,
+        "metric": 0.01537
+      },
+      {
+        "name": "redraw 60",
+        "pass": true,
+        "metric": 0
+      },
+      {
+        "name": "idle 120",
+        "pass": true,
+        "metric": 0.01
+      },
+      {
+        "name": "travel 120",
+        "pass": true,
+        "metric": [
+          1.48,
+          1.48
+        ]
+      },
+      {
+        "name": "head jitter 120",
+        "pass": true,
+        "metric": 0.00026
+      },
+      {
+        "name": "pivot 120",
+        "pass": true,
+        "metric": 2.98416
+      },
+      {
+        "name": "stance 120",
+        "pass": true,
+        "metric": 1
+      },
+      {
+        "name": "foot lift 120",
+        "pass": true,
+        "metric": 0.00769
+      },
+      {
+        "name": "redraw 120",
+        "pass": true,
+        "metric": 0
+      },
+      {
+        "name": "recognition",
+        "pass": true,
+        "metric": [
+          [
+            "notice",
+            2
+          ],
+          [
+            "confirm",
+            13
+          ],
+          [
+            "shot",
+            39
+          ]
+        ]
+      },
+      {
+        "name": "look first",
+        "pass": true,
+        "metric": 12.00918
+      },
+      {
+        "name": "listen then brace",
+        "pass": true,
+        "metric": [
+          0.59139,
+          0.50794,
+          0.63411
+        ]
+      },
+      {
+        "name": "ready before contact",
+        "pass": true,
+        "metric": 0.16767
+      },
+      {
+        "name": "on target at shot",
+        "pass": true,
+        "metric": {
+          "n": 78,
+          "tick": 39,
+          "mode": "contact",
+          "head": 0.6673,
+          "root": 0,
+          "tip": 0.63411,
+          "lift": 0.22288,
+          "aim": 0.00113,
+          "flash": 0.15
+        }
+      },
+      {
+        "name": "tracer on barrel",
+        "pass": true,
+        "metric": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "name": "tps-wolf",
+        "code": 1,
+        "seconds": 2.578
+      },
+      {
+        "name": "tps-clearance",
+        "code": 1,
+        "seconds": 5.199
+      },
+      {
+        "name": "tps-terrain",
+        "code": 1,
+        "seconds": 2.117
+      },
+      {
+        "name": "wolf",
+        "code": 0,
+        "seconds": 2.943
+      },
+      {
+        "name": "clearance",
+        "code": 0,
+        "seconds": 5.29
+      },
+      {
+        "name": "terrain",
+        "code": 0,
+        "seconds": 2.538
+      },
+      {
+        "name": "long",
+        "code": 0,
+        "seconds": 15.656
+      },
+      {
+        "name": "launch",
+        "code": 0,
+        "seconds": 14.329
+      },
+      {
+        "name": "crew24",
+        "code": 0,
+        "seconds": 3.891
+      },
+      {
+        "name": "d-steps",
+        "code": 0,
+        "seconds": 3.114
+      },
+      {
+        "name": "preview",
+        "code": 0,
+        "seconds": 0.466
+      },
+      {
+        "name": "d-preview",
+        "code": 0,
+        "seconds": 5.796
+      }
+    ]
+  },
+  "sweep": [
+    {
+      "kind": "fixed",
+      "count": 1151,
+      "red": 144,
+      "initial": 1151,
+      "exact": 1151,
+      "changed": 0,
+      "failed": 144
+    },
+    {
+      "kind": "auto",
+      "count": 1596,
+      "red": 12,
+      "initial": 1596,
+      "exact": 1596,
+      "changed": 0,
+      "failed": 12
+    },
+    {
+      "kind": "holdout",
+      "count": 9,
+      "red": 0,
+      "initial": 9,
+      "exact": 9,
+      "changed": 0,
+      "failed": 0
+    }
+  ],
+  "minimal": [
+    1,
+    1,
+    1
+  ],
+  "suitesTotals": {
+    "passed": 1570,
+    "total": 1630,
+    "failed": 60
+  },
+  "extrasTotals": {
+    "passed": 1,
+    "total": 9,
+    "failed": 8
+  }
+}

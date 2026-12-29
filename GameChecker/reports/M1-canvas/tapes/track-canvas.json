@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "track-canvas",
+  "sha256": "1c16e3f8397f72593051499b5d0fcfb272cd478b6e1aa145d96e9b8958698be3",
+  "driverSha256": "2d8505ffc22b7d8fcdfcff33423473d878390ba2e6eddbd863ac187d646b8ddb",
+  "fps": 20,
+  "steps": 18,
+  "viewport": {
+    "width": 640,
+    "height": 360
+  },
+  "seed": null,
+  "fixture": {},
+  "inputs": [
+    {
+      "step": 2,
+      "action": "down",
+      "code": "ArrowRight"
+    },
+    {
+      "step": 6,
+      "action": "up",
+      "code": "ArrowRight"
+    },
+    {
+      "step": 8,
+      "action": "move",
+      "x": 112,
+      "y": 182
+    },
+    {
+      "step": 9,
+      "action": "down",
+      "button": "left"
+    },
+    {
+      "step": 9,
+      "action": "up",
+      "button": "left"
+    }
+  ],
+  "samples": [
+    {
+      "step": 1,
+      "state": {
+        "里程": 34,
+        "车灯": false,
+        "行进": false
+      }
+    },
+    {
+      "step": 2,
+      "state": {
+        "里程": 64,
+        "车灯": false,
+        "行进": true
+      }
+    },
+    {
+      "step": 3,
+      "state": {
+        "里程": 94,
+        "车灯": false,
+        "行进": true
+      }
+    },
+    {
+      "step": 4,
+      "state": {
+        "里程": 124,
+        "车灯": false,
+        "行进": true
+      }
+    },
+    {
+      "step": 5,
+      "state": {
+        "里程": 154,
+        "车灯": false,
+        "行进": true
+      }
+    },
+    {
+      "step": 6,
+      "state": {
+        "里程": 154,
+        "车灯": false,
+        "行进": false
+      }
+    },
+    {
+      "step": 7,
+      "state": {
+        "里程": 154,
+        "车灯": false,
+        "行进": false
+      }
+    },
+    {
+      "step": 8,
+      "state": {
+        "里程": 154,
+        "车灯": false,
+        "行进": false
+      }
+    },
+    {
+      "step": 9,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 10,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 11,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 12,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 13,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 14,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 15,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 16,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 17,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    },
+    {
+      "step": 18,
+      "state": {
+        "里程": 154,
+        "车灯": true,
+        "行进": false
+      }
+    }
+  ],
+  "issues": []
+}

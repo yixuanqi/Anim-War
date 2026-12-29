@@ -1,0 +1,104 @@
+{
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "driver": "80af91add31f280bb145f46f1021a12594b27ef3944d215cf04ada04d4ededdf",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "browser": "159.0.8154.113",
+  "rows": [
+    {
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "round": 1,
+      "step": 0,
+      "input": "load",
+      "title": "归途 · 归途 · 双溪河两岸 | D2.4-D1",
+      "menu": "D2.4-D1　·　西桥暮色　 /　过河后仍可自由折返",
+      "marker": "D2.4-D1",
+      "image": "D1-1.png",
+      "digest": "b54bbe80b3d1c909c3a133a229554ecf4e751e14b6825dc100c49db4f9de4f43",
+      "consistent": true,
+      "duplicate": true
+    },
+    {
+      "version": "TPS",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "round": 1,
+      "step": 0,
+      "input": "load",
+      "title": "归途 · 归途 · 双溪河两岸 | D2.4-TPS",
+      "menu": "D2.4-TPS　·　西桥暮色　 /　过河后仍可自由折返",
+      "marker": "D2.4-TPS",
+      "image": "TPS-1.png",
+      "digest": "4d1061b849d8cd8a77b9425c9910c8641b09eb1af560c7643a665356d1f9cd3f",
+      "consistent": true,
+      "duplicate": true
+    },
+    {
+      "version": "W",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "round": 1,
+      "step": 0,
+      "input": "load",
+      "title": "归途 · 归途 · 双溪河两岸 | D2.4-TPS",
+      "menu": "D2.4-TPS　·　西桥暮色　 /　过河后仍可自由折返",
+      "marker": "D2.4-TPS",
+      "image": "W-1.png",
+      "digest": "70040337fe2f102ca1db1ca65b616570b133920ad3720f9c350b48478d98775d",
+      "consistent": true,
+      "duplicate": true
+    },
+    {
+      "version": "R",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "round": 1,
+      "step": 0,
+      "input": "load",
+      "title": "归途 · 归途 · 双溪河两岸 | D2.4-TPS",
+      "menu": "D2.4-R　·　西桥暮色　 /　过河后仍可自由折返",
+      "marker": "D2.4-R",
+      "image": "R-1.png",
+      "digest": "8235507af26a706fdad00a675f5cfe0d3f80cc384c75f6f4b779465c484c0c54",
+      "consistent": false,
+      "duplicate": true
+    },
+    {
+      "version": "R",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "round": 2,
+      "step": 0,
+      "input": "load",
+      "title": "归途 · 归途 · 双溪河两岸 | D2.4-TPS",
+      "menu": "D2.4-R　·　西桥暮色　 /　过河后仍可自由折返",
+      "marker": "D2.4-R",
+      "image": "R-2.png",
+      "digest": "8235507af26a706fdad00a675f5cfe0d3f80cc384c75f6f4b779465c484c0c54",
+      "consistent": false,
+      "duplicate": true
+    },
+    {
+      "version": "R",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "round": 3,
+      "step": 0,
+      "input": "load",
+      "title": "归途 · 归途 · 双溪河两岸 | D2.4-TPS",
+      "menu": "D2.4-R　·　西桥暮色　 /　过河后仍可自由折返",
+      "marker": "D2.4-R",
+      "image": "R-3.png",
+      "digest": "8235507af26a706fdad00a675f5cfe0d3f80cc384c75f6f4b779465c484c0c54",
+      "consistent": false,
+      "duplicate": true
+    }
+  ],
+  "errors": [],
+  "checks": [
+    {
+      "id": "title/menu",
+      "step": 0,
+      "ok": false,
+      "message": "普通章文档标题不重复游戏名，并包含菜单的版本号"
+    }
+  ]
+}

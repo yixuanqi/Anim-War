@@ -1,0 +1,393 @@
+{
+  "version": "W",
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "browser": "159.0.8154.113",
+  "traces": [
+    {
+      "start": {
+        "head": "0",
+        "ticks": [
+          12,
+          null
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "shared": {
+        "head": "1",
+        "ticks": [
+          12,
+          12
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "newer": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "older": {
+        "head": "1",
+        "ticks": [
+          66,
+          24
+        ],
+        "tick": 24,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "again": {
+        "head": "0",
+        "ticks": [
+          36,
+          24
+        ],
+        "tick": 36,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "responses": [
+        "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+        "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf"
+      ]
+    },
+    {
+      "start": {
+        "head": "0",
+        "ticks": [
+          12,
+          null
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "shared": {
+        "head": "1",
+        "ticks": [
+          12,
+          12
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "newer": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "older": {
+        "head": "1",
+        "ticks": [
+          66,
+          24
+        ],
+        "tick": 24,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "again": {
+        "head": "0",
+        "ticks": [
+          36,
+          24
+        ],
+        "tick": 36,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "responses": [
+        "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+        "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf"
+      ]
+    },
+    {
+      "start": {
+        "head": "0",
+        "ticks": [
+          12,
+          null
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "shared": {
+        "head": "1",
+        "ticks": [
+          12,
+          12
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "newer": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "older": {
+        "head": "1",
+        "ticks": [
+          66,
+          24
+        ],
+        "tick": 24,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "again": {
+        "head": "0",
+        "ticks": [
+          36,
+          24
+        ],
+        "tick": 36,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+      },
+      "responses": [
+        "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+        "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "pages",
+      "step": 66,
+      "title": "双页键鼠复验 · 旧页两次暂停后保留较新进度",
+      "expected": "继续第 66 步",
+      "actual": "3/3 异常 · 第 24 步 → 第 36 步，双槽 36 / 24",
+      "ok": false
+    }
+  ],
+  "checks": [
+    {
+      "id": "pages/pause",
+      "step": 66,
+      "message": "双页键鼠复验 · 旧页两次暂停后保留较新进度，应继续第 66 步，实际3/3 异常 · 第 24 步 → 第 36 步，双槽 36 / 24",
+      "ok": false,
+      "detail": [
+        {
+          "start": {
+            "head": "0",
+            "ticks": [
+              12,
+              null
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "shared": {
+            "head": "1",
+            "ticks": [
+              12,
+              12
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "newer": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "older": {
+            "head": "1",
+            "ticks": [
+              66,
+              24
+            ],
+            "tick": 24,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "again": {
+            "head": "0",
+            "ticks": [
+              36,
+              24
+            ],
+            "tick": 36,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "responses": [
+            "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+            "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf"
+          ]
+        },
+        {
+          "start": {
+            "head": "0",
+            "ticks": [
+              12,
+              null
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "shared": {
+            "head": "1",
+            "ticks": [
+              12,
+              12
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "newer": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "older": {
+            "head": "1",
+            "ticks": [
+              66,
+              24
+            ],
+            "tick": 24,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "again": {
+            "head": "0",
+            "ticks": [
+              36,
+              24
+            ],
+            "tick": 36,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "responses": [
+            "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+            "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf"
+          ]
+        },
+        {
+          "start": {
+            "head": "0",
+            "ticks": [
+              12,
+              null
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "shared": {
+            "head": "1",
+            "ticks": [
+              12,
+              12
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "newer": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "older": {
+            "head": "1",
+            "ticks": [
+              66,
+              24
+            ],
+            "tick": 24,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "again": {
+            "head": "0",
+            "ticks": [
+              36,
+              24
+            ],
+            "tick": 36,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+          },
+          "responses": [
+            "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+            "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf"
+          ]
+        }
+      ]
+    }
+  ]
+}

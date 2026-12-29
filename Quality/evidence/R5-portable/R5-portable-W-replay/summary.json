@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "adapter": "animwar-m8",
+  "label": "R5-portable-W-replay",
+  "createdAt": "2026-12-29T04:11:47.703Z",
+  "name": "归途 · D24R 正常章存档（W 为适配器兼容名）",
+  "mode": "replay",
+  "source": "R5-portable-W",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113",
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar-m8",
+  "replayCommand": "node GameChecker/cli.cjs replay animwar-m8 --from R5-portable-W-replay",
+  "driverSha256": "70a8b9795604b9e1f56192da5fb7444caf86cee7fbbb697882e42252a1ea1d94",
+  "errors": [],
+  "results": [
+    {
+      "id": "capture-chapter-W",
+      "title": "录像核对 · 断渠移动与刷新续档",
+      "version": "W",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "suite": "capture-chapter",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "isolated",
+          "step": 1,
+          "ok": true,
+          "message": "发现旧档或本章以外的存储键",
+          "detail": {
+            "screen": "new",
+            "head": null,
+            "ticks": [
+              null,
+              null
+            ],
+            "tick": null,
+            "x": null,
+            "z": null,
+            "sameRun": false,
+            "localKeys": [],
+            "sessionCount": 0
+          }
+        },
+        {
+          "id": "start",
+          "step": 3,
+          "ok": true,
+          "message": "正常章新档未记录起点",
+          "detail": {
+            "screen": "back",
+            "head": "0",
+            "ticks": [
+              0,
+              null
+            ],
+            "tick": 0,
+            "x": 6.42,
+            "z": 34,
+            "sameRun": true,
+            "localKeys": [
+              "animwar.shuangxi.d24.tps.banks.chapter.D",
+              "animwar.shuangxi.d24.tps.banks.chapter.D.0"
+            ],
+            "sessionCount": 0
+          }
+        },
+        {
+          "id": "move",
+          "step": 7,
+          "ok": true,
+          "message": "按住 W 后未保存实际位移",
+          "detail": {
+            "distance": 0.6720000000000339,
+            "save": {
+              "screen": "back",
+              "head": "1",
+              "ticks": [
+                0,
+                18
+              ],
+              "tick": 18,
+              "x": 6.3195775749777425,
+              "z": 33.335545835626945,
+              "sameRun": true,
+              "localKeys": [
+                "animwar.shuangxi.d24.tps.banks.chapter.D",
+                "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+                "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+              ],
+              "sessionCount": 0
+            }
+          }
+        },
+        {
+          "id": "resume",
+          "step": 10,
+          "ok": true,
+          "message": "未能继续刷新后仍可用的最新存档",
+          "detail": {
+            "screen": "back",
+            "head": "0",
+            "ticks": [
+              18,
+              18
+            ],
+            "tick": 18,
+            "x": 6.3195775749777425,
+            "z": 33.335545835626945,
+            "sameRun": true,
+            "localKeys": [
+              "animwar.shuangxi.d24.tps.banks.chapter.D",
+              "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+              "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+            ],
+            "sessionCount": 0
+          }
+        },
+        {
+          "id": "progress",
+          "step": 10,
+          "ok": true,
+          "message": "刷新后最新进度丢失，保存步 18，续档步 18",
+          "detail": {
+            "before": 18,
+            "after": [
+              0,
+              18
+            ],
+            "resumed": 18
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/chapter-W.json",
+      "durationMs": 3030,
+      "checkerSha256": "70a8b9795604b9e1f56192da5fb7444caf86cee7fbbb697882e42252a1ea1d94",
+      "command": "node GameChecker/cli.cjs replay animwar-m8 --from R5-portable-W-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-chapter-W-loss",
+      "title": "录像核对 · 断渠移动与刷新续档",
+      "version": "W-loss",
+      "kind": "history",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "suite": "capture-chapter",
+      "expected": {
+        "count": 1,
+        "idsSha256": "cb2b4f8f849dc731442ae11f2ed70c34275f723cefb2bfde3922925fe9420bff"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "isolated",
+          "step": 1,
+          "ok": true,
+          "message": "发现旧档或本章以外的存储键",
+          "detail": {
+            "screen": "new",
+            "head": null,
+            "ticks": [
+              null,
+              null
+            ],
+            "tick": null,
+            "x": null,
+            "z": null,
+            "sameRun": false,
+            "localKeys": [],
+            "sessionCount": 0
+          }
+        },
+        {
+          "id": "start",
+          "step": 3,
+          "ok": true,
+          "message": "正常章新档未记录起点",
+          "detail": {
+            "screen": "back",
+            "head": "0",
+            "ticks": [
+              0,
+              null
+            ],
+            "tick": 0,
+            "x": 6.42,
+            "z": 34,
+            "sameRun": true,
+            "localKeys": [
+              "animwar.shuangxi.d24.tps.banks.chapter.D",
+              "animwar.shuangxi.d24.tps.banks.chapter.D.0"
+            ],
+            "sessionCount": 0
+          }
+        },
+        {
+          "id": "move",
+          "step": 7,
+          "ok": true,
+          "message": "按住 W 后未保存实际位移",
+          "detail": {
+            "distance": 0.6720000000000339,
+            "save": {
+              "screen": "back",
+              "head": "1",
+              "ticks": [
+                0,
+                18
+              ],
+              "tick": 18,
+              "x": 6.3195775749777425,
+              "z": 33.335545835626945,
+              "sameRun": true,
+              "localKeys": [
+                "animwar.shuangxi.d24.tps.banks.chapter.D",
+                "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+                "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+              ],
+              "sessionCount": 0
+            }
+          }
+        },
+        {
+          "id": "resume",
+          "step": 10,
+          "ok": true,
+          "message": "未能继续刷新后仍可用的最新存档",
+          "detail": {
+            "screen": "back",
+            "head": "1",
+            "ticks": [
+              0,
+              0
+            ],
+            "tick": 0,
+            "x": 6.42,
+            "z": 34,
+            "sameRun": true,
+            "localKeys": [
+              "animwar.shuangxi.d24.tps.banks.chapter.D",
+              "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+              "animwar.shuangxi.d24.tps.banks.chapter.D.1"
+            ],
+            "sessionCount": 0
+          }
+        },
+        {
+          "id": "progress",
+          "step": 8,
+          "ok": false,
+          "message": "刷新后最新进度丢失，保存步 18，续档步 0",
+          "detail": {
+            "before": 18,
+            "after": [
+              0,
+              null
+            ],
+            "resumed": 0
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/chapter-W-loss.json",
+      "durationMs": 1948,
+      "checkerSha256": "70a8b9795604b9e1f56192da5fb7444caf86cee7fbbb697882e42252a1ea1d94",
+      "command": "node GameChecker/cli.cjs replay animwar-m8 --from R5-portable-W-replay",
+      "exitCode": 0
+    }
+  ],
+  "recordings": [
+    {
+      "group": "chapter",
+      "title": "断渠移动与刷新续档",
+      "version": "W",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "tape": "tapes/chapter-W.json",
+      "notes": "第 8 步原样刷新，继续后再次暂停核对位置。",
+      "frameCount": 10
+    },
+    {
+      "group": "chapter",
+      "title": "断渠移动与刷新续档",
+      "version": "W-loss",
+      "kind": "history",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "tape": "tapes/chapter-W-loss.json",
+      "notes": "第 8 步刷新前移除最新存档槽，保留主键与旧槽。",
+      "frameCount": 10
+    }
+  ],
+  "limitations": [
+    "仅检查正常章起步和刷新续档。存档丢失由测试注入，不能据此判定游戏存在缺陷。",
+    "本次浏览器执行使用无头模式、页内虚拟输入和虚拟指针锁。未验证系统原生锁定。历史证据沿用原测试环境。",
+    "固定步进的图像采样不能用于测定实机帧率。",
+    "未发现 FFmpeg，已保留可逐帧查看的内嵌图像序列。"
+  ],
+  "caption": "仅核对本次重放的输入、所采状态和异常位置。未重跑专项套件。 已逐步匹配 20 帧，未比较像素。",
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 5,
+      "total": 5
+    },
+    "history": {
+      "detected": 1,
+      "total": 5
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 5,
+      "currentTotal": 5,
+      "historicalTriggers": 1,
+      "historicalExpected": 1
+    }
+  },
+  "finishedAt": "2026-12-29T04:11:53.258Z"
+}

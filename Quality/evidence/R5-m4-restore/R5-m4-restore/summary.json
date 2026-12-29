@@ -1,0 +1,5140 @@
+{
+  "schema": 1,
+  "adapter": "animwar-m4-restore",
+  "label": "R5-m4-restore",
+  "createdAt": "2026-12-29T04:07:53.653Z",
+  "name": "M4 复测 · 进度、资源与见闻",
+  "mode": "run",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113",
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar-m4-restore",
+  "replayCommand": "",
+  "driverSha256": "cb2589034e71b0f6b6d551f298d2f90bffb503e3df3126edac24fe74b0b77c3d",
+  "errors": [],
+  "results": [
+    {
+      "id": "pages-w",
+      "version": "W",
+      "suite": "pages",
+      "title": "双页实测 · 原始单页",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "pages/pause",
+          "step": 66,
+          "message": "双页键鼠复验 · 旧页两次暂停后保留较新进度，应继续第 66 步，实际0/3 异常 · 第 66 步 → 第 66 步，双槽 66 / 12",
+          "ok": true,
+          "detail": [
+            {
+              "start": {
+                "head": "0",
+                "ticks": [
+                  12,
+                  null
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "shared": {
+                "head": "1",
+                "ticks": [
+                  12,
+                  12
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "newer": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "older": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+              },
+              "again": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+              },
+              "responses": [
+                "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+                "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+              ]
+            },
+            {
+              "start": {
+                "head": "0",
+                "ticks": [
+                  12,
+                  null
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "shared": {
+                "head": "1",
+                "ticks": [
+                  12,
+                  12
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "newer": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "older": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+              },
+              "again": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+              },
+              "responses": [
+                "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+                "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+              ]
+            },
+            {
+              "start": {
+                "head": "0",
+                "ticks": [
+                  12,
+                  null
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "shared": {
+                "head": "1",
+                "ticks": [
+                  12,
+                  12
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "newer": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+              },
+              "older": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+              },
+              "again": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+              },
+              "responses": [
+                "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+                "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "durationMs": 11215,
+      "evidence": "raw/pages-w.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · pages"
+    },
+    {
+      "id": "reload-w",
+      "version": "W",
+      "suite": "reload",
+      "title": "浏览器刷新、双槽与跨局历史",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "reload/empty-marker",
+          "message": "首次拒写主键，应为 无继续入口，实际 无继续入口",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "无继续入口",
+            "label": "",
+            "row": {
+              "id": "empty-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "after": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "opened": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "reopenTip": "",
+              "label": "",
+              "loaded": null,
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/empty-data",
+          "message": "首次拒写内容，应为 无继续入口，实际 无继续入口",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "无继续入口",
+            "label": "",
+            "row": {
+              "id": "empty-data",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "after": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "opened": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "reopenTip": "",
+              "label": "",
+              "loaded": null,
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/empty-ok",
+          "message": "首次保存成功，应为 A270，实际 A270",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A270",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "empty-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "after": [
+                "0",
+                "A270",
+                null,
+                null
+              ],
+              "opened": [
+                "0",
+                "A270",
+                null,
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/pair-marker",
+          "message": "双槽正常，拒写主键，应为 A180，实际 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "pair-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                },
+                {
+                  "name": "槽0",
+                  "denied": false
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "A180",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/pair-data",
+          "message": "双槽正常，拒写内容，应为 A180，实际 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "pair-data",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "A180",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/missing-marker",
+          "message": "从无主键的槽 1 恢复，拒写主键，应为 A180，实际 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "missing-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                null,
+                null,
+                "A180",
+                null
+              ],
+              "after": [
+                null,
+                null,
+                "A180",
+                null
+              ],
+              "opened": [
+                null,
+                null,
+                "A180",
+                null
+              ],
+              "reopenTip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:42",
+              "loaded": "A180",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/missing-ok",
+          "message": "从无主键的槽 1 恢复，保存成功，应为 A270，实际 A270",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A270",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "missing-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                null,
+                null,
+                "A180",
+                null
+              ],
+              "after": [
+                "0",
+                "A270",
+                "A180",
+                null
+              ],
+              "opened": [
+                "0",
+                "A270",
+                "A180",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/broken-marker",
+          "message": "从坏主槽回退至槽 0，拒写主键，应为 A90，实际 A90",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A90",
+            "label": "继续 · 15:41",
+            "row": {
+              "id": "broken-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽1",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                },
+                {
+                  "name": "槽1",
+                  "denied": false
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "损坏",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "损坏",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "损坏",
+                null
+              ],
+              "reopenTip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": "A90",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/broken-ok",
+          "message": "从坏主槽回退至槽 0，保存成功，应为 A270，实际 A270",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A270",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "broken-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽1",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                "1",
+                "A90",
+                "损坏",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "A270",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "A270",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/backup",
+          "message": "拒写主键后再损坏最新槽，应为 A90，实际 A90",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A90",
+            "label": "继续 · 15:41",
+            "row": {
+              "id": "backup",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                },
+                {
+                  "name": "槽0",
+                  "denied": false
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "损坏",
+                null
+              ],
+              "reopenTip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": "A90",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-denied",
+          "message": "第三局拒写历史，应为 B180 / 历史 A180，实际 B180 / 历史 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "B180 / 历史 A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "history-denied",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "opened": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "B180",
+              "historyLabel": "历史存档 · 15:42",
+              "history": "A180",
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-data",
+          "message": "第三局拒写内容，应为 B180 / 历史 A180，实际 B180 / 历史 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "B180 / 历史 A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "history-data",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": false
+                },
+                {
+                  "name": "槽0",
+                  "denied": true
+                },
+                {
+                  "name": "历史",
+                  "denied": false
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "opened": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "B180",
+              "historyLabel": "历史存档 · 15:42",
+              "history": "A180",
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-marker",
+          "message": "第三局拒写主键，应为 B180 / 历史 A180，实际 B180 / 历史 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "B180 / 历史 A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "history-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": false
+                },
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                },
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "历史",
+                  "denied": false
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "opened": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "B180",
+              "historyLabel": "历史存档 · 15:42",
+              "history": "A180",
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-ok",
+          "message": "第三局保存成功，应为 C270 / 历史 B180，实际 C270 / 历史 B180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "C270 / 历史 B180",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "history-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": false
+                },
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "0",
+                "C270",
+                "B180",
+                "B180"
+              ],
+              "opened": [
+                "0",
+                "C270",
+                "B180",
+                "B180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "C270",
+              "historyLabel": "历史存档 · 15:42",
+              "history": "B180",
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "tabs/serial",
+          "message": "第二页打开最新进度后保存，应从 A360 继续，实际 A360，保留 A270",
+          "step": 360,
+          "ok": true,
+          "detail": {
+            "id": "serial",
+            "events": [
+              {
+                "tick": 360,
+                "tip": "",
+                "before": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "0",
+                  "A360",
+                  "A270",
+                  null
+                ]
+              }
+            ],
+            "opened": [
+              "0",
+              "A360",
+              "A270",
+              null
+            ],
+            "label": "继续 · 15:44",
+            "loaded": "A360"
+          }
+        },
+        {
+          "id": "tabs/stale",
+          "message": "旧页面在第 180 步暂停，应从 A270 继续，实际 A270，保留 A270",
+          "step": 180,
+          "ok": true,
+          "detail": {
+            "id": "stale",
+            "events": [
+              {
+                "tick": 180,
+                "tip": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+                "before": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ]
+              }
+            ],
+            "opened": [
+              "1",
+              "A90",
+              "A270",
+              null
+            ],
+            "label": "继续 · 15:43",
+            "loaded": "A270"
+          }
+        },
+        {
+          "id": "tabs/twice",
+          "message": "旧页面再前进一步并暂停，应从 A270 继续，实际 A270，保留 A270",
+          "step": 181,
+          "ok": true,
+          "detail": {
+            "id": "twice",
+            "events": [
+              {
+                "tick": 180,
+                "tip": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+                "before": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ]
+              },
+              {
+                "tick": 181,
+                "tip": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+                "before": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ]
+              }
+            ],
+            "opened": [
+              "1",
+              "A90",
+              "A270",
+              null
+            ],
+            "label": "继续 · 15:43",
+            "loaded": "A270"
+          }
+        }
+      ],
+      "errors": [],
+      "durationMs": 28346,
+      "evidence": "raw/reload-w.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · reload"
+    },
+    {
+      "id": "integrity-w",
+      "version": "W",
+      "suite": "integrity",
+      "title": "数值、世界与记忆损坏",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "integrity:clean",
+          "ok": true,
+          "step": 180,
+          "message": "合法 · 原地新档，预期 槽 1 · 180 步，实测 槽 1 · 180 步",
+          "detail": {
+            "expected": "槽 1 · 180 步",
+            "notice": "",
+            "observed": {
+              "id": "clean",
+              "path": "",
+              "before": null,
+              "value": null,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "actualStep": 180,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 180,
+                    "value": null
+                  },
+                  {
+                    "step": 180,
+                    "value": null
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:ammo",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 手枪多出一发，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "ammo",
+              "path": "player.ammo",
+              "before": 4,
+              "value": 5,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": 4
+                  },
+                  {
+                    "step": 90,
+                    "value": 4
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:grain",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 仓库多出一袋粮，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "grain",
+              "path": "freight.left",
+              "before": 16,
+              "value": 17,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": 16
+                  },
+                  {
+                    "step": 90,
+                    "value": 16
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:bridge",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 受击前桥面已断，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "bridge",
+              "path": "river.phase",
+              "before": "open",
+              "value": "broken",
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": "open"
+                  },
+                  {
+                    "step": 90,
+                    "value": "open"
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:water",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 水量为负，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "water",
+              "path": "bag.water",
+              "before": 1,
+              "value": -1,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": 1
+                  },
+                  {
+                    "step": 90,
+                    "value": 0
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 0　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:roll",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 未取净纱多出一卷，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "roll",
+              "path": "bag.roll",
+              "before": 1,
+              "value": 2,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": 1
+                  },
+                  {
+                    "step": 90,
+                    "value": 1
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:energy",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 精力超过上限，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "energy",
+              "path": "player.energy",
+              "before": 74.39995999999931,
+              "value": 101,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": 71.23777999999965
+                  },
+                  {
+                    "step": 90,
+                    "value": 71.23777999999965
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              },
+              "next": {
+                "step": 91,
+                "energy": 71.27333066666631
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:bank",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 南岸断渠记为北岸，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "bank",
+              "path": "river.side",
+              "before": "south",
+              "value": "north",
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": "south"
+                  },
+                  {
+                    "step": 90,
+                    "value": "south"
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              },
+              "preview": "没能走出敌后的第一座院子。留意是谁先停下了手里的活，再想想下一步往哪走。"
+            }
+          }
+        },
+        {
+          "id": "integrity:premature",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 提前写入引擎声，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "premature",
+              "path": "story",
+              "before": [],
+              "value": [
+                "隔着河风，听到了引擎声。"
+              ],
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": []
+                  },
+                  {
+                    "step": 90,
+                    "value": []
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:heard",
+          "ok": true,
+          "step": 32760,
+          "message": "合法 · 首次听见引擎声，预期 槽 1 · 32760 步，实测 槽 1 · 32760 步",
+          "detail": {
+            "expected": "槽 1 · 32760 步",
+            "notice": "",
+            "observed": {
+              "id": "heard",
+              "path": "",
+              "before": null,
+              "value": null,
+              "ticks": [
+                32759,
+                32760
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 21:44",
+              "loaded": true,
+              "actualStep": 32760,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 32760,
+                    "value": null
+                  },
+                  {
+                    "step": 32760,
+                    "value": null
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": true,
+                "known": 32760
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:forgotten",
+          "ok": true,
+          "step": 32760,
+          "message": "注入 · 已听见却删除手记，预期 提示恢复 · 槽 0 · 32759 步，实测 槽 0 · 32759 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 32759 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "forgotten",
+              "path": "story",
+              "before": [
+                "隔着河风，听到了引擎声。"
+              ],
+              "value": [],
+              "ticks": [
+                32759,
+                32760
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 21:43",
+              "loaded": true,
+              "actualStep": 32759,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 32759,
+                    "value": []
+                  },
+                  {
+                    "step": 32759,
+                    "value": []
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "durationMs": 1627,
+      "evidence": "raw/integrity-w.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · integrity"
+    },
+    {
+      "id": "witness-w",
+      "version": "W",
+      "suite": "witness",
+      "title": "目击依据与离场顺序",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "witness:none:source",
+          "message": "未见未闻 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 34.4798631210082,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:none:well",
+          "message": "未见未闻 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": false,
+            "turn": false,
+            "heard": false,
+            "story": [
+              "井旁停着一辆缠蓝布的车。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:none:transfer",
+          "message": "未见未闻 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [
+                "井旁停着一辆缠蓝布的车。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:heard:source",
+          "message": "只听发动机 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 4,
+              "z": 25,
+              "view": 0.15865526218640147,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 25.210339104828506,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。"
+              ],
+              "known": {},
+              "events": []
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:heard:well",
+          "message": "只听发动机 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": false,
+            "turn": false,
+            "heard": true,
+            "story": [
+              "院里响起了发动机声。",
+              "井旁停着一辆缠蓝布的车。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:heard:transfer",
+          "message": "只听发动机 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": false,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "井旁停着一辆缠蓝布的车。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:departure:source",
+          "message": "看到发车 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 4,
+              "z": 25,
+              "view": -2.9829373914033916,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 25.210339104828506,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": [
+                {
+                  "tick": 10824,
+                  "time": 1060.2666666666667,
+                  "type": "witness",
+                  "detail": "departure"
+                }
+              ]
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:departure:well",
+          "message": "看到发车 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": true,
+            "turn": false,
+            "heard": true,
+            "story": [
+              "院里响起了发动机声。",
+              "粮车开动了。",
+              "井旁那截蓝布我认得，院里的车到了。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:departure:transfer",
+          "message": "看到发车 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。",
+                "井旁那截蓝布我认得，院里的车到了。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:turn:source",
+          "message": "看到拐弯 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 11052,
+              "x": 24,
+              "z": 26,
+              "view": 3.1334418801094803,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 19.803867936904286,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": true,
+              "heard": false,
+              "story": [
+                "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+              ],
+              "known": {},
+              "events": [
+                {
+                  "tick": 11052,
+                  "time": 1062.8,
+                  "type": "witness",
+                  "detail": "truck"
+                }
+              ]
+            },
+            "yardLoad": {
+              "step": 11052,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": true,
+              "heard": false,
+              "story": [
+                "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:turn:well",
+          "message": "看到拐弯 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": false,
+            "turn": true,
+            "heard": false,
+            "story": [
+              "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+              "井旁那截蓝布我认得，院里的车到了。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:turn:transfer",
+          "message": "看到拐弯 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": false,
+              "turn": true,
+              "heard": false,
+              "story": [
+                "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+                "井旁那截蓝布我认得，院里的车到了。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:back:source",
+          "message": "背向井台 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 34.4798631210082,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:back:well",
+          "message": "背向井台 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 4.505553801613899,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": false,
+            "porter": false,
+            "carried": true,
+            "departure": false,
+            "turn": false,
+            "heard": false,
+            "story": [],
+            "known": {},
+            "events": []
+          }
+        },
+        {
+          "id": "witness:back:transfer",
+          "message": "背向井台 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 4.505553801613899,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": false,
+              "porter": false,
+              "carried": true,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:wall:source",
+          "message": "隔墙看井台 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 4,
+              "z": 25,
+              "view": -2.9829373914033916,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 25.210339104828506,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": [
+                {
+                  "tick": 10824,
+                  "time": 1060.2666666666667,
+                  "type": "witness",
+                  "detail": "departure"
+                }
+              ]
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:wall:well",
+          "message": "隔墙看井台 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -84,
+            "view": 1.2421764005693123,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 32.22436966024316,
+            "blocked": false,
+            "danger": false,
+            "hit": "wall",
+            "visible": false,
+            "porter": false,
+            "carried": true,
+            "departure": true,
+            "turn": false,
+            "heard": true,
+            "story": [
+              "院里响起了发动机声。",
+              "粮车开动了。"
+            ],
+            "known": {},
+            "events": []
+          }
+        },
+        {
+          "id": "witness:wall:transfer",
+          "message": "隔墙看井台 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -84,
+              "view": 1.2421764005693123,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 32.22436966024316,
+              "blocked": false,
+              "danger": false,
+              "hit": "wall",
+              "visible": false,
+              "porter": false,
+              "carried": true,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:roster",
+          "message": "正常章 · 人员上下车顺序与离场不可逆",
+          "step": 36000,
+          "ok": true,
+          "detail": {
+            "frames": 23
+          }
+        },
+        {
+          "id": "witness:passExit",
+          "message": "雁口续运车 · 车与人员同一步离场一次",
+          "step": 18642,
+          "ok": true,
+          "detail": {
+            "log": [
+              {
+                "tick": 18642,
+                "what": "passExit",
+                "vehicle": "pass24",
+                "layer": "land",
+                "x": 103.071,
+                "z": -79,
+                "loaded": 0,
+                "delivered": 12,
+                "destination": "雁口",
+                "driver": "relay24"
+              }
+            ],
+            "edges": true,
+            "mismatch": null
+          }
+        },
+        {
+          "id": "witness:southExit",
+          "message": "南行原车 · 车与人员同一步离场一次",
+          "step": 33318,
+          "ok": true,
+          "detail": {
+            "log": [
+              {
+                "tick": 33318,
+                "what": "southExit",
+                "vehicle": "mill24",
+                "layer": "land",
+                "x": -9.1,
+                "z": 54,
+                "loaded": 0,
+                "delivered": 12,
+                "destination": "南线",
+                "who": [
+                  "driver",
+                  "north24",
+                  "man",
+                  "patient"
+                ]
+              }
+            ],
+            "edges": true,
+            "mismatch": null
+          }
+        },
+        {
+          "id": "witness:restore",
+          "message": "两车离场前后 · 同局恢复不改变状态",
+          "step": 33319,
+          "ok": true,
+          "detail": [
+            {
+              "step": 18641,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 18642,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 18643,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 33317,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 33318,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 33319,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "durationMs": 2523,
+      "evidence": "raw/witness-w.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · witness"
+    },
+    {
+      "id": "pages-tps",
+      "version": "TPS",
+      "suite": "pages",
+      "title": "双页实测 · 原始单页",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "pages/pause",
+          "step": 66,
+          "message": "双页键鼠复验 · 旧页两次暂停后保留较新进度，应继续第 66 步，实际3/3 异常 · 第 24 步 → 第 36 步，双槽 36 / 24",
+          "ok": false,
+          "detail": [
+            {
+              "start": {
+                "head": "0",
+                "ticks": [
+                  12,
+                  null
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "shared": {
+                "head": "1",
+                "ticks": [
+                  12,
+                  12
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "newer": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "older": {
+                "head": "1",
+                "ticks": [
+                  66,
+                  24
+                ],
+                "tick": 24,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "again": {
+                "head": "0",
+                "ticks": [
+                  36,
+                  24
+                ],
+                "tick": 36,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "responses": [
+                "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+                "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a"
+              ]
+            },
+            {
+              "start": {
+                "head": "0",
+                "ticks": [
+                  12,
+                  null
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "shared": {
+                "head": "1",
+                "ticks": [
+                  12,
+                  12
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "newer": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "older": {
+                "head": "1",
+                "ticks": [
+                  66,
+                  24
+                ],
+                "tick": 24,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "again": {
+                "head": "0",
+                "ticks": [
+                  36,
+                  24
+                ],
+                "tick": 36,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "responses": [
+                "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+                "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a"
+              ]
+            },
+            {
+              "start": {
+                "head": "0",
+                "ticks": [
+                  12,
+                  null
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "shared": {
+                "head": "1",
+                "ticks": [
+                  12,
+                  12
+                ],
+                "tick": 12,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "newer": {
+                "head": "0",
+                "ticks": [
+                  66,
+                  12
+                ],
+                "tick": 66,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "older": {
+                "head": "1",
+                "ticks": [
+                  66,
+                  24
+                ],
+                "tick": 24,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "again": {
+                "head": "0",
+                "ticks": [
+                  36,
+                  24
+                ],
+                "tick": 36,
+                "same": true,
+                "pause": true,
+                "notice": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录"
+              },
+              "responses": [
+                "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+                "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "durationMs": 10467,
+      "evidence": "raw/pages-tps.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · pages"
+    },
+    {
+      "id": "reload-tps",
+      "version": "TPS",
+      "suite": "reload",
+      "title": "浏览器刷新、双槽与跨局历史",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "reload/empty-marker",
+          "message": "首次拒写主键，应为 无继续入口，实际 A270",
+          "step": 270,
+          "ok": false,
+          "detail": {
+            "target": "无继续入口",
+            "label": "",
+            "row": {
+              "id": "empty-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "after": [
+                null,
+                "A270",
+                null,
+                null
+              ],
+              "opened": [
+                null,
+                "A270",
+                null,
+                null
+              ],
+              "reopenTip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/empty-data",
+          "message": "首次拒写内容，应为 无继续入口，实际 无继续入口",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "无继续入口",
+            "label": "",
+            "row": {
+              "id": "empty-data",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "after": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "opened": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "reopenTip": "",
+              "label": "",
+              "loaded": null,
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/empty-ok",
+          "message": "首次保存成功，应为 A270，实际 A270",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A270",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "empty-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "after": [
+                "0",
+                "A270",
+                null,
+                null
+              ],
+              "opened": [
+                "0",
+                "A270",
+                null,
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/pair-marker",
+          "message": "双槽正常，拒写主键，应为 A180，实际 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "pair-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "after": [
+                "1",
+                "A270",
+                "A180",
+                null
+              ],
+              "opened": [
+                "1",
+                "A270",
+                "A180",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "A180",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/pair-data",
+          "message": "双槽正常，拒写内容，应为 A180，实际 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "pair-data",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "A180",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/missing-marker",
+          "message": "从无主键的槽 1 恢复，拒写主键，应为 A180，实际 A270",
+          "step": 270,
+          "ok": false,
+          "detail": {
+            "target": "A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "missing-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                null,
+                null,
+                "A180",
+                null
+              ],
+              "after": [
+                null,
+                "A270",
+                "A180",
+                null
+              ],
+              "opened": [
+                null,
+                "A270",
+                "A180",
+                null
+              ],
+              "reopenTip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/missing-ok",
+          "message": "从无主键的槽 1 恢复，保存成功，应为 A270，实际 A270",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A270",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "missing-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                null,
+                null,
+                "A180",
+                null
+              ],
+              "after": [
+                "0",
+                "A270",
+                "A180",
+                null
+              ],
+              "opened": [
+                "0",
+                "A270",
+                "A180",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/broken-marker",
+          "message": "从坏主槽回退至槽 0，拒写主键，应为 A90，实际 A270",
+          "step": 270,
+          "ok": false,
+          "detail": {
+            "target": "A90",
+            "label": "继续 · 15:41",
+            "row": {
+              "id": "broken-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽1",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "损坏",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "A270",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "A270",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/broken-ok",
+          "message": "从坏主槽回退至槽 0，保存成功，应为 A270，实际 A270",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "A270",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "broken-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽1",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                "1",
+                "A90",
+                "损坏",
+                null
+              ],
+              "after": [
+                "1",
+                "A90",
+                "A270",
+                null
+              ],
+              "opened": [
+                "1",
+                "A90",
+                "A270",
+                null
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/backup",
+          "message": "拒写主键后再损坏最新槽，应为 A90，实际 A270",
+          "step": 270,
+          "ok": false,
+          "detail": {
+            "target": "A90",
+            "label": "继续 · 15:41",
+            "row": {
+              "id": "backup",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "A90",
+                "A180",
+                null
+              ],
+              "after": [
+                "1",
+                "A270",
+                "A180",
+                null
+              ],
+              "opened": [
+                "1",
+                "A270",
+                "损坏",
+                null
+              ],
+              "reopenTip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:43",
+              "loaded": "A270",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-denied",
+          "message": "第三局拒写历史，应为 B180 / 历史 A180，实际 B180 / 历史 A180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "B180 / 历史 A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "history-denied",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "opened": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "B180",
+              "historyLabel": "历史存档 · 15:42",
+              "history": "A180",
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-data",
+          "message": "第三局拒写内容，应为 B180 / 历史 A180，实际 B180 / 历史 无",
+          "step": 270,
+          "ok": false,
+          "detail": {
+            "target": "B180 / 历史 A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "history-data",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": false
+                },
+                {
+                  "name": "槽0",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "1",
+                "B90",
+                "B180",
+                "B180"
+              ],
+              "opened": [
+                "1",
+                "B90",
+                "B180",
+                "B180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "B180",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-marker",
+          "message": "第三局拒写主键，应为 B180 / 历史 A180，实际 B180 / 历史 无",
+          "step": 270,
+          "ok": false,
+          "detail": {
+            "target": "B180 / 历史 A180",
+            "label": "继续 · 15:42",
+            "row": {
+              "id": "history-marker",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": false
+                },
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": true
+                }
+              ],
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "1",
+                "C270",
+                "B180",
+                "B180"
+              ],
+              "opened": [
+                "1",
+                "C270",
+                "B180",
+                "B180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:42",
+              "loaded": "B180",
+              "historyLabel": "",
+              "history": null,
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "reload/history-ok",
+          "message": "第三局保存成功，应为 C270 / 历史 B180，实际 C270 / 历史 B180",
+          "step": 270,
+          "ok": true,
+          "detail": {
+            "target": "C270 / 历史 B180",
+            "label": "继续 · 15:43",
+            "row": {
+              "id": "history-ok",
+              "step": 270,
+              "writes": [
+                {
+                  "name": "历史",
+                  "denied": false
+                },
+                {
+                  "name": "槽0",
+                  "denied": false
+                },
+                {
+                  "name": "主键",
+                  "denied": false
+                }
+              ],
+              "tip": "",
+              "before": [
+                "1",
+                "B90",
+                "B180",
+                "A180"
+              ],
+              "after": [
+                "0",
+                "C270",
+                "B180",
+                "B180"
+              ],
+              "opened": [
+                "0",
+                "C270",
+                "B180",
+                "B180"
+              ],
+              "reopenTip": "",
+              "label": "继续 · 15:43",
+              "loaded": "C270",
+              "historyLabel": "历史存档 · 15:42",
+              "history": "B180",
+              "readOnly": true
+            }
+          }
+        },
+        {
+          "id": "tabs/serial",
+          "message": "第二页打开最新进度后保存，应从 A360 继续，实际 A360，保留 A270",
+          "step": 360,
+          "ok": true,
+          "detail": {
+            "id": "serial",
+            "events": [
+              {
+                "tick": 360,
+                "tip": "",
+                "before": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "0",
+                  "A360",
+                  "A270",
+                  null
+                ]
+              }
+            ],
+            "opened": [
+              "0",
+              "A360",
+              "A270",
+              null
+            ],
+            "label": "继续 · 15:44",
+            "loaded": "A360"
+          }
+        },
+        {
+          "id": "tabs/stale",
+          "message": "旧页面在第 180 步暂停，应从 A270 继续，实际 A180，保留 A270",
+          "step": 180,
+          "ok": false,
+          "detail": {
+            "id": "stale",
+            "events": [
+              {
+                "tick": 180,
+                "tip": "",
+                "before": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "0",
+                  "A180",
+                  "A270",
+                  null
+                ]
+              }
+            ],
+            "opened": [
+              "0",
+              "A180",
+              "A270",
+              null
+            ],
+            "label": "继续 · 15:42",
+            "loaded": "A180"
+          }
+        },
+        {
+          "id": "tabs/twice",
+          "message": "旧页面再前进一步并暂停，应从 A270 继续，实际 A181，两槽均无 A270",
+          "step": 181,
+          "ok": false,
+          "detail": {
+            "id": "twice",
+            "events": [
+              {
+                "tick": 180,
+                "tip": "",
+                "before": [
+                  "1",
+                  "A90",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "0",
+                  "A180",
+                  "A270",
+                  null
+                ]
+              },
+              {
+                "tick": 181,
+                "tip": "",
+                "before": [
+                  "0",
+                  "A180",
+                  "A270",
+                  null
+                ],
+                "after": [
+                  "1",
+                  "A180",
+                  "A181",
+                  null
+                ]
+              }
+            ],
+            "opened": [
+              "1",
+              "A180",
+              "A181",
+              null
+            ],
+            "label": "继续 · 15:42",
+            "loaded": "A181"
+          }
+        }
+      ],
+      "errors": [],
+      "durationMs": 28026,
+      "evidence": "raw/reload-tps.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · reload"
+    },
+    {
+      "id": "integrity-tps",
+      "version": "TPS",
+      "suite": "integrity",
+      "title": "数值、世界与记忆损坏",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "integrity:clean",
+          "ok": true,
+          "step": 180,
+          "message": "合法 · 原地新档，预期 槽 1 · 180 步，实测 槽 1 · 180 步",
+          "detail": {
+            "expected": "槽 1 · 180 步",
+            "notice": "",
+            "observed": {
+              "id": "clean",
+              "path": "",
+              "before": null,
+              "value": null,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "actualStep": 180,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 180,
+                    "value": null
+                  },
+                  {
+                    "step": 180,
+                    "value": null
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:ammo",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 手枪多出一发，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "ammo",
+              "path": "player.ammo",
+              "before": 4,
+              "value": 5,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": 4
+                  },
+                  {
+                    "step": 90,
+                    "value": 4
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:grain",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 仓库多出一袋粮，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "grain",
+              "path": "freight.left",
+              "before": 16,
+              "value": 17,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": 16
+                  },
+                  {
+                    "step": 90,
+                    "value": 16
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:bridge",
+          "ok": true,
+          "step": 180,
+          "message": "注入 · 受击前桥面已断，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "bridge",
+              "path": "river.phase",
+              "before": "open",
+              "value": "broken",
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 0,
+              "issue": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "actualStep": 90,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "1",
+                "backupIntact": true,
+                "slots": [
+                  {
+                    "step": 90,
+                    "value": "open"
+                  },
+                  {
+                    "step": 90,
+                    "value": "open"
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:water",
+          "ok": false,
+          "step": 180,
+          "message": "注入 · 水量为负，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 饮用后水 -2，精力 100 · 同一步暂停改写备用槽",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "water",
+              "path": "bag.water",
+              "before": 1,
+              "value": -1,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "actualStep": 180,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 180,
+                    "value": -2
+                  },
+                  {
+                    "step": 180,
+                    "value": -1
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 -2　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:roll",
+          "ok": false,
+          "step": 180,
+          "message": "注入 · 未取净纱多出一卷，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 绷带 2 · 同一步暂停改写备用槽",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "roll",
+              "path": "bag.roll",
+              "before": 1,
+              "value": 2,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "actualStep": 180,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 180,
+                    "value": 2
+                  },
+                  {
+                    "step": 180,
+                    "value": 2
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 2　水 1　",
+                "heard": false,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:energy",
+          "ok": false,
+          "step": 180,
+          "message": "注入 · 精力超过上限，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 精力 101，推进一步后 99.97 · 同一步暂停改写备用槽",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "energy",
+              "path": "player.energy",
+              "before": 74.39995999999931,
+              "value": 101,
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "actualStep": 180,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 180,
+                    "value": 101
+                  },
+                  {
+                    "step": 180,
+                    "value": 101
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 101　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              },
+              "next": {
+                "step": 181,
+                "energy": 99.968044
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:bank",
+          "ok": false,
+          "step": 180,
+          "message": "注入 · 南岸断渠记为北岸，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 死亡页预览称已过河 · 同一步暂停改写备用槽",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "bank",
+              "path": "river.side",
+              "before": "south",
+              "value": "north",
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "actualStep": 180,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 180,
+                    "value": "north"
+                  },
+                  {
+                    "step": 180,
+                    "value": "north"
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": null
+              },
+              "preview": "已经过了河。离开桥头，借北岸的石墙和坡背躲开追兵。"
+            }
+          }
+        },
+        {
+          "id": "integrity:premature",
+          "ok": false,
+          "step": 180,
+          "message": "注入 · 提前写入引擎声，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 手记有引擎声 · 同一步暂停改写备用槽",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 90 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "premature",
+              "path": "story",
+              "before": [],
+              "value": [
+                "隔着河风，听到了引擎声。"
+              ],
+              "ticks": [
+                90,
+                180
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "actualStep": 180,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 180,
+                    "value": [
+                      "隔着河风，听到了引擎声。"
+                    ]
+                  },
+                  {
+                    "step": 180,
+                    "value": [
+                      "隔着河风，听到了引擎声。"
+                    ]
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": true,
+                "known": null
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:heard",
+          "ok": true,
+          "step": 32760,
+          "message": "合法 · 首次听见引擎声，预期 槽 1 · 32760 步，实测 槽 1 · 32760 步",
+          "detail": {
+            "expected": "槽 1 · 32760 步",
+            "notice": "",
+            "observed": {
+              "id": "heard",
+              "path": "",
+              "before": null,
+              "value": null,
+              "ticks": [
+                32759,
+                32760
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 21:44",
+              "loaded": true,
+              "actualStep": 32760,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 32760,
+                    "value": null
+                  },
+                  {
+                    "step": 32760,
+                    "value": null
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": true,
+                "known": 32760
+              }
+            }
+          }
+        },
+        {
+          "id": "integrity:forgotten",
+          "ok": false,
+          "step": 32760,
+          "message": "注入 · 已听见却删除手记，预期 提示恢复 · 槽 0 · 32759 步，实测 槽 1 · 32760 步 · 手记无引擎声 · 同一步暂停改写备用槽",
+          "detail": {
+            "expected": "提示恢复 · 槽 0 · 32759 步",
+            "notice": "最近记录异常，已找到另一份有效记录",
+            "observed": {
+              "id": "forgotten",
+              "path": "story",
+              "before": [
+                "隔着河风，听到了引擎声。"
+              ],
+              "value": [],
+              "ticks": [
+                32759,
+                32760
+              ],
+              "slot": 1,
+              "issue": "",
+              "label": "继续 · 21:44",
+              "loaded": true,
+              "actualStep": 32760,
+              "sameRun": true,
+              "exact": true,
+              "preserved": true,
+              "pause": {
+                "pointer": "0",
+                "backupIntact": false,
+                "slots": [
+                  {
+                    "step": 32760,
+                    "value": []
+                  },
+                  {
+                    "step": 32760,
+                    "value": []
+                  }
+                ],
+                "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+                "heard": false,
+                "known": 32760
+              }
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "durationMs": 1723,
+      "evidence": "raw/integrity-tps.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · integrity"
+    },
+    {
+      "id": "witness-tps",
+      "version": "TPS",
+      "suite": "witness",
+      "title": "目击依据与离场顺序",
+      "kind": "current",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "checkerSha256": "6678745efa74130a5da860ee6b0508f27e72247d9cba7aabbbdc395e7636e1d6",
+      "checks": [
+        {
+          "id": "witness:none:source",
+          "message": "未见未闻 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 34.4798631210082,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:none:well",
+          "message": "未见未闻 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": false,
+            "turn": false,
+            "heard": false,
+            "story": [
+              "井旁停着一辆缠蓝布的车。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:none:transfer",
+          "message": "未见未闻 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [
+                "井旁停着一辆缠蓝布的车。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:heard:source",
+          "message": "只听发动机 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 4,
+              "z": 25,
+              "view": 0.15865526218640147,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 25.210339104828506,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。"
+              ],
+              "known": {},
+              "events": []
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:heard:well",
+          "message": "只听发动机 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": false,
+            "turn": false,
+            "heard": true,
+            "story": [
+              "院里响起了发动机声。",
+              "井旁停着一辆缠蓝布的车。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:heard:transfer",
+          "message": "只听发动机 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": false,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "井旁停着一辆缠蓝布的车。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:departure:source",
+          "message": "看到发车 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 4,
+              "z": 25,
+              "view": -2.9829373914033916,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 25.210339104828506,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": [
+                {
+                  "tick": 10824,
+                  "time": 1060.2666666666667,
+                  "type": "witness",
+                  "detail": "departure"
+                }
+              ]
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:departure:well",
+          "message": "看到发车 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": true,
+            "turn": false,
+            "heard": true,
+            "story": [
+              "院里响起了发动机声。",
+              "粮车开动了。",
+              "井旁那截蓝布我认得，院里的车到了。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:departure:transfer",
+          "message": "看到发车 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。",
+                "井旁那截蓝布我认得，院里的车到了。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:turn:source",
+          "message": "看到拐弯 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 11052,
+              "x": 24,
+              "z": 26,
+              "view": 3.1334418801094803,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 19.803867936904286,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": true,
+              "heard": false,
+              "story": [
+                "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+              ],
+              "known": {},
+              "events": [
+                {
+                  "tick": 11052,
+                  "time": 1062.8,
+                  "type": "witness",
+                  "detail": "truck"
+                }
+              ]
+            },
+            "yardLoad": {
+              "step": 11052,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": true,
+              "heard": false,
+              "story": [
+                "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:turn:well",
+          "message": "看到拐弯 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 1.3639611480241054,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": true,
+            "porter": true,
+            "carried": true,
+            "departure": false,
+            "turn": true,
+            "heard": false,
+            "story": [
+              "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+              "井旁那截蓝布我认得，院里的车到了。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ]
+          }
+        },
+        {
+          "id": "witness:turn:transfer",
+          "message": "看到拐弯 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 1.3639611480241054,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": true,
+              "carried": true,
+              "departure": false,
+              "turn": true,
+              "heard": false,
+              "story": [
+                "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+                "井旁那截蓝布我认得，院里的车到了。",
+                "搬粮的狼兵正把麻袋转到另一辆车上。"
+              ],
+              "known": {
+                "well": 14586,
+                "hand": 14754
+              },
+              "events": [
+                {
+                  "tick": 14754,
+                  "time": 1103.9333333333334,
+                  "type": "witness",
+                  "detail": "hand"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "witness:back:source",
+          "message": "背向井台 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 34.4798631210082,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:back:well",
+          "message": "背向井台 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -80,
+            "view": 4.505553801613899,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 31.164242329952447,
+            "blocked": false,
+            "danger": false,
+            "hit": "truck",
+            "visible": false,
+            "porter": false,
+            "carried": true,
+            "departure": false,
+            "turn": false,
+            "heard": false,
+            "story": [],
+            "known": {},
+            "events": []
+          }
+        },
+        {
+          "id": "witness:back:transfer",
+          "message": "背向井台 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -80,
+              "view": 4.505553801613899,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 31.164242329952447,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": false,
+              "porter": false,
+              "carried": true,
+              "departure": false,
+              "turn": false,
+              "heard": false,
+              "story": [],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:wall:source",
+          "message": "隔墙看井台 · 先前见闻与存档",
+          "step": 14582,
+          "ok": true,
+          "detail": {
+            "yard": {
+              "step": 10824,
+              "x": 4,
+              "z": 25,
+              "view": -2.9829373914033916,
+              "phase": "depart",
+              "truck": "mill24",
+              "distance": 25.210339104828506,
+              "blocked": false,
+              "danger": false,
+              "hit": "truck",
+              "visible": true,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": [
+                {
+                  "tick": 10824,
+                  "time": 1060.2666666666667,
+                  "type": "witness",
+                  "detail": "departure"
+                }
+              ]
+            },
+            "yardLoad": {
+              "step": 10824,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "before": {
+              "step": 14582,
+              "x": 6.42,
+              "z": 34,
+              "view": 3.291592653589793,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 126.2708454077979,
+              "blocked": false,
+              "danger": false,
+              "hit": "bank",
+              "visible": false,
+              "porter": false,
+              "carried": false,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:wall:well",
+          "message": "隔墙看井台 · 井台辨认",
+          "step": 14586,
+          "ok": true,
+          "detail": {
+            "step": 14586,
+            "x": 42,
+            "z": -84,
+            "view": 1.2421764005693123,
+            "phase": "well",
+            "truck": "mill24",
+            "distance": 32.22436966024316,
+            "blocked": false,
+            "danger": false,
+            "hit": "wall",
+            "visible": false,
+            "porter": false,
+            "carried": true,
+            "departure": true,
+            "turn": false,
+            "heard": true,
+            "story": [
+              "院里响起了发动机声。",
+              "粮车开动了。"
+            ],
+            "known": {},
+            "events": []
+          }
+        },
+        {
+          "id": "witness:wall:transfer",
+          "message": "隔墙看井台 · 恢复后只新增可见搬运",
+          "step": 14754,
+          "ok": true,
+          "detail": {
+            "wellLoad": {
+              "step": 14586,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            "transfer": {
+              "step": 14754,
+              "x": 42,
+              "z": -84,
+              "view": 1.2421764005693123,
+              "phase": "well",
+              "truck": "mill24",
+              "distance": 32.22436966024316,
+              "blocked": false,
+              "danger": false,
+              "hit": "wall",
+              "visible": false,
+              "porter": false,
+              "carried": true,
+              "departure": true,
+              "turn": false,
+              "heard": true,
+              "story": [
+                "院里响起了发动机声。",
+                "粮车开动了。"
+              ],
+              "known": {},
+              "events": []
+            }
+          }
+        },
+        {
+          "id": "witness:roster",
+          "message": "正常章 · 人员上下车顺序与离场不可逆",
+          "step": 36000,
+          "ok": true,
+          "detail": {
+            "frames": 23
+          }
+        },
+        {
+          "id": "witness:passExit",
+          "message": "雁口续运车 · 车与人员同一步离场一次",
+          "step": 18642,
+          "ok": true,
+          "detail": {
+            "log": [
+              {
+                "tick": 18642,
+                "what": "passExit",
+                "vehicle": "pass24",
+                "layer": "land",
+                "x": 103.071,
+                "z": -79,
+                "loaded": 0,
+                "delivered": 12,
+                "destination": "雁口",
+                "driver": "relay24"
+              }
+            ],
+            "edges": true,
+            "mismatch": null
+          }
+        },
+        {
+          "id": "witness:southExit",
+          "message": "南行原车 · 车与人员同一步离场一次",
+          "step": 33318,
+          "ok": true,
+          "detail": {
+            "log": [
+              {
+                "tick": 33318,
+                "what": "southExit",
+                "vehicle": "mill24",
+                "layer": "land",
+                "x": -9.1,
+                "z": 54,
+                "loaded": 0,
+                "delivered": 12,
+                "destination": "南线",
+                "who": [
+                  "driver",
+                  "north24",
+                  "man",
+                  "patient"
+                ]
+              }
+            ],
+            "edges": true,
+            "mismatch": null
+          }
+        },
+        {
+          "id": "witness:restore",
+          "message": "两车离场前后 · 同局恢复不改变状态",
+          "step": 33319,
+          "ok": true,
+          "detail": [
+            {
+              "step": 18641,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 18642,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 18643,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 33317,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 33318,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            },
+            {
+              "step": 33319,
+              "saved": true,
+              "sameRun": true,
+              "exact": true
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "durationMs": 2887,
+      "evidence": "raw/witness-tps.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4-restore",
+      "invocation": "M4 · witness"
+    }
+  ],
+  "recordings": [],
+  "limitations": [
+    "同源隔离浏览器，两个页面依序保存。以旧页面未主动回退时不应静默覆盖较新进度为判据。未测不同设备、断电或同时写入。",
+    "拒写采用同步异常。数值、岸别与记忆损坏为单字段注入。六组见闻指定观察位置，离场检查只覆盖无干预路线。",
+    "原始单页双页复验仅控制时钟。其他场景在 QA 入口步进，不更改正式游戏和玩家存档。",
+    "本次浏览器执行使用无头模式、页内虚拟输入和虚拟指针锁。未验证系统原生锁定。历史证据沿用原测试环境。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "W 与 TPS 各 51 项补充检查。检查数含同一现象的不同复现方式，原 M4 的 355 项另计。",
+  "status": "fail",
+  "stats": {
+    "current": {
+      "passed": 87,
+      "total": 102
+    },
+    "history": {
+      "detected": 0,
+      "total": 0
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 87,
+      "currentTotal": 102,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    }
+  },
+  "finishedAt": "2026-12-29T04:09:28.948Z"
+}

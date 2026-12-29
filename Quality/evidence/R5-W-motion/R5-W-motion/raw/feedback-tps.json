@@ -1,0 +1,70 @@
+{
+ "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": 9,
+ "checks": [
+  {
+   "name": "workshop is observation only",
+   "ok": true,
+   "value": "修车棚只能隔窗观察 · 西边柴房的后窗可以翻越"
+  },
+  {
+   "name": "fruit vertex colors",
+   "ok": true,
+   "value": [
+    385
+   ]
+  },
+  {
+   "name": "fruit still collected",
+   "ok": true
+  },
+  {
+   "name": "ADS wall priority",
+   "ok": true,
+   "value": [
+    "",
+    "枪口受阻 · 离墙角太近了"
+   ]
+  },
+  {
+   "name": "normal approach prompt returns",
+   "ok": true,
+   "value": "对准窗洞正中，再靠近一点"
+  },
+  {
+   "name": "real crate blocks",
+   "ok": true,
+   "value": [
+    "「过河，到白石教堂。」……这是最后的口令。",
+    "枪口受阻 · 离果箱太近了"
+   ]
+  },
+  {
+   "name": "no next-shot prediction in cooldown",
+   "ok": true,
+   "value": [
+    "一人倒下了",
+    ""
+   ]
+  },
+  {
+   "name": "next shot clearly distinguished",
+   "ok": true,
+   "value": [
+    "",
+    "枪口受阻 · 离果箱太近了"
+   ]
+  },
+  {
+   "name": "blocked outcome only once",
+   "ok": true,
+   "value": [
+    "枪口受阻 · 离果箱太近了",
+    ""
+   ]
+  }
+ ],
+ "failures": []
+}

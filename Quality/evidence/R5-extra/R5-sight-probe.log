@@ -1,0 +1,11 @@
+30 1954 ford duty 52  false
+31 2149 ford contact 52 前方有人看见你 · 切断视线 false
+32 2202 ford contact 52 前方有人看见你 · 切断视线 false
+33 2316 ford contact 0 前方来袭　·　寻找掩护 false
+[
+  { id: 'covered-at-entry', ok: true },
+  { id: 'sight-below-edge', ok: true },
+  { id: 'shots-below-edge', ok: true },
+  { id: 'camera-occlusion', ok: true },
+  { id: 'outcome', ok: true }
+]

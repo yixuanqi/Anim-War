@@ -1,0 +1,59 @@
+{
+  "stage": "R",
+  "tag": "R5-view",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "job": "m5",
+  "args": [],
+  "started": "2026-12-29T03:42:51.983Z",
+  "bindings": [
+    {
+      "rel": "animwar-m5/soak.cjs",
+      "from": ";window.setupM5=",
+      "to": ";window.readR5=()=>({time:sx.time,clock:timeSX(),fog:scene.fog?.density,sun:sun.intensity,x:sx.player.x,z:sx.player.z,hp:sx.player.hp,heap:performance.memory?.usedJSHeapSize,guards:sx.units.map(u=>[u.id,u.x,u.z,u.mode]),events:sxLog.slice(-5)});window.setupM5="
+    },
+    {
+      "rel": "animwar-m5/soak.cjs",
+      "from": "let last=first;",
+      "to": "let last=first;\n    const before=window.readR5(), moving=name==='bed' && seconds===1200;\n    let down=false,up=false;"
+    },
+    {
+      "rel": "animwar-m5/soak.cjs",
+      "from": "last=window.recordScene();",
+      "to": "last=window.recordScene();\n      if(moving&&!down&&now-from>=650){down=true;await window.r5Walk(true)}\n      if(moving&&!up&&now-from>=2850){up=true;await window.r5Walk(false)}"
+    },
+    {
+      "rel": "animwar-m5/soak.cjs",
+      "from": "window.m5Row({name,first,last,frames,",
+      "to": "if(down&&!up)await window.r5Walk(false);\n    window.m5Row({name,before,after:window.readR5(),moving,first,last,frames,"
+    },
+    {
+      "rel": "animwar-m5/soak.cjs",
+      "from": "await page.exposeFunction('m5Row',row=>{",
+      "to": "const persist=(name,r)=>fs.appendFileSync(path.join(\"E:\\\\0qyx\\\\dev\\\\0Idea\\\\0Game\\\\AnimWar\\\\Quality\\\\evidence\\\\R5-view\",name),JSON.stringify(r)+'\\n');\n    page.on('crash',()=>{data.errors.push('crash');persist('events.jsonl',{crash:true,time:Date.now()})});\n    page.on('pageerror',e=>persist('events.jsonl',{error:e.message,time:Date.now()}));\n    await page.exposeFunction('r5Walk',async down=>{\n       await page.keyboard[down?'down':'up']('KeyW');\n       persist('keys.jsonl',{time:Date.now(),key:'KeyW',down});\n    });\n    await page.exposeFunction('m5Row',row=>{"
+    },
+    {
+      "rel": "animwar-m5/soak.cjs",
+      "from": "data.rows.push(row);",
+      "to": "data.rows.push(row);fs.appendFileSync(\"E:\\\\0qyx\\\\dev\\\\0Idea\\\\0Game\\\\AnimWar\\\\Quality\\\\evidence\\\\R5-view\\\\segments.jsonl\",JSON.stringify(row)+'\\n');"
+    },
+    {
+      "rel": "animwar-m3/probe.cjs",
+      "from": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "to": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+    },
+    {
+      "rel": "animwar-m8/index.cjs",
+      "from": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "to": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+    }
+  ],
+  "codes": [
+    {
+      "name": "run",
+      "code": 1,
+      "seconds": 1391.953
+    }
+  ],
+  "ended": "2026-12-29T04:06:04.060Z"
+}

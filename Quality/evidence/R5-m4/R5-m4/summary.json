@@ -1,0 +1,6422 @@
+{
+  "schema": 1,
+  "adapter": "animwar-m4",
+  "label": "R5-m4",
+  "createdAt": "2026-12-29T04:09:38.244Z",
+  "name": "世界、剧情与存档 · W",
+  "mode": "run",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113",
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar-m4",
+  "replayCommand": "",
+  "driverSha256": "e4068da1aecb7a55927387cd867c6dd261f96631919ba74c40863543be2f3cd6",
+  "errors": [],
+  "results": [
+    {
+      "id": "bridge-c",
+      "title": "西桥 A06、A07 旧版复现",
+      "suite": "bridge",
+      "version": "C",
+      "sha256": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+      "kind": "history",
+      "checks": [
+        {
+          "id": "chapter still open",
+          "ok": false,
+          "detail": {
+            "tick": 19020,
+            "phase": "open",
+            "north": "help",
+            "ammo": 4,
+            "hp": 52
+          }
+        },
+        {
+          "id": "fall over occupied ford",
+          "ok": false,
+          "detail": {
+            "tick": 90,
+            "phase": "broken",
+            "solid": false
+          }
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "evidence": "raw/bridge-c.json",
+      "checkerSha256": "97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe",
+      "dependencies": {
+        "qa/d-red.cjs": "97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe",
+        "qa/probe.cjs": "297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"
+      },
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "expected": {
+        "count": 2,
+        "idsSha256": "0ec8356a4ba3c83bd3620eb7f8c13bf161a9dcf8897eccf5019b3c23d6e59a29"
+      },
+      "durationMs": 2815,
+      "invocation": "node qa/d-red.cjs --c"
+    },
+    {
+      "id": "bridge-w",
+      "title": "西桥时序与占用保护",
+      "suite": "bridge",
+      "version": "W",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "kind": "current",
+      "checks": [
+        {
+          "id": "chapter still open",
+          "ok": true,
+          "detail": {
+            "tick": 19020,
+            "phase": "broken",
+            "hit": 18900,
+            "closed": 18900,
+            "north": "help",
+            "ammo": 4,
+            "hp": 52
+          }
+        },
+        {
+          "id": "fall over occupied ford",
+          "ok": true,
+          "detail": {
+            "tick": 18990,
+            "phase": "warning",
+            "solid": true
+          }
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "evidence": "raw/bridge-w.json",
+      "checkerSha256": "97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe",
+      "dependencies": {
+        "qa/d-red.cjs": "97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe",
+        "qa/probe.cjs": "297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"
+      },
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "durationMs": 2870,
+      "invocation": "node qa/d-red.cjs"
+    },
+    {
+      "id": "steps-w",
+      "title": "正常章节存档与双向离桥",
+      "suite": "steps",
+      "version": "W",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "kind": "current",
+      "checks": [
+        {
+          "id": "save fight",
+          "ok": true,
+          "detail": {
+            "tick": 15240,
+            "x": -43.67067318742554,
+            "z": -31.178574967132615,
+            "hp": 52,
+            "layer": "land",
+            "phase": "open",
+            "wait": 0,
+            "hold": false,
+            "tip": "停止等候 · 18:29",
+            "job": "到侧门传话",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save approach",
+          "ok": true,
+          "detail": {
+            "tick": 18350,
+            "x": -43.67067318742554,
+            "z": -31.178574967132615,
+            "hp": 52,
+            "layer": "land",
+            "phase": "open",
+            "wait": 0,
+            "hold": false,
+            "tip": "停止等候 · 19:03",
+            "job": "开窗望桥面",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save bank",
+          "ok": true,
+          "detail": {
+            "tick": 18540,
+            "x": -43.67067318742554,
+            "z": -31.178574967132615,
+            "hp": 52,
+            "layer": "land",
+            "phase": "open",
+            "wait": 0,
+            "hold": false,
+            "tip": "停止等候 · 19:06",
+            "job": "察看柳滩",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save gap",
+          "ok": true,
+          "detail": {
+            "tick": 18910,
+            "x": -43.67067318742554,
+            "z": -31.178574967132615,
+            "hp": 52,
+            "layer": "land",
+            "phase": "broken",
+            "wait": 0,
+            "hold": false,
+            "tip": "木梁掉进水里了。沿布桩能下水，想保干得绕东桥。",
+            "job": "到侧门传话",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save view",
+          "ok": true,
+          "detail": {
+            "tick": 18600,
+            "x": -55.17859788380761,
+            "z": -28.34507444968057,
+            "hp": 52,
+            "layer": "land",
+            "phase": "open",
+            "wait": 0,
+            "hold": false,
+            "tip": "回到 19:03",
+            "job": "离窗传话",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save wide",
+          "ok": true,
+          "detail": {
+            "tick": 18609,
+            "x": -55.17859788380761,
+            "z": -28.34507444968057,
+            "hp": 52,
+            "layer": "land",
+            "phase": "open",
+            "wait": 0,
+            "hold": false,
+            "tip": "回到 19:03",
+            "job": "离窗传话",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save on",
+          "ok": true,
+          "detail": {
+            "tick": 18650,
+            "x": -43.71882370389981,
+            "z": -42.37847146342977,
+            "hp": 52,
+            "layer": "timber",
+            "phase": "open",
+            "wait": 0,
+            "hold": false,
+            "tip": "回到 19:03",
+            "job": "离窗传话",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save warn",
+          "ok": true,
+          "detail": {
+            "tick": 18720,
+            "x": -43.71882370389981,
+            "z": -42.37847146342977,
+            "hp": 52,
+            "layer": "timber",
+            "phase": "warning",
+            "wait": 0,
+            "hold": false,
+            "tip": "桥板在裂！沿桥走到岸上，或原路退回",
+            "job": "到侧门传话",
+            "side": "south"
+          }
+        },
+        {
+          "id": "save hold",
+          "ok": true,
+          "detail": {
+            "tick": 18915,
+            "x": -43.71882370389981,
+            "z": -42.37847146342977,
+            "hp": 52,
+            "layer": "timber",
+            "phase": "warning",
+            "wait": 0,
+            "hold": false,
+            "tip": "桥板在裂！沿桥走到岸上，或原路退回",
+            "job": "到侧门传话",
+            "side": "south"
+          }
+        },
+        {
+          "id": "exit KeyS",
+          "ok": true,
+          "detail": {
+            "tick": 19398,
+            "x": -43.64178287754098,
+            "z": -24.458637069354317,
+            "hp": 52,
+            "layer": "land",
+            "phase": "broken",
+            "wait": 0,
+            "hold": false,
+            "tip": "木梁掉进水里了。沿布桩能下水，想保干得绕东桥。",
+            "job": "察看柳滩",
+            "side": "south"
+          }
+        },
+        {
+          "id": "exit KeyW",
+          "ok": true,
+          "detail": {
+            "tick": 19398,
+            "x": -43.79586453025863,
+            "z": -60.29830585750522,
+            "hp": 52,
+            "layer": "land",
+            "phase": "broken",
+            "wait": 0,
+            "hold": false,
+            "tip": "身后木梁落水。已经到了北岸，教堂在坡上。",
+            "job": "察看柳滩",
+            "side": "north"
+          }
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "evidence": "raw/steps-w.json",
+      "checkerSha256": "054f9753dbcd92716fb33534a34cd2d7d3e06cb71566a45c48bb8c70bdda92a8",
+      "dependencies": {
+        "qa/d-steps.cjs": "054f9753dbcd92716fb33534a34cd2d7d3e06cb71566a45c48bb8c70bdda92a8",
+        "qa/probe.cjs": "297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"
+      },
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "durationMs": 3567,
+      "invocation": "node qa/d-steps.cjs"
+    },
+    {
+      "id": "guard-w",
+      "title": "合法存档与损坏状态拒绝",
+      "suite": "guard",
+      "version": "W",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "kind": "current",
+      "checks": [
+        {
+          "id": "slot fight",
+          "ok": true
+        },
+        {
+          "id": "slot approach",
+          "ok": true
+        },
+        {
+          "id": "slot bank",
+          "ok": true
+        },
+        {
+          "id": "slot gap",
+          "ok": true
+        },
+        {
+          "id": "slot view",
+          "ok": true
+        },
+        {
+          "id": "slot wide",
+          "ok": true
+        },
+        {
+          "id": "slot on",
+          "ok": true
+        },
+        {
+          "id": "slot warn",
+          "ok": true
+        },
+        {
+          "id": "slot hold",
+          "ok": true
+        },
+        {
+          "id": "reject future warning",
+          "ok": true
+        },
+        {
+          "id": "reject retroactive warning",
+          "ok": true
+        },
+        {
+          "id": "reject unmarked hit",
+          "ok": true
+        },
+        {
+          "id": "reject shot before battle",
+          "ok": true
+        },
+        {
+          "id": "reject early fall",
+          "ok": true
+        },
+        {
+          "id": "reject future fall",
+          "ok": true
+        },
+        {
+          "id": "reject lost closure",
+          "ok": true
+        },
+        {
+          "id": "reject replayed fight",
+          "ok": true
+        },
+        {
+          "id": "reject wrong shutter",
+          "ok": true
+        },
+        {
+          "id": "reject old state",
+          "ok": true
+        },
+        {
+          "id": "under span wakes -1",
+          "ok": true,
+          "detail": "头顶在掉木屑！沿浅水离开桥底"
+        },
+        {
+          "id": "hold while wet -1",
+          "ok": true
+        },
+        {
+          "id": "ford escape -1",
+          "ok": true,
+          "detail": {
+            "z": -51.37600000000026,
+            "hp": 52
+          }
+        },
+        {
+          "id": "no ford entry until safe -1",
+          "ok": true,
+          "detail": -41.679200000000016
+        },
+        {
+          "id": "accessible after -1",
+          "ok": true,
+          "detail": -43.983200000000046
+        },
+        {
+          "id": "under span wakes 1",
+          "ok": true,
+          "detail": "头顶在掉木屑！沿浅水离开桥底"
+        },
+        {
+          "id": "hold while wet 1",
+          "ok": true
+        },
+        {
+          "id": "ford escape 1",
+          "ok": true,
+          "detail": {
+            "z": -40.62399999999974,
+            "hp": 52
+          }
+        },
+        {
+          "id": "no ford entry until safe 1",
+          "ok": true,
+          "detail": -50.320799999999984
+        },
+        {
+          "id": "accessible after 1",
+          "ok": true,
+          "detail": -48.016799999999954
+        },
+        {
+          "id": "occupant watcher",
+          "ok": true
+        },
+        {
+          "id": "clear watcher",
+          "ok": true
+        },
+        {
+          "id": "occupant ford",
+          "ok": true
+        },
+        {
+          "id": "clear ford",
+          "ok": true
+        },
+        {
+          "id": "occupant head",
+          "ok": true
+        },
+        {
+          "id": "clear head",
+          "ok": true
+        },
+        {
+          "id": "occupant bearer-1",
+          "ok": true
+        },
+        {
+          "id": "clear bearer-1",
+          "ok": true
+        },
+        {
+          "id": "occupant bearer-2",
+          "ok": true
+        },
+        {
+          "id": "clear bearer-2",
+          "ok": true
+        },
+        {
+          "id": "house missing sentry",
+          "ok": true
+        },
+        {
+          "id": "house remote",
+          "ok": true
+        },
+        {
+          "id": "house no repeat",
+          "ok": true
+        },
+        {
+          "id": "north missing sentry",
+          "ok": true
+        },
+        {
+          "id": "north remote",
+          "ok": true
+        },
+        {
+          "id": "north no repeat",
+          "ok": true
+        },
+        {
+          "id": "south missing sentry",
+          "ok": true
+        },
+        {
+          "id": "south remote",
+          "ok": true
+        },
+        {
+          "id": "south no repeat",
+          "ok": true
+        },
+        {
+          "id": "nearby wake not accelerated",
+          "ok": true
+        },
+        {
+          "id": "hit and transfer",
+          "ok": true,
+          "detail": {
+            "shut": 15582,
+            "north": "help"
+          }
+        },
+        {
+          "id": "old sentinels",
+          "ok": true,
+          "detail": 40
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "evidence": "raw/guard-w.json",
+      "checkerSha256": "1c73053bda1d06f0bcf41feeff4b078299840f5146b387d10daaae2d601af584",
+      "dependencies": {
+        "qa/d-guard.cjs": "1c73053bda1d06f0bcf41feeff4b078299840f5146b387d10daaae2d601af584",
+        "qa/probe.cjs": "297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"
+      },
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "durationMs": 2816,
+      "invocation": "node qa/d-guard.cjs"
+    },
+    {
+      "id": "continuity-w",
+      "title": "重开、续档与剧情连续性",
+      "suite": "continuity",
+      "version": "W",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "kind": "current",
+      "checks": [
+        {
+          "id": "ten restarts",
+          "ok": true,
+          "detail": [
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ],
+            [
+              60,
+              403,
+              22,
+              12,
+              101,
+              551,
+              61
+            ]
+          ]
+        },
+        {
+          "id": "crest optical lines to both standards and spire",
+          "ok": true,
+          "detail": [
+            {
+              "x": -55,
+              "z": -11,
+              "occlusion": [
+                "post",
+                "post",
+                ""
+              ]
+            },
+            {
+              "x": -52,
+              "z": -11,
+              "occlusion": [
+                "board",
+                "post",
+                ""
+              ]
+            },
+            {
+              "x": -58,
+              "z": -8,
+              "occlusion": [
+                "post",
+                "post",
+                ""
+              ]
+            },
+            {
+              "x": -56,
+              "z": -13,
+              "occlusion": [
+                "post",
+                "post",
+                ""
+              ]
+            },
+            {
+              "x": -50,
+              "z": -14,
+              "occlusion": [
+                "post",
+                "post",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "id": "no offer without identity",
+          "ok": true,
+          "detail": null
+        },
+        {
+          "id": "real offer",
+          "ok": true,
+          "detail": null
+        },
+        {
+          "id": "give once",
+          "ok": true,
+          "detail": null
+        },
+        {
+          "id": "saw cup",
+          "ok": true,
+          "detail": null
+        },
+        {
+          "id": "memory belongs to witness",
+          "ok": true,
+          "detail": "水壶碰在腰上。我又想起那个喂水的狼兵。"
+        },
+        {
+          "id": "no memory for bypass",
+          "ok": true,
+          "detail": null
+        },
+        {
+          "id": "1200 simulation seconds",
+          "ok": true,
+          "detail": [
+            [
+              3600,
+              405,
+              22,
+              12,
+              101,
+              551,
+              50,
+              52,
+              980
+            ],
+            [
+              7200,
+              406,
+              22,
+              12,
+              101,
+              551,
+              49,
+              52,
+              1020
+            ],
+            [
+              10800,
+              408,
+              22,
+              12,
+              101,
+              551,
+              49,
+              52,
+              1060
+            ],
+            [
+              14400,
+              408,
+              22,
+              12,
+              101,
+              551,
+              49,
+              52,
+              1100
+            ],
+            [
+              18000,
+              409,
+              22,
+              12,
+              102,
+              551,
+              49,
+              52,
+              1140
+            ],
+            [
+              21600,
+              410,
+              22,
+              12,
+              102,
+              551,
+              30,
+              52,
+              1180
+            ],
+            [
+              25200,
+              410,
+              22,
+              12,
+              102,
+              551,
+              30,
+              52,
+              1220
+            ],
+            [
+              28800,
+              410,
+              22,
+              12,
+              102,
+              551,
+              30,
+              52,
+              1260
+            ],
+            [
+              32400,
+              414,
+              22,
+              12,
+              102,
+              551,
+              30,
+              52,
+              1300
+            ],
+            [
+              36000,
+              414,
+              22,
+              12,
+              102,
+              551,
+              22,
+              52,
+              1340
+            ]
+          ]
+        },
+        {
+          "id": "late save",
+          "ok": true,
+          "detail": null
+        },
+        {
+          "id": "corrupt newest recovers same run",
+          "ok": true,
+          "detail": 35640
+        },
+        {
+          "id": "both corrupt never wipe originals",
+          "ok": true,
+          "detail": null
+        },
+        {
+          "id": "after midnight record",
+          "ok": true,
+          "detail": {
+            "at": "00:12",
+            "tick": 46100
+          }
+        },
+        {
+          "id": "resume after midnight",
+          "ok": true,
+          "detail": null
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "evidence": "raw/continuity-w.json",
+      "checkerSha256": "d720ca5ab2745518cde5100094f1734dac2ba20d39a55d542308a354c1d883dd",
+      "dependencies": {
+        "qa/continuity.cjs": "d720ca5ab2745518cde5100094f1734dac2ba20d39a55d542308a354c1d883dd",
+        "qa/probe.cjs": "297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"
+      },
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "durationMs": 4277,
+      "invocation": "node qa/continuity.cjs"
+    },
+    {
+      "id": "transport24-w",
+      "title": "运输、交接、等待与跨日一致性",
+      "suite": "transport24",
+      "version": "W",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "kind": "current",
+      "checks": [
+        {
+          "id": "normal walk",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 96,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "normal wait",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 96,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "normal split",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 96,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "normal resume",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 96,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "delayed walk",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 97,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "delayed wait",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 97,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "delayed split",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 97,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "delayed resume",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 97,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "gone",
+            "delivered": 12
+          }
+        },
+        {
+          "id": "noDriver walk",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 80,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "parked",
+            "delivered": 0
+          }
+        },
+        {
+          "id": "noDriver wait",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 80,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "parked",
+            "delivered": 0
+          }
+        },
+        {
+          "id": "noDriver split",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 80,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "parked",
+            "delivered": 0
+          }
+        },
+        {
+          "id": "noDriver resume",
+          "ok": true,
+          "detail": {
+            "tick": 36000,
+            "points": 80,
+            "unequal": 0,
+            "maxDist": 0,
+            "phase": "parked",
+            "delivered": 0
+          }
+        },
+        {
+          "id": "no receiver, no exchange",
+          "ok": true
+        },
+        {
+          "id": "receiver resumes and signs once",
+          "ok": true
+        },
+        {
+          "id": "porter absent",
+          "ok": true
+        },
+        {
+          "id": "bag put down at carrier",
+          "ok": true,
+          "detail": {
+            "id": 12,
+            "by": "ground",
+            "x": 68.32,
+            "z": -73.6
+          }
+        },
+        {
+          "id": "resume at ground",
+          "ok": true
+        },
+        {
+          "id": "no extra sack after alarm",
+          "ok": true
+        },
+        {
+          "id": "receiver interrupted",
+          "ok": true
+        },
+        {
+          "id": "receiver back after alarm",
+          "ok": true
+        },
+        {
+          "id": "relief actually checks",
+          "ok": true
+        },
+        {
+          "id": "broken on deck",
+          "ok": true
+        },
+        {
+          "id": "repair and finish bridge",
+          "ok": true
+        },
+        {
+          "id": "player stops bridge crossing",
+          "ok": true,
+          "detail": [
+            -32.035266666666644,
+            -32.035266666666644
+          ]
+        },
+        {
+          "id": "clears when player moves",
+          "ok": true
+        },
+        {
+          "id": "prior evacuation never respawns",
+          "ok": true
+        },
+        {
+          "id": "missing second bearer",
+          "ok": true
+        },
+        {
+          "id": "bed interrupted",
+          "ok": true,
+          "detail": {
+            "distance": 0,
+            "patient": 0,
+            "phase": "returnDown",
+            "threat": true,
+            "legal": true
+          }
+        },
+        {
+          "id": "bed safe resumption",
+          "ok": true
+        },
+        {
+          "id": "bed restored",
+          "ok": true
+        },
+        {
+          "id": "slide interrupted",
+          "ok": true,
+          "detail": {
+            "distance": 0,
+            "patient": 0,
+            "phase": "returnDown",
+            "threat": false,
+            "legal": true
+          }
+        },
+        {
+          "id": "slide restored",
+          "ok": true
+        },
+        {
+          "id": "midnight",
+          "ok": true,
+          "detail": {
+            "at": "00:10",
+            "tick": 45900
+          }
+        },
+        {
+          "id": "second night",
+          "ok": true,
+          "detail": {
+            "at": "21:20",
+            "tick": 160200
+          }
+        },
+        {
+          "id": "reject duplicate receipt",
+          "ok": true
+        },
+        {
+          "id": "reject wrong layer",
+          "ok": true
+        },
+        {
+          "id": "reject second owner",
+          "ok": true
+        },
+        {
+          "id": "reject lost pack",
+          "ok": true
+        },
+        {
+          "id": "reject repeated bag",
+          "ok": true
+        },
+        {
+          "id": "reject wrong passenger",
+          "ok": true
+        },
+        {
+          "id": "reject wrong vehicle",
+          "ok": true
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "evidence": "raw/transport24-w.json",
+      "checkerSha256": "7c854a499a9c9d1f724667f49a50b74aab3caadda388fc31fbf026c851af6cbc",
+      "dependencies": {
+        "qa/transport24.cjs": "7c854a499a9c9d1f724667f49a50b74aab3caadda388fc31fbf026c851af6cbc",
+        "qa/probe.cjs": "297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"
+      },
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "durationMs": 90376,
+      "invocation": "node qa/transport24.cjs"
+    },
+    {
+      "id": "routes-w",
+      "title": "F04 原输入与六条剧情分支",
+      "suite": "routes",
+      "version": "W",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "kind": "current",
+      "checks": [
+        {
+          "id": "F04 prefix",
+          "ok": true,
+          "detail": {
+            "samples": 33
+          }
+        },
+        {
+          "id": "early",
+          "ok": true,
+          "detail": {
+            "changed": [],
+            "end": {
+              "tick": 20826,
+              "time": "19:31",
+              "x": -43.3,
+              "z": -64.84,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 6.25,
+              "stance": 2,
+              "hp": 52,
+              "ammo": 4,
+              "energy": 87.42,
+              "wet": false,
+              "cold": 0.22,
+              "bleed": 0,
+              "page": "",
+              "hold": false,
+              "finish": 2730,
+              "truck": [
+                "well",
+                72.5,
+                -73.6,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            },
+            "expectedEnd": {
+              "tick": 20826,
+              "time": "19:31",
+              "x": -43.3,
+              "z": -64.84,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 6.25,
+              "stance": 2,
+              "hp": 52,
+              "ammo": 4,
+              "energy": 87.42,
+              "wet": false,
+              "cold": 0.22,
+              "bleed": 0,
+              "page": "",
+              "hold": false,
+              "finish": 2730,
+              "truck": [
+                "well",
+                72.5,
+                -73.6,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            }
+          }
+        },
+        {
+          "id": "replan",
+          "ok": true,
+          "detail": {
+            "changed": [],
+            "end": {
+              "tick": 30231,
+              "time": "21:15",
+              "x": 1.91,
+              "z": -73.9,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": -3.86,
+              "stance": 0,
+              "hp": 16.5,
+              "ammo": 4,
+              "energy": 42.83,
+              "wet": true,
+              "cold": 0.85,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 30231,
+              "truck": [
+                "return",
+                67,
+                -40.85,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            },
+            "expectedEnd": {
+              "tick": 30231,
+              "time": "21:15",
+              "x": 1.91,
+              "z": -73.9,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": -3.86,
+              "stance": 0,
+              "hp": 16.5,
+              "ammo": 4,
+              "energy": 42.83,
+              "wet": true,
+              "cold": 0.85,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 30231,
+              "truck": [
+                "return",
+                67,
+                -40.85,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            }
+          }
+        },
+        {
+          "id": "ford",
+          "ok": true,
+          "detail": {
+            "changed": [],
+            "end": {
+              "tick": 29348,
+              "time": "21:06",
+              "x": 1.94,
+              "z": -73.94,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 2.41,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 46.97,
+              "wet": true,
+              "cold": 0.87,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 29348,
+              "truck": [
+                "return",
+                81.87,
+                -81.4,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            },
+            "expectedEnd": {
+              "tick": 29348,
+              "time": "21:06",
+              "x": 1.94,
+              "z": -73.94,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 2.41,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 46.97,
+              "wet": true,
+              "cold": 0.87,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 29348,
+              "truck": [
+                "return",
+                81.87,
+                -81.4,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            }
+          }
+        },
+        {
+          "id": "wetEast",
+          "ok": true,
+          "detail": {
+            "changed": [],
+            "end": {
+              "tick": 31458,
+              "time": "21:29",
+              "x": 2.1,
+              "z": -73.93,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 10.36,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 67.24,
+              "wet": false,
+              "cold": 0.43,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 31458,
+              "truck": [
+                "return",
+                15.41,
+                6.32,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            },
+            "expectedEnd": {
+              "tick": 31458,
+              "time": "21:29",
+              "x": 2.1,
+              "z": -73.93,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 10.36,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 67.24,
+              "wet": false,
+              "cold": 0.43,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 31458,
+              "truck": [
+                "return",
+                15.41,
+                6.32,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            }
+          }
+        },
+        {
+          "id": "wetFord",
+          "ok": true,
+          "detail": {
+            "changed": [],
+            "end": {
+              "tick": 29347,
+              "time": "21:06",
+              "x": 1.94,
+              "z": -73.94,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 8.7,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 43.97,
+              "wet": true,
+              "cold": 0.87,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 29347,
+              "truck": [
+                "return",
+                81.91,
+                -81.36,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            },
+            "expectedEnd": {
+              "tick": 29347,
+              "time": "21:06",
+              "x": 1.94,
+              "z": -73.94,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 8.7,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 43.97,
+              "wet": true,
+              "cold": 0.87,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 29347,
+              "truck": [
+                "return",
+                81.91,
+                -81.36,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            }
+          }
+        },
+        {
+          "id": "east",
+          "ok": true,
+          "detail": {
+            "changed": [],
+            "end": {
+              "tick": 31455,
+              "time": "21:29",
+              "x": 2.1,
+              "z": -73.93,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 4.08,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 88.48,
+              "wet": false,
+              "cold": 0.22,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 31455,
+              "truck": [
+                "return",
+                15.56,
+                6.32,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            },
+            "expectedEnd": {
+              "tick": 31455,
+              "time": "21:29",
+              "x": 2.1,
+              "z": -73.93,
+              "layer": "land",
+              "side": "north",
+              "phase": "broken",
+              "view": 4.08,
+              "stance": 0,
+              "hp": 39.9,
+              "ammo": 4,
+              "energy": 88.48,
+              "wet": false,
+              "cold": 0.22,
+              "bleed": 0,
+              "page": "pause",
+              "hold": false,
+              "finish": 31455,
+              "truck": [
+                "return",
+                15.56,
+                6.32,
+                ""
+              ],
+              "edge": "",
+              "tip": "",
+              "stall": false
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "evidence": "raw/routes-w.json",
+      "checkerSha256": "c998a7c2e655075173dd6c2bb53b55e3fa06ed22991233821f037e39e51c7d5e",
+      "dependencies": {
+        "qa/d-routes.cjs": "c998a7c2e655075173dd6c2bb53b55e3fa06ed22991233821f037e39e51c7d5e"
+      },
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "referenceSha256": "b756e1d73df9810107c95bf56a1f09dcda1c3d94c901c6ee4d549c797a2c3e0b",
+      "durationMs": 22673,
+      "invocation": "node qa/d-routes.cjs m4 D"
+    },
+    {
+      "id": "m4-world",
+      "kind": "current",
+      "suite": "world",
+      "version": "W",
+      "title": "断桥时序、占位与逐步差异",
+      "checks": [
+        {
+          "id": "world-deck-walk-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-deck-walk-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-deck-walk-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 原速 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-walk-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥上 · 原速 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-walk-once",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 原速 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19194,
+              "type": "bridgeClosed",
+              "detail": 19194
+            }
+          ]
+        },
+        {
+          "id": "world-deck-walk-release",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 原速 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19193,
+            "closed": 19194,
+            "expectedClose": 19194
+          }
+        },
+        {
+          "id": "world-deck-walk-edges",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 原速 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19192,
+            19193,
+            19194,
+            19195
+          ]
+        },
+        {
+          "id": "world-deck-walk-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-deck-wait-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-deck-wait-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-deck-wait-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 整段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-wait-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥上 · 整段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-wait-once",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 整段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19194,
+              "type": "bridgeClosed",
+              "detail": 19194
+            }
+          ]
+        },
+        {
+          "id": "world-deck-wait-release",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 整段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19193,
+            "closed": 19194,
+            "expectedClose": 19194
+          }
+        },
+        {
+          "id": "world-deck-wait-edges",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 整段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19192,
+            19193,
+            19194,
+            19195
+          ]
+        },
+        {
+          "id": "world-deck-wait-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 60,
+            "expectedWait": 60,
+            "stops": [
+              {
+                "tick": 18720,
+                "reason": "world"
+              }
+            ],
+            "wakeLog": [
+              {
+                "tick": 18720,
+                "type": "wakeBridge",
+                "detail": "timber"
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-split-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-deck-split-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-deck-split-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 分段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-split-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥上 · 分段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-split-once",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 分段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19194,
+              "type": "bridgeClosed",
+              "detail": 19194
+            }
+          ]
+        },
+        {
+          "id": "world-deck-split-release",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 分段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19193,
+            "closed": 19194,
+            "expectedClose": 19194
+          }
+        },
+        {
+          "id": "world-deck-split-edges",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 分段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19192,
+            19193,
+            19194,
+            19195
+          ]
+        },
+        {
+          "id": "world-deck-split-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 45,
+            "expectedWait": 45,
+            "stops": [
+              {
+                "tick": 18675,
+                "reason": "input"
+              },
+              {
+                "tick": 18720,
+                "reason": "world"
+              }
+            ],
+            "wakeLog": [
+              {
+                "tick": 18720,
+                "type": "wakeBridge",
+                "detail": "timber"
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-resume-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-deck-resume-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-deck-resume-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 存读档 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-resume-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥上 · 存读档 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-deck-resume-once",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 存读档 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19194,
+              "type": "bridgeClosed",
+              "detail": 19194
+            }
+          ]
+        },
+        {
+          "id": "world-deck-resume-release",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 存读档 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19193,
+            "closed": 19194,
+            "expectedClose": 19194
+          }
+        },
+        {
+          "id": "world-deck-resume-edges",
+          "ok": true,
+          "step": 19194,
+          "message": "桥上 · 存读档 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19192,
+            19193,
+            19194,
+            19195
+          ]
+        },
+        {
+          "id": "world-deck-resume-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥上 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-deck-resume-restore",
+          "ok": true,
+          "step": 19400,
+          "message": "桥上 · 存读档 · 相邻步逐次同局保存、读取、恢复",
+          "detail": {
+            "saves": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901,
+              19192,
+              19193,
+              19194,
+              19195
+            ],
+            "missed": [],
+            "targets": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901,
+              19192,
+              19193,
+              19194,
+              19195
+            ]
+          }
+        },
+        {
+          "id": "world-ford-walk-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-ford-walk-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-ford-walk-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 原速 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-walk-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 原速 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-walk-once",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 原速 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19096,
+              "type": "bridgeClosed",
+              "detail": 19096
+            }
+          ]
+        },
+        {
+          "id": "world-ford-walk-release",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 原速 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19095,
+            "closed": 19096,
+            "expectedClose": 19096
+          }
+        },
+        {
+          "id": "world-ford-walk-edges",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 原速 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19094,
+            19095,
+            19096,
+            19097
+          ]
+        },
+        {
+          "id": "world-ford-walk-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-ford-walk-wet",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 原速 · 涉水后出现湿冷及精力代价",
+          "detail": {
+            "cold": 0.9015333333333211,
+            "energy": 79.83164400000176
+          }
+        },
+        {
+          "id": "world-ford-wait-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-ford-wait-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-ford-wait-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 整段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-wait-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 整段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-wait-once",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 整段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19096,
+              "type": "bridgeClosed",
+              "detail": 19096
+            }
+          ]
+        },
+        {
+          "id": "world-ford-wait-release",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 整段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19095,
+            "closed": 19096,
+            "expectedClose": 19096
+          }
+        },
+        {
+          "id": "world-ford-wait-edges",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 整段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19094,
+            19095,
+            19096,
+            19097
+          ]
+        },
+        {
+          "id": "world-ford-wait-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 60,
+            "expectedWait": 60,
+            "stops": [
+              {
+                "tick": 18720,
+                "reason": "world"
+              }
+            ],
+            "wakeLog": [
+              {
+                "tick": 18720,
+                "type": "wakeBridge",
+                "detail": "ford"
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-wait-wet",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 整段等待 · 涉水后出现湿冷及精力代价",
+          "detail": {
+            "cold": 0.9015333333333211,
+            "energy": 79.83164400000176
+          }
+        },
+        {
+          "id": "world-ford-split-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-ford-split-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-ford-split-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 分段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-split-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 分段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-split-once",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 分段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19096,
+              "type": "bridgeClosed",
+              "detail": 19096
+            }
+          ]
+        },
+        {
+          "id": "world-ford-split-release",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 分段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19095,
+            "closed": 19096,
+            "expectedClose": 19096
+          }
+        },
+        {
+          "id": "world-ford-split-edges",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 分段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19094,
+            19095,
+            19096,
+            19097
+          ]
+        },
+        {
+          "id": "world-ford-split-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 45,
+            "expectedWait": 45,
+            "stops": [
+              {
+                "tick": 18675,
+                "reason": "input"
+              },
+              {
+                "tick": 18720,
+                "reason": "world"
+              }
+            ],
+            "wakeLog": [
+              {
+                "tick": 18720,
+                "type": "wakeBridge",
+                "detail": "ford"
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-split-wet",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 分段等待 · 涉水后出现湿冷及精力代价",
+          "detail": {
+            "cold": 0.9015333333333211,
+            "energy": 79.83164400000176
+          }
+        },
+        {
+          "id": "world-ford-resume-state",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-ford-resume-same",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-ford-resume-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 存读档 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-resume-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 存读档 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-ford-resume-once",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 存读档 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 19096,
+              "type": "bridgeClosed",
+              "detail": 19096
+            }
+          ]
+        },
+        {
+          "id": "world-ford-resume-release",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 存读档 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": 19095,
+            "closed": 19096,
+            "expectedClose": 19096
+          }
+        },
+        {
+          "id": "world-ford-resume-edges",
+          "ok": true,
+          "step": 19096,
+          "message": "桥下 · 存读档 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901,
+            19094,
+            19095,
+            19096,
+            19097
+          ]
+        },
+        {
+          "id": "world-ford-resume-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "桥下 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-ford-resume-restore",
+          "ok": true,
+          "step": 19400,
+          "message": "桥下 · 存读档 · 相邻步逐次同局保存、读取、恢复",
+          "detail": {
+            "saves": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901,
+              19094,
+              19095,
+              19096,
+              19097
+            ],
+            "missed": [],
+            "targets": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901,
+              19094,
+              19095,
+              19096,
+              19097
+            ]
+          }
+        },
+        {
+          "id": "world-ford-resume-wet",
+          "ok": true,
+          "step": 18900,
+          "message": "桥下 · 存读档 · 涉水后出现湿冷及精力代价",
+          "detail": {
+            "cold": 0.9015333333333211,
+            "energy": 79.83164400000176
+          }
+        },
+        {
+          "id": "world-bank-walk-state",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-bank-walk-same",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-bank-walk-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 原速 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-walk-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 原速 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-walk-once",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 原速 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-bank-walk-release",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 原速 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-bank-walk-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 原速 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-bank-walk-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-bank-wait-state",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-bank-wait-same",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-bank-wait-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 整段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-wait-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 整段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-wait-once",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 整段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-bank-wait-release",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 整段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-bank-wait-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 整段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-bank-wait-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 60,
+            "expectedWait": 60,
+            "stops": [
+              {
+                "tick": 18720,
+                "reason": "world"
+              }
+            ],
+            "wakeLog": [
+              {
+                "tick": 18720,
+                "type": "wakeBridge",
+                "detail": "land"
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-split-state",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-bank-split-same",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-bank-split-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 分段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-split-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 分段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-split-once",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 分段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-bank-split-release",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 分段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-bank-split-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 分段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-bank-split-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 45,
+            "expectedWait": 45,
+            "stops": [
+              {
+                "tick": 18675,
+                "reason": "input"
+              },
+              {
+                "tick": 18720,
+                "reason": "world"
+              }
+            ],
+            "wakeLog": [
+              {
+                "tick": 18720,
+                "type": "wakeBridge",
+                "detail": "land"
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-resume-state",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-bank-resume-same",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-bank-resume-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 存读档 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-resume-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 存读档 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-bank-resume-once",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 存读档 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-bank-resume-release",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 存读档 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-bank-resume-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "岸边 · 存读档 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-bank-resume-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "岸边 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-bank-resume-restore",
+          "ok": true,
+          "step": 19400,
+          "message": "岸边 · 存读档 · 相邻步逐次同局保存、读取、恢复",
+          "detail": {
+            "saves": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901
+            ],
+            "missed": [],
+            "targets": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901
+            ]
+          }
+        },
+        {
+          "id": "world-far-walk-state",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-far-walk-same",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-far-walk-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 原速 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-walk-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 原速 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-walk-once",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 原速 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-far-walk-release",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 原速 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-far-walk-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 原速 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-far-walk-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-far-wait-state",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-far-wait-same",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-far-wait-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 整段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-wait-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 整段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-wait-once",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 整段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-far-wait-release",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 整段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-far-wait-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 整段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-far-wait-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 740,
+            "expectedWait": 740,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-far-split-state",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-far-split-same",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-far-split-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 分段等待 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-split-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 分段等待 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-split-once",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 分段等待 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-far-split-release",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 分段等待 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-far-split-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 分段等待 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-far-split-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 725,
+            "expectedWait": 725,
+            "stops": [
+              {
+                "tick": 18675,
+                "reason": "input"
+              }
+            ],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-far-resume-state",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆",
+          "detail": {
+            "end": 19400
+          }
+        },
+        {
+          "id": "world-far-resume-same",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致",
+          "detail": {
+            "differences": 0
+          }
+        },
+        {
+          "id": "world-far-resume-bridgeWarn",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 存读档 · 西桥按时预警一次",
+          "detail": {
+            "actual": 18720,
+            "log": [
+              {
+                "tick": 18720,
+                "type": "bridgeWarn",
+                "detail": 18720
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-resume-bridgeHit",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 存读档 · 西桥按时受击一次",
+          "detail": {
+            "actual": 18900,
+            "log": [
+              {
+                "tick": 18900,
+                "type": "bridgeHit",
+                "detail": 18900
+              }
+            ]
+          }
+        },
+        {
+          "id": "world-far-resume-once",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 存读档 · 同局含读档只落板一次",
+          "detail": [
+            {
+              "tick": 18900,
+              "type": "bridgeClosed",
+              "detail": 18900
+            }
+          ]
+        },
+        {
+          "id": "world-far-resume-release",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 存读档 · 有占位时保护，步首步尾均净空才落板",
+          "detail": {
+            "clear": null,
+            "closed": 18900,
+            "expectedClose": 18900
+          }
+        },
+        {
+          "id": "world-far-resume-edges",
+          "ok": true,
+          "step": 18900,
+          "message": "远处 · 存读档 · 核对相邻步实体射线、可通行层及占位",
+          "detail": [
+            18719,
+            18720,
+            18721,
+            18899,
+            18900,
+            18901
+          ]
+        },
+        {
+          "id": "world-far-resume-wait",
+          "ok": true,
+          "step": 18720,
+          "message": "远处 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒",
+          "detail": {
+            "waitSteps": 0,
+            "expectedWait": 0,
+            "stops": [],
+            "wakeLog": []
+          }
+        },
+        {
+          "id": "world-far-resume-restore",
+          "ok": true,
+          "step": 19400,
+          "message": "远处 · 存读档 · 相邻步逐次同局保存、读取、恢复",
+          "detail": {
+            "saves": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901
+            ],
+            "missed": [],
+            "targets": [
+              18719,
+              18720,
+              18721,
+              18899,
+              18900,
+              18901
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "raw/world.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "checkerSha256": "7dd108e30ccc6a3cddb46f8930c87c03a4812353334c341889a5831e9c894636",
+      "durationMs": 3983,
+      "invocation": "QA · world"
+    },
+    {
+      "id": "m4-ledger",
+      "kind": "current",
+      "suite": "ledger",
+      "version": "W",
+      "title": "粮袋、人物、见闻与物资收支",
+      "checks": [
+        {
+          "id": "total",
+          "message": "18 袋粮食在库、搬运、地面及两辆车之间守恒",
+          "ok": true,
+          "step": 36000,
+          "detail": {
+            "records": 69
+          }
+        },
+        {
+          "id": "journal",
+          "message": "每条交接凭据都对应发生当步的实物与装载数",
+          "ok": true,
+          "step": 36000,
+          "detail": {
+            "events": 47
+          }
+        },
+        {
+          "id": "bags",
+          "message": "逐袋交接的来源、去向、实物数量与签收次序",
+          "ok": true,
+          "step": 36000,
+          "detail": {
+            "received": [
+              12,
+              11,
+              10,
+              9,
+              8,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "id": "roster",
+          "message": "12 人身份完整且每人只归属一处",
+          "ok": true,
+          "step": 36000,
+          "detail": {
+            "observations": 11
+          }
+        },
+        {
+          "id": "manifest",
+          "message": "返程、南行与离场名单逐人与车上人员核对",
+          "ok": true,
+          "step": 36000,
+          "detail": {
+            "events": 3
+          }
+        },
+        {
+          "id": "passenger/north24",
+          "message": "北坡伤员只登车一次，离场名单与座位一致",
+          "ok": true,
+          "step": 19186,
+          "detail": {
+            "seat": [
+              {
+                "tick": 19186,
+                "what": "northSeat",
+                "vehicle": "mill24",
+                "layer": "land",
+                "x": 72.5,
+                "z": -73.6,
+                "loaded": 0,
+                "delivered": 12,
+                "who": "north24",
+                "seat": "cab-right"
+              }
+            ],
+            "moves": [
+              {
+                "id": "north24",
+                "owner": "mill24",
+                "from": "field",
+                "to": "mill24",
+                "event": "north24/19186",
+                "step": 19186
+              },
+              {
+                "id": "north24",
+                "owner": "exit",
+                "from": "mill24",
+                "to": "exit",
+                "event": "north24/33318",
+                "step": 33318
+              }
+            ]
+          }
+        },
+        {
+          "id": "passenger/patient",
+          "message": "毯中伤员只登车一次，离场名单与座位一致",
+          "ok": true,
+          "step": 32177,
+          "detail": {
+            "seat": [
+              {
+                "tick": 32177,
+                "what": "loadedDoor",
+                "vehicle": "mill24",
+                "layer": "land",
+                "x": 4,
+                "z": 6.2,
+                "loaded": 0,
+                "delivered": 12,
+                "who": "patient",
+                "from": "shed",
+                "to": "mill24"
+              }
+            ],
+            "moves": [
+              {
+                "id": "patient",
+                "owner": "mill24",
+                "from": "field",
+                "to": "mill24",
+                "event": "patient/32177",
+                "step": 32177
+              },
+              {
+                "id": "patient",
+                "owner": "exit",
+                "from": "mill24",
+                "to": "exit",
+                "event": "patient/33318",
+                "step": 33318
+              }
+            ]
+          }
+        },
+        {
+          "id": "pauses",
+          "message": "搬运、扶伤、装车期间暂停和合法恢复不重算",
+          "ok": true,
+          "step": 36000,
+          "detail": [
+            {
+              "step": 14590,
+              "paused": true,
+              "still": true,
+              "loaded": true,
+              "same": true
+            },
+            {
+              "step": 19190,
+              "paused": true,
+              "still": true,
+              "loaded": true,
+              "same": true
+            },
+            {
+              "step": 32180,
+              "paused": true,
+              "still": true,
+              "loaded": true,
+              "same": true
+            }
+          ]
+        },
+        {
+          "id": "sound",
+          "message": "远处不记入交接，近处引擎声只提供听觉线索",
+          "ok": true,
+          "step": 32760,
+          "detail": [
+            {
+              "step": 32760,
+              "lines": [
+                "隔着河风，听到了引擎声。"
+              ],
+              "known": {
+                "engine": 32760
+              },
+              "distance": 25.464707705829024,
+              "speed": 1.42
+            }
+          ]
+        },
+        {
+          "id": "memory/front",
+          "message": "正视井台 · 见闻与记忆对应",
+          "ok": true,
+          "step": 14586,
+          "detail": {
+            "name": "front",
+            "step": 14586,
+            "x": 46.5,
+            "z": -80.6,
+            "view": 1.3078015951139772,
+            "blocked": false,
+            "distance": 26.92582403567252,
+            "story": [
+              "井旁停着一辆缠蓝布的车。"
+            ],
+            "known": {
+              "well": 14586
+            },
+            "events": [
+              {
+                "tick": 14586,
+                "time": 1102.0666666666666,
+                "type": "witness",
+                "detail": "well"
+              }
+            ],
+            "visible": true,
+            "phase": "well"
+          }
+        },
+        {
+          "id": "memory/back",
+          "message": "同位置背向 · 见闻与记忆对应",
+          "ok": true,
+          "step": 14586,
+          "detail": {
+            "name": "back",
+            "step": 14586,
+            "x": 46.5,
+            "z": -80.6,
+            "view": 4.44939424870377,
+            "blocked": false,
+            "distance": 26.92582403567252,
+            "story": [],
+            "known": {},
+            "events": [],
+            "visible": false,
+            "phase": "well"
+          }
+        },
+        {
+          "id": "memory/far",
+          "message": "远处朝向 · 见闻与记忆对应",
+          "ok": true,
+          "step": 14586,
+          "detail": {
+            "name": "far",
+            "step": 14586,
+            "x": 6.42,
+            "z": 34,
+            "view": 2.590850799101982,
+            "blocked": false,
+            "distance": 126.2708454077979,
+            "story": [],
+            "known": {},
+            "events": [],
+            "visible": false,
+            "phase": "well"
+          }
+        },
+        {
+          "id": "source",
+          "message": "记忆由同一观察者先前或当步取得的事实支持",
+          "ok": true,
+          "step": 14586,
+          "detail": [
+            {
+              "fact": "well",
+              "step": 14586,
+              "source": "front",
+              "allowed": true,
+              "observer": "front"
+            },
+            {
+              "fact": "well",
+              "step": 14586,
+              "source": "back",
+              "allowed": false,
+              "observer": "back"
+            },
+            {
+              "fact": "well",
+              "step": 14586,
+              "source": "far",
+              "allowed": false,
+              "observer": "far"
+            }
+          ]
+        },
+        {
+          "id": "quantity/gauze",
+          "message": "资源收支有据，弹药不变，血量与精力在范围内",
+          "ok": true,
+          "step": 164,
+          "detail": {
+            "blocked": null,
+            "start": {
+              "step": 0,
+              "source": "初始",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 68,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            "end": {
+              "step": 164,
+              "source": "再次包扎",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 70,
+              "energy": 73.95812266666603,
+              "clean": false,
+              "wrap": 0,
+              "bound": true,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": true,
+              "page": ""
+            }
+          }
+        },
+        {
+          "id": "gauze",
+          "message": "取消不耗药，净纱只在完成时扣一卷并额外恢复 5 点",
+          "ok": true,
+          "step": 163,
+          "detail": [
+            {
+              "step": 59,
+              "source": "移动打断",
+              "delta": {},
+              "values": {
+                "roll": 2,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 70.10476266666643,
+              "clean": true,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": true,
+              "page": ""
+            },
+            {
+              "step": 162,
+              "source": "完成前一刻",
+              "delta": {},
+              "values": {
+                "roll": 2,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 73.88445066666604,
+              "clean": true,
+              "wrap": 0.9961690821256056,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": true,
+              "page": ""
+            },
+            {
+              "step": 163,
+              "source": "包扎完成",
+              "delta": {
+                "roll": -1
+              },
+              "once": "wrap",
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 70,
+              "energy": 73.9212853333327,
+              "clean": false,
+              "wrap": 0,
+              "bound": true,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": true,
+              "page": ""
+            },
+            {
+              "step": 164,
+              "source": "再次包扎",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 70,
+              "energy": 73.95812266666603,
+              "clean": false,
+              "wrap": 0,
+              "bound": true,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": true,
+              "page": ""
+            }
+          ]
+        },
+        {
+          "id": "quantity/flask",
+          "message": "资源收支有据，弹药不变，血量与精力在范围内",
+          "ok": true,
+          "step": 92,
+          "detail": {
+            "blocked": null,
+            "start": {
+              "step": 0,
+              "source": "初始",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 68,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            "end": {
+              "step": 92,
+              "source": "空壶",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 0,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 100,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": true,
+              "gauze": false,
+              "page": ""
+            }
+          }
+        },
+        {
+          "id": "flask",
+          "message": "补水、喝水、读档与重复拾取无额外收益",
+          "ok": true,
+          "step": 46,
+          "detail": [
+            {
+              "step": 0,
+              "source": "初始",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 68,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 46,
+              "source": "取水",
+              "delta": {
+                "water": 1
+              },
+              "once": "flask",
+              "values": {
+                "roll": 1,
+                "water": 2,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 69.67728266666649,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": true,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 46,
+              "source": "喝水",
+              "delta": {
+                "water": -1
+              },
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 97.67728266666649,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": true,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 46,
+              "source": "恢复",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 97.67728266666649,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": true,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 92,
+              "source": "重复取用",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 99.36020799999962,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": true,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 92,
+              "source": "最后一份",
+              "delta": {
+                "water": -1
+              },
+              "values": {
+                "roll": 1,
+                "water": 0,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 100,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": true,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 92,
+              "source": "空壶",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 0,
+                "ammo": 4
+              },
+              "hp": 52,
+              "energy": 100,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": true,
+              "gauze": false,
+              "page": ""
+            }
+          ]
+        },
+        {
+          "id": "quantity/pressure",
+          "message": "资源收支有据，弹药不变，血量与精力在范围内",
+          "ok": true,
+          "step": 229,
+          "detail": {
+            "blocked": null,
+            "start": {
+              "step": 0,
+              "source": "受伤",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 48,
+              "energy": 68,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 1,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            "end": {
+              "step": 229,
+              "source": "恢复",
+              "delta": {},
+              "values": {
+                "roll": 0,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 61,
+              "energy": 76.08980666666581,
+              "clean": false,
+              "wrap": 0,
+              "bound": true,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            }
+          }
+        },
+        {
+          "id": "pressure",
+          "message": "按压止血不扣药，普通包扎恢复 13 点且读档不重复",
+          "ok": true,
+          "step": 229,
+          "detail": [
+            {
+              "step": 0,
+              "source": "受伤",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 48,
+              "energy": 68,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 1,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 125,
+              "source": "按压止血",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 48,
+              "energy": 72.47649999999952,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 229,
+              "source": "普通包扎",
+              "delta": {
+                "roll": -1
+              },
+              "once": "wrap",
+              "values": {
+                "roll": 0,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 61,
+              "energy": 76.08980666666581,
+              "clean": false,
+              "wrap": 0,
+              "bound": true,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 229,
+              "source": "恢复",
+              "delta": {},
+              "values": {
+                "roll": 0,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 61,
+              "energy": 76.08980666666581,
+              "clean": false,
+              "wrap": 0,
+              "bound": true,
+              "bleed": 0,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            }
+          ]
+        },
+        {
+          "id": "quantity/risk",
+          "message": "资源收支有据，弹药不变，血量与精力在范围内",
+          "ok": true,
+          "step": 57,
+          "detail": {
+            "blocked": null,
+            "start": {
+              "step": 0,
+              "source": "重伤",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 1,
+              "energy": 68,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 1,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            "end": {
+              "step": 57,
+              "source": "终局冻结",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 0,
+              "energy": 70.05937199999977,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 1,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": "dead"
+            }
+          }
+        },
+        {
+          "id": "risk",
+          "message": "未处理致命出血允许死亡，终局不再推进",
+          "ok": true,
+          "step": 57,
+          "detail": [
+            {
+              "step": 0,
+              "source": "重伤",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 1,
+              "energy": 68,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 1,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": ""
+            },
+            {
+              "step": 57,
+              "source": "未止血",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 0,
+              "energy": 70.05937199999977,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 1,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": "dead"
+            },
+            {
+              "step": 57,
+              "source": "终局冻结",
+              "delta": {},
+              "values": {
+                "roll": 1,
+                "water": 1,
+                "ammo": 4
+              },
+              "hp": 0,
+              "energy": 70.05937199999977,
+              "clean": false,
+              "wrap": 0,
+              "bound": false,
+              "bleed": 1,
+              "press": 0,
+              "flask": false,
+              "gauze": false,
+              "page": "dead"
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "evidence": "raw/ledger.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "checkerSha256": "7dd108e30ccc6a3cddb46f8930c87c03a4812353334c341889a5831e9c894636",
+      "durationMs": 2203,
+      "invocation": "QA · ledger"
+    },
+    {
+      "id": "m4-saves",
+      "kind": "current",
+      "suite": "saves",
+      "version": "W",
+      "title": "读写失败与跨局恢复",
+      "checks": [
+        {
+          "id": "save:first:legacy",
+          "ok": true,
+          "step": 90,
+          "message": "首次保存 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90
+            },
+            "observed": {
+              "id": "first",
+              "step": 90,
+              "saved": true,
+              "slot": 0,
+              "tick": 90,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first:record",
+          "ok": true,
+          "step": 90,
+          "message": "首次保存 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90
+            },
+            "observed": {
+              "id": "first",
+              "step": 90,
+              "saved": true,
+              "slot": 0,
+              "tick": 90,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first:write",
+          "ok": true,
+          "step": 90,
+          "message": "首次保存 · 安全点应当能保存",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90
+            },
+            "observed": {
+              "id": "first",
+              "step": 90,
+              "saved": true,
+              "slot": 0,
+              "tick": 90,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:second:legacy",
+          "ok": true,
+          "step": 180,
+          "message": "轮换保存 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180
+            },
+            "observed": {
+              "id": "second",
+              "step": 180,
+              "saved": true,
+              "slot": 1,
+              "tick": 180,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:second:record",
+          "ok": true,
+          "step": 180,
+          "message": "轮换保存 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180
+            },
+            "observed": {
+              "id": "second",
+              "step": 180,
+              "saved": true,
+              "slot": 1,
+              "tick": 180,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:second:write",
+          "ok": true,
+          "step": 180,
+          "message": "轮换保存 · 安全点应当能保存",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180
+            },
+            "observed": {
+              "id": "second",
+              "step": 180,
+              "saved": true,
+              "slot": 1,
+              "tick": 180,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:resume:legacy",
+          "ok": true,
+          "step": 180,
+          "message": "合法续档 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "resume",
+              "step": 180,
+              "tip": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:resume:notice",
+          "ok": true,
+          "step": 180,
+          "message": "合法续档 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "resume",
+              "step": 180,
+              "tip": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:resume:preserve",
+          "ok": true,
+          "step": 180,
+          "message": "合法续档 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "resume",
+              "step": 180,
+              "tip": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:resume:record",
+          "ok": true,
+          "step": 180,
+          "message": "合法续档 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "resume",
+              "step": 180,
+              "tip": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:resume:load",
+          "ok": true,
+          "step": 180,
+          "message": "合法续档 · 菜单提供正确的恢复入口",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "resume",
+              "step": 180,
+              "tip": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:resume:input",
+          "ok": true,
+          "step": 180,
+          "message": "合法续档 · 读档清空动作、等待、键鼠与摇杆状态",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "resume",
+              "step": 180,
+              "tip": "",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:missing-pointer:legacy",
+          "ok": true,
+          "step": 0,
+          "message": "主键缺失，仅槽 1 可用 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "missing-pointer",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:missing-pointer:notice",
+          "ok": true,
+          "step": 0,
+          "message": "主键缺失，仅槽 1 可用 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "missing-pointer",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:missing-pointer:preserve",
+          "ok": true,
+          "step": 0,
+          "message": "主键缺失，仅槽 1 可用 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "missing-pointer",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:missing-pointer:record",
+          "ok": true,
+          "step": 0,
+          "message": "主键缺失，仅槽 1 可用 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "missing-pointer",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:missing-pointer:load",
+          "ok": true,
+          "step": 0,
+          "message": "主键缺失，仅槽 1 可用 · 菜单提供正确的恢复入口",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "missing-pointer",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:missing-pointer:input",
+          "ok": true,
+          "step": 0,
+          "message": "主键缺失，仅槽 1 可用 · 读档清空动作、等待、键鼠与摇杆状态",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "missing-pointer",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": 1,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:latest:legacy",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽损坏 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "latest",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:latest:notice",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽损坏 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "latest",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:latest:preserve",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽损坏 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "latest",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:latest:record",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽损坏 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "latest",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:latest:load",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽损坏 · 菜单提供正确的恢复入口",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "latest",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:latest:input",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽损坏 · 读档清空动作、等待、键鼠与摇杆状态",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "latest",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:broken:legacy",
+          "ok": true,
+          "step": 0,
+          "message": "双槽损坏 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "broken",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:broken:notice",
+          "ok": true,
+          "step": 0,
+          "message": "双槽损坏 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "broken",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:broken:preserve",
+          "ok": true,
+          "step": 0,
+          "message": "双槽损坏 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "broken",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:broken:block",
+          "ok": true,
+          "step": 0,
+          "message": "双槽损坏 · 无继续入口且拒绝覆盖坏档",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "broken",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:version:legacy",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽版本不符 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "version",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:version:notice",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽版本不符 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "version",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:version:preserve",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽版本不符 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "version",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:version:record",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽版本不符 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "version",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:version:load",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽版本不符 · 菜单提供正确的恢复入口",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "version",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:version:input",
+          "ok": true,
+          "step": 0,
+          "message": "最新槽版本不符 · 读档清空动作、等待、键鼠与摇杆状态",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90,
+              "notice": "最近记录异常，已找到另一份有效记录"
+            },
+            "observed": {
+              "id": "version",
+              "step": 0,
+              "tip": "最近记录异常，已找到另一份有效记录",
+              "label": "继续 · 15:41",
+              "loaded": true,
+              "saved": null,
+              "slot": 0,
+              "tick": 90,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:incompatible:legacy",
+          "ok": true,
+          "step": 0,
+          "message": "双槽版本不符 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "incompatible",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:incompatible:notice",
+          "ok": true,
+          "step": 0,
+          "message": "双槽版本不符 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "incompatible",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:incompatible:preserve",
+          "ok": true,
+          "step": 0,
+          "message": "双槽版本不符 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "incompatible",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:incompatible:block",
+          "ok": true,
+          "step": 0,
+          "message": "双槽版本不符 · 无继续入口且拒绝覆盖坏档",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "incompatible",
+              "step": 0,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "",
+              "loaded": false,
+              "saved": false,
+              "slot": null,
+              "tick": null,
+              "exact": false,
+              "sameRun": null,
+              "inputReset": null,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:new-run:legacy",
+          "ok": true,
+          "step": 90,
+          "message": "另开一局 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90
+            },
+            "observed": {
+              "id": "new-run",
+              "step": 90,
+              "saved": true,
+              "slot": 0,
+              "tick": 90,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:new-run:record",
+          "ok": true,
+          "step": 90,
+          "message": "另开一局 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90
+            },
+            "observed": {
+              "id": "new-run",
+              "step": 90,
+              "saved": true,
+              "slot": 0,
+              "tick": 90,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:new-run:write",
+          "ok": true,
+          "step": 90,
+          "message": "另开一局 · 安全点应当能保存",
+          "detail": {
+            "expected": {
+              "slot": 0,
+              "tick": 90
+            },
+            "observed": {
+              "id": "new-run",
+              "step": 90,
+              "saved": true,
+              "slot": 0,
+              "tick": 90,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:origin:legacy",
+          "ok": true,
+          "step": 90,
+          "message": "本局槽损坏，备用属前局 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 0,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "origin",
+              "step": 90,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "本局 · 回到起点",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 0,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:origin:notice",
+          "ok": true,
+          "step": 90,
+          "message": "本局槽损坏，备用属前局 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 0,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "origin",
+              "step": 90,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "本局 · 回到起点",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 0,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:origin:preserve",
+          "ok": true,
+          "step": 90,
+          "message": "本局槽损坏，备用属前局 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 0,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "origin",
+              "step": 90,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "本局 · 回到起点",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 0,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:origin:record",
+          "ok": true,
+          "step": 90,
+          "message": "本局槽损坏，备用属前局 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 0,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "origin",
+              "step": 90,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "本局 · 回到起点",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 0,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:origin:load",
+          "ok": true,
+          "step": 90,
+          "message": "本局槽损坏，备用属前局 · 菜单提供正确的恢复入口",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 0,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "origin",
+              "step": 90,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "本局 · 回到起点",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 0,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:origin:input",
+          "ok": true,
+          "step": 90,
+          "message": "本局槽损坏，备用属前局 · 读档清空动作、等待、键鼠与摇杆状态",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 0,
+              "notice": "记录损坏或版本不兼容，未清除原件"
+            },
+            "observed": {
+              "id": "origin",
+              "step": 90,
+              "tip": "记录损坏或版本不兼容，未清除原件",
+              "label": "本局 · 回到起点",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 0,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:rotate:legacy",
+          "ok": true,
+          "step": 180,
+          "message": "新局覆盖双槽 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180
+            },
+            "observed": {
+              "id": "rotate",
+              "step": 180,
+              "saved": true,
+              "slot": 1,
+              "tick": 180,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:rotate:record",
+          "ok": true,
+          "step": 180,
+          "message": "新局覆盖双槽 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180
+            },
+            "observed": {
+              "id": "rotate",
+              "step": 180,
+              "saved": true,
+              "slot": 1,
+              "tick": 180,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:rotate:write",
+          "ok": true,
+          "step": 180,
+          "message": "新局覆盖双槽 · 安全点应当能保存",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180
+            },
+            "observed": {
+              "id": "rotate",
+              "step": 180,
+              "saved": true,
+              "slot": 1,
+              "tick": 180,
+              "sameRun": true,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:history:legacy",
+          "ok": true,
+          "step": 180,
+          "message": "主动回顾前局 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "history",
+              "step": 180,
+              "tip": "",
+              "label": "历史存档 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:history:notice",
+          "ok": true,
+          "step": 180,
+          "message": "主动回顾前局 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "history",
+              "step": 180,
+              "tip": "",
+              "label": "历史存档 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:history:preserve",
+          "ok": true,
+          "step": 180,
+          "message": "主动回顾前局 · 读档与失败恢复保留原槽",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "history",
+              "step": 180,
+              "tip": "",
+              "label": "历史存档 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:history:record",
+          "ok": true,
+          "step": 180,
+          "message": "主动回顾前局 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "history",
+              "step": 180,
+              "tip": "",
+              "label": "历史存档 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:history:load",
+          "ok": true,
+          "step": 180,
+          "message": "主动回顾前局 · 菜单提供正确的恢复入口",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "history",
+              "step": 180,
+              "tip": "",
+              "label": "历史存档 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:history:input",
+          "ok": true,
+          "step": 180,
+          "message": "主动回顾前局 · 读档清空动作、等待、键鼠与摇杆状态",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": 180,
+              "notice": ""
+            },
+            "observed": {
+              "id": "history",
+              "step": 180,
+              "tip": "",
+              "label": "历史存档 · 15:42",
+              "loaded": true,
+              "saved": null,
+              "slot": null,
+              "tick": 180,
+              "exact": true,
+              "sameRun": true,
+              "inputReset": true,
+              "preserved": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:write-denied:legacy",
+          "ok": true,
+          "step": 270,
+          "message": "写入载荷被拒 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:write-denied:notice",
+          "ok": true,
+          "step": 270,
+          "message": "写入载荷被拒 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:write-denied:preserve",
+          "ok": true,
+          "step": 270,
+          "message": "写入载荷被拒 · 拒写保留原主键及已提交记录",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:write-denied:record",
+          "ok": true,
+          "step": 270,
+          "message": "写入载荷被拒 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:pointer-denied:legacy",
+          "ok": true,
+          "step": 270,
+          "message": "提交主键被拒 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "pointer-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:pointer-denied:notice",
+          "ok": true,
+          "step": 270,
+          "message": "提交主键被拒 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "pointer-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:pointer-denied:preserve",
+          "ok": true,
+          "step": 270,
+          "message": "提交主键被拒 · 拒写保留原主键及已提交记录",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "pointer-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:pointer-denied:record",
+          "ok": true,
+          "step": 270,
+          "message": "提交主键被拒 · 目标槽、局身份与完整状态正确",
+          "detail": {
+            "expected": {
+              "slot": 1,
+              "tick": 180,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "pointer-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": 1,
+              "tick": 180,
+              "label": "继续 · 15:42",
+              "sameRun": true,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": true,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-write-denied:legacy",
+          "ok": true,
+          "step": 270,
+          "message": "首次写入载荷被拒 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-write-denied:notice",
+          "ok": true,
+          "step": 270,
+          "message": "首次写入载荷被拒 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-write-denied:preserve",
+          "ok": true,
+          "step": 270,
+          "message": "首次写入载荷被拒 · 拒写保留原主键及已提交记录",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-write-denied:commit",
+          "ok": true,
+          "step": 270,
+          "message": "首次写入载荷被拒 · 失败的首次提交不应作为可继续的存档",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-write-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-denied:legacy",
+          "ok": true,
+          "step": 270,
+          "message": "首次提交主键被拒 · 旧版、片段、练习及其他章节的存档原值不变",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-denied:notice",
+          "ok": true,
+          "step": 270,
+          "message": "首次提交主键被拒 · 界面提示与异常类型一致",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-denied:preserve",
+          "ok": true,
+          "step": 270,
+          "message": "首次提交主键被拒 · 拒写保留原主键及已提交记录",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        },
+        {
+          "id": "save:first-denied:commit",
+          "ok": true,
+          "step": 270,
+          "message": "首次提交主键被拒 · 失败的首次提交不应作为可继续的存档",
+          "detail": {
+            "expected": {
+              "slot": null,
+              "tick": null,
+              "notice": "记录失败，存储空间不足或写入被拒绝"
+            },
+            "observed": {
+              "id": "first-denied",
+              "step": 270,
+              "tip": "记录失败，存储空间不足或写入被拒绝",
+              "reopenTip": "",
+              "denied": 1,
+              "slot": null,
+              "tick": null,
+              "label": "",
+              "sameRun": null,
+              "preserved": true,
+              "alternateChanged": false,
+              "exact": false,
+              "changed": []
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "raw/saves.json",
+      "command": "node GameChecker/cli.cjs run animwar-m4",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "checkerSha256": "7dd108e30ccc6a3cddb46f8930c87c03a4812353334c341889a5831e9c894636",
+      "durationMs": 1087,
+      "invocation": "QA · saves"
+    }
+  ],
+  "recordings": [],
+  "limitations": [
+    "种子 38293，固定 30 Hz。桥下、井台观察、补给和重伤使用受控初态。等待提示与存档时间戳允许不同。",
+    "运输前段只核对总量和携带者，车队交接段使用原生袋号。见闻抽查井台与引擎声，未遍历所有角色记忆和任务分支。",
+    "主键拒写为隔离浏览器的同步故障。未模拟进程崩溃、并发标签页、真实设备断电和完整战役。未修改发行版。",
+    "本次浏览器执行使用无头模式、页内虚拟输入和虚拟指针锁。未验证系统原生锁定。历史证据沿用原测试环境。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "同局逐步对照与故障恢复。旧版异常、6 个校准反例和独立补救实验均与当前断言分开统计。",
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 355,
+      "total": 355
+    },
+    "history": {
+      "detected": 2,
+      "total": 2
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 355,
+      "currentTotal": 355,
+      "historicalTriggers": 2,
+      "historicalExpected": 2
+    },
+    "capture": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    }
+  },
+  "finishedAt": "2026-12-29T04:12:06.664Z"
+}

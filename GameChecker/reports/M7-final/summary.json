@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "adapter": "animwar-m7",
+  "label": "M7-final",
+  "createdAt": "2026-12-28T23:50:54.750Z",
+  "name": "M7 · 独立试玩与设计评估",
+  "mode": "run",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar-m7",
+  "replayCommand": "",
+  "driverSha256": "6ac9e83ddc8afb09fbb8a70892ed3de2cbe0f7fe2d781623f7af899d4d96e677",
+  "errors": [],
+  "results": [
+    {
+      "id": "guest-A",
+      "suite": "guest",
+      "title": "无提示试玩记录",
+      "version": "W",
+      "kind": "current",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "checks": [
+        {
+          "id": "origin",
+          "ok": true,
+          "message": "W 正常章新上下文，初始浏览器存储为空"
+        },
+        {
+          "id": "trail",
+          "ok": true,
+          "message": "65 张原图与逐条操作、理由、停点已配对"
+        }
+      ],
+      "evidence": "raw/guest-A.json",
+      "errors": [],
+      "durationMs": 48,
+      "command": "node GameChecker/cli.cjs run animwar-m7",
+      "invocation": "复算已封存记录 guest-A"
+    },
+    {
+      "id": "guest-B",
+      "suite": "guest",
+      "title": "无提示试玩记录",
+      "version": "W",
+      "kind": "current",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "checks": [
+        {
+          "id": "origin",
+          "ok": true,
+          "message": "W 正常章新上下文，初始浏览器存储为空"
+        },
+        {
+          "id": "trail",
+          "ok": true,
+          "message": "43 张原图与逐条操作、理由、停点已配对"
+        }
+      ],
+      "evidence": "raw/guest-B.json",
+      "errors": [],
+      "durationMs": 39,
+      "command": "node GameChecker/cli.cjs run animwar-m7",
+      "invocation": "复算已封存记录 guest-B"
+    },
+    {
+      "id": "guest-C",
+      "suite": "guest",
+      "title": "无提示试玩记录",
+      "version": "W",
+      "kind": "current",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "checks": [
+        {
+          "id": "origin",
+          "ok": true,
+          "message": "W 正常章新上下文，初始浏览器存储为空"
+        },
+        {
+          "id": "trail",
+          "ok": true,
+          "message": "42 张原图与逐条操作、理由、停点已配对"
+        }
+      ],
+      "evidence": "raw/guest-C.json",
+      "errors": [],
+      "durationMs": 37,
+      "command": "node GameChecker/cli.cjs run animwar-m7",
+      "invocation": "复算已封存记录 guest-C"
+    },
+    {
+      "id": "forecasts",
+      "suite": "forecasts",
+      "title": "独立预判与操作",
+      "version": "W",
+      "kind": "current",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "checks": [
+        {
+          "id": "before-A",
+          "ok": true,
+          "message": "A 三次操作前的选择与预判、三张结果图和回看齐全"
+        },
+        {
+          "id": "before-B",
+          "ok": true,
+          "message": "B 三次操作前的选择与预判、三张结果图和回看齐全"
+        },
+        {
+          "id": "before-C",
+          "ok": true,
+          "message": "C 三次操作前的选择与预判、三张结果图和回看齐全"
+        }
+      ],
+      "evidence": "raw/forecasts.json",
+      "errors": [],
+      "durationMs": 12,
+      "command": "node GameChecker/cli.cjs run animwar-m7",
+      "invocation": "复算已封存记录 forecasts"
+    },
+    {
+      "id": "controls",
+      "suite": "controls",
+      "title": "世界规则与原版读档",
+      "version": "W",
+      "kind": "current",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "checks": [
+        {
+          "id": "before",
+          "ok": true,
+          "message": "早到组向前走 210 步，越过桥中段"
+        },
+        {
+          "id": "after",
+          "ok": true,
+          "message": "晚到组在同一落脚点走 210 步，停在缺口南侧并出现绕路提示"
+        },
+        {
+          "id": "other",
+          "ok": true,
+          "message": "晚到后看布条并经浅滩过河，保留湿冷状态"
+        },
+        {
+          "id": "wet",
+          "ok": true,
+          "message": "在水中静止仍耗精力，家书显示数值下降"
+        },
+        {
+          "id": "dry",
+          "ok": true,
+          "message": "在岸边静止可恢复精力，家书显示数值上升"
+        },
+        {
+          "id": "back",
+          "ok": true,
+          "message": "到达岔路后可继续行动，原局经浅滩回到南岸，保留到达记录"
+        },
+        {
+          "id": "version",
+          "ok": false,
+          "message": "原版标题与教堂外页脚，D2.4-TPS → D2.4-D1，不一致 3/3",
+          "step": 2539
+        }
+      ],
+      "evidence": "raw/controls.json",
+      "errors": [],
+      "durationMs": 37,
+      "command": "node GameChecker/cli.cjs run animwar-m7",
+      "invocation": "复算已封存记录 controls"
+    },
+    {
+      "id": "box",
+      "suite": "box",
+      "title": "过秤房提示复核",
+      "version": "W",
+      "kind": "current",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "checks": [
+        {
+          "id": "meds-original",
+          "ok": false,
+          "message": "按 A 原输入重放，蹲行开箱时仍提示伏得太低 3/3",
+          "step": 1280
+        },
+        {
+          "id": "meds-retry",
+          "ok": false,
+          "message": "蹲稳后立即重按 F，蹲行开箱时仍提示伏得太低 3/3",
+          "step": 1232
+        },
+        {
+          "id": "meds-clean",
+          "ok": true,
+          "message": "提前的 F 换为等时等待，蹲行开箱时仍提示伏得太低 0/3"
+        }
+      ],
+      "evidence": "raw/box.json",
+      "errors": [],
+      "durationMs": 14,
+      "command": "node GameChecker/cli.cjs run animwar-m7",
+      "invocation": "复算已封存记录 box"
+    }
+  ],
+  "recordings": [],
+  "limitations": [
+    "本命令只复算已完成的 M7 实验。重做独立试玩需要新参与者和新目录。",
+    "第一轮使用正常新档和键鼠，画面之间暂停。无音频可供判断，不能推断真人手感、审美或回访意愿。",
+    "第二轮由同一批观察者先作预判，配合定向正常章输入。长序列按键复放出现路径偏差，首轮依据为现场截图与操作记录。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "数字只统计取证完整性和有明确判据的检查。三名 Agent 的选择、自动化对照与待真人验证的体验分开呈现。",
+  "status": "fail",
+  "stats": {
+    "current": {
+      "passed": 16,
+      "total": 19
+    },
+    "history": {
+      "detected": 0,
+      "total": 0
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 16,
+      "currentTotal": 19,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    }
+  },
+  "finishedAt": "2026-12-28T23:50:54.939Z"
+}

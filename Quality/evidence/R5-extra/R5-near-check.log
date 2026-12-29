@@ -1,0 +1,22 @@
+[
+  {
+    id: 'hay/exit',
+    ok: true,
+    at: true,
+    exit: true,
+    distance: 1.59006,
+    seen: 57,
+    total: 57,
+    overlap: 0
+  },
+  {
+    id: 'hay/hold',
+    ok: true,
+    at: true,
+    exit: true,
+    distance: 1.59006,
+    seen: 45,
+    total: 45,
+    overlap: 0
+  }
+]

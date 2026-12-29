@@ -1,0 +1,15 @@
+astra preflight 159.0.8154.113 1.62.1
+voyage-v0302 · 29 帧 · 12 条输入 · 0 项触发
+voyage-shifted · 29 帧 · 12 条输入 · 2 项触发
+thrust-v0302 · 12 帧 · 6 条输入 · 0 项触发
+thrust-lost-key · 12 帧 · 6 条输入 · 2 项触发
+astra 17707 17580 ms {"currentPassed":24,"currentTotal":24,"historicalTriggers":4,"historicalExpected":4}
+animwar-m8 preflight 159.0.8154.113 1.62.1
+chapter-W · 10 帧 · 14 条输入 · 0 项触发
+chapter-W-loss · 10 帧 · 14 条输入 · 1 项触发
+animwar-m8 5962 5695 ms {"currentPassed":5,"currentTotal":5,"historicalTriggers":1,"historicalExpected":1}
+stars preflight 159.0.8154.113 1.62.1
+stars-normal · 5 帧 · 4 条输入 · 0 项触发
+stars-drop-enter · 5 帧 · 4 条输入 · 1 项触发
+stars 1686 1554 ms {"currentPassed":3,"currentTotal":3,"historicalTriggers":1,"historicalExpected":1}
+M8 OK 70419 ms bc62d512c03b9aa569745c3ee64483500db760e1046cabbbe397ece2121835fb

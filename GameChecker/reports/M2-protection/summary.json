@@ -1,0 +1,388 @@
+{
+  "schema": 1,
+  "adapter": "protection",
+  "mode": "run",
+  "label": "M2-protection",
+  "createdAt": "2026-12-28T14:13:04.717Z",
+  "finishedAt": "2026-12-28T14:16:09.818Z",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32",
+    "browser": "Chrome 159.0.8154.113"
+  },
+  "name": "两岸版 · 完整保护",
+  "errors": [],
+  "recordings": [],
+  "results": [
+    {
+      "id": "protection-tps",
+      "title": "完整保护 · 本次执行",
+      "version": "TPS",
+      "kind": "current",
+      "suite": "protection",
+      "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+      "checkerSha256": "dc0bf3050ea4ab611d15ec0da25c92b0de742760774f3dc310ce5a20e1179d7d",
+      "evidence": "raw/protection.json",
+      "checks": [
+        {
+          "id": "suites",
+          "ok": true,
+          "detail": {
+            "seconds": 14.92,
+            "result": {
+              "node": 297,
+              "counts": {
+                "m6-core": 60,
+                "details": 21,
+                "pose": 20,
+                "duty": 33,
+                "gaps": 6,
+                "goods": 23,
+                "start": 22,
+                "lines": 79,
+                "perch": 23,
+                "routes": 5,
+                "routes-careful": 5
+              }
+            }
+          }
+        },
+        {
+          "id": "inventory",
+          "ok": true,
+          "detail": {
+            "seconds": 0.74,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "art",
+          "ok": true,
+          "detail": {
+            "seconds": 0.12,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "clearance",
+          "ok": true,
+          "detail": {
+            "seconds": 0.15,
+            "result": {
+              "rays": 615
+            }
+          }
+        },
+        {
+          "id": "core",
+          "ok": true,
+          "detail": {
+            "seconds": 2.19,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "smoke",
+          "ok": true,
+          "detail": {
+            "seconds": 5.01,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "start",
+          "ok": true,
+          "detail": {
+            "seconds": 4.82,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "routes",
+          "ok": true,
+          "detail": {
+            "seconds": 2.4,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "routes-careful",
+          "ok": true,
+          "detail": {
+            "seconds": 2.43,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "pose",
+          "ok": true,
+          "detail": {
+            "seconds": 1.81,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "goods",
+          "ok": true,
+          "detail": {
+            "seconds": 2.2,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "details",
+          "ok": true,
+          "detail": {
+            "seconds": 1.93,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "gaps",
+          "ok": true,
+          "detail": {
+            "seconds": 1.71,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "perch",
+          "ok": true,
+          "detail": {
+            "seconds": 2.82,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "duty",
+          "ok": true,
+          "detail": {
+            "seconds": 5.24,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "lines",
+          "ok": true,
+          "detail": {
+            "seconds": 2.26,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "scene",
+          "ok": true,
+          "detail": {
+            "seconds": 3.16,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "body",
+          "ok": true,
+          "detail": {
+            "seconds": 5.93,
+            "result": {
+              "frames": 612
+            }
+          }
+        },
+        {
+          "id": "zones",
+          "ok": true,
+          "detail": {
+            "seconds": 9.26,
+            "result": "通过"
+          }
+        },
+        {
+          "id": "inject",
+          "ok": true,
+          "detail": {
+            "seconds": 0.49,
+            "result": [
+              "neck.gap",
+              "face.buried",
+              "arm.length",
+              "leg.length",
+              "hand.snap",
+              "pistol",
+              "rifle",
+              "hip.open",
+              "glove.missing",
+              "tool",
+              "skull.socket",
+              "boot.buried",
+              "arm.stretch"
+            ]
+          }
+        },
+        {
+          "id": "live",
+          "ok": true,
+          "detail": {
+            "seconds": 2.41,
+            "result": {
+              "hz": [
+                20,
+                30,
+                60,
+                120
+              ],
+              "clips": 13
+            }
+          }
+        },
+        {
+          "id": "workers",
+          "ok": true,
+          "detail": {
+            "seconds": 6.41,
+            "result": {
+              "frames": 328944,
+              "switches": 12,
+              "failed": 0,
+              "liveShots": 3
+            }
+          }
+        },
+        {
+          "id": "matrix",
+          "ok": true,
+          "detail": {
+            "seconds": 8.54,
+            "result": {
+              "frames": 273885,
+              "failed": 0,
+              "groups": {
+                "terrain": {
+                  "frames": 2067,
+                  "failed": 0
+                },
+                "matrix": {
+                  "frames": 118512,
+                  "failed": 0
+                },
+                "world": {
+                  "frames": 145500,
+                  "failed": 0
+                },
+                "GSAP": {
+                  "frames": 1326,
+                  "failed": 0
+                },
+                "input": {
+                  "frames": 1200,
+                  "failed": 0
+                },
+                "stress": {
+                  "frames": 5280,
+                  "failed": 0
+                }
+              },
+              "transitions": 2850,
+              "loops": 186
+            }
+          }
+        },
+        {
+          "id": "thresholds",
+          "ok": true,
+          "detail": {
+            "seconds": 0.06,
+            "result": {
+              "assertions": 220,
+              "frames": "273885"
+            }
+          }
+        },
+        {
+          "id": "parity",
+          "ok": true,
+          "detail": {
+            "seconds": 49.05,
+            "result": {
+              "samples": 24325,
+              "versions": 5,
+              "trace": "5b37fc4dfb0e6bf646852b02befa2d9df86f80b96ef554bc8c14a6d16093ad97"
+            }
+          }
+        },
+        {
+          "id": "interaction-0",
+          "ok": true,
+          "detail": {
+            "seconds": 5.53,
+            "result": {
+              "stance": 0,
+              "checks": 72,
+              "frames": 305
+            }
+          }
+        },
+        {
+          "id": "interaction-1",
+          "ok": true,
+          "detail": {
+            "seconds": 6.14,
+            "result": {
+              "stance": 1,
+              "checks": 72,
+              "frames": 305
+            }
+          }
+        },
+        {
+          "id": "interaction-2",
+          "ok": true,
+          "detail": {
+            "seconds": 2.99,
+            "result": {
+              "stance": 2,
+              "checks": 57,
+              "frames": 53
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "exitCode": 0,
+      "command": "node GameChecker/adapters/animwar-m2/protect.cjs",
+      "origin": "fresh-run",
+      "durationMs": 185101,
+      "runLabel": "m26714307a-river",
+      "originalDurationMs": 185101
+    }
+  ],
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 28,
+      "total": 28
+    },
+    "history": {
+      "detected": 0,
+      "total": 0
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 28,
+      "currentTotal": 28,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    }
+  },
+  "limitations": [
+    "未筛选的 28 个正式命令。两项旧版原样诊断按预期退出 1，独立核对，不作为通过项。",
+    "动作矩阵与五路一致性属于既有保护，不能替代新监测开关的干扰测试。"
+  ],
+  "runCommand": "node GameChecker/adapters/animwar-m2/protect.cjs"
+}

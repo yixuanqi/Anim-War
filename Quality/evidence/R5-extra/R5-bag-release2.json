@@ -1,0 +1,27 @@
+{
+  "id": "R5-bag-release2",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/bag-release2.cjs",
+  "scriptSha": "01aa3fd146c9cc38a9b2304115cb258d0f30e4fa399ace05b7728a854f9fb60b",
+  "args": [
+    "R5-plain2",
+    "D24R/dist/river.html"
+  ],
+  "started": "2026-12-29T04:10:27.202Z",
+  "ended": "2026-12-29T04:11:11.393Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-bag-release2.log",
+  "logSha": "5b6ba6ef923c9b741bcd79669ff50fa5ee98b6064da6568a2f36aaf3e6c687d2",
+  "output": "Quality/evidence/R5-plain2/result.json",
+  "digest": "a943ebb5f27fe56f83da36ed9dd895038b89662f4a0f69603f602ee75f66fea4",
+  "total": 2,
+  "passed": 2,
+  "failed": []
+}

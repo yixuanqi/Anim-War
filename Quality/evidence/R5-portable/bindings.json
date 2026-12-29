@@ -1,0 +1,15 @@
+{
+  "candidate": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "astra": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": {
+    "original": "3eb69e35472a480689fe3dbe56e0bde82960f392036b981998afdd865553bcc3",
+    "derived": "13af953588d8777946dba05e0b1cc4283df62c6f0f0ad5c12a63f76f37265cb6"
+  },
+  "producer": {
+    "original": "7908b5983008ff721c5cc5153aeecd53f6edd75d8511099f31ae44b414c02d18",
+    "derived": "add21a05f0beaed7035c0551ba77187f2f1cfdadeda6e3afdd3b67efff21fe3a"
+  },
+  "audit": "909c5924abbbf503ea37625425c3531f1fe2786b3d23c716dbe292eb394845da",
+  "runner": "79caff522248c159f1c823d58be7ef20abe9b2d506dbd8f8dfb323b5bbb58d65"
+}

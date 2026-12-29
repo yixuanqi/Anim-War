@@ -1,0 +1,32 @@
+{
+  "id": "R5-W-ledger-fix",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/ledger-fix.cjs",
+  "scriptSha": "7f96846ce74e3d34e7cd7a208613497ecf1658bcff57a6797f40c8091c599fc4",
+  "args": [
+    "R5-W-pouch",
+    "Quality/evidence/Q0-wolf/river.html",
+    "4",
+    "B"
+  ],
+  "started": "2026-12-29T04:11:36.828Z",
+  "ended": "2026-12-29T04:11:42.848Z",
+  "code": 1,
+  "log": "Quality/evidence/R5-extra/R5-W-ledger-fix.log",
+  "logSha": "5158092dedb4b0d597db16f5edd4fbb92ef6c36413278c9414c693e6e8518dac",
+  "output": "Quality/evidence/R5-W-pouch/checks.json",
+  "digest": "3b22bc0de90945fe14eb20c487dffc9e33975f2a0e2956dcc3a36e22f1567fe8",
+  "total": 6,
+  "passed": 4,
+  "failed": [
+    "B17",
+    "B35"
+  ]
+}

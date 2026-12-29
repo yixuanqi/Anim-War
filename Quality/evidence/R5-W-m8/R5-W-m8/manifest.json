@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "files": {
+    "movies/chapter-W-loss.mp4": "632900c79ff36ada24dee8ca2b811732c0494660f846cd9c6c76a9114e96780b",
+    "movies/chapter-W.mp4": "338562bc0ca71da2bc73254553fde32444e66ae622442ff3b8bf1a23baef2d54",
+    "report.html": "08d54c078eb8220c0e431bcd1d931d8295052ff89792eb5620218787b105ec6e",
+    "summary.json": "d4fea4e8961834fca34538b31081b629bfcc6b9df5e928ae9f2fef96eed06b90",
+    "tapes/chapter-W-loss.json": "4487a055bf264e6c254cc9bc5e1af169a4f57549bf4a015573fedcd1687651bb",
+    "tapes/chapter-W.json": "356d7a98062802c058d508f715d4f35db67331f531864f7b05f5894a672db766"
+  }
+}

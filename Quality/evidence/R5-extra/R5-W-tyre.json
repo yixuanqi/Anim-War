@@ -1,0 +1,39 @@
+{
+  "id": "R5-W-tyre",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/tyre.cjs",
+  "scriptSha": "7f5bbd321d756c9b716457bfa9d0d3ef39fba29d3eba3cf122b4a295047fcb34",
+  "args": [
+    "R5-W-east"
+  ],
+  "started": "2026-12-29T04:10:16.865Z",
+  "ended": "2026-12-29T04:10:16.980Z",
+  "code": 1,
+  "log": "Quality/evidence/R5-extra/R5-W-tyre.log",
+  "logSha": "ad3d72dc8b8ad14fa349ce018b2c045a172b4438c261d1cc39eff716f53f8132",
+  "output": "Quality/evidence/R5-W-east/tyre.json",
+  "digest": "e8dd7111016e38e7e9229c9630a785a6ee798f60befdb4f4be141599370d787e",
+  "total": 12,
+  "passed": 0,
+  "failed": [
+    "B52/wheel1",
+    "B52/wheel2",
+    "B52/wheel3",
+    "B52/wheel4",
+    "B53/wheel1",
+    "B53/wheel2",
+    "B53/wheel3",
+    "B53/wheel4",
+    "B54/wheel1",
+    "B54/wheel2",
+    "B54/wheel3",
+    "B54/wheel4"
+  ]
+}

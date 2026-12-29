@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "adapter": "animwar-m6",
+  "label": "R5-m6",
+  "createdAt": "2026-12-29T04:13:16.301Z",
+  "name": "M6 · 未知组合探索与故障注入",
+  "mode": "run",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "未启动",
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar-m6",
+  "replayCommand": "",
+  "driverSha256": "61ca674257379d0a21d7d15c4f350ed3ef9b391672f971832084381513253cff",
+  "errors": [
+    "专项执行异常 · 采集无效 study-W / study-TPS",
+    "没有执行结果",
+    "缺少有效的当前版本检查"
+  ],
+  "results": [],
+  "recordings": [],
+  "limitations": [
+    "探索从正常章或定向合法起点开始，以固定 30 Hz 逻辑步驱动游戏事件处理器，跳过 GPU 提交。时间预算包含生成和反馈，排除启动、预热和超时尾例。",
+    "键鼠、触摸按钮的合成事件与独立真实输入分开。切页失焦未证明页面真正进入后台。手动等待期间每个渲染帧可能推进多个逻辑步。",
+    "探索按规则、实体和原因归并。最短已知输入只对固定初态及已验证的前提成立。人为故障仅在隔离上下文中启用。游戏修复保留至 M8 完成后。",
+    "本次浏览器执行使用无头模式、页内虚拟输入和虚拟指针锁。未验证系统原生锁定。历史证据沿用原测试环境。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "先看输入缩减与真键复核，再对照探索覆盖。检查数含检测器校准，同一问题在不同版本和验证方式中会重复出现。",
+  "status": "error",
+  "stats": {
+    "current": {
+      "passed": 0,
+      "total": 0
+    },
+    "history": {
+      "detected": 0,
+      "total": 0
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    }
+  },
+  "finishedAt": "2026-12-29T04:15:51.891Z"
+}

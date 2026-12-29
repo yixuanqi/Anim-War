@@ -1,0 +1,3233 @@
+{
+  "people": [
+    {
+      "step": 0,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "field"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "parked",
+      "relay": "waiting"
+    },
+    {
+      "step": 10800,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "depart",
+      "relay": "waiting"
+    },
+    {
+      "step": 11136,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "approach",
+      "relay": "waiting"
+    },
+    {
+      "step": 11940,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "queue",
+      "relay": "waiting"
+    },
+    {
+      "step": 12427,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "check",
+      "relay": "waiting"
+    },
+    {
+      "step": 13106,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "crossing",
+      "relay": "waiting"
+    },
+    {
+      "step": 14478,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "well",
+      "relay": "waiting"
+    },
+    {
+      "step": 14521,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "well",
+      "relay": "waiting"
+    },
+    {
+      "step": 18255,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "well",
+      "relay": "depart"
+    },
+    {
+      "step": 18641,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "pass24"
+        }
+      ],
+      "main": "well",
+      "relay": "depart"
+    },
+    {
+      "step": 18642,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "well",
+      "relay": "gone"
+    },
+    {
+      "step": 18643,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "field"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "well",
+      "relay": "gone"
+    },
+    {
+      "step": 19186,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "well",
+      "relay": "gone"
+    },
+    {
+      "step": 29040,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "return",
+      "relay": "gone"
+    },
+    {
+      "step": 31534,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "mill24"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "yard",
+      "relay": "gone"
+    },
+    {
+      "step": 31577,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "field"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "yard",
+      "relay": "gone"
+    },
+    {
+      "step": 32177,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "field"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "mill24"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "yard",
+      "relay": "gone"
+    },
+    {
+      "step": 32358,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "mill24"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "mill24"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "yard",
+      "relay": "gone"
+    },
+    {
+      "step": 32370,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "mill24"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "mill24"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "south",
+      "relay": "gone"
+    },
+    {
+      "step": 33317,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "mill24"
+        },
+        {
+          "id": "man",
+          "owner": "mill24"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "mill24"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "mill24"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "south",
+      "relay": "gone"
+    },
+    {
+      "step": 33318,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "exit"
+        },
+        {
+          "id": "man",
+          "owner": "exit"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "exit"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "exit"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "gone",
+      "relay": "gone"
+    },
+    {
+      "step": 33319,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "exit"
+        },
+        {
+          "id": "man",
+          "owner": "exit"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "exit"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "exit"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "gone",
+      "relay": "gone"
+    },
+    {
+      "step": 36000,
+      "claims": [
+        {
+          "id": "guard",
+          "owner": "field"
+        },
+        {
+          "id": "driver",
+          "owner": "exit"
+        },
+        {
+          "id": "man",
+          "owner": "exit"
+        },
+        {
+          "id": "oak",
+          "owner": "field"
+        },
+        {
+          "id": "clerk",
+          "owner": "field"
+        },
+        {
+          "id": "patient",
+          "owner": "exit"
+        },
+        {
+          "id": "west24",
+          "owner": "field"
+        },
+        {
+          "id": "east24",
+          "owner": "field"
+        },
+        {
+          "id": "check24",
+          "owner": "field"
+        },
+        {
+          "id": "receive24",
+          "owner": "field"
+        },
+        {
+          "id": "north24",
+          "owner": "exit"
+        },
+        {
+          "id": "relay24",
+          "owner": "exit"
+        }
+      ],
+      "main": "gone",
+      "relay": "gone"
+    }
+  ],
+  "loads": [
+    {
+      "step": 18641,
+      "saved": true,
+      "sameRun": true,
+      "exact": true
+    },
+    {
+      "step": 18642,
+      "saved": true,
+      "sameRun": true,
+      "exact": true
+    },
+    {
+      "step": 18643,
+      "saved": true,
+      "sameRun": true,
+      "exact": true
+    },
+    {
+      "step": 33317,
+      "saved": true,
+      "sameRun": true,
+      "exact": true
+    },
+    {
+      "step": 33318,
+      "saved": true,
+      "sameRun": true,
+      "exact": true
+    },
+    {
+      "step": 33319,
+      "saved": true,
+      "sameRun": true,
+      "exact": true
+    }
+  ],
+  "exits": [
+    {
+      "tick": 18642,
+      "what": "passExit",
+      "vehicle": "pass24",
+      "layer": "land",
+      "x": 103.071,
+      "z": -79,
+      "loaded": 0,
+      "delivered": 12,
+      "destination": "雁口",
+      "driver": "relay24"
+    },
+    {
+      "tick": 33318,
+      "what": "southExit",
+      "vehicle": "mill24",
+      "layer": "land",
+      "x": -9.1,
+      "z": 54,
+      "loaded": 0,
+      "delivered": 12,
+      "destination": "南线",
+      "who": [
+        "driver",
+        "north24",
+        "man",
+        "patient"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "none",
+      "yard": {
+        "step": 10824,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "depart",
+        "truck": "mill24",
+        "distance": 34.4798631210082,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [],
+        "known": {},
+        "events": []
+      },
+      "yardLoad": {
+        "step": 10824,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "before": {
+        "step": 14582,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 126.2708454077979,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [],
+        "known": {},
+        "events": []
+      },
+      "well": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [
+          "井旁停着一辆缠蓝布的车。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      },
+      "wellLoad": {
+        "step": 14586,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "transfer": {
+        "step": 14754,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [
+          "井旁停着一辆缠蓝布的车。",
+          "搬粮的狼兵正把麻袋转到另一辆车上。"
+        ],
+        "known": {
+          "well": 14586,
+          "hand": 14754
+        },
+        "events": [
+          {
+            "tick": 14754,
+            "time": 1103.9333333333334,
+            "type": "witness",
+            "detail": "hand"
+          }
+        ]
+      }
+    },
+    {
+      "id": "heard",
+      "yard": {
+        "step": 10824,
+        "x": 4,
+        "z": 25,
+        "view": 0.15865526218640147,
+        "phase": "depart",
+        "truck": "mill24",
+        "distance": 25.210339104828506,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。"
+        ],
+        "known": {},
+        "events": []
+      },
+      "yardLoad": {
+        "step": 10824,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "before": {
+        "step": 14582,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 126.2708454077979,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。"
+        ],
+        "known": {},
+        "events": []
+      },
+      "well": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "井旁停着一辆缠蓝布的车。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      },
+      "wellLoad": {
+        "step": 14586,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "transfer": {
+        "step": 14754,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "井旁停着一辆缠蓝布的车。",
+          "搬粮的狼兵正把麻袋转到另一辆车上。"
+        ],
+        "known": {
+          "well": 14586,
+          "hand": 14754
+        },
+        "events": [
+          {
+            "tick": 14754,
+            "time": 1103.9333333333334,
+            "type": "witness",
+            "detail": "hand"
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure",
+      "yard": {
+        "step": 10824,
+        "x": 4,
+        "z": 25,
+        "view": -2.9829373914033916,
+        "phase": "depart",
+        "truck": "mill24",
+        "distance": 25.210339104828506,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": false,
+        "carried": false,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ],
+        "known": {},
+        "events": [
+          {
+            "tick": 10824,
+            "time": 1060.2666666666667,
+            "type": "witness",
+            "detail": "departure"
+          }
+        ]
+      },
+      "yardLoad": {
+        "step": 10824,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "before": {
+        "step": 14582,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 126.2708454077979,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ],
+        "known": {},
+        "events": []
+      },
+      "well": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。",
+          "井旁那截蓝布我认得，院里的车到了。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      },
+      "wellLoad": {
+        "step": 14586,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "transfer": {
+        "step": 14754,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。",
+          "井旁那截蓝布我认得，院里的车到了。",
+          "搬粮的狼兵正把麻袋转到另一辆车上。"
+        ],
+        "known": {
+          "well": 14586,
+          "hand": 14754
+        },
+        "events": [
+          {
+            "tick": 14754,
+            "time": 1103.9333333333334,
+            "type": "witness",
+            "detail": "hand"
+          }
+        ]
+      }
+    },
+    {
+      "id": "turn",
+      "yard": {
+        "step": 11052,
+        "x": 24,
+        "z": 26,
+        "view": 3.1334418801094803,
+        "phase": "depart",
+        "truck": "mill24",
+        "distance": 19.803867936904286,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": true,
+        "heard": false,
+        "story": [
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+        ],
+        "known": {},
+        "events": [
+          {
+            "tick": 11052,
+            "time": 1062.8,
+            "type": "witness",
+            "detail": "truck"
+          }
+        ]
+      },
+      "yardLoad": {
+        "step": 11052,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "before": {
+        "step": 14582,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 126.2708454077979,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": true,
+        "heard": false,
+        "story": [
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+        ],
+        "known": {},
+        "events": []
+      },
+      "well": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": true,
+        "heard": false,
+        "story": [
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+          "井旁那截蓝布我认得，院里的车到了。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      },
+      "wellLoad": {
+        "step": 14586,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "transfer": {
+        "step": 14754,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": true,
+        "heard": false,
+        "story": [
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+          "井旁那截蓝布我认得，院里的车到了。",
+          "搬粮的狼兵正把麻袋转到另一辆车上。"
+        ],
+        "known": {
+          "well": 14586,
+          "hand": 14754
+        },
+        "events": [
+          {
+            "tick": 14754,
+            "time": 1103.9333333333334,
+            "type": "witness",
+            "detail": "hand"
+          }
+        ]
+      }
+    },
+    {
+      "id": "back",
+      "yard": {
+        "step": 10824,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "depart",
+        "truck": "mill24",
+        "distance": 34.4798631210082,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [],
+        "known": {},
+        "events": []
+      },
+      "yardLoad": {
+        "step": 10824,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "before": {
+        "step": 14582,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 126.2708454077979,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [],
+        "known": {},
+        "events": []
+      },
+      "well": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 4.505553801613899,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": false,
+        "porter": false,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [],
+        "known": {},
+        "events": []
+      },
+      "wellLoad": {
+        "step": 14586,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "transfer": {
+        "step": 14754,
+        "x": 42,
+        "z": -80,
+        "view": 4.505553801613899,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": false,
+        "porter": false,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [],
+        "known": {},
+        "events": []
+      }
+    },
+    {
+      "id": "wall",
+      "yard": {
+        "step": 10824,
+        "x": 4,
+        "z": 25,
+        "view": -2.9829373914033916,
+        "phase": "depart",
+        "truck": "mill24",
+        "distance": 25.210339104828506,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": false,
+        "carried": false,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ],
+        "known": {},
+        "events": [
+          {
+            "tick": 10824,
+            "time": 1060.2666666666667,
+            "type": "witness",
+            "detail": "departure"
+          }
+        ]
+      },
+      "yardLoad": {
+        "step": 10824,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "before": {
+        "step": 14582,
+        "x": 6.42,
+        "z": 34,
+        "view": 3.291592653589793,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 126.2708454077979,
+        "blocked": false,
+        "danger": false,
+        "hit": "bank",
+        "visible": false,
+        "porter": false,
+        "carried": false,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ],
+        "known": {},
+        "events": []
+      },
+      "well": {
+        "step": 14586,
+        "x": 42,
+        "z": -84,
+        "view": 1.2421764005693123,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 32.22436966024316,
+        "blocked": false,
+        "danger": false,
+        "hit": "wall",
+        "visible": false,
+        "porter": false,
+        "carried": true,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ],
+        "known": {},
+        "events": []
+      },
+      "wellLoad": {
+        "step": 14586,
+        "saved": true,
+        "sameRun": true,
+        "exact": true
+      },
+      "transfer": {
+        "step": 14754,
+        "x": 42,
+        "z": -84,
+        "view": 1.2421764005693123,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 32.22436966024316,
+        "blocked": false,
+        "danger": false,
+        "hit": "wall",
+        "visible": false,
+        "porter": false,
+        "carried": true,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ],
+        "known": {},
+        "events": []
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "witness:none:source",
+      "message": "未见未闻 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "detail": {
+        "yard": {
+          "step": 10824,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "depart",
+          "truck": "mill24",
+          "distance": 34.4798631210082,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": false,
+          "heard": false,
+          "story": [],
+          "known": {},
+          "events": []
+        },
+        "yardLoad": {
+          "step": 10824,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "before": {
+          "step": 14582,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 126.2708454077979,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": false,
+          "heard": false,
+          "story": [],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:none:well",
+      "message": "未见未闻 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "detail": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [
+          "井旁停着一辆缠蓝布的车。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      }
+    },
+    {
+      "id": "witness:none:transfer",
+      "message": "未见未闻 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "detail": {
+        "wellLoad": {
+          "step": 14586,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "transfer": {
+          "step": 14754,
+          "x": 42,
+          "z": -80,
+          "view": 1.3639611480241054,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 31.164242329952447,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": true,
+          "porter": true,
+          "carried": true,
+          "departure": false,
+          "turn": false,
+          "heard": false,
+          "story": [
+            "井旁停着一辆缠蓝布的车。",
+            "搬粮的狼兵正把麻袋转到另一辆车上。"
+          ],
+          "known": {
+            "well": 14586,
+            "hand": 14754
+          },
+          "events": [
+            {
+              "tick": 14754,
+              "time": 1103.9333333333334,
+              "type": "witness",
+              "detail": "hand"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "witness:heard:source",
+      "message": "只听发动机 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "detail": {
+        "yard": {
+          "step": 10824,
+          "x": 4,
+          "z": 25,
+          "view": 0.15865526218640147,
+          "phase": "depart",
+          "truck": "mill24",
+          "distance": 25.210339104828506,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。"
+          ],
+          "known": {},
+          "events": []
+        },
+        "yardLoad": {
+          "step": 10824,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "before": {
+          "step": 14582,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 126.2708454077979,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。"
+          ],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:heard:well",
+      "message": "只听发动机 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "detail": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "井旁停着一辆缠蓝布的车。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      }
+    },
+    {
+      "id": "witness:heard:transfer",
+      "message": "只听发动机 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "detail": {
+        "wellLoad": {
+          "step": 14586,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "transfer": {
+          "step": 14754,
+          "x": 42,
+          "z": -80,
+          "view": 1.3639611480241054,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 31.164242329952447,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": true,
+          "porter": true,
+          "carried": true,
+          "departure": false,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。",
+            "井旁停着一辆缠蓝布的车。",
+            "搬粮的狼兵正把麻袋转到另一辆车上。"
+          ],
+          "known": {
+            "well": 14586,
+            "hand": 14754
+          },
+          "events": [
+            {
+              "tick": 14754,
+              "time": 1103.9333333333334,
+              "type": "witness",
+              "detail": "hand"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "witness:departure:source",
+      "message": "看到发车 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "detail": {
+        "yard": {
+          "step": 10824,
+          "x": 4,
+          "z": 25,
+          "view": -2.9829373914033916,
+          "phase": "depart",
+          "truck": "mill24",
+          "distance": 25.210339104828506,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": true,
+          "porter": false,
+          "carried": false,
+          "departure": true,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。",
+            "粮车开动了。"
+          ],
+          "known": {},
+          "events": [
+            {
+              "tick": 10824,
+              "time": 1060.2666666666667,
+              "type": "witness",
+              "detail": "departure"
+            }
+          ]
+        },
+        "yardLoad": {
+          "step": 10824,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "before": {
+          "step": 14582,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 126.2708454077979,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": true,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。",
+            "粮车开动了。"
+          ],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:departure:well",
+      "message": "看到发车 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "detail": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。",
+          "井旁那截蓝布我认得，院里的车到了。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      }
+    },
+    {
+      "id": "witness:departure:transfer",
+      "message": "看到发车 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "detail": {
+        "wellLoad": {
+          "step": 14586,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "transfer": {
+          "step": 14754,
+          "x": 42,
+          "z": -80,
+          "view": 1.3639611480241054,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 31.164242329952447,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": true,
+          "porter": true,
+          "carried": true,
+          "departure": true,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。",
+            "粮车开动了。",
+            "井旁那截蓝布我认得，院里的车到了。",
+            "搬粮的狼兵正把麻袋转到另一辆车上。"
+          ],
+          "known": {
+            "well": 14586,
+            "hand": 14754
+          },
+          "events": [
+            {
+              "tick": 14754,
+              "time": 1103.9333333333334,
+              "type": "witness",
+              "detail": "hand"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "witness:turn:source",
+      "message": "看到拐弯 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "detail": {
+        "yard": {
+          "step": 11052,
+          "x": 24,
+          "z": 26,
+          "view": 3.1334418801094803,
+          "phase": "depart",
+          "truck": "mill24",
+          "distance": 19.803867936904286,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": true,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": true,
+          "heard": false,
+          "story": [
+            "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+          ],
+          "known": {},
+          "events": [
+            {
+              "tick": 11052,
+              "time": 1062.8,
+              "type": "witness",
+              "detail": "truck"
+            }
+          ]
+        },
+        "yardLoad": {
+          "step": 11052,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "before": {
+          "step": 14582,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 126.2708454077979,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": true,
+          "heard": false,
+          "story": [
+            "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+          ],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:turn:well",
+      "message": "看到拐弯 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "detail": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 1.3639611480241054,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": true,
+        "porter": true,
+        "carried": true,
+        "departure": false,
+        "turn": true,
+        "heard": false,
+        "story": [
+          "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+          "井旁那截蓝布我认得，院里的车到了。"
+        ],
+        "known": {
+          "well": 14586
+        },
+        "events": [
+          {
+            "tick": 14586,
+            "time": 1102.0666666666666,
+            "type": "witness",
+            "detail": "well"
+          }
+        ]
+      }
+    },
+    {
+      "id": "witness:turn:transfer",
+      "message": "看到拐弯 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "detail": {
+        "wellLoad": {
+          "step": 14586,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "transfer": {
+          "step": 14754,
+          "x": 42,
+          "z": -80,
+          "view": 1.3639611480241054,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 31.164242329952447,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": true,
+          "porter": true,
+          "carried": true,
+          "departure": false,
+          "turn": true,
+          "heard": false,
+          "story": [
+            "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+            "井旁那截蓝布我认得，院里的车到了。",
+            "搬粮的狼兵正把麻袋转到另一辆车上。"
+          ],
+          "known": {
+            "well": 14586,
+            "hand": 14754
+          },
+          "events": [
+            {
+              "tick": 14754,
+              "time": 1103.9333333333334,
+              "type": "witness",
+              "detail": "hand"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "witness:back:source",
+      "message": "背向井台 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "detail": {
+        "yard": {
+          "step": 10824,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "depart",
+          "truck": "mill24",
+          "distance": 34.4798631210082,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": false,
+          "heard": false,
+          "story": [],
+          "known": {},
+          "events": []
+        },
+        "yardLoad": {
+          "step": 10824,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "before": {
+          "step": 14582,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 126.2708454077979,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": false,
+          "turn": false,
+          "heard": false,
+          "story": [],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:back:well",
+      "message": "背向井台 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "detail": {
+        "step": 14586,
+        "x": 42,
+        "z": -80,
+        "view": 4.505553801613899,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 31.164242329952447,
+        "blocked": false,
+        "danger": false,
+        "hit": "truck",
+        "visible": false,
+        "porter": false,
+        "carried": true,
+        "departure": false,
+        "turn": false,
+        "heard": false,
+        "story": [],
+        "known": {},
+        "events": []
+      }
+    },
+    {
+      "id": "witness:back:transfer",
+      "message": "背向井台 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "detail": {
+        "wellLoad": {
+          "step": 14586,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "transfer": {
+          "step": 14754,
+          "x": 42,
+          "z": -80,
+          "view": 4.505553801613899,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 31.164242329952447,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": false,
+          "porter": false,
+          "carried": true,
+          "departure": false,
+          "turn": false,
+          "heard": false,
+          "story": [],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:wall:source",
+      "message": "隔墙看井台 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "detail": {
+        "yard": {
+          "step": 10824,
+          "x": 4,
+          "z": 25,
+          "view": -2.9829373914033916,
+          "phase": "depart",
+          "truck": "mill24",
+          "distance": 25.210339104828506,
+          "blocked": false,
+          "danger": false,
+          "hit": "truck",
+          "visible": true,
+          "porter": false,
+          "carried": false,
+          "departure": true,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。",
+            "粮车开动了。"
+          ],
+          "known": {},
+          "events": [
+            {
+              "tick": 10824,
+              "time": 1060.2666666666667,
+              "type": "witness",
+              "detail": "departure"
+            }
+          ]
+        },
+        "yardLoad": {
+          "step": 10824,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "before": {
+          "step": 14582,
+          "x": 6.42,
+          "z": 34,
+          "view": 3.291592653589793,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 126.2708454077979,
+          "blocked": false,
+          "danger": false,
+          "hit": "bank",
+          "visible": false,
+          "porter": false,
+          "carried": false,
+          "departure": true,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。",
+            "粮车开动了。"
+          ],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:wall:well",
+      "message": "隔墙看井台 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "detail": {
+        "step": 14586,
+        "x": 42,
+        "z": -84,
+        "view": 1.2421764005693123,
+        "phase": "well",
+        "truck": "mill24",
+        "distance": 32.22436966024316,
+        "blocked": false,
+        "danger": false,
+        "hit": "wall",
+        "visible": false,
+        "porter": false,
+        "carried": true,
+        "departure": true,
+        "turn": false,
+        "heard": true,
+        "story": [
+          "院里响起了发动机声。",
+          "粮车开动了。"
+        ],
+        "known": {},
+        "events": []
+      }
+    },
+    {
+      "id": "witness:wall:transfer",
+      "message": "隔墙看井台 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "detail": {
+        "wellLoad": {
+          "step": 14586,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        "transfer": {
+          "step": 14754,
+          "x": 42,
+          "z": -84,
+          "view": 1.2421764005693123,
+          "phase": "well",
+          "truck": "mill24",
+          "distance": 32.22436966024316,
+          "blocked": false,
+          "danger": false,
+          "hit": "wall",
+          "visible": false,
+          "porter": false,
+          "carried": true,
+          "departure": true,
+          "turn": false,
+          "heard": true,
+          "story": [
+            "院里响起了发动机声。",
+            "粮车开动了。"
+          ],
+          "known": {},
+          "events": []
+        }
+      }
+    },
+    {
+      "id": "witness:roster",
+      "message": "正常章 · 人员上下车顺序与离场不可逆",
+      "step": 36000,
+      "ok": true,
+      "detail": {
+        "frames": 23
+      }
+    },
+    {
+      "id": "witness:passExit",
+      "message": "雁口续运车 · 车与人员同一步离场一次",
+      "step": 18642,
+      "ok": true,
+      "detail": {
+        "log": [
+          {
+            "tick": 18642,
+            "what": "passExit",
+            "vehicle": "pass24",
+            "layer": "land",
+            "x": 103.071,
+            "z": -79,
+            "loaded": 0,
+            "delivered": 12,
+            "destination": "雁口",
+            "driver": "relay24"
+          }
+        ],
+        "edges": true,
+        "mismatch": null
+      }
+    },
+    {
+      "id": "witness:southExit",
+      "message": "南行原车 · 车与人员同一步离场一次",
+      "step": 33318,
+      "ok": true,
+      "detail": {
+        "log": [
+          {
+            "tick": 33318,
+            "what": "southExit",
+            "vehicle": "mill24",
+            "layer": "land",
+            "x": -9.1,
+            "z": 54,
+            "loaded": 0,
+            "delivered": 12,
+            "destination": "南线",
+            "who": [
+              "driver",
+              "north24",
+              "man",
+              "patient"
+            ]
+          }
+        ],
+        "edges": true,
+        "mismatch": null
+      }
+    },
+    {
+      "id": "witness:restore",
+      "message": "两车离场前后 · 同局恢复不改变状态",
+      "step": 33319,
+      "ok": true,
+      "detail": [
+        {
+          "step": 18641,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        {
+          "step": 18642,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        {
+          "step": 18643,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        {
+          "step": 33317,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        {
+          "step": 33318,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        },
+        {
+          "step": 33319,
+          "saved": true,
+          "sameRun": true,
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "witness:none:source",
+      "title": "未见未闻 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "expected": "无先前见闻",
+      "actual": "无先前见闻"
+    },
+    {
+      "id": "witness:none:well",
+      "title": "未见未闻 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "expected": "井旁停着一辆缠蓝布的车。",
+      "actual": "井旁停着一辆缠蓝布的车。"
+    },
+    {
+      "id": "witness:none:transfer",
+      "title": "未见未闻 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "expected": "搬粮的狼兵正把麻袋转到另一辆车上。",
+      "actual": "搬粮的狼兵正把麻袋转到另一辆车上。"
+    },
+    {
+      "id": "witness:heard:source",
+      "title": "只听发动机 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "expected": "院里响起了发动机声。",
+      "actual": "院里响起了发动机声。"
+    },
+    {
+      "id": "witness:heard:well",
+      "title": "只听发动机 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "expected": "井旁停着一辆缠蓝布的车。",
+      "actual": "井旁停着一辆缠蓝布的车。"
+    },
+    {
+      "id": "witness:heard:transfer",
+      "title": "只听发动机 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "expected": "搬粮的狼兵正把麻袋转到另一辆车上。",
+      "actual": "搬粮的狼兵正把麻袋转到另一辆车上。"
+    },
+    {
+      "id": "witness:departure:source",
+      "title": "看到发车 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "expected": "院里响起了发动机声。粮车开动了。",
+      "actual": "院里响起了发动机声。粮车开动了。"
+    },
+    {
+      "id": "witness:departure:well",
+      "title": "看到发车 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "expected": "井旁那截蓝布我认得，院里的车到了。",
+      "actual": "井旁那截蓝布我认得，院里的车到了。"
+    },
+    {
+      "id": "witness:departure:transfer",
+      "title": "看到发车 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "expected": "搬粮的狼兵正把麻袋转到另一辆车上。",
+      "actual": "搬粮的狼兵正把麻袋转到另一辆车上。"
+    },
+    {
+      "id": "witness:turn:source",
+      "title": "看到拐弯 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "expected": "粮车从过秤房前拐上了横路。沿车辙能辨方向。",
+      "actual": "粮车从过秤房前拐上了横路。沿车辙能辨方向。"
+    },
+    {
+      "id": "witness:turn:well",
+      "title": "看到拐弯 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "expected": "井旁那截蓝布我认得，院里的车到了。",
+      "actual": "井旁那截蓝布我认得，院里的车到了。"
+    },
+    {
+      "id": "witness:turn:transfer",
+      "title": "看到拐弯 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "expected": "搬粮的狼兵正把麻袋转到另一辆车上。",
+      "actual": "搬粮的狼兵正把麻袋转到另一辆车上。"
+    },
+    {
+      "id": "witness:back:source",
+      "title": "背向井台 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "expected": "无先前见闻",
+      "actual": "无先前见闻"
+    },
+    {
+      "id": "witness:back:well",
+      "title": "背向井台 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "expected": "不记井台见闻",
+      "actual": "不记井台见闻"
+    },
+    {
+      "id": "witness:back:transfer",
+      "title": "背向井台 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "expected": "无新增见闻",
+      "actual": "无新增见闻"
+    },
+    {
+      "id": "witness:wall:source",
+      "title": "隔墙看井台 · 先前见闻与存档",
+      "step": 14582,
+      "ok": true,
+      "expected": "院里响起了发动机声。粮车开动了。",
+      "actual": "院里响起了发动机声。粮车开动了。"
+    },
+    {
+      "id": "witness:wall:well",
+      "title": "隔墙看井台 · 井台辨认",
+      "step": 14586,
+      "ok": true,
+      "expected": "不记井台见闻",
+      "actual": "不记井台见闻"
+    },
+    {
+      "id": "witness:wall:transfer",
+      "title": "隔墙看井台 · 恢复后只新增可见搬运",
+      "step": 14754,
+      "ok": true,
+      "expected": "无新增见闻",
+      "actual": "无新增见闻"
+    },
+    {
+      "id": "witness:roster",
+      "title": "正常章 · 人员上下车顺序与离场不可逆",
+      "step": 36000,
+      "ok": true,
+      "expected": "12 人各自完成行程，离场后不返回",
+      "actual": "12 人行程一致"
+    },
+    {
+      "id": "witness:passExit",
+      "title": "雁口续运车 · 车与人员同一步离场一次",
+      "step": 18642,
+      "ok": true,
+      "expected": "18642 步 · relay24",
+      "actual": "18642 步 · relay24"
+    },
+    {
+      "id": "witness:southExit",
+      "title": "南行原车 · 车与人员同一步离场一次",
+      "step": 33318,
+      "ok": true,
+      "expected": "33318 步 · driver、man、north24、patient",
+      "actual": "33318 步 · driver、man、north24、patient"
+    },
+    {
+      "id": "witness:restore",
+      "title": "两车离场前后 · 同局恢复不改变状态",
+      "step": 33319,
+      "ok": true,
+      "expected": "6 次完整恢复",
+      "actual": "6 次完整恢复"
+    }
+  ],
+  "version": "W",
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "browser": "159.0.8154.113"
+}

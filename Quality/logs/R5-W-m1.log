@@ -1,0 +1,21 @@
+river 2950702 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe
+animation-d1 · 动作与控制
+animation-tps · 动作与控制
+bridge-c · 西桥事件与占用保护
+bridge-tps · 西桥事件与占用保护
+feedback-tps · 情境提示与射击反馈
+input-tps · 输入与焦点恢复（虚拟指针锁）
+continuity-tps · 重开、续档与剧情连续性
+layers-tps · 地层、动作与弹道
+vault-D1 · 72 帧 · 4 条输入 · 1 项触发
+vault-TPS · 72 帧 · 4 条输入 · 0 项触发
+back-D1 · 35 帧 · 4 条输入 · 1 项触发
+back-TPS · 35 帧 · 4 条输入 · 0 项触发
+pass {"suite":{"currentPassed":246,"currentTotal":246,"historicalTriggers":38,"historicalExpected":38},"capture":{"currentPassed":6,"currentTotal":6,"historicalTriggers":2,"historicalExpected":2}} E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-meBKZe\GameChecker\reports\R5-W-m1\report.html
+run 0
+vault-D1 · 72 帧 · 4 条输入 · 1 项触发
+vault-TPS · 72 帧 · 4 条输入 · 0 项触发
+back-D1 · 35 帧 · 4 条输入 · 1 项触发
+back-TPS · 35 帧 · 4 条输入 · 0 项触发
+pass {"suite":{"currentPassed":0,"currentTotal":0,"historicalTriggers":0,"historicalExpected":0},"capture":{"currentPassed":6,"currentTotal":6,"historicalTriggers":2,"historicalExpected":2}} E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-meBKZe\GameChecker\reports\R5-W-m1-replay\report.html
+replay 0

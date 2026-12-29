@@ -1,0 +1,623 @@
+{
+ "file": "../D24D/dist/river.html",
+ "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+ "checker": "3272b14fc0a178dc260b67a650dfe8efc184ae184c038431f4c00e22770d81c9",
+ "chrome": "159.0.8154.113",
+ "errors": [],
+ "checks": [
+  {
+   "id": "idle/root-camera",
+   "ok": true,
+   "value": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": "idle/ear-high-frequency",
+   "ok": false,
+   "value": 1.3534
+  },
+  {
+   "id": "idle/head-720p",
+   "ok": false,
+   "value": 6.4091
+  },
+  {
+   "id": "idle/survival-active",
+   "ok": true,
+   "value": [
+    0.398,
+    0.27
+   ]
+  },
+  {
+   "id": "camera/orbit",
+   "ok": false,
+   "value": [
+    77.3493,
+    77.3493
+   ]
+  },
+  {
+   "id": "direction/30/W",
+   "ok": true,
+   "value": [
+    0,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/30/W",
+   "ok": false,
+   "value": {
+    "fraction": 0,
+    "best": 0.7945
+   }
+  },
+  {
+   "id": "frame-pacing/30/W",
+   "ok": true,
+   "value": [
+    5.34,
+    5.34
+   ]
+  },
+  {
+   "id": "direction/30/A",
+   "ok": false,
+   "value": [
+    90,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/30/A",
+   "ok": false,
+   "value": {
+    "fraction": 0,
+    "best": 3.1124
+   }
+  },
+  {
+   "id": "frame-pacing/30/A",
+   "ok": true,
+   "value": [
+    5.34,
+    5.34
+   ]
+  },
+  {
+   "id": "direction/30/S",
+   "ok": false,
+   "value": [
+    180,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/30/S",
+   "ok": false,
+   "value": {
+    "fraction": 0,
+    "best": 0.7945
+   }
+  },
+  {
+   "id": "frame-pacing/30/S",
+   "ok": true,
+   "value": [
+    5.34,
+    5.34
+   ]
+  },
+  {
+   "id": "direction/30/D",
+   "ok": false,
+   "value": [
+    90,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/30/D",
+   "ok": false,
+   "value": {
+    "fraction": 0,
+    "best": 3.1124
+   }
+  },
+  {
+   "id": "frame-pacing/30/D",
+   "ok": true,
+   "value": [
+    5.34,
+    5.34
+   ]
+  },
+  {
+   "id": "direction/60/W",
+   "ok": true,
+   "value": [
+    0,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/60/W",
+   "ok": false,
+   "value": {
+    "fraction": 0.1667,
+    "best": 0.0201
+   }
+  },
+  {
+   "id": "frame-pacing/60/W",
+   "ok": false,
+   "value": [
+    0,
+    10.68
+   ]
+  },
+  {
+   "id": "direction/60/A",
+   "ok": false,
+   "value": [
+    90,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/60/A",
+   "ok": true,
+   "value": {
+    "fraction": 0.2778,
+    "best": 0.0099
+   }
+  },
+  {
+   "id": "frame-pacing/60/A",
+   "ok": false,
+   "value": [
+    0,
+    10.68
+   ]
+  },
+  {
+   "id": "direction/60/S",
+   "ok": false,
+   "value": [
+    180,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/60/S",
+   "ok": false,
+   "value": {
+    "fraction": 0.1667,
+    "best": 0.0201
+   }
+  },
+  {
+   "id": "frame-pacing/60/S",
+   "ok": false,
+   "value": [
+    0,
+    10.68
+   ]
+  },
+  {
+   "id": "direction/60/D",
+   "ok": false,
+   "value": [
+    90,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/60/D",
+   "ok": true,
+   "value": {
+    "fraction": 0.2778,
+    "best": 0.0099
+   }
+  },
+  {
+   "id": "frame-pacing/60/D",
+   "ok": false,
+   "value": [
+    0,
+    10.68
+   ]
+  },
+  {
+   "id": "direction/120/W",
+   "ok": true,
+   "value": [
+    0,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/120/W",
+   "ok": true,
+   "value": {
+    "fraction": 0.3333,
+    "best": 0.0048
+   }
+  },
+  {
+   "id": "frame-pacing/120/W",
+   "ok": false,
+   "value": [
+    0,
+    21.36
+   ]
+  },
+  {
+   "id": "direction/120/A",
+   "ok": false,
+   "value": [
+    90,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/120/A",
+   "ok": true,
+   "value": {
+    "fraction": 0.4722,
+    "best": 0.0006
+   }
+  },
+  {
+   "id": "frame-pacing/120/A",
+   "ok": false,
+   "value": [
+    0,
+    21.36
+   ]
+  },
+  {
+   "id": "direction/120/S",
+   "ok": false,
+   "value": [
+    180,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/120/S",
+   "ok": true,
+   "value": {
+    "fraction": 0.3333,
+    "best": 0.0048
+   }
+  },
+  {
+   "id": "frame-pacing/120/S",
+   "ok": false,
+   "value": [
+    0,
+    21.36
+   ]
+  },
+  {
+   "id": "direction/120/D",
+   "ok": false,
+   "value": [
+    90,
+    5.176
+   ]
+  },
+  {
+   "id": "foot-plant/120/D",
+   "ok": true,
+   "value": {
+    "fraction": 0.4722,
+    "best": 0.0041
+   }
+  },
+  {
+   "id": "frame-pacing/120/D",
+   "ok": false,
+   "value": [
+    0,
+    21.36
+   ]
+  },
+  {
+   "id": "combat/W",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "combat/sprint-exits",
+   "ok": false,
+   "value": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "combat/A",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "combat/S",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "combat/D",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "combat/WA",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "combat/WD",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "combat/SA",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "combat/SD",
+   "ok": true,
+   "value": [
+    0,
+    1.4794
+   ]
+  },
+  {
+   "id": "gun/low-ready",
+   "ok": false,
+   "value": [
+    {
+     "lift": 0.1495,
+     "left": 0.8487
+    },
+    {
+     "lift": 0.1753,
+     "left": 0.8351
+    }
+   ]
+  },
+  {
+   "id": "gun/grips",
+   "ok": true,
+   "value": [
+    0,
+    0.005
+   ]
+  },
+  {
+   "id": "gun/aim-direction",
+   "ok": true,
+   "value": 0
+  },
+  {
+   "id": "vault/landing/in",
+   "ok": true,
+   "value": [
+    28,
+    -20.76
+   ]
+  },
+  {
+   "id": "vault/camera/in",
+   "ok": true,
+   "value": [
+    0.1356,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "vault/visible/in",
+   "ok": true,
+   "value": [
+    28,
+    28
+   ]
+  },
+  {
+   "id": "vault/support/in",
+   "ok": false,
+   "value": [
+    5,
+    0.1082
+   ]
+  },
+  {
+   "id": "vault/landing/out",
+   "ok": true,
+   "value": [
+    28,
+    -23.28
+   ]
+  },
+  {
+   "id": "vault/camera/out",
+   "ok": false,
+   "value": [
+    10.3172,
+    180,
+    180
+   ]
+  },
+  {
+   "id": "vault/visible/out",
+   "ok": true,
+   "value": [
+    28,
+    28
+   ]
+  },
+  {
+   "id": "vault/support/out",
+   "ok": false,
+   "value": [
+    5,
+    0.108
+   ]
+  },
+  {
+   "id": "mouse/single-sight/left",
+   "ok": false,
+   "value": {
+    "ammo": 4,
+    "ret": true,
+    "aim": true,
+    "locked": false,
+    "cursor": "grabbing"
+   }
+  },
+  {
+   "id": "mouse/fire/left",
+   "ok": false,
+   "value": {
+    "ammo": 4,
+    "ret": true,
+    "aim": false,
+    "locked": false,
+    "cursor": "grab"
+   }
+  },
+  {
+   "id": "mouse/release/left",
+   "ok": false,
+   "value": {
+    "ammo": 4,
+    "ret": true,
+    "aim": false,
+    "locked": false,
+    "cursor": "grab"
+   }
+  },
+  {
+   "id": "mouse/X+fire",
+   "ok": true,
+   "value": {
+    "ammo": 3,
+    "ret": true,
+    "aim": true,
+    "locked": false,
+    "cursor": "grab"
+   }
+  },
+  {
+   "id": "mouse/menu-free",
+   "ok": true,
+   "value": {
+    "ammo": 3,
+    "ret": true,
+    "aim": true,
+    "locked": false,
+    "cursor": "grab"
+   }
+  },
+  {
+   "id": "mouse/single-sight/right",
+   "ok": false,
+   "value": {
+    "ammo": 4,
+    "ret": true,
+    "aim": true,
+    "locked": false,
+    "cursor": "grabbing"
+   }
+  },
+  {
+   "id": "mouse/fire/right",
+   "ok": true,
+   "value": {
+    "ammo": 3,
+    "ret": true,
+    "aim": true,
+    "locked": false,
+    "cursor": "grab"
+   }
+  },
+  {
+   "id": "mouse/release/right",
+   "ok": false,
+   "value": {
+    "ammo": 3,
+    "ret": true,
+    "aim": true,
+    "locked": false,
+    "cursor": "grab"
+   }
+  }
+ ],
+ "failures": [
+  "idle/ear-high-frequency",
+  "idle/head-720p",
+  "camera/orbit",
+  "foot-plant/30/W",
+  "direction/30/A",
+  "foot-plant/30/A",
+  "direction/30/S",
+  "foot-plant/30/S",
+  "direction/30/D",
+  "foot-plant/30/D",
+  "foot-plant/60/W",
+  "frame-pacing/60/W",
+  "direction/60/A",
+  "frame-pacing/60/A",
+  "direction/60/S",
+  "foot-plant/60/S",
+  "frame-pacing/60/S",
+  "direction/60/D",
+  "frame-pacing/60/D",
+  "frame-pacing/120/W",
+  "direction/120/A",
+  "frame-pacing/120/A",
+  "direction/120/S",
+  "frame-pacing/120/S",
+  "direction/120/D",
+  "frame-pacing/120/D",
+  "combat/sprint-exits",
+  "gun/low-ready",
+  "vault/support/in",
+  "vault/camera/out",
+  "vault/support/out",
+  "mouse/single-sight/left",
+  "mouse/fire/left",
+  "mouse/release/left",
+  "mouse/single-sight/right",
+  "mouse/release/right"
+ ],
+ "details": {}
+}

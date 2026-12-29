@@ -1,0 +1,27 @@
+{
+  "id": "R5-W-bag-film",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "Quality/qa/bag-film.cjs",
+  "scriptSha": "86173e856e28f3f1710fed25eb2c4772e4aada61e837c26dd1406b280cf0ae6e",
+  "args": [
+    "R5-W-film",
+    "Quality/evidence/Q0-wolf/river.html"
+  ],
+  "started": "2026-12-29T04:12:30.635Z",
+  "ended": "2026-12-29T04:12:58.405Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-W-bag-film.log",
+  "logSha": "6964d37f220d10e2c5374bab947a16b294c5b6f72a365b751c444456e8416167",
+  "output": "Quality/evidence/R5-W-film/result.json",
+  "digest": "1cbd03b62b98f5e56c7ac38792d36ce627aa2c31b60a0abca1c1761ff4c3af25",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}

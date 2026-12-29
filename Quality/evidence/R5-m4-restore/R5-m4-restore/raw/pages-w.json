@@ -1,0 +1,393 @@
+{
+  "version": "W",
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "browser": "159.0.8154.113",
+  "traces": [
+    {
+      "start": {
+        "head": "0",
+        "ticks": [
+          12,
+          null
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "shared": {
+        "head": "1",
+        "ticks": [
+          12,
+          12
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "newer": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "older": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+      },
+      "again": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+      },
+      "responses": [
+        "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+        "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+      ]
+    },
+    {
+      "start": {
+        "head": "0",
+        "ticks": [
+          12,
+          null
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "shared": {
+        "head": "1",
+        "ticks": [
+          12,
+          12
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "newer": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "older": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+      },
+      "again": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+      },
+      "responses": [
+        "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+        "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+      ]
+    },
+    {
+      "start": {
+        "head": "0",
+        "ticks": [
+          12,
+          null
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "shared": {
+        "head": "1",
+        "ticks": [
+          12,
+          12
+        ],
+        "tick": 12,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "newer": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+      },
+      "older": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+      },
+      "again": {
+        "head": "0",
+        "ticks": [
+          66,
+          12
+        ],
+        "tick": 66,
+        "same": true,
+        "pause": true,
+        "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+      },
+      "responses": [
+        "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+        "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "pages",
+      "step": 66,
+      "title": "双页键鼠复验 · 旧页两次暂停后保留较新进度",
+      "expected": "继续第 66 步",
+      "actual": "0/3 异常 · 第 66 步 → 第 66 步，双槽 66 / 12",
+      "ok": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "pages/pause",
+      "step": 66,
+      "message": "双页键鼠复验 · 旧页两次暂停后保留较新进度，应继续第 66 步，实际0/3 异常 · 第 66 步 → 第 66 步，双槽 66 / 12",
+      "ok": true,
+      "detail": [
+        {
+          "start": {
+            "head": "0",
+            "ticks": [
+              12,
+              null
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "shared": {
+            "head": "1",
+            "ticks": [
+              12,
+              12
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "newer": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "older": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+          },
+          "again": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+          },
+          "responses": [
+            "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+            "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+          ]
+        },
+        {
+          "start": {
+            "head": "0",
+            "ticks": [
+              12,
+              null
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "shared": {
+            "head": "1",
+            "ticks": [
+              12,
+              12
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "newer": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "older": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+          },
+          "again": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+          },
+          "responses": [
+            "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+            "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+          ]
+        },
+        {
+          "start": {
+            "head": "0",
+            "ticks": [
+              12,
+              null
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "shared": {
+            "head": "1",
+            "ticks": [
+              12,
+              12
+            ],
+            "tick": 12,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "newer": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "D2.4-R　·　西桥暮色　 /　安全时自动记录"
+          },
+          "older": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+          },
+          "again": {
+            "head": "0",
+            "ticks": [
+              66,
+              12
+            ],
+            "tick": 66,
+            "same": true,
+            "pause": true,
+            "notice": "另一页已更新记录，本页暂停保存。请刷新后继续。"
+          },
+          "responses": [
+            "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+            "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+river 2950702 9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe
+river 2934715 35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a
+fixed 1151 144 0 1151 1007 0
+Error: Error: 探索初态必须无用户激活且未锁鼠标
+    at run (http://m6.invalid/index.html:20757:76)
+    at <anonymous>:1:35
+    at Object.run (E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\gc-f7803abc6e4e1a72-uDvu4R\GameChecker\adapters\animwar-m6\engine.cjs:189:33)
+    at async scan (E:\0qyx\dev\0Idea\0Game\AnimWar\Quality\qa\sweep.cjs:27:25)
+sweep 2

@@ -1,0 +1,27 @@
+{
+  "id": "R5-sight-probe",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/sight-probe.cjs",
+  "scriptSha": "51835534fad23bbf9d624bc0f73ca1b383f6a5c79cfd44caca7618d82ad53a5e",
+  "args": [
+    "R5-sight",
+    "D24R/dist/river.html"
+  ],
+  "started": "2026-12-29T04:08:22.735Z",
+  "ended": "2026-12-29T04:08:28.344Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-sight-probe.log",
+  "logSha": "4215a85863d3460468eba1a728db02081aa6b04278579c76660b235c631016f9",
+  "output": "Quality/evidence/R5-sight/sight.json",
+  "digest": "342e4fb44ac3d4add8ac56e503c035e879258ccaed2c21af29a3d727d2fc3a20",
+  "total": 5,
+  "passed": 5,
+  "failed": []
+}

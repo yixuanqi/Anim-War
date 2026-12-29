@@ -1,0 +1,1075 @@
+{
+  "rows": [
+    {
+      "id": "clean",
+      "path": "",
+      "before": null,
+      "value": null,
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 15:42",
+      "loaded": true,
+      "actualStep": 180,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 180,
+            "value": null
+          },
+          {
+            "step": 180,
+            "value": null
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": false,
+        "known": null
+      }
+    },
+    {
+      "id": "ammo",
+      "path": "player.ammo",
+      "before": 4,
+      "value": 5,
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 0,
+      "issue": "最近记录异常，已找到另一份有效记录",
+      "label": "继续 · 15:41",
+      "loaded": true,
+      "actualStep": 90,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "1",
+        "backupIntact": true,
+        "slots": [
+          {
+            "step": 90,
+            "value": 4
+          },
+          {
+            "step": 90,
+            "value": 4
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": false,
+        "known": null
+      }
+    },
+    {
+      "id": "grain",
+      "path": "freight.left",
+      "before": 16,
+      "value": 17,
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 0,
+      "issue": "最近记录异常，已找到另一份有效记录",
+      "label": "继续 · 15:41",
+      "loaded": true,
+      "actualStep": 90,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "1",
+        "backupIntact": true,
+        "slots": [
+          {
+            "step": 90,
+            "value": 16
+          },
+          {
+            "step": 90,
+            "value": 16
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": false,
+        "known": null
+      }
+    },
+    {
+      "id": "bridge",
+      "path": "river.phase",
+      "before": "open",
+      "value": "broken",
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 0,
+      "issue": "最近记录异常，已找到另一份有效记录",
+      "label": "继续 · 15:41",
+      "loaded": true,
+      "actualStep": 90,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "1",
+        "backupIntact": true,
+        "slots": [
+          {
+            "step": 90,
+            "value": "open"
+          },
+          {
+            "step": 90,
+            "value": "open"
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": false,
+        "known": null
+      }
+    },
+    {
+      "id": "water",
+      "path": "bag.water",
+      "before": 1,
+      "value": -1,
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 15:42",
+      "loaded": true,
+      "actualStep": 180,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 180,
+            "value": -2
+          },
+          {
+            "step": 180,
+            "value": -1
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 -2　",
+        "heard": false,
+        "known": null
+      }
+    },
+    {
+      "id": "roll",
+      "path": "bag.roll",
+      "before": 1,
+      "value": 2,
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 15:42",
+      "loaded": true,
+      "actualStep": 180,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 180,
+            "value": 2
+          },
+          {
+            "step": 180,
+            "value": 2
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 2　水 1　",
+        "heard": false,
+        "known": null
+      }
+    },
+    {
+      "id": "energy",
+      "path": "player.energy",
+      "before": 74.39995999999931,
+      "value": 101,
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 15:42",
+      "loaded": true,
+      "actualStep": 180,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 180,
+            "value": 101
+          },
+          {
+            "step": 180,
+            "value": 101
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 101　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": false,
+        "known": null
+      },
+      "next": {
+        "step": 181,
+        "energy": 99.968044
+      }
+    },
+    {
+      "id": "bank",
+      "path": "river.side",
+      "before": "south",
+      "value": "north",
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 15:42",
+      "loaded": true,
+      "actualStep": 180,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 180,
+            "value": "north"
+          },
+          {
+            "step": 180,
+            "value": "north"
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": false,
+        "known": null
+      },
+      "preview": "已经过了河。离开桥头，借北岸的石墙和坡背躲开追兵。"
+    },
+    {
+      "id": "premature",
+      "path": "story",
+      "before": [],
+      "value": [
+        "隔着河风，听到了引擎声。"
+      ],
+      "ticks": [
+        90,
+        180
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 15:42",
+      "loaded": true,
+      "actualStep": 180,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 180,
+            "value": [
+              "隔着河风，听到了引擎声。"
+            ]
+          },
+          {
+            "step": 180,
+            "value": [
+              "隔着河风，听到了引擎声。"
+            ]
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": true,
+        "known": null
+      }
+    },
+    {
+      "id": "heard",
+      "path": "",
+      "before": null,
+      "value": null,
+      "ticks": [
+        32759,
+        32760
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 21:44",
+      "loaded": true,
+      "actualStep": 32760,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 32760,
+            "value": null
+          },
+          {
+            "step": 32760,
+            "value": null
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": true,
+        "known": 32760
+      }
+    },
+    {
+      "id": "forgotten",
+      "path": "story",
+      "before": [
+        "隔着河风，听到了引擎声。"
+      ],
+      "value": [],
+      "ticks": [
+        32759,
+        32760
+      ],
+      "slot": 1,
+      "issue": "",
+      "label": "继续 · 21:44",
+      "loaded": true,
+      "actualStep": 32760,
+      "sameRun": true,
+      "exact": true,
+      "preserved": true,
+      "pause": {
+        "pointer": "0",
+        "backupIntact": false,
+        "slots": [
+          {
+            "step": 32760,
+            "value": []
+          },
+          {
+            "step": 32760,
+            "value": []
+          }
+        ],
+        "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+        "heard": false,
+        "known": 32760
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "step": 90,
+      "seed": 38293,
+      "z": 34,
+      "side": "south",
+      "phase": "open",
+      "crossings": 0,
+      "story": [],
+      "known": {},
+      "energy": 71.23777999999965,
+      "ammo": 4,
+      "left": 16,
+      "water": 1,
+      "roll": 1,
+      "gauze": false
+    },
+    {
+      "step": 180,
+      "seed": 38293,
+      "z": 34,
+      "side": "south",
+      "phase": "open",
+      "crossings": 0,
+      "story": [],
+      "known": {},
+      "energy": 74.39995999999931,
+      "ammo": 4,
+      "left": 16,
+      "water": 1,
+      "roll": 1,
+      "gauze": false
+    },
+    {
+      "step": 32759,
+      "seed": 38293,
+      "z": 34,
+      "side": "south",
+      "phase": "broken",
+      "crossings": 0,
+      "story": [],
+      "known": {},
+      "energy": 99.95833333333333,
+      "ammo": 4,
+      "left": 6,
+      "water": 1,
+      "roll": 1,
+      "gauze": false
+    },
+    {
+      "step": 32760,
+      "seed": 38293,
+      "z": 34,
+      "side": "south",
+      "phase": "broken",
+      "crossings": 0,
+      "story": [
+        "隔着河风，听到了引擎声。"
+      ],
+      "known": {
+        "engine": 32760
+      },
+      "energy": 99.95833333333333,
+      "ammo": 4,
+      "left": 6,
+      "water": 1,
+      "roll": 1,
+      "gauze": false
+    }
+  ],
+  "checks": [
+    {
+      "id": "integrity:clean",
+      "ok": true,
+      "step": 180,
+      "message": "合法 · 原地新档，预期 槽 1 · 180 步，实测 槽 1 · 180 步",
+      "detail": {
+        "expected": "槽 1 · 180 步",
+        "notice": "",
+        "observed": {
+          "id": "clean",
+          "path": "",
+          "before": null,
+          "value": null,
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 15:42",
+          "loaded": true,
+          "actualStep": 180,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 180,
+                "value": null
+              },
+              {
+                "step": 180,
+                "value": null
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": false,
+            "known": null
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:ammo",
+      "ok": true,
+      "step": 180,
+      "message": "注入 · 手枪多出一发，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "ammo",
+          "path": "player.ammo",
+          "before": 4,
+          "value": 5,
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 0,
+          "issue": "最近记录异常，已找到另一份有效记录",
+          "label": "继续 · 15:41",
+          "loaded": true,
+          "actualStep": 90,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "1",
+            "backupIntact": true,
+            "slots": [
+              {
+                "step": 90,
+                "value": 4
+              },
+              {
+                "step": 90,
+                "value": 4
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": false,
+            "known": null
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:grain",
+      "ok": true,
+      "step": 180,
+      "message": "注入 · 仓库多出一袋粮，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "grain",
+          "path": "freight.left",
+          "before": 16,
+          "value": 17,
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 0,
+          "issue": "最近记录异常，已找到另一份有效记录",
+          "label": "继续 · 15:41",
+          "loaded": true,
+          "actualStep": 90,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "1",
+            "backupIntact": true,
+            "slots": [
+              {
+                "step": 90,
+                "value": 16
+              },
+              {
+                "step": 90,
+                "value": 16
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": false,
+            "known": null
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:bridge",
+      "ok": true,
+      "step": 180,
+      "message": "注入 · 受击前桥面已断，预期 提示恢复 · 槽 0 · 90 步，实测 槽 0 · 90 步",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "bridge",
+          "path": "river.phase",
+          "before": "open",
+          "value": "broken",
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 0,
+          "issue": "最近记录异常，已找到另一份有效记录",
+          "label": "继续 · 15:41",
+          "loaded": true,
+          "actualStep": 90,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "1",
+            "backupIntact": true,
+            "slots": [
+              {
+                "step": 90,
+                "value": "open"
+              },
+              {
+                "step": 90,
+                "value": "open"
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 72　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": false,
+            "known": null
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:water",
+      "ok": false,
+      "step": 180,
+      "message": "注入 · 水量为负，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 饮用后水 -2，精力 100 · 同一步暂停改写备用槽",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "water",
+          "path": "bag.water",
+          "before": 1,
+          "value": -1,
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 15:42",
+          "loaded": true,
+          "actualStep": 180,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 180,
+                "value": -2
+              },
+              {
+                "step": 180,
+                "value": -1
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 -2　",
+            "heard": false,
+            "known": null
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:roll",
+      "ok": false,
+      "step": 180,
+      "message": "注入 · 未取净纱多出一卷，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 绷带 2 · 同一步暂停改写备用槽",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "roll",
+          "path": "bag.roll",
+          "before": 1,
+          "value": 2,
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 15:42",
+          "loaded": true,
+          "actualStep": 180,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 180,
+                "value": 2
+              },
+              {
+                "step": 180,
+                "value": 2
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 2　水 1　",
+            "heard": false,
+            "known": null
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:energy",
+      "ok": false,
+      "step": 180,
+      "message": "注入 · 精力超过上限，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 精力 101，推进一步后 99.97 · 同一步暂停改写备用槽",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "energy",
+          "path": "player.energy",
+          "before": 74.39995999999931,
+          "value": 101,
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 15:42",
+          "loaded": true,
+          "actualStep": 180,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 180,
+                "value": 101
+              },
+              {
+                "step": 180,
+                "value": 101
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 101　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": false,
+            "known": null
+          },
+          "next": {
+            "step": 181,
+            "energy": 99.968044
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:bank",
+      "ok": false,
+      "step": 180,
+      "message": "注入 · 南岸断渠记为北岸，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 死亡页预览称已过河 · 同一步暂停改写备用槽",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "bank",
+          "path": "river.side",
+          "before": "south",
+          "value": "north",
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 15:42",
+          "loaded": true,
+          "actualStep": 180,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 180,
+                "value": "north"
+              },
+              {
+                "step": 180,
+                "value": "north"
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": false,
+            "known": null
+          },
+          "preview": "已经过了河。离开桥头，借北岸的石墙和坡背躲开追兵。"
+        }
+      }
+    },
+    {
+      "id": "integrity:premature",
+      "ok": false,
+      "step": 180,
+      "message": "注入 · 提前写入引擎声，预期 提示恢复 · 槽 0 · 90 步，实测 槽 1 · 180 步 · 手记有引擎声 · 同一步暂停改写备用槽",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 90 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "premature",
+          "path": "story",
+          "before": [],
+          "value": [
+            "隔着河风，听到了引擎声。"
+          ],
+          "ticks": [
+            90,
+            180
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 15:42",
+          "loaded": true,
+          "actualStep": 180,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 180,
+                "value": [
+                  "隔着河风，听到了引擎声。"
+                ]
+              },
+              {
+                "step": 180,
+                "value": [
+                  "隔着河风，听到了引擎声。"
+                ]
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 75　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": true,
+            "known": null
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:heard",
+      "ok": true,
+      "step": 32760,
+      "message": "合法 · 首次听见引擎声，预期 槽 1 · 32760 步，实测 槽 1 · 32760 步",
+      "detail": {
+        "expected": "槽 1 · 32760 步",
+        "notice": "",
+        "observed": {
+          "id": "heard",
+          "path": "",
+          "before": null,
+          "value": null,
+          "ticks": [
+            32759,
+            32760
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 21:44",
+          "loaded": true,
+          "actualStep": 32760,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 32760,
+                "value": null
+              },
+              {
+                "step": 32760,
+                "value": null
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": true,
+            "known": 32760
+          }
+        }
+      }
+    },
+    {
+      "id": "integrity:forgotten",
+      "ok": false,
+      "step": 32760,
+      "message": "注入 · 已听见却删除手记，预期 提示恢复 · 槽 0 · 32759 步，实测 槽 1 · 32760 步 · 手记无引擎声 · 同一步暂停改写备用槽",
+      "detail": {
+        "expected": "提示恢复 · 槽 0 · 32759 步",
+        "notice": "最近记录异常，已找到另一份有效记录",
+        "observed": {
+          "id": "forgotten",
+          "path": "story",
+          "before": [
+            "隔着河风，听到了引擎声。"
+          ],
+          "value": [],
+          "ticks": [
+            32759,
+            32760
+          ],
+          "slot": 1,
+          "issue": "",
+          "label": "继续 · 21:44",
+          "loaded": true,
+          "actualStep": 32760,
+          "sameRun": true,
+          "exact": true,
+          "preserved": true,
+          "pause": {
+            "pointer": "0",
+            "backupIntact": false,
+            "slots": [
+              {
+                "step": 32760,
+                "value": []
+              },
+              {
+                "step": 32760,
+                "value": []
+              }
+            ],
+            "status": "生命 52 / 76　健康 60　精力 100　旧伤暂稳手枪 4 发　绷带 1　水 1　",
+            "heard": false,
+            "known": 32760
+          }
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "clean",
+      "title": "合法 · 原地新档",
+      "step": 180,
+      "expected": "槽 1 · 180 步",
+      "actual": "槽 1 · 180 步",
+      "ok": true
+    },
+    {
+      "id": "ammo",
+      "title": "注入 · 手枪多出一发",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 0 · 90 步",
+      "ok": true
+    },
+    {
+      "id": "grain",
+      "title": "注入 · 仓库多出一袋粮",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 0 · 90 步",
+      "ok": true
+    },
+    {
+      "id": "bridge",
+      "title": "注入 · 受击前桥面已断",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 0 · 90 步",
+      "ok": true
+    },
+    {
+      "id": "water",
+      "title": "注入 · 水量为负",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 1 · 180 步 · 饮用后水 -2，精力 100 · 同一步暂停改写备用槽",
+      "ok": false
+    },
+    {
+      "id": "roll",
+      "title": "注入 · 未取净纱多出一卷",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 1 · 180 步 · 绷带 2 · 同一步暂停改写备用槽",
+      "ok": false
+    },
+    {
+      "id": "energy",
+      "title": "注入 · 精力超过上限",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 1 · 180 步 · 精力 101，推进一步后 99.97 · 同一步暂停改写备用槽",
+      "ok": false
+    },
+    {
+      "id": "bank",
+      "title": "注入 · 南岸断渠记为北岸",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 1 · 180 步 · 死亡页预览称已过河 · 同一步暂停改写备用槽",
+      "ok": false
+    },
+    {
+      "id": "premature",
+      "title": "注入 · 提前写入引擎声",
+      "step": 180,
+      "expected": "提示恢复 · 槽 0 · 90 步",
+      "actual": "槽 1 · 180 步 · 手记有引擎声 · 同一步暂停改写备用槽",
+      "ok": false
+    },
+    {
+      "id": "heard",
+      "title": "合法 · 首次听见引擎声",
+      "step": 32760,
+      "expected": "槽 1 · 32760 步",
+      "actual": "槽 1 · 32760 步",
+      "ok": true
+    },
+    {
+      "id": "forgotten",
+      "title": "注入 · 已听见却删除手记",
+      "step": 32760,
+      "expected": "提示恢复 · 槽 0 · 32759 步",
+      "actual": "槽 1 · 32760 步 · 手记无引擎声 · 同一步暂停改写备用槽",
+      "ok": false
+    }
+  ],
+  "version": "W",
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "browser": "159.0.8154.113"
+}

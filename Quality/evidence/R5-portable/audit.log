@@ -1,0 +1,462 @@
+{
+  "astra": {
+    "total": 82,
+    "exact": 65,
+    "minRange": 0,
+    "differences": [
+      {
+        "clip": "voyage-v0302",
+        "step": 4,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          16,
+          32
+        ],
+        "maxDelta": 8,
+        "mae": 0.0006957304526748971,
+        "changed": 308,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-v0302",
+        "step": 6,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          18,
+          37
+        ],
+        "maxDelta": 11,
+        "mae": 0.0007214506172839506,
+        "changed": 115,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-v0302",
+        "step": 7,
+        "w": 960,
+        "h": 540,
+        "span": 252,
+        "firstPixel": [
+          3,
+          9,
+          23
+        ],
+        "maxDelta": 11,
+        "mae": 0.0005922067901234567,
+        "changed": 64,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-v0302",
+        "step": 10,
+        "w": 960,
+        "h": 540,
+        "span": 250,
+        "firstPixel": [
+          5,
+          11,
+          25
+        ],
+        "maxDelta": 4,
+        "mae": 0.0004481738683127572,
+        "changed": 294,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-v0302",
+        "step": 28,
+        "w": 960,
+        "h": 540,
+        "span": 251,
+        "firstPixel": [
+          4,
+          8,
+          20
+        ],
+        "maxDelta": 10,
+        "mae": 0.0848341049382716,
+        "changed": 48344,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-v0302",
+        "step": 29,
+        "w": 960,
+        "h": 540,
+        "span": 251,
+        "firstPixel": [
+          4,
+          8,
+          20
+        ],
+        "maxDelta": 14,
+        "mae": 0.12401491769547325,
+        "changed": 62419,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-shifted",
+        "step": 2,
+        "w": 960,
+        "h": 540,
+        "span": 250,
+        "firstPixel": [
+          5,
+          12,
+          30
+        ],
+        "maxDelta": 8,
+        "mae": 0.00040380658436213994,
+        "changed": 95,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-shifted",
+        "step": 4,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          16,
+          32
+        ],
+        "maxDelta": 6,
+        "mae": 0.0004327417695473251,
+        "changed": 98,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-shifted",
+        "step": 6,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          18,
+          37
+        ],
+        "maxDelta": 10,
+        "mae": 0.0006031378600823045,
+        "changed": 133,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-shifted",
+        "step": 22,
+        "w": 960,
+        "h": 540,
+        "span": 250,
+        "firstPixel": [
+          5,
+          12,
+          30
+        ],
+        "maxDelta": 8,
+        "mae": 0.00040380658436213994,
+        "changed": 95,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-shifted",
+        "step": 23,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          17,
+          36
+        ],
+        "maxDelta": 1,
+        "mae": 0.00009130658436213992,
+        "changed": 49,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-shifted",
+        "step": 28,
+        "w": 960,
+        "h": 540,
+        "span": 251,
+        "firstPixel": [
+          4,
+          8,
+          20
+        ],
+        "maxDelta": 7,
+        "mae": 0.05422775205761317,
+        "changed": 32126,
+        "strong": 0
+      },
+      {
+        "clip": "voyage-shifted",
+        "step": 29,
+        "w": 960,
+        "h": 540,
+        "span": 251,
+        "firstPixel": [
+          4,
+          8,
+          20
+        ],
+        "maxDelta": 16,
+        "mae": 0.0856224279835391,
+        "changed": 43067,
+        "strong": 0
+      },
+      {
+        "clip": "thrust-v0302",
+        "step": 4,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          16,
+          32
+        ],
+        "maxDelta": 9,
+        "mae": 0.00024434156378600825,
+        "changed": 51,
+        "strong": 0
+      },
+      {
+        "clip": "thrust-v0302",
+        "step": 6,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          18,
+          37
+        ],
+        "maxDelta": 3,
+        "mae": 0.00011638374485596708,
+        "changed": 43,
+        "strong": 0
+      },
+      {
+        "clip": "thrust-lost-key",
+        "step": 4,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          16,
+          32
+        ],
+        "maxDelta": 4,
+        "mae": 0.00029128086419753085,
+        "changed": 92,
+        "strong": 0
+      },
+      {
+        "clip": "thrust-lost-key",
+        "step": 6,
+        "w": 960,
+        "h": 540,
+        "span": 245,
+        "firstPixel": [
+          10,
+          18,
+          37
+        ],
+        "maxDelta": 11,
+        "mae": 0.000779320987654321,
+        "changed": 117,
+        "strong": 0
+      }
+    ],
+    "flat": [
+      [
+        "voyage",
+        "v0302",
+        27,
+        [
+          2,
+          9,
+          19
+        ]
+      ],
+      [
+        "voyage",
+        "shifted",
+        27,
+        [
+          2,
+          9,
+          19
+        ]
+      ]
+    ]
+  },
+  "animwar-m8": {
+    "total": 20,
+    "exact": 11,
+    "minRange": 228,
+    "differences": [
+      {
+        "clip": "chapter-W",
+        "step": 2,
+        "w": 960,
+        "h": 600,
+        "span": 228,
+        "firstPixel": [
+          76,
+          181,
+          228
+        ],
+        "maxDelta": 6,
+        "mae": 0.0026475694444444446,
+        "changed": 1600,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W",
+        "step": 3,
+        "w": 960,
+        "h": 600,
+        "span": 235,
+        "firstPixel": [
+          20,
+          45,
+          50
+        ],
+        "maxDelta": 4,
+        "mae": 0.0008784722222222222,
+        "changed": 547,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W",
+        "step": 4,
+        "w": 960,
+        "h": 600,
+        "span": 228,
+        "firstPixel": [
+          76,
+          181,
+          228
+        ],
+        "maxDelta": 10,
+        "mae": 0.0030445601851851853,
+        "changed": 1335,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W",
+        "step": 5,
+        "w": 960,
+        "h": 600,
+        "span": 228,
+        "firstPixel": [
+          76,
+          181,
+          228
+        ],
+        "maxDelta": 4,
+        "mae": 0.001825810185185185,
+        "changed": 1091,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W",
+        "step": 6,
+        "w": 960,
+        "h": 600,
+        "span": 228,
+        "firstPixel": [
+          76,
+          181,
+          228
+        ],
+        "maxDelta": 8,
+        "mae": 0.0035925925925925925,
+        "changed": 1880,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W",
+        "step": 7,
+        "w": 960,
+        "h": 600,
+        "span": 235,
+        "firstPixel": [
+          20,
+          45,
+          50
+        ],
+        "maxDelta": 2,
+        "mae": 0.0006533564814814814,
+        "changed": 361,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W",
+        "step": 8,
+        "w": 960,
+        "h": 600,
+        "span": 235,
+        "firstPixel": [
+          20,
+          43,
+          51
+        ],
+        "maxDelta": 2,
+        "mae": 0.0000625,
+        "changed": 34,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W-loss",
+        "step": 1,
+        "w": 960,
+        "h": 600,
+        "span": 235,
+        "firstPixel": [
+          20,
+          43,
+          51
+        ],
+        "maxDelta": 1,
+        "mae": 0.000041666666666666665,
+        "changed": 24,
+        "strong": 0
+      },
+      {
+        "clip": "chapter-W-loss",
+        "step": 8,
+        "w": 960,
+        "h": 600,
+        "span": 235,
+        "firstPixel": [
+          20,
+          43,
+          51
+        ],
+        "maxDelta": 9,
+        "mae": 0.00041030092592592594,
+        "changed": 61,
+        "strong": 0
+      }
+    ],
+    "flat": []
+  },
+  "stars": {
+    "total": 10,
+    "exact": 10,
+    "minRange": 239,
+    "differences": [],
+    "flat": []
+  }
+}

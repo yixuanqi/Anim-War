@@ -1,0 +1,718 @@
+{
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "96868eb1e1fd4c7f6da3c443a299f9a4470a2e6a3e1f02d15275e2b9b5f14432",
+  "browser": "159.0.8154.113",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "cases": [
+    {
+      "version": "R",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "rows": [
+        {
+          "input": "new",
+          "ms": 869,
+          "image": "R-0.png",
+          "digest": "915dfc8a2e9f047444bd9d80bd160f31882607cc87a387a09e4c06070ee6b89d",
+          "time": "15:40",
+          "sky": [
+            81,
+            188,
+            238
+          ],
+          "disc": [
+            235,
+            226,
+            156
+          ],
+          "patch": "d64236bf13af6dca26daa9ddc4e2a4c87b2ced4286eb1645a183fe28f9189cc8"
+        },
+        {
+          "input": "B",
+          "ms": 5319,
+          "image": "R-1.png",
+          "digest": "10bf66963fcc0d8549774db23baf162197c5091ac92961df5a5c4038401b235f",
+          "time": "15:41",
+          "sky": [
+            80,
+            187,
+            237
+          ],
+          "disc": [
+            233,
+            224,
+            156
+          ],
+          "patch": "6a95d91fccfee9ec330d2ca84bf87c255d3bf95195fa5f2ef89ccb491eeff14e"
+        },
+        {
+          "input": "T",
+          "ms": 10179,
+          "image": "R-2.png",
+          "digest": "acac5a61d0773f1600242c95be1e8c34b86082a288444616a7d8ba1a30b4db39",
+          "time": "16:12",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "23a7dc209db5e291afff126fecac5ec96725ddbab4709085af61a9852bfbd78f"
+        },
+        {
+          "input": "T",
+          "ms": 15099,
+          "image": "R-3.png",
+          "digest": "fa1e1a00ba0a29fec6fe84db3099a2f08c92ccc64ec31177bf30b1b0269114af",
+          "time": "16:42",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 20128,
+          "image": "R-4.png",
+          "digest": "9cc322c4ca0330a8761dbc1adae109aec3d53a8ccc2fc565e0aed7f37871ddc3",
+          "time": "17:12",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "064f5a792c5a8c9e397fd554109191fb8a76be973109de1c32b5ad2ce08a3926"
+        },
+        {
+          "input": "T",
+          "ms": 25374,
+          "image": "R-5.png",
+          "digest": "7fd0910fcfab4d12933bbdb528dbde65c988c643d2cf16f3e1d31e5e385db194",
+          "time": "17:43",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 30192,
+          "image": "R-6.png",
+          "digest": "874a685dd9ee329adf144f9c633bc59288209d3bf8b078c16aae9f62a5fdc782",
+          "time": "18:14",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 35071,
+          "image": "R-7.png",
+          "digest": "6bac3f836a21c3873227374866ad420cb0c66686863ca4ca3856fa5327886e3e",
+          "time": "18:44",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "24cbdfa6a387b63811ae5cc91daddf31a4ba605c8024389d3d1b1487513bfeea"
+        },
+        {
+          "input": "T",
+          "ms": 39908,
+          "image": "R-8.png",
+          "digest": "dc4c3729b3f17d0160431a6d4a38a07e18c750c620f8143d2c11a9b3840c7edb",
+          "time": "19:14",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 44729,
+          "image": "R-9.png",
+          "digest": "cd7389b02f1a94ffa8168e84dd0fb968384f64265e53b64cfad1e0eacc757082",
+          "time": "19:45",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "38511bc4a2c6eb16db7ec6a88d34b5e7796812a70af7758aba125f6596ce3f11"
+        },
+        {
+          "input": "T",
+          "ms": 49552,
+          "image": "R-10.png",
+          "digest": "ac8263acea89c50c9c51023a862d1b10c4695502694826edf05bdab78338429f",
+          "time": "20:15",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 54369,
+          "image": "R-11.png",
+          "digest": "2708d4d4a6fb0cdbdb34eccb34a45453d0d19b530a7bbe1d134961e36eaabdc7",
+          "time": "20:46",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 59201,
+          "image": "R-12.png",
+          "digest": "0d400c0b48c2b636f318d927d76e63e2240d7a3fdeb26deaa38560e733a70697",
+          "time": "21:16",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "27a54a177fcb13b7d52dc0d150bfc478af220d02d447e58c15a68c8ece12f116"
+        },
+        {
+          "input": "T",
+          "ms": 64009,
+          "image": "R-13.png",
+          "digest": "3cc4958bb75b07addfc1fef3dc16774c96aa989f843d1f9f0b6f32c1a7928ca8",
+          "time": "21:44",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "89756e5c194fc0e172290e84acbf0127f4e27c40dd226c270ce5f92f30d6399c"
+        },
+        {
+          "input": "T",
+          "ms": 68817,
+          "image": "R-14.png",
+          "digest": "af03c6974474354f0356b25841ebdcd83943ae418a6dbff2d92312e4271b85ed",
+          "time": "22:14",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 73622,
+          "image": "R-15.png",
+          "digest": "8c6ab7e51be991f438c990a81d8e5bab60c6acbece950b5c707bba6bd93788a6",
+          "time": "22:45",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "0313916094b8b89ffb888623095535f2a8cf5bcdf76414cd5c65aa1e1b8d3e49"
+        },
+        {
+          "input": "T",
+          "ms": 78451,
+          "image": "R-16.png",
+          "digest": "7d8420db94fff907c7c11a5752939be34dea9eb88de904c854a2e6eb6e62f7a3",
+          "time": "23:15",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 83259,
+          "image": "R-17.png",
+          "digest": "68eb8d43a85b512a4d160e740d0356a338eb39a9aa19d8a3af1f98d9302d3599",
+          "time": "23:46",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "49aafb0e1a7292dc4cef720515cc5ed20d2005f78b78d640d752e4df82f0e2d9"
+        },
+        {
+          "input": "T",
+          "ms": 88095,
+          "image": "R-18.png",
+          "digest": "6f15f36172381e849a9bc24ea5db9c9e2ad9e5a3ed6e90acb7f4a57302192bcd",
+          "time": "00:16",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        }
+      ],
+      "unchanged": false
+    },
+    {
+      "version": "W",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "rows": [
+        {
+          "input": "new",
+          "ms": 809,
+          "image": "W-0.png",
+          "digest": "745568a063a8ce9f08decda52decfa2b2a7714aeb34a30ff5b68e62c67029c4a",
+          "time": "15:40",
+          "sky": [
+            81,
+            188,
+            238
+          ],
+          "disc": [
+            235,
+            226,
+            156
+          ],
+          "patch": "d64236bf13af6dca26daa9ddc4e2a4c87b2ced4286eb1645a183fe28f9189cc8"
+        },
+        {
+          "input": "B",
+          "ms": 5215,
+          "image": "W-1.png",
+          "digest": "40de989bbb67f5a1a91e1ec48335124b82efdbc6d0e876747bc22803efedd865",
+          "time": "15:41",
+          "sky": [
+            80,
+            187,
+            237
+          ],
+          "disc": [
+            233,
+            224,
+            156
+          ],
+          "patch": "6a95d91fccfee9ec330d2ca84bf87c255d3bf95195fa5f2ef89ccb491eeff14e"
+        },
+        {
+          "input": "T",
+          "ms": 10044,
+          "image": "W-2.png",
+          "digest": "42ea2602832a1ed486517811010afd63d141168e1dfbb65bcc65fa5e6e318891",
+          "time": "16:12",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "599aa79dc2c2585f092e6f1ade7d077f7646f91311c465f4228d8db1ebf9132e"
+        },
+        {
+          "input": "T",
+          "ms": 14858,
+          "image": "W-3.png",
+          "digest": "ab1ed586e71e0c8d4a509a9bb91c040505604da88f8a85a0a0a27cc2a182fad5",
+          "time": "16:42",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 19674,
+          "image": "W-4.png",
+          "digest": "344bd59cfb88f03050dec11c75f4c0e383eb5f3283956f7a42cc14921c898bb5",
+          "time": "17:12",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "8ec5021f8885e14741c4c204f4b91cdbc0c426e4f2bf322486d1dcab763ccac8"
+        },
+        {
+          "input": "T",
+          "ms": 24484,
+          "image": "W-5.png",
+          "digest": "a25513bc0458b2b36e1bd18289bb4e73908f0d27fe766598839c1a010609c29c",
+          "time": "17:43",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 29313,
+          "image": "W-6.png",
+          "digest": "f438ef9fff5d3d7e1c62406fac12dc4e1f0b06e5225a2f524d92d75618b935e7",
+          "time": "18:13",
+          "sky": [
+            101,
+            119,
+            128
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "8a6ce9f8b32434a1ac281aa093ba13b16cd31fb5207cd54c6bfb8b1cf3caf718"
+        },
+        {
+          "input": "T",
+          "ms": 34155,
+          "image": "W-7.png",
+          "digest": "490cfaefe75fa15914997c6980ef9374c65529021eee31f76809263d45ea86b1",
+          "time": "18:44",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 38976,
+          "image": "W-8.png",
+          "digest": "5e40e0d2121dce2da268058a5da12c5a0de6a6d0e34526d9f3d496f0cb8cbd9f",
+          "time": "19:14",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "fd9d87637f931f3f30921bd5f5e0e14bf57800ca2efd821969daf9240c212419"
+        },
+        {
+          "input": "T",
+          "ms": 43809,
+          "image": "W-9.png",
+          "digest": "31ac53a7dce1ae9609f3f40db6484b8c8e064bce0c234911aa10b915f7d6ffec",
+          "time": "19:44",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "ddff4640f1ec8b8cec012baa1d3046c8e1c25f8255781308d13d265c8fad8f44"
+        },
+        {
+          "input": "T",
+          "ms": 48614,
+          "image": "W-10.png",
+          "digest": "a118894b50e81b1ff105731db55d78f42aba5fa263b71e8ee8ada72be939cf5c",
+          "time": "20:15",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 53434,
+          "image": "W-11.png",
+          "digest": "4fa5434fc8b6b3c5c6bd07e19134c738324e449caadfe845d0051d59d6fb96d3",
+          "time": "20:45",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "a60c9e9b83eae69ca2c11e79b914231b07cab843de6cbc1226038eb863c27d74"
+        },
+        {
+          "input": "T",
+          "ms": 58251,
+          "image": "W-12.png",
+          "digest": "b6200121fcf742a7ea11f7f65f40d7b09e4e2123b26ff1d4968d8d19286ae9aa",
+          "time": "21:16",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 63064,
+          "image": "W-13.png",
+          "digest": "66b0eba5ed5f34ae4f4b5746374d5741ae04d74a1c09b356f435eb678e059325",
+          "time": "21:44",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "4ff409ae397b0afa23a731fb5183fe7b8350e7f4789bcca0c90f2bbcaf00d925"
+        },
+        {
+          "input": "T",
+          "ms": 67882,
+          "image": "W-14.png",
+          "digest": "527a0f6e82c6cfad0f860a8dd797e3fdf14c59fcb3e7aea4610d81c8e1e60662",
+          "time": "22:14",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 72698,
+          "image": "W-15.png",
+          "digest": "be48bf293326dc5643539f00b9c6f5d903b792fc2491c3dc10f4d5397c839ac1",
+          "time": "22:45",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "f19d872294084cb241d70a365c4883debd5f8ad8d0a7b76d20e0f1d530102a24"
+        },
+        {
+          "input": "T",
+          "ms": 77507,
+          "image": "W-16.png",
+          "digest": "ccc7c64aa0027f49a8a82bcae3d2c2265c150a8c7d3fdfc5b09d7db04b0dcf45",
+          "time": "23:15",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        },
+        {
+          "input": "T",
+          "ms": 82322,
+          "image": "W-17.png",
+          "digest": "b7f51254161b8809652b3e9a930ea78de5fc4e337c6419cd3c109345366f842e",
+          "time": "23:46",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "0a90b1a6e9ae13df22761a32ede0af670242a1dc70c9122327f8e7a483793985"
+        },
+        {
+          "input": "T",
+          "ms": 87132,
+          "image": "W-18.png",
+          "digest": "e31079ca274ab371954b3e008ea28a5ce6e2ef9cdd86478c511c64fceb201ce1",
+          "time": "00:16",
+          "sky": [
+            77,
+            180,
+            227
+          ],
+          "disc": [
+            219,
+            214,
+            152
+          ],
+          "patch": "e04674dfdd20b10899467d717380ff3cbf3f0a4c864663dbd988c2e5b492d35c"
+        }
+      ],
+      "unchanged": false
+    }
+  ],
+  "checks": [
+    {
+      "id": "night/sky",
+      "step": 18,
+      "ok": true,
+      "message": "同一机位，午夜的太阳区域与下午天空采样应有变化"
+    }
+  ],
+  "errors": []
+}

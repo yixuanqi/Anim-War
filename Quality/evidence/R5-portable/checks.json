@@ -1,0 +1,802 @@
+{
+  "candidate": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "astra": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": {
+    "original": "3eb69e35472a480689fe3dbe56e0bde82960f392036b981998afdd865553bcc3",
+    "derived": "13af953588d8777946dba05e0b1cc4283df62c6f0f0ad5c12a63f76f37265cb6"
+  },
+  "producer": {
+    "original": "7908b5983008ff721c5cc5153aeecd53f6edd75d8511099f31ae44b414c02d18",
+    "derived": "add21a05f0beaed7035c0551ba77187f2f1cfdadeda6e3afdd3b67efff21fe3a"
+  },
+  "audit": "909c5924abbbf503ea37625425c3531f1fe2786b3d23c716dbe292eb394845da",
+  "runner": "79caff522248c159f1c823d58be7ef20abe9b2d506dbd8f8dfb323b5bbb58d65",
+  "summary": {
+    "started": "2026-12-29T04:10:55.749Z",
+    "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+    "platform": "win32 10.0.19045 x64",
+    "isolation": "Separate temp roots. Bundled Playwright. Restricted Node reads. Offline browser routes. Verification with only cli + core + reports.",
+    "projects": {
+      "astra": {
+        "packMs": 1991,
+        "preflight": {
+          "version": "1.1.0",
+          "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+          "node": "v24.15.0",
+          "playwright": "1.62.1",
+          "local": true,
+          "browser": "159.0.8154.113",
+          "headless": true,
+          "input": "playwright",
+          "pointerLock": "virtual-v1",
+          "webgl2": true,
+          "ffmpeg": false,
+          "adapter": "astra",
+          "groups": [
+            "voyage",
+            "thrust"
+          ],
+          "scenes": 4,
+          "game": "901cc0abdce60f93208f81c1729f762baa6db724a0f065d4c11caa0e5805d056"
+        },
+        "permissions": {
+          "originalChecker": false,
+          "sourceHtml": false,
+          "referencePlaywright": false,
+          "kitCli": true
+        },
+        "adapter": {
+          "lines": 99,
+          "nonBlank": 96,
+          "bytes": 6577,
+          "sha256": "0d2d55960921ce7e878a5f206eba70dec4c18d7d2b5a49d1bd23c34f21689bf8"
+        },
+        "preflightMs": 725,
+        "runMs": 17707,
+        "replayMs": 17580,
+        "pairMs": 263,
+        "pair": {
+          "adapter": "astra",
+          "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+          "driver": "8bbdd89eed912fc9c6f7dd2db37357dc76a9a9072938bb76fb3c9d0645059841",
+          "hashes": {
+            "voyage-v0302": "01bb7a14a217d270b08cce20097b21f449b0e9ce4160396bceaa3d0c7f1d6595",
+            "voyage-shifted": "39d19ed248220043ae7c6fe7b2760b9c08b284c9cc5eebd86d113f5d35a7103d",
+            "thrust-v0302": "41427974d62b18534095206a2be2ad0029c8546f99478f19e3a9ea65bb276d1e",
+            "thrust-lost-key": "7118369ca36a6dc178b76433096640183814aa3d439b28ed7f69a01d8583cd11"
+          },
+          "triggers": {
+            "voyage-v0302": [],
+            "voyage-shifted": [
+              [
+                "anchor-stable",
+                21
+              ],
+              [
+                "resume-position",
+                28
+              ]
+            ],
+            "thrust-v0302": [],
+            "thrust-lost-key": [
+              [
+                "engine",
+                10
+              ],
+              [
+                "displacement",
+                11
+              ]
+            ]
+          },
+          "frames": 82,
+          "inputs": 36,
+          "matched": true
+        },
+        "checks": [
+          {
+            "label": "R5-portable-ASTRA",
+            "stats": {
+              "currentPassed": 24,
+              "currentTotal": 24,
+              "historicalTriggers": 4,
+              "historicalExpected": 4
+            },
+            "verifyMs": 82,
+            "reviewMs": 1827,
+            "offlineMs": 97,
+            "reportSha256": "e4740e87f5349b3d4b881baee0d93b80925305a758bffe89686bdd924e005f81",
+            "manifestSha256": "48c2e9648dd996e95a50443d3f6c20126e5cee7aca4083d92f7d52459c8df7f2",
+            "bytes": 8383976
+          },
+          {
+            "label": "R5-portable-ASTRA-replay",
+            "stats": {
+              "currentPassed": 24,
+              "currentTotal": 24,
+              "historicalTriggers": 4,
+              "historicalExpected": 4
+            },
+            "verifyMs": 86,
+            "reviewMs": 1731,
+            "offlineMs": 79,
+            "reportSha256": "2f9f2fe221874685db1ba908b3d02201048a9a361bf7436be3456ff590da7a98",
+            "manifestSha256": "cae9d60aa6afa783a50f884a0099014e069128ca5e2627bb3a29c0b9d53c5e9d",
+            "bytes": 8384416
+          }
+        ]
+      },
+      "animwar-m8": {
+        "packMs": 111,
+        "preflight": {
+          "version": "1.1.0",
+          "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+          "node": "v24.15.0",
+          "playwright": "1.62.1",
+          "local": true,
+          "browser": "159.0.8154.113",
+          "headless": true,
+          "input": "playwright",
+          "pointerLock": "virtual-v1",
+          "webgl2": true,
+          "ffmpeg": false,
+          "adapter": "animwar-m8",
+          "groups": [
+            "chapter"
+          ],
+          "scenes": 2,
+          "game": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+        },
+        "permissions": {
+          "originalChecker": false,
+          "sourceHtml": false,
+          "referencePlaywright": false,
+          "kitCli": true
+        },
+        "adapter": {
+          "lines": 79,
+          "nonBlank": 75,
+          "bytes": 4458,
+          "sha256": "13af953588d8777946dba05e0b1cc4283df62c6f0f0ad5c12a63f76f37265cb6"
+        },
+        "preflightMs": 751,
+        "runMs": 5962,
+        "replayMs": 5695,
+        "pairMs": 130,
+        "pair": {
+          "adapter": "animwar-m8",
+          "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+          "driver": "70a8b9795604b9e1f56192da5fb7444caf86cee7fbbb697882e42252a1ea1d94",
+          "hashes": {
+            "chapter-W": "3167ee8ac385791f36df22ad0ffb27bd2f5ed3093ea2967f7e074594139700b9",
+            "chapter-W-loss": "1073dc1ab4a9b9a9e428807871348575f183585c2db1f4b0605a258af428c02d"
+          },
+          "triggers": {
+            "chapter-W": [],
+            "chapter-W-loss": [
+              [
+                "progress",
+                8
+              ]
+            ]
+          },
+          "frames": 20,
+          "inputs": 28,
+          "matched": true
+        },
+        "checks": [
+          {
+            "label": "R5-portable-W",
+            "stats": {
+              "currentPassed": 5,
+              "currentTotal": 5,
+              "historicalTriggers": 1,
+              "historicalExpected": 1
+            },
+            "verifyMs": 77,
+            "reviewMs": 1585,
+            "offlineMs": 98,
+            "reportSha256": "273bccad46831a7f9314700122d129439b0229312edbcf966603082d4930bff0",
+            "manifestSha256": "6d50a8a06a1147951ce1da300e20d89c8f36707c80a356ec45fd915e793af753",
+            "bytes": 1905779
+          },
+          {
+            "label": "R5-portable-W-replay",
+            "stats": {
+              "currentPassed": 5,
+              "currentTotal": 5,
+              "historicalTriggers": 1,
+              "historicalExpected": 1
+            },
+            "verifyMs": 87,
+            "reviewMs": 1557,
+            "offlineMs": 74,
+            "reportSha256": "b46cbf612bb04261d63251cd41cbe5c7e9c78da86c89d021ffbca7d9280b498a",
+            "manifestSha256": "092beeeefcd226926336d17c16a98ea78c9d081cdfad32b0fe0bca3c6bad5912",
+            "bytes": 1906051
+          }
+        ]
+      },
+      "stars": {
+        "packMs": 118,
+        "preflight": {
+          "version": "1.1.0",
+          "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+          "node": "v24.15.0",
+          "playwright": "1.62.1",
+          "local": true,
+          "browser": "159.0.8154.113",
+          "headless": true,
+          "input": "playwright",
+          "pointerLock": "virtual-v1",
+          "webgl2": true,
+          "ffmpeg": false,
+          "adapter": "stars",
+          "groups": [
+            "stars"
+          ],
+          "scenes": 2,
+          "game": "a082b14db16fc974f198a3523ec5598dafc668faf5bb3f03a5044158e48f5712"
+        },
+        "permissions": {
+          "originalChecker": false,
+          "sourceHtml": false,
+          "referencePlaywright": false,
+          "kitCli": true
+        },
+        "adapter": {
+          "lines": 62,
+          "nonBlank": 57,
+          "bytes": 2848,
+          "sha256": "7709a997a448139fc62081a5c7ee64ebf7026b14b36674bc234e495724f7caad"
+        },
+        "preflightMs": 837,
+        "runMs": 1686,
+        "replayMs": 1554,
+        "pairMs": 114,
+        "pair": {
+          "adapter": "stars",
+          "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+          "driver": "d1ecbd66ec07a88a9620e0635fa0742d21686d7b6a43bf57bf7bef527d404771",
+          "hashes": {
+            "stars-normal": "4062ea864bbad6f118a8d905c15892e7e0eac4f3c912c08e4e5e127d98cb55bd",
+            "stars-drop-enter": "1aea5252a1a95e903f517e0fe299f278571499b03c96cee54535ec8e4ef2ad4a"
+          },
+          "triggers": {
+            "stars-normal": [],
+            "stars-drop-enter": [
+              [
+                "enter",
+                4
+              ]
+            ]
+          },
+          "frames": 10,
+          "inputs": 8,
+          "matched": true
+        },
+        "checks": [
+          {
+            "label": "R5-portable-template",
+            "stats": {
+              "currentPassed": 3,
+              "currentTotal": 3,
+              "historicalTriggers": 1,
+              "historicalExpected": 1
+            },
+            "verifyMs": 69,
+            "reviewMs": 1580,
+            "offlineMs": 80,
+            "reportSha256": "e000725a3696616f7051f92b5fe03fc98c52b98be3294ae5ecf428476a4d1b66",
+            "manifestSha256": "acbd9218971f7177a9903704a9b7a247ae23bd38facc756147bbe09051c60405",
+            "bytes": 202563
+          },
+          {
+            "label": "R5-portable-template-replay",
+            "stats": {
+              "currentPassed": 3,
+              "currentTotal": 3,
+              "historicalTriggers": 1,
+              "historicalExpected": 1
+            },
+            "verifyMs": 84,
+            "reviewMs": 1713,
+            "offlineMs": 92,
+            "reportSha256": "264178d5749ec2e6e014ce4b665f77eca94a0de2dee9ce4756ab831e6b22a304",
+            "manifestSha256": "f139735ff7629383ea51c39ff7dc60cd5b21feba62b105165b3e536558b2cee2",
+            "bytes": 202775
+          }
+        ]
+      }
+    },
+    "negative": [
+      {
+        "adapter": "astra",
+        "from": "R5-portable-W",
+        "exitCode": 2,
+        "reason": "适配器不一致",
+        "noOutput": true
+      },
+      {
+        "adapter": "animwar-m8",
+        "from": "R5-portable-ASTRA",
+        "exitCode": 2,
+        "reason": "适配器不一致",
+        "noOutput": true
+      }
+    ],
+    "distribution": {
+      "zip": "GameChecker-M8-ASTRA.zip",
+      "ms": 2170,
+      "sha256": "bc62d512c03b9aa569745c3ee64483500db760e1046cabbbe397ece2121835fb",
+      "bytes": 3217775,
+      "files": 152
+    },
+    "contractTests": 6,
+    "finished": "2026-12-29T04:12:06.168Z",
+    "durationMs": 70419
+  },
+  "visual": {
+    "astra": {
+      "total": 82,
+      "exact": 65,
+      "minRange": 0,
+      "differences": [
+        {
+          "clip": "voyage-v0302",
+          "step": 4,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            16,
+            32
+          ],
+          "maxDelta": 8,
+          "mae": 0.0006957304526748971,
+          "changed": 308,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-v0302",
+          "step": 6,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            18,
+            37
+          ],
+          "maxDelta": 11,
+          "mae": 0.0007214506172839506,
+          "changed": 115,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-v0302",
+          "step": 7,
+          "w": 960,
+          "h": 540,
+          "span": 252,
+          "firstPixel": [
+            3,
+            9,
+            23
+          ],
+          "maxDelta": 11,
+          "mae": 0.0005922067901234567,
+          "changed": 64,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-v0302",
+          "step": 10,
+          "w": 960,
+          "h": 540,
+          "span": 250,
+          "firstPixel": [
+            5,
+            11,
+            25
+          ],
+          "maxDelta": 4,
+          "mae": 0.0004481738683127572,
+          "changed": 294,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-v0302",
+          "step": 28,
+          "w": 960,
+          "h": 540,
+          "span": 251,
+          "firstPixel": [
+            4,
+            8,
+            20
+          ],
+          "maxDelta": 10,
+          "mae": 0.0848341049382716,
+          "changed": 48344,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-v0302",
+          "step": 29,
+          "w": 960,
+          "h": 540,
+          "span": 251,
+          "firstPixel": [
+            4,
+            8,
+            20
+          ],
+          "maxDelta": 14,
+          "mae": 0.12401491769547325,
+          "changed": 62419,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-shifted",
+          "step": 2,
+          "w": 960,
+          "h": 540,
+          "span": 250,
+          "firstPixel": [
+            5,
+            12,
+            30
+          ],
+          "maxDelta": 8,
+          "mae": 0.00040380658436213994,
+          "changed": 95,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-shifted",
+          "step": 4,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            16,
+            32
+          ],
+          "maxDelta": 6,
+          "mae": 0.0004327417695473251,
+          "changed": 98,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-shifted",
+          "step": 6,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            18,
+            37
+          ],
+          "maxDelta": 10,
+          "mae": 0.0006031378600823045,
+          "changed": 133,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-shifted",
+          "step": 22,
+          "w": 960,
+          "h": 540,
+          "span": 250,
+          "firstPixel": [
+            5,
+            12,
+            30
+          ],
+          "maxDelta": 8,
+          "mae": 0.00040380658436213994,
+          "changed": 95,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-shifted",
+          "step": 23,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            17,
+            36
+          ],
+          "maxDelta": 1,
+          "mae": 0.00009130658436213992,
+          "changed": 49,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-shifted",
+          "step": 28,
+          "w": 960,
+          "h": 540,
+          "span": 251,
+          "firstPixel": [
+            4,
+            8,
+            20
+          ],
+          "maxDelta": 7,
+          "mae": 0.05422775205761317,
+          "changed": 32126,
+          "strong": 0
+        },
+        {
+          "clip": "voyage-shifted",
+          "step": 29,
+          "w": 960,
+          "h": 540,
+          "span": 251,
+          "firstPixel": [
+            4,
+            8,
+            20
+          ],
+          "maxDelta": 16,
+          "mae": 0.0856224279835391,
+          "changed": 43067,
+          "strong": 0
+        },
+        {
+          "clip": "thrust-v0302",
+          "step": 4,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            16,
+            32
+          ],
+          "maxDelta": 9,
+          "mae": 0.00024434156378600825,
+          "changed": 51,
+          "strong": 0
+        },
+        {
+          "clip": "thrust-v0302",
+          "step": 6,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            18,
+            37
+          ],
+          "maxDelta": 3,
+          "mae": 0.00011638374485596708,
+          "changed": 43,
+          "strong": 0
+        },
+        {
+          "clip": "thrust-lost-key",
+          "step": 4,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            16,
+            32
+          ],
+          "maxDelta": 4,
+          "mae": 0.00029128086419753085,
+          "changed": 92,
+          "strong": 0
+        },
+        {
+          "clip": "thrust-lost-key",
+          "step": 6,
+          "w": 960,
+          "h": 540,
+          "span": 245,
+          "firstPixel": [
+            10,
+            18,
+            37
+          ],
+          "maxDelta": 11,
+          "mae": 0.000779320987654321,
+          "changed": 117,
+          "strong": 0
+        }
+      ],
+      "flat": [
+        [
+          "voyage",
+          "v0302",
+          27,
+          [
+            2,
+            9,
+            19
+          ]
+        ],
+        [
+          "voyage",
+          "shifted",
+          27,
+          [
+            2,
+            9,
+            19
+          ]
+        ]
+      ]
+    },
+    "animwar-m8": {
+      "total": 20,
+      "exact": 11,
+      "minRange": 228,
+      "differences": [
+        {
+          "clip": "chapter-W",
+          "step": 2,
+          "w": 960,
+          "h": 600,
+          "span": 228,
+          "firstPixel": [
+            76,
+            181,
+            228
+          ],
+          "maxDelta": 6,
+          "mae": 0.0026475694444444446,
+          "changed": 1600,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W",
+          "step": 3,
+          "w": 960,
+          "h": 600,
+          "span": 235,
+          "firstPixel": [
+            20,
+            45,
+            50
+          ],
+          "maxDelta": 4,
+          "mae": 0.0008784722222222222,
+          "changed": 547,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W",
+          "step": 4,
+          "w": 960,
+          "h": 600,
+          "span": 228,
+          "firstPixel": [
+            76,
+            181,
+            228
+          ],
+          "maxDelta": 10,
+          "mae": 0.0030445601851851853,
+          "changed": 1335,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W",
+          "step": 5,
+          "w": 960,
+          "h": 600,
+          "span": 228,
+          "firstPixel": [
+            76,
+            181,
+            228
+          ],
+          "maxDelta": 4,
+          "mae": 0.001825810185185185,
+          "changed": 1091,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W",
+          "step": 6,
+          "w": 960,
+          "h": 600,
+          "span": 228,
+          "firstPixel": [
+            76,
+            181,
+            228
+          ],
+          "maxDelta": 8,
+          "mae": 0.0035925925925925925,
+          "changed": 1880,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W",
+          "step": 7,
+          "w": 960,
+          "h": 600,
+          "span": 235,
+          "firstPixel": [
+            20,
+            45,
+            50
+          ],
+          "maxDelta": 2,
+          "mae": 0.0006533564814814814,
+          "changed": 361,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W",
+          "step": 8,
+          "w": 960,
+          "h": 600,
+          "span": 235,
+          "firstPixel": [
+            20,
+            43,
+            51
+          ],
+          "maxDelta": 2,
+          "mae": 0.0000625,
+          "changed": 34,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W-loss",
+          "step": 1,
+          "w": 960,
+          "h": 600,
+          "span": 235,
+          "firstPixel": [
+            20,
+            43,
+            51
+          ],
+          "maxDelta": 1,
+          "mae": 0.000041666666666666665,
+          "changed": 24,
+          "strong": 0
+        },
+        {
+          "clip": "chapter-W-loss",
+          "step": 8,
+          "w": 960,
+          "h": 600,
+          "span": 235,
+          "firstPixel": [
+            20,
+            43,
+            51
+          ],
+          "maxDelta": 9,
+          "mae": 0.00041030092592592594,
+          "changed": 61,
+          "strong": 0
+        }
+      ],
+      "flat": []
+    },
+    "stars": {
+      "total": 10,
+      "exact": 10,
+      "minRange": 239,
+      "differences": [],
+      "flat": []
+    }
+  }
+}

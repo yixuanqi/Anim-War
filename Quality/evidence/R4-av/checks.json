@@ -1,0 +1,3157 @@
+{
+  "sha256": "3cbea1d50a3c18d39d1881d780cb77d693e4c1a829fc6e8a98b8e24aa1d504c7",
+  "driver": "f54335c36e8d803d50e30fddd16d617a6b29a3d228767335840d3987bdbbcaee",
+  "checks": [
+    {
+      "id": "visual/desktop/menu",
+      "step": 0,
+      "ok": true,
+      "message": "1280×720 · 开始与暂停菜单，预期 允许纵向滚动，全部按钮与章节入口可见且中心可点，实际 8 个入口可达",
+      "detail": [
+        {
+          "which": "start",
+          "step": 0,
+          "controls": [
+            {
+              "key": "new",
+              "text": "从断渠醒来　→",
+              "box": [
+                89.59,
+                394.36,
+                245.2,
+                438.36
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                190.81,
+                454.36,
+                259.3,
+                489.95
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                279.3,
+                454.36,
+                347.78,
+                489.95
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 1280,
+          "scrollWidth": 1280
+        },
+        {
+          "which": "pause",
+          "step": 18722,
+          "controls": [
+            {
+              "key": "back",
+              "text": "继续行动",
+              "box": [
+                350,
+                378.27,
+                496,
+                422.27
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "mute",
+              "text": "打开声音",
+              "box": [
+                506,
+                378.27,
+                607,
+                422.27
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "new",
+              "text": "重新开始",
+              "box": [
+                617,
+                378.27,
+                718,
+                422.27
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                451.22,
+                438.27,
+                519.7,
+                473.86
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                539.7,
+                438.27,
+                608.19,
+                473.86
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 1280,
+          "scrollWidth": 1280
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/fruit",
+      "step": 3,
+      "ok": true,
+      "message": "1280×720 · 落果拾取前后同机位像素，预期 拾取一次，投影内可辨区域 ≥40%，其中暖色 ≥50%，实际 已拾取，可辨 100%，暖色 100%",
+      "detail": {
+        "total": 2320,
+        "visible": 2320,
+        "warm": 2320,
+        "dark": 0,
+        "light": 382189,
+        "box": [
+          654,
+          378,
+          846,
+          442
+        ]
+      }
+    },
+    {
+      "id": "visual/desktop/sight",
+      "step": 6,
+      "ok": true,
+      "message": "1280×720 · 受阻准星与互动优先级，预期 连续三帧有橙色斜线和受阻说明，无窗洞提示，实际 3/3，中心橙色像素最少 113",
+      "detail": [
+        {
+          "step": 6,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 7,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 8,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/release",
+      "step": 14,
+      "ok": true,
+      "message": "1280×720 · 收起准星后恢复提示，预期 窗洞提示恢复，斜线与警告消失，实际 3/3 恢复",
+      "detail": [
+        {
+          "step": 14,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 15,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 16,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/bridge",
+      "step": 18720,
+      "ok": true,
+      "message": "1280×720 · 桥头等待被预警打断，预期 18720 步停止等待，预警连续三帧只显示一处，实际 木桥在晃，先退开桥头",
+      "detail": [
+        {
+          "step": 18719,
+          "tip": "等候 25× · T 中断 · 余 26 分",
+          "cmd": "F　查看桩上的布条",
+          "phase": "open",
+          "events": []
+        },
+        {
+          "step": 18720,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "F　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18721,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "F　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18722,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "F　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/controls",
+      "step": 1,
+      "ok": true,
+      "message": "1280×720 · 操作区边界与命中，预期 家书按钮在屏内且中心可点，实际 14 帧均通过",
+      "detail": [
+        {
+          "key": "KeyM",
+          "box": [
+            1144.88,
+            42.23,
+            1237.77,
+            82.63
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/text-fruit",
+      "step": 1,
+      "ok": true,
+      "message": "1280×720 · 落果交互可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 1,
+          "text": "F捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 2,
+          "text": "F捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 3,
+          "text": "F捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/text-aim",
+      "step": 6,
+      "ok": true,
+      "message": "1280×720 · 枪口受阻可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 6,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 7,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 8,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/text-release",
+      "step": 14,
+      "ok": true,
+      "message": "1280×720 · 窗洞提示可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 14,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 15,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 16,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/desktop/text-warning",
+      "step": 18720,
+      "ok": true,
+      "message": "1280×720 · 断桥预警可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 18720,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18721,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18722,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/menu",
+      "step": 0,
+      "ok": true,
+      "message": "390×844 · 开始与暂停菜单，预期 允许纵向滚动，全部按钮与章节入口可见且中心可点，实际 11 个入口可达",
+      "detail": [
+        {
+          "which": "start",
+          "step": 0,
+          "controls": [
+            {
+              "key": "new",
+              "text": "从断渠醒来　→",
+              "box": [
+                27.3,
+                476.67,
+                182.91,
+                520.67
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                109.53,
+                537.55,
+                165.17,
+                568.34
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                181.42,
+                537.55,
+                237.06,
+                568.34
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 390,
+          "scrollWidth": 390
+        },
+        {
+          "which": "pause",
+          "step": 18722,
+          "controls": [
+            {
+              "key": "back",
+              "text": "继续行动",
+              "box": [
+                27.3,
+                412.02,
+                173.3,
+                456.02
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "mute",
+              "text": "打开声音",
+              "box": [
+                183.3,
+                412.02,
+                284.3,
+                456.02
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "new",
+              "text": "重新开始",
+              "box": [
+                27.3,
+                466.02,
+                128.3,
+                510.02
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                109.53,
+                526.89,
+                165.17,
+                557.69
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                181.42,
+                526.89,
+                237.06,
+                557.69
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "press",
+              "text": "压住伤口",
+              "box": [
+                27.3,
+                583,
+                173.3,
+                627
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "drink",
+              "text": "喝水",
+              "box": [
+                183.3,
+                583,
+                252.8,
+                627
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "eat",
+              "text": "吃饼",
+              "box": [
+                262.8,
+                583,
+                332.3,
+                627
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 390,
+          "scrollWidth": 390
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/fruit",
+      "step": 3,
+      "ok": true,
+      "message": "390×844 · 落果拾取前后同机位像素，预期 拾取一次，投影内可辨区域 ≥40%，其中暖色 ≥50%，实际 已拾取，可辨 100%，暖色 100%",
+      "detail": {
+        "total": 1465,
+        "visible": 1465,
+        "warm": 1465,
+        "dark": 0,
+        "light": 237002,
+        "box": [
+          206,
+          436,
+          359,
+          487
+        ]
+      }
+    },
+    {
+      "id": "visual/portrait/sight",
+      "step": 6,
+      "ok": true,
+      "message": "390×844 · 受阻准星与互动优先级，预期 连续三帧有橙色斜线和受阻说明，无窗洞提示，实际 3/3，中心橙色像素最少 113",
+      "detail": [
+        {
+          "step": 6,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 7,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 8,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/release",
+      "step": 14,
+      "ok": true,
+      "message": "390×844 · 收起准星后恢复提示，预期 窗洞提示恢复，斜线与警告消失，实际 3/3 恢复",
+      "detail": [
+        {
+          "step": 14,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 15,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 16,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/bridge",
+      "step": 18720,
+      "ok": true,
+      "message": "390×844 · 桥头等待被预警打断，预期 18720 步停止等待，预警连续三帧只显示一处，实际 木桥在晃，先退开桥头",
+      "detail": [
+        {
+          "step": 18719,
+          "tip": "等候 25× · 再点等 中断 · 余 26 分",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "open",
+          "events": []
+        },
+        {
+          "step": 18720,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18721,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18722,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/controls",
+      "step": 1,
+      "ok": true,
+      "message": "390×844 · 操作区边界与命中，预期 家书、摇杆和九个触控按钮均在屏内且中心可点，实际 14 帧均通过",
+      "detail": [
+        {
+          "key": "KeyM",
+          "box": [
+            283.11,
+            14,
+            376,
+            54.39
+          ],
+          "hit": true
+        },
+        {
+          "key": "sxPad",
+          "box": [
+            7.8,
+            684.05,
+            91.8,
+            768.05
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyE",
+          "box": [
+            275.92,
+            638.7,
+            382.2,
+            671.5
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyT",
+          "box": [
+            275.92,
+            675.5,
+            327.06,
+            708.3
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyB",
+          "box": [
+            331.06,
+            675.5,
+            382.2,
+            708.3
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyF",
+          "box": [
+            275.92,
+            712.3,
+            327.06,
+            745.09
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyX",
+          "box": [
+            331.06,
+            712.3,
+            382.2,
+            745.09
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyC",
+          "box": [
+            275.92,
+            749.09,
+            327.06,
+            781.89
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyZ",
+          "box": [
+            331.06,
+            749.09,
+            382.2,
+            781.89
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyQ",
+          "box": [
+            275.92,
+            785.89,
+            327.06,
+            818.69
+          ],
+          "hit": true
+        },
+        {
+          "key": "Space",
+          "box": [
+            331.06,
+            785.89,
+            382.2,
+            818.69
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/text-fruit",
+      "step": 1,
+      "ok": true,
+      "message": "390×844 · 落果交互可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 1,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 2,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 3,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/text-aim",
+      "step": 6,
+      "ok": true,
+      "message": "390×844 · 枪口受阻可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 6,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 7,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 8,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/text-release",
+      "step": 14,
+      "ok": true,
+      "message": "390×844 · 窗洞提示可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 14,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 15,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 16,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/portrait/text-warning",
+      "step": 18720,
+      "ok": true,
+      "message": "390×844 · 断桥预警可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 18720,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18721,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18722,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/menu",
+      "step": 0,
+      "ok": true,
+      "message": "320×640 · 开始与暂停菜单，预期 允许纵向滚动，全部按钮与章节入口可见且中心可点，实际 11 个入口可达",
+      "detail": [
+        {
+          "which": "start",
+          "step": 0,
+          "controls": [
+            {
+              "key": "new",
+              "text": "从断渠醒来　→",
+              "box": [
+                22.39,
+                361.28,
+                178,
+                405.28
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                104.63,
+                418.28,
+                160.27,
+                449.08
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                176.52,
+                418.28,
+                232.16,
+                449.08
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 320,
+          "scrollWidth": 320
+        },
+        {
+          "which": "pause",
+          "step": 18722,
+          "controls": [
+            {
+              "key": "back",
+              "text": "继续行动",
+              "box": [
+                22.39,
+                346.92,
+                168.39,
+                390.92
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "mute",
+              "text": "打开声音",
+              "box": [
+                178.39,
+                346.92,
+                279.39,
+                390.92
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "new",
+              "text": "重新开始",
+              "box": [
+                22.39,
+                400.92,
+                123.39,
+                444.92
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                104.63,
+                457.92,
+                160.27,
+                488.72
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                176.52,
+                457.92,
+                232.16,
+                488.72
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "press",
+              "text": "压住伤口",
+              "box": [
+                22.39,
+                507.91,
+                168.39,
+                551.91
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "drink",
+              "text": "喝水",
+              "box": [
+                178.39,
+                507.91,
+                247.89,
+                551.91
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "eat",
+              "text": "吃饼",
+              "box": [
+                22.39,
+                561.91,
+                91.89,
+                605.91
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 320,
+          "scrollWidth": 320
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/fruit",
+      "step": 3,
+      "ok": true,
+      "message": "320×640 · 落果拾取前后同机位像素，预期 拾取一次，投影内可辨区域 ≥40%，其中暖色 ≥50%，实际 已拾取，可辨 100%，暖色 66.4%",
+      "detail": {
+        "total": 833,
+        "visible": 833,
+        "warm": 553,
+        "dark": 124,
+        "light": 108067,
+        "box": [
+          168,
+          331,
+          284,
+          370
+        ]
+      }
+    },
+    {
+      "id": "visual/narrow/sight",
+      "step": 6,
+      "ok": true,
+      "message": "320×640 · 受阻准星与互动优先级，预期 连续三帧有橙色斜线和受阻说明，无窗洞提示，实际 3/3，中心橙色像素最少 113",
+      "detail": [
+        {
+          "step": 6,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 7,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 8,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/release",
+      "step": 14,
+      "ok": true,
+      "message": "320×640 · 收起准星后恢复提示，预期 窗洞提示恢复，斜线与警告消失，实际 3/3 恢复",
+      "detail": [
+        {
+          "step": 14,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 15,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 16,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/bridge",
+      "step": 18720,
+      "ok": true,
+      "message": "320×640 · 桥头等待被预警打断，预期 18720 步停止等待，预警连续三帧只显示一处，实际 木桥在晃，先退开桥头",
+      "detail": [
+        {
+          "step": 18719,
+          "tip": "等候 25× · 再点等 中断 · 余 26 分",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "open",
+          "events": []
+        },
+        {
+          "step": 18720,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18721,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18722,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/controls",
+      "step": 1,
+      "ok": true,
+      "message": "320×640 · 操作区边界与命中，预期 家书、摇杆和九个触控按钮均在屏内且中心可点，实际 14 帧均通过",
+      "detail": [
+        {
+          "key": "KeyM",
+          "box": [
+            213.11,
+            14,
+            306,
+            54.39
+          ],
+          "hit": true
+        },
+        {
+          "key": "sxPad",
+          "box": [
+            6.39,
+            498.41,
+            90.39,
+            582.41
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyE",
+          "box": [
+            207.33,
+            440.83,
+            313.61,
+            473.63
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyT",
+          "box": [
+            207.33,
+            477.63,
+            258.47,
+            510.42
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyB",
+          "box": [
+            262.47,
+            477.63,
+            313.61,
+            510.42
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyF",
+          "box": [
+            207.33,
+            514.42,
+            258.47,
+            547.22
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyX",
+          "box": [
+            262.47,
+            514.42,
+            313.61,
+            547.22
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyC",
+          "box": [
+            207.33,
+            551.22,
+            258.47,
+            584.02
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyZ",
+          "box": [
+            262.47,
+            551.22,
+            313.61,
+            584.02
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyQ",
+          "box": [
+            207.33,
+            588.02,
+            258.47,
+            620.81
+          ],
+          "hit": true
+        },
+        {
+          "key": "Space",
+          "box": [
+            262.47,
+            588.02,
+            313.61,
+            620.81
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/text-fruit",
+      "step": 1,
+      "ok": true,
+      "message": "320×640 · 落果交互可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 1,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 2,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 3,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/text-aim",
+      "step": 6,
+      "ok": true,
+      "message": "320×640 · 枪口受阻可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 6,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 7,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 8,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/text-release",
+      "step": 14,
+      "ok": true,
+      "message": "320×640 · 窗洞提示可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 14,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 15,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 16,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/narrow/text-warning",
+      "step": 18720,
+      "ok": true,
+      "message": "320×640 · 断桥预警可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 18720,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18721,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18722,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/menu",
+      "step": 0,
+      "ok": true,
+      "message": "844×390 · 开始与暂停菜单，预期 允许纵向滚动，全部按钮与章节入口可见且中心可点，实际 11 个入口可达",
+      "detail": [
+        {
+          "which": "start",
+          "step": 0,
+          "controls": [
+            {
+              "key": "new",
+              "text": "从断渠醒来　→",
+              "box": [
+                42.19,
+                220.38,
+                197.8,
+                264.38
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                118.11,
+                272.38,
+                169.48,
+                301.56
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                184.48,
+                272.38,
+                235.86,
+                301.56
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 844,
+          "scrollWidth": 844
+        },
+        {
+          "which": "pause",
+          "step": 18722,
+          "controls": [
+            {
+              "key": "back",
+              "text": "继续行动",
+              "box": [
+                132,
+                240.19,
+                278,
+                284.19
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "mute",
+              "text": "打开声音",
+              "box": [
+                288,
+                240.19,
+                389,
+                284.19
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "new",
+              "text": "重新开始",
+              "box": [
+                399,
+                240.19,
+                500,
+                284.19
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#shore",
+              "text": "仅走两岸",
+              "box": [
+                207.92,
+                292.19,
+                259.3,
+                321.38
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "#ford",
+              "text": "断桥试走",
+              "box": [
+                274.3,
+                292.19,
+                325.67,
+                321.38
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "press",
+              "text": "压住伤口",
+              "box": [
+                132,
+                329.38,
+                278,
+                373.38
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "drink",
+              "text": "喝水",
+              "box": [
+                288,
+                329.38,
+                357.5,
+                373.38
+              ],
+              "scrollTop": 0,
+              "hit": true
+            },
+            {
+              "key": "eat",
+              "text": "吃饼",
+              "box": [
+                367.5,
+                329.38,
+                437,
+                373.38
+              ],
+              "scrollTop": 0,
+              "hit": true
+            }
+          ],
+          "clientWidth": 844,
+          "scrollWidth": 844
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/fruit",
+      "step": 3,
+      "ok": true,
+      "message": "844×390 · 落果拾取前后同机位像素，预期 拾取一次，投影内可辨区域 ≥40%，其中暖色 ≥50%，实际 已拾取，可辨 100%，暖色 100%",
+      "detail": {
+        "total": 662,
+        "visible": 662,
+        "warm": 662,
+        "dark": 0,
+        "light": 108650,
+        "box": [
+          430,
+          205,
+          534,
+          239
+        ]
+      }
+    },
+    {
+      "id": "visual/landscape/sight",
+      "step": 6,
+      "ok": true,
+      "message": "844×390 · 受阻准星与互动优先级，预期 连续三帧有橙色斜线和受阻说明，无窗洞提示，实际 3/3，中心橙色像素最少 113",
+      "detail": [
+        {
+          "step": 6,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 7,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        },
+        {
+          "step": 8,
+          "cmd": "",
+          "listen": "枪口受阻 · 离墙角太近了",
+          "blocked": true,
+          "sight": {
+            "orange": 113,
+            "slash": 47,
+            "reverse": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/release",
+      "step": 14,
+      "ok": true,
+      "message": "844×390 · 收起准星后恢复提示，预期 窗洞提示恢复，斜线与警告消失，实际 3/3 恢复",
+      "detail": [
+        {
+          "step": 14,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 15,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        },
+        {
+          "step": 16,
+          "cmd": "对准窗洞正中，再靠近一点",
+          "listen": "",
+          "blocked": false,
+          "sight": {
+            "orange": 0,
+            "slash": 0,
+            "reverse": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/bridge",
+      "step": 18720,
+      "ok": true,
+      "message": "844×390 · 桥头等待被预警打断，预期 18720 步停止等待，预警连续三帧只显示一处，实际 木桥在晃，先退开桥头",
+      "detail": [
+        {
+          "step": 18719,
+          "tip": "等候 25× · 再点等 中断 · 余 26 分",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "open",
+          "events": []
+        },
+        {
+          "step": 18720,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18721,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        },
+        {
+          "step": 18722,
+          "tip": "木桥在晃，先退开桥头",
+          "cmd": "查看　查看桩上的布条",
+          "phase": "warning",
+          "events": [
+            [
+              18720,
+              "bridgeWarn",
+              18720
+            ],
+            [
+              18720,
+              "wakeBridge",
+              "land"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/controls",
+      "step": 1,
+      "ok": true,
+      "message": "844×390 · 操作区边界与命中，预期 家书、摇杆和九个触控按钮均在屏内且中心可点，实际 14 帧均通过",
+      "detail": [
+        {
+          "key": "KeyM",
+          "box": [
+            723.27,
+            27.84,
+            816.16,
+            68.23
+          ],
+          "hit": true
+        },
+        {
+          "key": "sxPad",
+          "box": [
+            42.19,
+            244.91,
+            152.19,
+            354.91
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyE",
+          "box": [
+            720.84,
+            198.33,
+            827.13,
+            231.13
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyT",
+          "box": [
+            720.84,
+            235.13,
+            771.98,
+            267.92
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyB",
+          "box": [
+            775.98,
+            235.13,
+            827.13,
+            267.92
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyF",
+          "box": [
+            720.84,
+            271.92,
+            771.98,
+            304.72
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyX",
+          "box": [
+            775.98,
+            271.92,
+            827.13,
+            304.72
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyC",
+          "box": [
+            720.84,
+            308.72,
+            771.98,
+            341.52
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyZ",
+          "box": [
+            775.98,
+            308.72,
+            827.13,
+            341.52
+          ],
+          "hit": true
+        },
+        {
+          "key": "KeyQ",
+          "box": [
+            720.84,
+            345.52,
+            771.98,
+            378.31
+          ],
+          "hit": true
+        },
+        {
+          "key": "Space",
+          "box": [
+            775.98,
+            345.52,
+            827.13,
+            378.31
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/text-fruit",
+      "step": 1,
+      "ok": true,
+      "message": "844×390 · 落果交互可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 1,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 2,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 3,
+          "text": "查看捡起落果，挑好的吃",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/text-aim",
+      "step": 6,
+      "ok": true,
+      "message": "844×390 · 枪口受阻可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 6,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 7,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 8,
+          "text": "枪口受阻·离墙角太近了",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/text-release",
+      "step": 14,
+      "ok": true,
+      "message": "844×390 · 窗洞提示可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 14,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 15,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 16,
+          "text": "对准窗洞正中，再靠近一点",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visual/landscape/text-warning",
+      "step": 18720,
+      "ok": true,
+      "message": "844×390 · 断桥预警可见性，预期 连续三帧文字在屏内，遮挡损失 ≤7%，无严重遮字，实际 3/3，最大损失 0%",
+      "detail": [
+        {
+          "step": 18720,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18721,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        },
+        {
+          "step": 18722,
+          "text": "木桥在晃，先退开桥头",
+          "ok": true,
+          "lost": 0,
+          "obscured": "",
+          "boundary": {
+            "ok": true,
+            "off": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "audio/shot/world",
+      "step": 180,
+      "ok": true,
+      "message": "正常实射 · 枪声与敌兵反应，警卫 · 搜索，余弹 3",
+      "detail": {
+        "expected": "一发子弹，敌兵听见后搜索",
+        "actual": "警卫 · 搜索，余弹 3",
+        "events": [
+          {
+            "tick": 180,
+            "time": 942,
+            "type": "pistol",
+            "detail": {
+              "muzzle": [
+                4.9041777640496385,
+                1.0648046200621832,
+                19.805109139412988
+              ],
+              "aim": "",
+              "hit": "lintel",
+              "near": true
+            }
+          },
+          {
+            "tick": 180,
+            "time": 942,
+            "type": "hear",
+            "detail": {
+              "who": "guard",
+              "what": "gun",
+              "x": 3,
+              "z": 21
+            }
+          }
+        ],
+        "hud": {
+          "visible": true,
+          "tip": "枪口受阻 · 离近处掩体太近了",
+          "time": "15:42晒谷院",
+          "ammo": "手枪　3 / 0",
+          "sense": "有人在搜索 · 先别久留"
+        },
+        "initial": {
+          "tick": 180,
+          "x": 4.339821195967507,
+          "z": 20.236306595130316,
+          "layer": "land",
+          "waiting": false,
+          "phase": "open",
+          "ammo": 4,
+          "near": false
+        },
+        "mark": {
+          "frame": 80640,
+          "muted": false,
+          "state": "running",
+          "trusted": true,
+          "n": 0
+        },
+        "listener": {
+          "id": "guard",
+          "name": "警卫",
+          "mode": "search",
+          "at": 6
+        }
+      }
+    },
+    {
+      "id": "audio/shot/signal",
+      "step": 180,
+      "ok": true,
+      "message": "正常实射 · 总线输出，起音 0.06 ms，峰值 -3.3 dBFS",
+      "detail": {
+        "expected": "100 ms 内有效起音",
+        "actual": "起音 0.06 ms，峰值 -3.3 dBFS",
+        "pre": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "signal": {
+          "onset": 0.06,
+          "peakDb": -3.3,
+          "rmsDb": -25.93
+        },
+        "pulses": [],
+        "mark": {
+          "frame": 80640,
+          "muted": false,
+          "state": "running",
+          "trusted": true,
+          "n": 0
+        },
+        "routes": [
+          {
+            "frame": 80640,
+            "type": "GainNode"
+          },
+          {
+            "frame": 80640,
+            "type": "GainNode"
+          },
+          {
+            "frame": 80640,
+            "type": "GainNode"
+          }
+        ],
+        "clipped": 0
+      }
+    },
+    {
+      "id": "audio/quiet/world",
+      "step": 180,
+      "ok": true,
+      "message": "静音实射 · 枪声与敌兵反应，警卫 · 搜索，余弹 3",
+      "detail": {
+        "expected": "一发子弹，敌兵听见后搜索",
+        "actual": "警卫 · 搜索，余弹 3",
+        "events": [
+          {
+            "tick": 180,
+            "time": 942,
+            "type": "pistol",
+            "detail": {
+              "muzzle": [
+                4.782558216850898,
+                1.1373232757133902,
+                19.71652285069395
+              ],
+              "aim": "",
+              "hit": "lintel",
+              "near": true
+            }
+          },
+          {
+            "tick": 180,
+            "time": 942,
+            "type": "hear",
+            "detail": {
+              "who": "guard",
+              "what": "gun",
+              "x": 3,
+              "z": 21
+            }
+          }
+        ],
+        "hud": {
+          "visible": true,
+          "tip": "枪口受阻 · 离近处掩体太近了",
+          "time": "15:42晒谷院",
+          "ammo": "手枪　3 / 0",
+          "sense": "有人在搜索 · 先别久留"
+        },
+        "initial": {
+          "tick": 180,
+          "x": 4.339821195967507,
+          "z": 20.236306595130316,
+          "layer": "land",
+          "waiting": false,
+          "phase": "open",
+          "ammo": 4,
+          "near": false
+        },
+        "mark": {
+          "frame": 137856,
+          "muted": true,
+          "state": "running",
+          "trusted": true,
+          "n": 3
+        },
+        "listener": {
+          "id": "guard",
+          "name": "警卫",
+          "mode": "search",
+          "at": 6
+        }
+      }
+    },
+    {
+      "id": "audio/quiet/signal",
+      "step": 180,
+      "ok": true,
+      "message": "静音实射 · 总线输出，未检出信号",
+      "detail": {
+        "expected": "低于 −60 dBFS",
+        "actual": "未检出信号",
+        "pre": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "signal": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "pulses": [],
+        "mark": {
+          "frame": 137856,
+          "muted": true,
+          "state": "running",
+          "trusted": true,
+          "n": 3
+        },
+        "routes": [],
+        "clipped": 0
+      }
+    },
+    {
+      "id": "audio/resume/world",
+      "step": 180,
+      "ok": true,
+      "message": "切页与音频中断恢复后实射 · 枪声与敌兵反应，警卫 · 搜索，余弹 3",
+      "detail": {
+        "expected": "一发子弹，敌兵听见后搜索",
+        "actual": "警卫 · 搜索，余弹 3",
+        "events": [
+          {
+            "tick": 180,
+            "time": 942,
+            "type": "pistol",
+            "detail": {
+              "muzzle": [
+                4.698776900460066,
+                1.200005235352068,
+                19.662070650166676
+              ],
+              "aim": "",
+              "hit": "lintel",
+              "near": true
+            }
+          },
+          {
+            "tick": 180,
+            "time": 942,
+            "type": "hear",
+            "detail": {
+              "who": "guard",
+              "what": "gun",
+              "x": 3,
+              "z": 21
+            }
+          }
+        ],
+        "hud": {
+          "visible": true,
+          "tip": "枪口受阻 · 离近处掩体太近了",
+          "time": "15:42晒谷院",
+          "ammo": "手枪　3 / 0",
+          "sense": "有人在搜索 · 先别久留"
+        },
+        "initial": {
+          "tick": 180,
+          "x": 4.339821195967507,
+          "z": 20.236306595130316,
+          "layer": "land",
+          "waiting": false,
+          "phase": "open",
+          "ammo": 4,
+          "near": false
+        },
+        "mark": {
+          "frame": 197376,
+          "muted": false,
+          "state": "running",
+          "trusted": true,
+          "n": 3
+        },
+        "listener": {
+          "id": "guard",
+          "name": "警卫",
+          "mode": "search",
+          "at": 6
+        }
+      }
+    },
+    {
+      "id": "audio/resume/recovery",
+      "step": 180,
+      "ok": true,
+      "message": "切页与音频中断恢复后实射 · 回到游戏，窗口失焦，未隐藏，返回后 running",
+      "detail": {
+        "expected": "切页暂停，返回后恢复运行",
+        "actual": "窗口失焦，未隐藏，返回后 running",
+        "lifecycle": {
+          "suspended": {
+            "page": "",
+            "state": "suspended",
+            "hidden": false,
+            "lifecycle": []
+          },
+          "returned": {
+            "page": "pause",
+            "state": "suspended",
+            "hidden": false,
+            "lifecycle": [
+              {
+                "type": "blur",
+                "trusted": true,
+                "hidden": false,
+                "page": "pause",
+                "state": "suspended"
+              },
+              {
+                "type": "focus",
+                "trusted": true,
+                "hidden": false,
+                "page": "pause",
+                "state": "suspended"
+              }
+            ]
+          },
+          "ready": {
+            "page": "",
+            "state": "running",
+            "hidden": false,
+            "lifecycle": [
+              {
+                "type": "blur",
+                "trusted": true,
+                "hidden": false,
+                "page": "pause",
+                "state": "suspended"
+              },
+              {
+                "type": "focus",
+                "trusted": true,
+                "hidden": false,
+                "page": "pause",
+                "state": "suspended"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "audio/resume/signal",
+      "step": 180,
+      "ok": true,
+      "message": "切页与音频中断恢复后实射 · 总线输出，起音 0.06 ms，峰值 -2.93 dBFS",
+      "detail": {
+        "expected": "100 ms 内有效起音",
+        "actual": "起音 0.06 ms，峰值 -2.93 dBFS",
+        "pre": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "signal": {
+          "onset": 0.06,
+          "peakDb": -2.93,
+          "rmsDb": -26.25
+        },
+        "pulses": [],
+        "mark": {
+          "frame": 197376,
+          "muted": false,
+          "state": "running",
+          "trusted": true,
+          "n": 3
+        },
+        "routes": [
+          {
+            "frame": 197376,
+            "type": "GainNode"
+          },
+          {
+            "frame": 197376,
+            "type": "GainNode"
+          },
+          {
+            "frame": 197376,
+            "type": "GainNode"
+          }
+        ],
+        "clipped": 0
+      }
+    },
+    {
+      "id": "audio/far/world",
+      "step": 18720,
+      "ok": true,
+      "message": "远处的西桥预警 · 事件与提示，预警 1 次，唤醒 0 次，无桥裂提示",
+      "detail": {
+        "expected": "远处不提示桥裂",
+        "actual": "预警 1 次，唤醒 0 次，无桥裂提示",
+        "events": [
+          {
+            "tick": 18720,
+            "time": 1148,
+            "type": "bridgeWarn",
+            "detail": 18720
+          }
+        ],
+        "hud": {
+          "visible": true,
+          "tip": "回到 19:07",
+          "time": "19:08断渠",
+          "ammo": "手枪　4 / 0",
+          "sense": ""
+        },
+        "initial": {
+          "tick": 18719,
+          "x": 6.42,
+          "z": 34,
+          "layer": "land",
+          "waiting": false,
+          "phase": "open",
+          "ammo": 4,
+          "near": false
+        }
+      }
+    },
+    {
+      "id": "audio/far/signal",
+      "step": 18720,
+      "ok": true,
+      "message": "远处的西桥预警 · 总线输出，未检出信号",
+      "detail": {
+        "expected": "低于 −60 dBFS",
+        "actual": "未检出信号",
+        "pre": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "signal": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "pulses": [],
+        "mark": {
+          "frame": 255872,
+          "muted": false,
+          "state": "running",
+          "trusted": false,
+          "n": 6
+        },
+        "routes": [],
+        "clipped": 0
+      }
+    },
+    {
+      "id": "audio/warning/world",
+      "step": 18720,
+      "ok": true,
+      "message": "西桥预警 · 事件与提示，预警 1 次，唤醒 1 次，显示桥裂提示",
+      "detail": {
+        "expected": "唤醒等候并显示桥裂预警",
+        "actual": "预警 1 次，唤醒 1 次，显示桥裂提示",
+        "events": [
+          {
+            "tick": 18720,
+            "time": 1148,
+            "type": "bridgeWarn",
+            "detail": 18720
+          },
+          {
+            "tick": 18720,
+            "time": 1148,
+            "type": "wakeBridge",
+            "detail": "timber"
+          }
+        ],
+        "hud": {
+          "visible": true,
+          "tip": "桥板在裂！沿桥走到岸上，或原路退回",
+          "time": "19:08西木桥",
+          "ammo": "手枪　4 / 0",
+          "sense": ""
+        },
+        "initial": {
+          "tick": 18719,
+          "x": -43.71882370389981,
+          "z": -42.37847146342977,
+          "layer": "timber",
+          "waiting": true,
+          "phase": "open",
+          "ammo": 4,
+          "near": true
+        }
+      }
+    },
+    {
+      "id": "audio/warning/signal",
+      "step": 18720,
+      "ok": true,
+      "message": "西桥预警 · 总线输出，起音 0.21 ms，峰值 -18.37 dBFS，5/5 段",
+      "detail": {
+        "expected": "100 ms 内起音，五段预警可测",
+        "actual": "起音 0.21 ms，峰值 -18.37 dBFS，5/5 段",
+        "pre": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "signal": {
+          "onset": 0.21,
+          "peakDb": -18.37,
+          "rmsDb": -42.48
+        },
+        "pulses": [
+          {
+            "at": 0,
+            "onset": 0.21,
+            "peakDb": -20.59,
+            "rmsDb": -35.06
+          },
+          {
+            "at": 420,
+            "onset": 0.38,
+            "peakDb": -19.58,
+            "rmsDb": -34.9
+          },
+          {
+            "at": 1800,
+            "onset": 0.15,
+            "peakDb": -20.37,
+            "rmsDb": -34.98
+          },
+          {
+            "at": 3650,
+            "onset": 0.17,
+            "peakDb": -20.69,
+            "rmsDb": -35.33
+          },
+          {
+            "at": 4130,
+            "onset": 0.19,
+            "peakDb": -18.37,
+            "rmsDb": -34.72
+          }
+        ],
+        "mark": {
+          "frame": 313984,
+          "muted": false,
+          "state": "running",
+          "trusted": false,
+          "n": 6
+        },
+        "routes": [
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          },
+          {
+            "frame": 313984,
+            "type": "GainNode"
+          }
+        ],
+        "clipped": 0
+      }
+    },
+    {
+      "id": "audio/silent/world",
+      "step": 18720,
+      "ok": true,
+      "message": "静音西桥预警 · 事件与提示，预警 1 次，唤醒 1 次，显示桥裂提示",
+      "detail": {
+        "expected": "唤醒等候并显示桥裂预警",
+        "actual": "预警 1 次，唤醒 1 次，显示桥裂提示",
+        "events": [
+          {
+            "tick": 18720,
+            "time": 1148,
+            "type": "bridgeWarn",
+            "detail": 18720
+          },
+          {
+            "tick": 18720,
+            "time": 1148,
+            "type": "wakeBridge",
+            "detail": "timber"
+          }
+        ],
+        "hud": {
+          "visible": true,
+          "tip": "桥板在裂！沿桥走到岸上，或原路退回",
+          "time": "19:08西木桥",
+          "ammo": "手枪　4 / 0",
+          "sense": ""
+        },
+        "initial": {
+          "tick": 18719,
+          "x": -43.71882370389981,
+          "z": -42.37847146342977,
+          "layer": "timber",
+          "waiting": true,
+          "phase": "open",
+          "ammo": 4,
+          "near": true
+        }
+      }
+    },
+    {
+      "id": "audio/silent/signal",
+      "step": 18720,
+      "ok": true,
+      "message": "静音西桥预警 · 总线输出，未检出信号",
+      "detail": {
+        "expected": "低于 −60 dBFS",
+        "actual": "未检出信号",
+        "pre": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "signal": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "pulses": [
+          {
+            "at": 0,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          },
+          {
+            "at": 420,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          },
+          {
+            "at": 1800,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          },
+          {
+            "at": 3650,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          },
+          {
+            "at": 4130,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          }
+        ],
+        "mark": {
+          "frame": 558720,
+          "muted": true,
+          "state": "running",
+          "trusted": false,
+          "n": 16
+        },
+        "routes": [],
+        "clipped": 0
+      }
+    },
+    {
+      "id": "audio/toggle/world",
+      "step": 18720,
+      "ok": true,
+      "message": "预警响起后切换静音 · 事件与提示，预警 1 次，唤醒 1 次，显示桥裂提示",
+      "detail": {
+        "expected": "唤醒等候并显示桥裂预警",
+        "actual": "预警 1 次，唤醒 1 次，显示桥裂提示",
+        "events": [
+          {
+            "tick": 18720,
+            "time": 1148,
+            "type": "bridgeWarn",
+            "detail": 18720
+          },
+          {
+            "tick": 18720,
+            "time": 1148,
+            "type": "wakeBridge",
+            "detail": "timber"
+          }
+        ],
+        "hud": {
+          "visible": true,
+          "tip": "桥板在裂！沿桥走到岸上，或原路退回",
+          "time": "19:08西木桥",
+          "ammo": "手枪　4 / 0",
+          "sense": ""
+        },
+        "initial": {
+          "tick": 18719,
+          "x": -43.71882370389981,
+          "z": -42.37847146342977,
+          "layer": "timber",
+          "waiting": true,
+          "phase": "open",
+          "ammo": 4,
+          "near": true
+        }
+      }
+    },
+    {
+      "id": "audio/toggle/signal",
+      "step": 18720,
+      "ok": true,
+      "message": "预警响起后切换静音 · 总线输出，起音 0.35 ms，峰值 -18.88 dBFS",
+      "detail": {
+        "expected": "100 ms 内有效起音",
+        "actual": "起音 0.35 ms，峰值 -18.88 dBFS",
+        "pre": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "signal": {
+          "onset": 0.35,
+          "peakDb": -18.88,
+          "rmsDb": -48.98
+        },
+        "pulses": [
+          {
+            "at": 0,
+            "onset": 0.35,
+            "peakDb": -18.88,
+            "rmsDb": -34.49
+          },
+          {
+            "at": 420,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          },
+          {
+            "at": 1800,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          },
+          {
+            "at": 3650,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          },
+          {
+            "at": 4130,
+            "onset": null,
+            "peakDb": null,
+            "rmsDb": null
+          }
+        ],
+        "mark": {
+          "frame": 804096,
+          "muted": false,
+          "state": "running",
+          "trusted": false,
+          "n": 16
+        },
+        "routes": [
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          },
+          {
+            "frame": 804096,
+            "type": "GainNode"
+          }
+        ],
+        "clipped": 0
+      }
+    },
+    {
+      "id": "audio/toggle/residual",
+      "step": 18720,
+      "ok": true,
+      "message": "预警响起后切换静音 · 静音后残留，229.33 ms 静音，后续 0 段，峰值 无信号",
+      "detail": {
+        "expected": "静音 80 ms 后低于 −60 dBFS",
+        "actual": "229.33 ms 静音，后续 0 段，峰值 无信号",
+        "mutedAt": 229.33,
+        "tail": {
+          "onset": null,
+          "peakDb": null,
+          "rmsDb": null
+        },
+        "late": [],
+        "change": {
+          "frame": 815104,
+          "muted": true,
+          "button": "打开声音"
+        }
+      }
+    }
+  ]
+}

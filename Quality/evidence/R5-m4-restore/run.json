@@ -1,0 +1,29 @@
+{
+  "stage": "R",
+  "tag": "R5-m4-restore",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "digest": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "job": "m4-restore",
+  "args": [],
+  "started": "2026-12-29T04:07:52.742Z",
+  "bindings": [
+    {
+      "rel": "animwar-m3/probe.cjs",
+      "from": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "to": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+    },
+    {
+      "rel": "animwar-m8/index.cjs",
+      "from": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "to": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe"
+    }
+  ],
+  "codes": [
+    {
+      "name": "run",
+      "code": 1,
+      "seconds": 96.385
+    }
+  ],
+  "ended": "2026-12-29T04:09:30.133Z"
+}

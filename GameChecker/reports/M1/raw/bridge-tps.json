@@ -1,0 +1,23 @@
+{
+ "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+ "version": "159.0.8154.113",
+ "errors": [],
+ "summary": {
+  "normal": {
+   "tick": 19020,
+   "phase": "broken",
+   "hit": 18900,
+   "closed": 18900,
+   "north": "help",
+   "ammo": 4,
+   "hp": 52
+  },
+  "occupied": {
+   "tick": 18990,
+   "phase": "warning",
+   "solid": true
+  }
+ },
+ "observations": [],
+ "failures": []
+}

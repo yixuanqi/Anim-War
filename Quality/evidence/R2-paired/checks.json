@@ -1,0 +1,287 @@
+{
+  "sha256": "5be3ce9f9c7e325b0cf7e792ea01829e4372c816515413103f00aacea2079d88",
+  "driver": "1bfa8578f196e35851729c9a1d6a4acb45804242fccc28ae7b204b1f8d433c3b",
+  "browser": "159.0.8154.113",
+  "checks": [
+    {
+      "id": "conflict/earlier",
+      "ok": true,
+      "detail": {
+        "start": {
+          "head": "0",
+          "run": "mjuohtjk-1-si0ey8o7su8",
+          "tick": 18,
+          "ticks": [
+            18,
+            null,
+            null
+          ],
+          "note": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录",
+          "hash": "2ef7fcd93e57d1b91177fffcbb583b760f6d0505eeb96b8eaad58f85821842a1"
+        },
+        "next": {
+          "head": "0",
+          "run": "mjuohtjk-1-si0ey8o7su8",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录",
+          "hash": "2ec2acf42017df96224013224a3eb579a230a29c055a538595472a5253cac8a6"
+        },
+        "prior": {
+          "head": "0",
+          "run": "mjuohtjk-1-si0ey8o7su8",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "2ec2acf42017df96224013224a3eb579a230a29c055a538595472a5253cac8a6"
+        },
+        "retry": {
+          "head": "0",
+          "run": "mjuohtjk-1-si0ey8o7su8",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "2ec2acf42017df96224013224a3eb579a230a29c055a538595472a5253cac8a6"
+        }
+      }
+    },
+    {
+      "id": "conflict/later",
+      "ok": true,
+      "detail": {
+        "start": {
+          "head": "0",
+          "run": "mjuohtjk-1-ifbk34nspjo",
+          "tick": 18,
+          "ticks": [
+            18,
+            null,
+            null
+          ],
+          "note": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录",
+          "hash": "5383f5751d036481c3ddf1c6d156f660b7c1b7a14c0fad2a960d15bfaa3737b1"
+        },
+        "next": {
+          "head": "0",
+          "run": "mjuohtjk-1-ifbk34nspjo",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录",
+          "hash": "2af479cb311b555363a8c8511659750dbbb84f069afb034ba43c591932746040"
+        },
+        "prior": {
+          "head": "0",
+          "run": "mjuohtjk-1-ifbk34nspjo",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "2af479cb311b555363a8c8511659750dbbb84f069afb034ba43c591932746040"
+        },
+        "retry": {
+          "head": "0",
+          "run": "mjuohtjk-1-ifbk34nspjo",
+          "tick": 72,
+          "ticks": [
+            72,
+            18,
+            null
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "2af479cb311b555363a8c8511659750dbbb84f069afb034ba43c591932746040"
+        }
+      }
+    },
+    {
+      "id": "conflict/another",
+      "ok": true,
+      "detail": {
+        "start": {
+          "head": "0",
+          "run": "mjuohtjk-1-u8selbg02so",
+          "tick": 18,
+          "ticks": [
+            18,
+            null,
+            null
+          ],
+          "note": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录",
+          "hash": "68da55b81f4d9c99d56dbb17d3f1c205fd0a7a0ebda898750c7b7ea1af05d9bf"
+        },
+        "next": {
+          "head": "0",
+          "run": "mjuohu5s-2-4k8nmbh6rui",
+          "tick": 48,
+          "ticks": [
+            48,
+            18,
+            18
+          ],
+          "note": "D2.4-TPS　·　西桥暮色　 /　安全时自动记录",
+          "hash": "77152a661ae101ea8d9c43cd4807b436418d3e794568c464c9db0d54df44eda4"
+        },
+        "prior": {
+          "head": "0",
+          "run": "mjuohu5s-2-4k8nmbh6rui",
+          "tick": 48,
+          "ticks": [
+            48,
+            18,
+            18
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "77152a661ae101ea8d9c43cd4807b436418d3e794568c464c9db0d54df44eda4"
+        },
+        "retry": {
+          "head": "0",
+          "run": "mjuohu5s-2-4k8nmbh6rui",
+          "tick": 48,
+          "ticks": [
+            48,
+            18,
+            18
+          ],
+          "note": "另一页已更新记录，本页暂停保存。请刷新后继续。",
+          "hash": "77152a661ae101ea8d9c43cd4807b436418d3e794568c464c9db0d54df44eda4"
+        }
+      }
+    },
+    {
+      "id": "board/late",
+      "ok": false,
+      "detail": {
+        "id": "late",
+        "ok": false,
+        "first": {
+          "rule": "overlap",
+          "entity": "board",
+          "cause": "clearance",
+          "step": 26,
+          "severity": 1,
+          "sample": {
+            "step": 26,
+            "x": 16,
+            "z": -31.13864,
+            "stance": 0,
+            "prone": 0.7200000000000001,
+            "crouch": 0,
+            "layer": "land",
+            "blocked": "board",
+            "yaw": 3.141592653589793,
+            "view": 3.141592653589793,
+            "keys": [
+              "KeyS"
+            ],
+            "calls": 70,
+            "hud": true,
+            "page": ""
+          }
+        },
+        "worst": {
+          "rule": "overlap",
+          "entity": "board",
+          "cause": "clearance",
+          "step": 71,
+          "severity": 46,
+          "sample": {
+            "step": 71,
+            "x": 16,
+            "z": -31.13864,
+            "stance": 2,
+            "prone": 0.7200000000000001,
+            "crouch": 0,
+            "layer": "land",
+            "blocked": "board",
+            "yaw": 3.141592653589793,
+            "view": 3.141592653589793,
+            "keys": [],
+            "calls": 70,
+            "hud": true,
+            "page": ""
+          }
+        },
+        "retreat": 0,
+        "retry": 0.9333333333333194,
+        "clear": false,
+        "immobile": true,
+        "escaped": true,
+        "groups": [
+          {
+            "rule": "overlap",
+            "entity": "board",
+            "cause": "clearance",
+            "count": 46,
+            "first": {
+              "rule": "overlap",
+              "entity": "board",
+              "cause": "clearance",
+              "step": 26,
+              "severity": 1,
+              "sample": {
+                "step": 26,
+                "x": 16,
+                "z": -31.13864,
+                "stance": 0,
+                "prone": 0.7200000000000001,
+                "crouch": 0,
+                "layer": "land",
+                "blocked": "board",
+                "yaw": 3.141592653589793,
+                "view": 3.141592653589793,
+                "keys": [
+                  "KeyS"
+                ],
+                "calls": 70,
+                "hud": true,
+                "page": ""
+              }
+            },
+            "worst": {
+              "rule": "overlap",
+              "entity": "board",
+              "cause": "clearance",
+              "step": 71,
+              "severity": 46,
+              "sample": {
+                "step": 71,
+                "x": 16,
+                "z": -31.13864,
+                "stance": 2,
+                "prone": 0.7200000000000001,
+                "crouch": 0,
+                "layer": "land",
+                "blocked": "board",
+                "yaw": 3.141592653589793,
+                "view": 3.141592653589793,
+                "keys": [],
+                "calls": 70,
+                "hud": true,
+                "page": ""
+              }
+            }
+          }
+        ],
+        "actual": "Z 等 21 步，Z + W 4 步 · 第 26 步进入 board，连续最长 46 步，直接后退 0.000 m，重新趴下后退 0.933 m"
+      }
+    }
+  ]
+}

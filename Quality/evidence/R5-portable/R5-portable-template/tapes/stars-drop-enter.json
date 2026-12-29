@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "stars-drop-enter",
+  "sha256": "a082b14db16fc974f198a3523ec5598dafc668faf5bb3f03a5044158e48f5712",
+  "driverSha256": "d1ecbd66ec07a88a9620e0635fa0742d21686d7b6a43bf57bf7bef527d404771",
+  "fps": 4,
+  "steps": 5,
+  "viewport": {
+    "width": 640,
+    "height": 360
+  },
+  "seed": null,
+  "fixture": {
+    "dropEnter": true
+  },
+  "inputs": [
+    {
+      "step": 2,
+      "action": "down",
+      "code": "Space"
+    },
+    {
+      "step": 3,
+      "action": "up",
+      "code": "Space"
+    },
+    {
+      "step": 4,
+      "action": "down",
+      "code": "Enter"
+    },
+    {
+      "step": 5,
+      "action": "up",
+      "code": "Enter"
+    }
+  ],
+  "samples": [
+    {
+      "step": 1,
+      "state": {
+        "visible": true,
+        "score": "0",
+        "saved": null
+      }
+    },
+    {
+      "step": 2,
+      "state": {
+        "visible": true,
+        "score": "0",
+        "saved": null
+      }
+    },
+    {
+      "step": 3,
+      "state": {
+        "visible": true,
+        "score": "1",
+        "saved": "1"
+      }
+    },
+    {
+      "step": 4,
+      "state": {
+        "visible": true,
+        "score": "1",
+        "saved": "1"
+      }
+    },
+    {
+      "step": 5,
+      "state": {
+        "visible": true,
+        "score": "1",
+        "saved": "1"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "enter",
+      "step": 4,
+      "message": "回车应使显示值与存档同时变为 2 分"
+    }
+  ]
+}

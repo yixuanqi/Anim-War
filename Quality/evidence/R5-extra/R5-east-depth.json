@@ -1,0 +1,27 @@
+{
+  "id": "R5-east-depth",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/east-depth.cjs",
+  "scriptSha": "4ba84f082b12983546bbb0469a36ec03de012a0641b498d3bf5f93134cc9e78c",
+  "args": [
+    "R5-east",
+    "D24R/dist/river.html"
+  ],
+  "started": "2026-12-29T04:10:00.727Z",
+  "ended": "2026-12-29T04:10:07.421Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-east-depth.log",
+  "logSha": "689ae48981c0d162c5e6c804f7f0c7ecca96bcff1378136bd59a9af8837c02a0",
+  "output": "Quality/evidence/R5-east/east.json",
+  "digest": "53d919b71f60ba49d4b9a6ce4d8054aecf8efd7ef048ca2547c019d60f262fbe",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}

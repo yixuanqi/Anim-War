@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "files": {
+    "raw/box.json": "caefadb7474142961db02d7ab9797c6be231d530829ed0db881e3a2254f672ed",
+    "raw/controls.json": "e63186f10ce681327d8a42531e6316c643879f96f3c7bbc1d84e34973404ee15",
+    "raw/forecasts.json": "7f86243a8d026cf4e67cdc27e0c5225ceeac57fa3506290ff387621bbaa9d17e",
+    "raw/guest-A.json": "1cafd0da49166e2425bc90ef6afd39d34f4b009fc26a8b6ce92a818e2687707c",
+    "raw/guest-B.json": "db3644f932f4609293bf321d99004296e8131ba89735879a8d6c421f527402b2",
+    "raw/guest-C.json": "adbf484e3dd7b9024da142b85cdc8b41cac2e4d87432fcbcf76966928d333482",
+    "report.html": "a10bf29f0b8553cb593b2f571d488da84247ccba50d48af2f498f635090fa10c",
+    "summary.json": "620c9a62b69ea141d99a70a25f279817b2d995c2711de355e3c5e23325cda75a"
+  }
+}

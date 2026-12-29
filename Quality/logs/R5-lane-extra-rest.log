@@ -1,0 +1,58 @@
+2026-12-29T04:07:49.413Z R5-paired
+R5-paired 0 4/4 
+2026-12-29T04:08:08.083Z R5-camera-probe
+R5-camera-probe 0 0/0 
+2026-12-29T04:08:22.735Z R5-sight-probe
+R5-sight-probe 0 5/5 
+2026-12-29T04:08:28.353Z R5-near
+R5-near 0 0/0 
+2026-12-29T04:08:36.586Z R5-near-check
+R5-near-check 0 2/2 
+2026-12-29T04:08:37.511Z R5-access3
+R5-access3 0 3/3 
+2026-12-29T04:08:54.250Z R5-church-probe
+R5-church-probe 0 0/0 
+2026-12-29T04:09:00.035Z R5-W-paired
+R5-W-paired 1 0/4 conflict/earlier,conflict/later,conflict/another,board/late
+2026-12-29T04:09:22.049Z R5-W-camera-probe
+R5-W-camera-probe 0 0/0 
+2026-12-29T04:09:31.328Z R5-W-sight-probe
+R5-W-sight-probe 0 5/5 
+2026-12-29T04:09:35.878Z R5-W-near
+R5-W-near 0 0/0 
+2026-12-29T04:09:41.613Z R5-W-near-check
+R5-W-near-check 1 0/2 hay/exit,hay/hold
+2026-12-29T04:09:41.876Z R5-W-access3
+R5-W-access3 1 0/3 turn-first,retry-no-target,exit-camera
+2026-12-29T04:09:53.998Z R5-W-church-probe
+R5-W-church-probe 0 0/0 
+2026-12-29T04:10:00.727Z R5-east-depth
+R5-east-depth 0 0/0 
+2026-12-29T04:10:07.435Z R5-tyre
+R5-tyre 0 12/12 
+2026-12-29T04:10:07.516Z R5-wheel
+R5-wheel 0 5/5 
+2026-12-29T04:10:10.426Z R5-W-east-depth
+R5-W-east-depth 0 0/0 
+2026-12-29T04:10:16.865Z R5-W-tyre
+R5-W-tyre 1 0/12 B52/wheel1,B52/wheel2,B52/wheel3,B52/wheel4,B53/wheel1,B53/wheel2,B53/wheel3,B53/wheel4,B54/wheel1,B54/wheel2,B54/wheel3,B54/wheel4
+2026-12-29T04:10:16.993Z R5-W-wheel
+R5-W-wheel 1 3/5 ground,logical
+2026-12-29T04:10:19.515Z R5-ledger-fix
+R5-ledger-fix 0 6/6 
+2026-12-29T04:10:27.202Z R5-bag-release2
+R5-bag-release2 0 2/2 
+2026-12-29T04:11:11.404Z R5-bag-film
+R5-bag-film 0 0/0 
+2026-12-29T04:11:36.828Z R5-W-ledger-fix
+R5-W-ledger-fix 1 4/6 B17,B35
+2026-12-29T04:11:42.862Z R5-W-bag-release2
+R5-W-bag-release2 1 0/2 release/17,release/35
+2026-12-29T04:12:30.635Z R5-W-bag-film
+R5-W-bag-film 0 0/0 
+2026-12-29T04:12:58.421Z R5-watch
+R5-watch 0 0/0 
+2026-12-29T04:13:43.577Z R5-W-proof
+R5-W-proof 0 0/0 
+2026-12-29T04:14:48.601Z R5-W-meter
+R5-W-meter 0 0/0 

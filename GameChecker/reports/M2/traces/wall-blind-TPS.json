@@ -1,0 +1,2861 @@
+{
+  "id": "wall-blind-TPS",
+  "sha256": "35ec6dc400507f556e3813045c7fcae3224020028c039706125624ece8d9f98a",
+  "driverHash": "92de9ac9dfb2a1594cee3350991ae2c71fa03e51707fac0dec429ea96bc4ba1b",
+  "scene": {
+    "group": "wall-blind",
+    "title": "墙角斜入 · 留出样本",
+    "variant": "holdout",
+    "expected": [
+      "wall/reticle",
+      "wall/context",
+      "wall/fire",
+      "wall/rest",
+      "wall/charge"
+    ],
+    "required": [
+      "wall/ammo",
+      "wall/sprint",
+      "wall/draw",
+      "wall/ads",
+      "wall/sightline",
+      "wall/fire",
+      "wall/release",
+      "wall/rest",
+      "wall/charge",
+      "wall/restore"
+    ],
+    "fixture": {
+      "x": -25.3,
+      "z": 2.38,
+      "yaw": 1.5457963267948966,
+      "view": 1.5457963267948966,
+      "pitch": 0.1,
+      "stance": 0,
+      "prone": 0,
+      "crouch": 0
+    },
+    "warmup": 12,
+    "steps": 57,
+    "inputs": [
+      {
+        "step": 1,
+        "code": "KeyW",
+        "action": "down"
+      },
+      {
+        "step": 1,
+        "code": "ShiftLeft",
+        "action": "down"
+      },
+      {
+        "step": 13,
+        "code": "ShiftLeft",
+        "action": "up"
+      },
+      {
+        "step": 13,
+        "code": "KeyV",
+        "action": "down"
+      },
+      {
+        "step": 13,
+        "code": "KeyV",
+        "action": "up"
+      },
+      {
+        "step": 14,
+        "button": "right",
+        "action": "down"
+      },
+      {
+        "step": 21,
+        "code": "KeyW",
+        "action": "up"
+      },
+      {
+        "step": 27,
+        "button": "left",
+        "action": "down"
+      },
+      {
+        "step": 30,
+        "button": "left",
+        "action": "up"
+      },
+      {
+        "step": 32,
+        "button": "right",
+        "action": "up"
+      }
+    ],
+    "plan": {
+      "fire": 27,
+      "aim": 14,
+      "finish": 32,
+      "side": false,
+      "reverse": false
+    }
+  },
+  "viewport": {
+    "width": 896,
+    "height": 504
+  },
+  "seed": 38293,
+  "dt": 0.03333333333333333,
+  "observations": [
+    {
+      "输入": "KeyW down ShiftLeft down",
+      "实收": [
+        [
+          12,
+          "KeyW",
+          true
+        ],
+        [
+          12,
+          "ShiftLeft",
+          true
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3fdff75ffc547d7177cbb7bf64f963d1d1f81ff5308833db85ed9b9431f33c6b",
+      "观测摘要": "3fdff75ffc547d7177cbb7bf64f963d1d1f81ff5308833db85ed9b9431f33c6b",
+      "首次异常": [],
+      "tick": 13,
+      "x": -25.1876,
+      "z": 2.3828,
+      "run": 0.2,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.7959,
+          0.6185,
+          2.9079
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.5707,
+          2.9507
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "29f73df079f6446cab9baa0aee778cf30364c55e98473370f28d22d29bc3ae50",
+      "观测摘要": "29f73df079f6446cab9baa0aee778cf30364c55e98473370f28d22d29bc3ae50",
+      "首次异常": [],
+      "tick": 14,
+      "x": -25.0589,
+      "z": 2.386,
+      "run": 0.4,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.6537,
+          0.6174,
+          2.8962
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.5819,
+          2.949
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "91dc51e5e557cfc55dfbeae107deb95ef735399dfd106a149330499365376389",
+      "观测摘要": "91dc51e5e557cfc55dfbeae107deb95ef735399dfd106a149330499365376389",
+      "首次异常": [],
+      "tick": 15,
+      "x": -24.9137,
+      "z": 2.3897,
+      "run": 0.6,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.4677,
+          0.598,
+          2.8776
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.5948,
+          2.9469
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a4d43abb8c88aa15d9a575d290de4b95dcceb1195a2765fc15173e2f1a90d742",
+      "观测摘要": "a4d43abb8c88aa15d9a575d290de4b95dcceb1195a2765fc15173e2f1a90d742",
+      "首次异常": [],
+      "tick": 16,
+      "x": -24.7522,
+      "z": 2.3937,
+      "run": 0.8,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.2751,
+          0.5566,
+          2.8768
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.6094,
+          2.9449
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "d91d4b7d084ab55df1c3ab9246a9f101d766cd0f8be78a3e6a3ce3369c24ffcb",
+      "观测摘要": "d91d4b7d084ab55df1c3ab9246a9f101d766cd0f8be78a3e6a3ce3369c24ffcb",
+      "首次异常": [],
+      "tick": 17,
+      "x": -24.5742,
+      "z": 2.3981,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.1329,
+          0.5163,
+          2.921
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.6256,
+          2.943
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ccee4015b42a014089b7396b3d29c077ae0fc565777e17f5fa3b092797516d0c",
+      "观测摘要": "ccee4015b42a014089b7396b3d29c077ae0fc565777e17f5fa3b092797516d0c",
+      "首次异常": [],
+      "tick": 18,
+      "x": -24.3963,
+      "z": 2.4026,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -24.0428,
+          0.5145,
+          2.9795
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.6435,
+          2.9424
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "f98ec9081e05e874ebfcca0701221d7addfb9b6f8ee1e2038bf55c961755f59a",
+      "观测摘要": "f98ec9081e05e874ebfcca0701221d7addfb9b6f8ee1e2038bf55c961755f59a",
+      "首次异常": [],
+      "tick": 19,
+      "x": -24.2183,
+      "z": 2.407,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.9699,
+          0.5455,
+          3.0111
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.6613,
+          2.9426
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a4a4425cf8c657f22d994225fb02cde1b19ee5f3bc3d161bc4772eeb26ec4303",
+      "观测摘要": "a4a4425cf8c657f22d994225fb02cde1b19ee5f3bc3d161bc4772eeb26ec4303",
+      "首次异常": [],
+      "tick": 20,
+      "x": -24.0404,
+      "z": 2.4115,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.8699,
+          0.5725,
+          3.0116
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.6792,
+          2.9432
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "d24b5056b9925951c9824ddac9e0e21b90e0850404ca423ab4b6b5e17cc0399d",
+      "观测摘要": "d24b5056b9925951c9824ddac9e0e21b90e0850404ca423ab4b6b5e17cc0399d",
+      "首次异常": [],
+      "tick": 21,
+      "x": -23.8624,
+      "z": 2.4159,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.719,
+          0.5693,
+          2.9934
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.697,
+          2.9441
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "cc85cd6ea19acc0444cbe42d1d768bc8aec62010da761e986965730c314ffc6d",
+      "观测摘要": "cc85cd6ea19acc0444cbe42d1d768bc8aec62010da761e986965730c314ffc6d",
+      "首次异常": [],
+      "tick": 22,
+      "x": -23.6845,
+      "z": 2.4204,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.5134,
+          0.5426,
+          2.9655
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.7149,
+          2.945
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "59b5dd6605721f932b716d1ac260beed8b4610d15f9de2c296ca98c10d7b5565",
+      "观测摘要": "59b5dd6605721f932b716d1ac260beed8b4610d15f9de2c296ca98c10d7b5565",
+      "首次异常": [],
+      "tick": 23,
+      "x": -23.5066,
+      "z": 2.4248,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -23.2637,
+          0.5199,
+          2.9302
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.7328,
+          2.9459
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a0864b5948be0f9556a791bfd080568f2061aa83d4ee9f79b38c427991eddcd6",
+      "观测摘要": "a0864b5948be0f9556a791bfd080568f2061aa83d4ee9f79b38c427991eddcd6",
+      "首次异常": [],
+      "tick": 24,
+      "x": -23.3286,
+      "z": 2.4293,
+      "run": 1,
+      "armed": false,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.9903,
+          0.5186,
+          2.8898
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.7506,
+          2.9467
+        ]
+      }
+    },
+    {
+      "输入": "ShiftLeft up KeyV down KeyV up",
+      "实收": [
+        [
+          24,
+          "ShiftLeft",
+          false
+        ],
+        [
+          24,
+          "KeyV",
+          true
+        ],
+        [
+          24,
+          "KeyV",
+          false
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e42280ff2cab46c69cff1ed7806b17e5930ab608add545eedb537487dfead716",
+      "观测摘要": "e42280ff2cab46c69cff1ed7806b17e5930ab608add545eedb537487dfead716",
+      "首次异常": [],
+      "tick": 25,
+      "x": -23.1671,
+      "z": 2.4333,
+      "run": 0.8,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.6485,
+          0.4827,
+          2.7384
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.7685,
+          2.9486
+        ]
+      }
+    },
+    {
+      "输入": "right down",
+      "实收": [
+        [
+          25,
+          "aim",
+          true
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "67ed7a48472e9411593890ad96307b101e64f94b868099e625b72d1ef8237732",
+      "观测摘要": "67ed7a48472e9411593890ad96307b101e64f94b868099e625b72d1ef8237732",
+      "首次异常": [],
+      "tick": 26,
+      "x": -23.0315,
+      "z": 2.4367,
+      "run": 0.6,
+      "armed": true,
+      "aim": 0.2,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.3094,
+          0.5556,
+          2.6635
+        ],
+        "near": false,
+        "aim": "wall",
+        "hit": "",
+        "point": [
+          -22.13,
+          1.7872,
+          3.0462
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3b9c3a166a46d6753934cbc70ae98fced0d31fdeaaae6bed9afb1b158bec736f",
+      "观测摘要": "3b9c3a166a46d6753934cbc70ae98fced0d31fdeaaae6bed9afb1b158bec736f",
+      "首次异常": [],
+      "tick": 27,
+      "x": -22.9197,
+      "z": 2.4395,
+      "run": 0.4,
+      "armed": true,
+      "aim": 0.4,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -22.0806,
+          0.6335,
+          2.6484
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -22.0806,
+          0.6335,
+          2.6484
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ba4f5e45d88c77acf1f9b83ba89ca165f0649aa25893359ac2177eced7c372a4",
+      "观测摘要": "ba4f5e45d88c77acf1f9b83ba89ca165f0649aa25893359ac2177eced7c372a4",
+      "首次异常": [],
+      "tick": 28,
+      "x": -22.8296,
+      "z": 2.4418,
+      "run": 0.2,
+      "armed": true,
+      "aim": 0.6,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.9271,
+          0.7081,
+          2.662
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.9271,
+          0.7081,
+          2.662
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "8b67c5fd78def7a679b634ec0413b0061c44740ab40dd9fd881aef1b293e4305",
+      "观测摘要": "8b67c5fd78def7a679b634ec0413b0061c44740ab40dd9fd881aef1b293e4305",
+      "首次异常": [],
+      "tick": 29,
+      "x": -22.759,
+      "z": 2.4435,
+      "run": 0,
+      "armed": true,
+      "aim": 0.8,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.8229,
+          0.7825,
+          2.6839
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          0.9421,
+          2.8204
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ba8aebcbde20d426fba2d542dcf511d88c95b09603b34e196339940d6f0a26e0",
+      "观测摘要": "ba8aebcbde20d426fba2d542dcf511d88c95b09603b34e196339940d6f0a26e0",
+      "首次异常": [],
+      "tick": 30,
+      "x": -22.6947,
+      "z": 2.4451,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7382,
+          0.8436,
+          2.7126
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.1754,
+          3.0326
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3d4e82eec0f136a4f54aa16f0c11a7145e15986d2db672b83223cb4dd2094313",
+      "观测摘要": "3d4e82eec0f136a4f54aa16f0c11a7145e15986d2db672b83223cb4dd2094313",
+      "首次异常": [],
+      "tick": 31,
+      "x": -22.6304,
+      "z": 2.4468,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6673,
+          0.8727,
+          2.7395
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2951,
+          3.1494
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e3600111ea32204abb76c96c22af7e9186abc48b172b675a2e7a8416fa063279",
+      "观测摘要": "e3600111ea32204abb76c96c22af7e9186abc48b172b675a2e7a8416fa063279",
+      "首次异常": [],
+      "tick": 32,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.671,
+          0.8832,
+          2.7713
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2967,
+          3.1639
+        ]
+      }
+    },
+    {
+      "输入": "KeyW up",
+      "实收": [
+        [
+          32,
+          "KeyW",
+          false
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a529ca1c232ca0eefaed24f65734585da7f51bc080cafb822de3672c1fe87a10",
+      "观测摘要": "a529ca1c232ca0eefaed24f65734585da7f51bc080cafb822de3672c1fe87a10",
+      "首次异常": [],
+      "tick": 33,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6698,
+          0.9049,
+          2.7786
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3103,
+          3.1694
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "8220135aaaaa10f5da9f0a9db89efdbeb3b0fb83dcd972f383c30326483bdba0",
+      "观测摘要": "8220135aaaaa10f5da9f0a9db89efdbeb3b0fb83dcd972f383c30326483bdba0",
+      "首次异常": [],
+      "tick": 34,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6702,
+          0.9294,
+          2.7824
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3236,
+          3.171
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "c2ebbd03505926c0f676f2039fbb66387421301b062ded3e45e4dbe58beda5b2",
+      "观测摘要": "c2ebbd03505926c0f676f2039fbb66387421301b062ded3e45e4dbe58beda5b2",
+      "首次异常": [],
+      "tick": 35,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6713,
+          0.9551,
+          2.7834
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.337,
+          3.1704
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e5e229152a5a26b2b3ac53fe97e48430d7fb4939a486428d62aeae3923699aa4",
+      "观测摘要": "e5e229152a5a26b2b3ac53fe97e48430d7fb4939a486428d62aeae3923699aa4",
+      "首次异常": [],
+      "tick": 36,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6726,
+          0.9814,
+          2.7822
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3506,
+          3.1683
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a4eb90b97af94806f9e7d1780d5e31ee95e951596362aca368a6222d29233df3",
+      "观测摘要": "a4eb90b97af94806f9e7d1780d5e31ee95e951596362aca368a6222d29233df3",
+      "首次异常": [],
+      "tick": 37,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6733,
+          1.0009,
+          2.7812
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3609,
+          3.1669
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "02d5facfb90dcba9e7986f36bb7385a8c16f2ac7751ffa29f70198ab1165692a",
+      "观测摘要": "02d5facfb90dcba9e7986f36bb7385a8c16f2ac7751ffa29f70198ab1165692a",
+      "首次异常": [],
+      "tick": 38,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 4,
+      "shots": [],
+      "ret": true,
+      "blocked": true,
+      "tip": "「过河，到白石教堂。」……这是最后的口令。",
+      "command": "",
+      "warning": "枪口受阻 · 离墙角太近了",
+      "mag": "手枪　4 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6737,
+          1.0132,
+          2.7809
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3675,
+          3.1664
+        ]
+      }
+    },
+    {
+      "输入": "left down",
+      "实收": [
+        [
+          38,
+          "Space",
+          true
+        ],
+        [
+          38,
+          "Space",
+          false
+        ]
+      ],
+      "本步事件": [
+        [
+          38,
+          "pistol",
+          {
+            "muzzle": [
+              -21.67152620772943,
+              1.013833005372168,
+              2.777650734910605
+            ],
+            "aim": "wall",
+            "hit": "wall",
+            "near": true
+          }
+        ],
+        [
+          38,
+          "hear",
+          {
+            "who": "oak",
+            "what": "gun",
+            "x": -24,
+            "z": 3
+          }
+        ],
+        [
+          39,
+          "grainDown",
+          "oak"
+        ]
+      ],
+      "身体碰撞": false,
+      "对照摘要": "092017f81fb9706e46a87aea4f0a79fbe789e94c3bb025dadb0d68297b52076a",
+      "观测摘要": "092017f81fb9706e46a87aea4f0a79fbe789e94c3bb025dadb0d68297b52076a",
+      "首次异常": [],
+      "tick": 39,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0.4267,
+      "ammo": 3,
+      "shots": [
+        {
+          "muzzle": [
+            -21.6715,
+            1.0138,
+            2.7777
+          ],
+          "near": true,
+          "aim": "wall",
+          "hit": "wall"
+        }
+      ],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.8202,
+          1.1425,
+          2.752
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2584,
+          2.9005
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "5a60e6d8681b3b8136b8b1bc8f0d066c46b35e740e0eccb910ed4a5f96032ee0",
+      "观测摘要": "5a60e6d8681b3b8136b8b1bc8f0d066c46b35e740e0eccb910ed4a5f96032ee0",
+      "首次异常": [],
+      "tick": 40,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0.3933,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7895,
+          1.125,
+          2.7559
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2984,
+          2.9734
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "f828901955ec67826c41b8282153f2ae6cf5e247a66240299f7a1e3a6b959758",
+      "观测摘要": "f828901955ec67826c41b8282153f2ae6cf5e247a66240299f7a1e3a6b959758",
+      "首次异常": [],
+      "tick": 41,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0.36,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7601,
+          1.1044,
+          2.7623
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3268,
+          3.0338
+        ]
+      }
+    },
+    {
+      "输入": "left up",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "c81bf69dff390c15a46e7d1017bcb093e41f62f3af63af8c3fd3c154572799d5",
+      "观测摘要": "c81bf69dff390c15a46e7d1017bcb093e41f62f3af63af8c3fd3c154572799d5",
+      "首次异常": [],
+      "tick": 42,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0.3267,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7311,
+          1.082,
+          2.7686
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3486,
+          3.0847
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "facc255e91d22efcc6bc2aa4ea3d2e3e8daacf8e286c0621e3669d82d18e49be",
+      "观测摘要": "facc255e91d22efcc6bc2aa4ea3d2e3e8daacf8e286c0621e3669d82d18e49be",
+      "首次异常": [],
+      "tick": 43,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 1,
+      "held": true,
+      "yaw": 0,
+      "cool": 0.2933,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7026,
+          1.0584,
+          2.7749
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3654,
+          3.1281
+        ]
+      }
+    },
+    {
+      "输入": "right up",
+      "实收": [
+        [
+          43,
+          "aim",
+          false
+        ]
+      ],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "6881cf17ec1f29a4b836ba3bd5e7557f26b15f483156a62853ff53e95d4131c1",
+      "观测摘要": "6881cf17ec1f29a4b836ba3bd5e7557f26b15f483156a62853ff53e95d4131c1",
+      "首次异常": [],
+      "tick": 44,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.8,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.26,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6752,
+          1.0253,
+          2.7702
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3729,
+          3.1233
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "5fa1dd0e00c8bfdc47c36dcb4dfb6bd305a8173bd18808e23de08c74aea1e3d1",
+      "观测摘要": "5fa1dd0e00c8bfdc47c36dcb4dfb6bd305a8173bd18808e23de08c74aea1e3d1",
+      "首次异常": [],
+      "tick": 45,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.6,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.2267,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6771,
+          1.0094,
+          2.752
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.362,
+          3.0449
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "efd9e0b5f6e928f4085519a45aad4c6fa3b2b66f64fe3602fa1659e2d5d032a0",
+      "观测摘要": "efd9e0b5f6e928f4085519a45aad4c6fa3b2b66f64fe3602fa1659e2d5d032a0",
+      "首次异常": [],
+      "tick": 46,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.4,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.1933,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6787,
+          0.9828,
+          2.7295
+        ],
+        "near": true,
+        "aim": "trunk",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.0455,
+          2.7545
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "0126328e1e9b80913bb88602531e4a4c0a989aff85c854e7e65c0b2148e46b82",
+      "观测摘要": "0126328e1e9b80913bb88602531e4a4c0a989aff85c854e7e65c0b2148e46b82",
+      "首次异常": [],
+      "tick": 47,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0.2,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.16,
+      "ammo": 3,
+      "shots": [],
+      "ret": true,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.681,
+          0.9453,
+          2.7024
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.3212,
+          2.8478
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3213716a21726d9a5cdc607d8293c383a6c1118c952ab0578226e0f27147136d",
+      "观测摘要": "3213716a21726d9a5cdc607d8293c383a6c1118c952ab0578226e0f27147136d",
+      "首次异常": [],
+      "tick": 48,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.1267,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6858,
+          0.8977,
+          2.6683
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2879,
+          2.7866
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "80aa3a3e3eeabfdd7fa9b118fe2bd324cecb5ca05efea9f599d33a2b88b48528",
+      "观测摘要": "80aa3a3e3eeabfdd7fa9b118fe2bd324cecb5ca05efea9f599d33a2b88b48528",
+      "首次异常": [],
+      "tick": 49,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.0933,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6916,
+          0.8776,
+          2.6389
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2687,
+          2.7669
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ada37994e439373e20b78b403a2acc8184d531634dcb039e6ceff77da09f0bca",
+      "观测摘要": "ada37994e439373e20b78b403a2acc8184d531634dcb039e6ceff77da09f0bca",
+      "首次异常": [],
+      "tick": 50,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.06,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6961,
+          0.8638,
+          2.6164
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2545,
+          2.7515
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ec88c0ba61bacc1ca9699ca70ae8633d6a67f25131daa507fe75ba67524e4473",
+      "观测摘要": "ec88c0ba61bacc1ca9699ca70ae8633d6a67f25131daa507fe75ba67524e4473",
+      "首次异常": [],
+      "tick": 51,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0.0267,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.6995,
+          0.854,
+          2.5995
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.244,
+          2.7398
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "433dc79c3b8152431387424a58eec6b0e54dfc035f1e0e71ddedb6a83b0aac7c",
+      "观测摘要": "433dc79c3b8152431387424a58eec6b0e54dfc035f1e0e71ddedb6a83b0aac7c",
+      "首次异常": [],
+      "tick": 52,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.702,
+          0.8471,
+          2.587
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2363,
+          2.7309
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "fe2bca9b7ccefdc7303b83af0c6b8f9708175829544206e012b74fb9562bea69",
+      "观测摘要": "fe2bca9b7ccefdc7303b83af0c6b8f9708175829544206e012b74fb9562bea69",
+      "首次异常": [],
+      "tick": 53,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7038,
+          0.8421,
+          2.5778
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2306,
+          2.7243
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "e2208b8822ec40301d1ea9ada81f5190c806d895b414334ca383f174f1fe7d97",
+      "观测摘要": "e2208b8822ec40301d1ea9ada81f5190c806d895b414334ca383f174f1fe7d97",
+      "首次异常": [],
+      "tick": 54,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7051,
+          0.8384,
+          2.5711
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2265,
+          2.7195
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "c316a74cc5091d69353b77ed43e321b4ef992f83f03b232536dcec8793146b09",
+      "观测摘要": "c316a74cc5091d69353b77ed43e321b4ef992f83f03b232536dcec8793146b09",
+      "首次异常": [],
+      "tick": 55,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.706,
+          0.8357,
+          2.5661
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2236,
+          2.716
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "bbc15c500dd16a34edd9e91930463725b7a24a2dbb7dbaafe9d3a4a742ec8b6e",
+      "观测摘要": "bbc15c500dd16a34edd9e91930463725b7a24a2dbb7dbaafe9d3a4a742ec8b6e",
+      "首次异常": [],
+      "tick": 56,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7066,
+          0.8337,
+          2.5625
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2214,
+          2.7134
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "59c39d91dfb58e5a51be67b8c6226d4a0651ded2078ce0ee02b819aa8047b310",
+      "观测摘要": "59c39d91dfb58e5a51be67b8c6226d4a0651ded2078ce0ee02b819aa8047b310",
+      "首次异常": [],
+      "tick": 57,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.707,
+          0.8321,
+          2.5598
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2199,
+          2.7115
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3030cf600e0c21cd1f613ece9fd81c3737f1f9816e4dcbb979df0145cdd9c3ce",
+      "观测摘要": "3030cf600e0c21cd1f613ece9fd81c3737f1f9816e4dcbb979df0145cdd9c3ce",
+      "首次异常": [],
+      "tick": 58,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7073,
+          0.831,
+          2.5579
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2188,
+          2.7102
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ee03cfe0de9a01fb11620cea4dc2c518a486691e6b884e344adad8cfa58fc858",
+      "观测摘要": "ee03cfe0de9a01fb11620cea4dc2c518a486691e6b884e344adad8cfa58fc858",
+      "首次异常": [],
+      "tick": 59,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7074,
+          0.8301,
+          2.5564
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2181,
+          2.7092
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "ce50ce1325554c6a0131d646e15698760fb3f62b60534c9abde5a6296e2933f1",
+      "观测摘要": "ce50ce1325554c6a0131d646e15698760fb3f62b60534c9abde5a6296e2933f1",
+      "首次异常": [],
+      "tick": 60,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7075,
+          0.8295,
+          2.5553
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2176,
+          2.7085
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "d698619e905845872ea113aeb4a2a8de764ff0d5cdb1449dda9f6e9d677aabb6",
+      "观测摘要": "d698619e905845872ea113aeb4a2a8de764ff0d5cdb1449dda9f6e9d677aabb6",
+      "首次异常": [],
+      "tick": 61,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7076,
+          0.829,
+          2.5545
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2172,
+          2.7079
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "9ae6f75d8715d587a467c129c7528ea05e1e8bbd46a524add31727dc08235843",
+      "观测摘要": "9ae6f75d8715d587a467c129c7528ea05e1e8bbd46a524add31727dc08235843",
+      "首次异常": [],
+      "tick": 62,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7076,
+          0.8287,
+          2.5539
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.217,
+          2.7075
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "a781ea29fbbad68b025138391fd4d65c5384a3becd8cf72086bb369dbd275246",
+      "观测摘要": "a781ea29fbbad68b025138391fd4d65c5384a3becd8cf72086bb369dbd275246",
+      "首次异常": [],
+      "tick": 63,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7075,
+          0.8285,
+          2.5534
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2169,
+          2.7073
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "609498f82772fe0504c1e8f334287d6d62938b40be8adc69964aa02d14f36f56",
+      "观测摘要": "609498f82772fe0504c1e8f334287d6d62938b40be8adc69964aa02d14f36f56",
+      "首次异常": [],
+      "tick": 64,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7075,
+          0.8283,
+          2.553
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2169,
+          2.707
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3e1997d71651e196cb7c27b8ff99a0afe21c9303de8575ea29444e15376009fa",
+      "观测摘要": "3e1997d71651e196cb7c27b8ff99a0afe21c9303de8575ea29444e15376009fa",
+      "首次异常": [],
+      "tick": 65,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7075,
+          0.8283,
+          2.5527
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2169,
+          2.7069
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "986bba7eb179d69f2d38ddd95fba81833c93816136b12b630299789b2997b1f0",
+      "观测摘要": "986bba7eb179d69f2d38ddd95fba81833c93816136b12b630299789b2997b1f0",
+      "首次异常": [],
+      "tick": 66,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7074,
+          0.8283,
+          2.5524
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.217,
+          2.7067
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3a783648693a357c82049890912981edb75f7bdbddf65061c1716073bc39179f",
+      "观测摘要": "3a783648693a357c82049890912981edb75f7bdbddf65061c1716073bc39179f",
+      "首次异常": [],
+      "tick": 67,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7074,
+          0.8284,
+          2.5522
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2171,
+          2.7066
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "3475fdfef00f263b37514813219251911b9fcb38ed81e4ade6234e3b94798b45",
+      "观测摘要": "3475fdfef00f263b37514813219251911b9fcb38ed81e4ade6234e3b94798b45",
+      "首次异常": [],
+      "tick": 68,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7074,
+          0.8285,
+          2.552
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2172,
+          2.7065
+        ]
+      }
+    },
+    {
+      "输入": "—",
+      "实收": [],
+      "本步事件": [],
+      "身体碰撞": false,
+      "对照摘要": "85bed146340769ab2f0fe701c6db4518244e693742f639643065618fd075986e",
+      "观测摘要": "85bed146340769ab2f0fe701c6db4518244e693742f639643065618fd075986e",
+      "首次异常": [],
+      "tick": 69,
+      "x": -22.6304,
+      "z": 2.4484,
+      "run": 0,
+      "armed": true,
+      "aim": 0,
+      "held": false,
+      "yaw": 0,
+      "cool": 0,
+      "ammo": 3,
+      "shots": [],
+      "ret": false,
+      "blocked": false,
+      "tip": "枪口受阻 · 离墙角太近了",
+      "command": "对准窗洞正中，再靠近一点",
+      "warning": "",
+      "mag": "手枪　3 / 0",
+      "ray": {
+        "muzzle": [
+          -21.7073,
+          0.8286,
+          2.5519
+        ],
+        "near": true,
+        "aim": "wall",
+        "hit": "wall",
+        "point": [
+          -21.87,
+          1.2173,
+          2.7065
+        ]
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "wall/ammo",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 57,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": [
+            3,
+            3,
+            0,
+            "手枪　3 / 0"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/sprint",
+      "ok": true,
+      "step": 12,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 12,
+          "detail": [
+            1,
+            -23.3286,
+            2.4293
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/draw",
+      "ok": true,
+      "step": 13,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 13,
+          "detail": true
+        }
+      }
+    },
+    {
+      "id": "wall/ads",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 13,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            true,
+            true,
+            true,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/warning",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 9,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            {
+              "muzzle": [
+                -21.6737,
+                1.0132,
+                2.7809
+              ],
+              "near": true,
+              "aim": "wall",
+              "hit": "wall",
+              "point": [
+                -21.87,
+                1.3675,
+                3.1664
+              ]
+            },
+            "枪口受阻 · 离墙角太近了"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/reticle",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 9,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/context",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 9,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": [
+            "枪口受阻 · 离墙角太近了",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/sightline",
+      "ok": true,
+      "step": 26,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 26,
+          "detail": {
+            "muzzle": [
+              -21.6737,
+              1.0132,
+              2.7809
+            ],
+            "near": true,
+            "aim": "wall",
+            "hit": "wall",
+            "point": [
+              -21.87,
+              1.3675,
+              3.1664
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "wall/fire",
+      "ok": true,
+      "step": 27,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 27,
+          "detail": [
+            true,
+            0,
+            0.4267,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/impact",
+      "ok": true,
+      "step": 27,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 27,
+          "detail": [
+            {
+              "muzzle": [
+                -21.6715,
+                1.0138,
+                2.7777
+              ],
+              "near": true,
+              "aim": "wall",
+              "hit": "wall"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/outcome",
+      "ok": true,
+      "step": 27,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 27,
+          "detail": [
+            [
+              "wall"
+            ],
+            "枪口受阻 · 离墙角太近了"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/cooldown",
+      "ok": true,
+      "step": 39,
+      "message": "",
+      "detail": {
+        "采样次数": 13,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 39,
+          "detail": [
+            "枪口受阻 · 离墙角太近了",
+            "",
+            false
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/release",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 26,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": false
+        }
+      }
+    },
+    {
+      "id": "wall/rest",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 16,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": [
+            0,
+            false
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/charge",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": [
+            1,
+            4,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall/restore",
+      "ok": true,
+      "step": 57,
+      "message": "",
+      "detail": {
+        "采样次数": 1,
+        "异常次数": 0,
+        "末次采样": {
+          "step": 57,
+          "detail": "对准窗洞正中，再靠近一点"
+        }
+      }
+    },
+    {
+      "id": "monitor/parity",
+      "ok": true,
+      "step": 57,
+      "detail": {
+        "开关监测一致步数": 57,
+        "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+      }
+    }
+  ],
+  "capture": "状态轨迹，未录制画面"
+}

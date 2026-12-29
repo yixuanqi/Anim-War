@@ -1,0 +1,26 @@
+{
+  "id": "R5-W-proof",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+  "script": "GameChecker/adapters/animwar-m7/proof.cjs",
+  "scriptSha": "e5c32a00c410b359c5000c3fe86f4a5b8fe51406ec7620c49bc6e07e712641e4",
+  "args": [
+    "R5-W-proof"
+  ],
+  "started": "2026-12-29T04:13:43.577Z",
+  "ended": "2026-12-29T04:14:48.589Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-W-proof.log",
+  "logSha": "2e23963d7d53952234f6c611a0da220963c4240f57cdc6ef987a653a0bae139f",
+  "output": "GameChecker/reports/R5-W-proof/proof.json",
+  "digest": "c3ad2a4878235f4a3ed96d74acfd4999123958acc34fcfa74daba54c5a7a2a70",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}

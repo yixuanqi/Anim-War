@@ -1,0 +1,26 @@
+{
+  "id": "R5-tyre",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/tyre.cjs",
+  "scriptSha": "7f5bbd321d756c9b716457bfa9d0d3ef39fba29d3eba3cf122b4a295047fcb34",
+  "args": [
+    "R5-east"
+  ],
+  "started": "2026-12-29T04:10:07.435Z",
+  "ended": "2026-12-29T04:10:07.505Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-tyre.log",
+  "logSha": "5feadb8aaa77792231b057e70081c8cca5286203dd8263b4fc1381d85a681590",
+  "output": "Quality/evidence/R5-east/tyre.json",
+  "digest": "844717a9047a909812903ddf64ac77f816c71ba30ad98fe275f63253971388dc",
+  "total": 12,
+  "passed": 12,
+  "failed": []
+}

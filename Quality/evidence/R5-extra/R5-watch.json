@@ -1,0 +1,26 @@
+{
+  "id": "R5-watch",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/evidence/R5-extra/R5-watch.cjs",
+  "scriptSha": "181a551cb5492cbf0a970b6bccae96ce54e8cb93235a0ad9be2486d79c0ce51d",
+  "args": [
+    "R5-watch"
+  ],
+  "started": "2026-12-29T04:12:58.421Z",
+  "ended": "2026-12-29T04:13:43.564Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-watch.log",
+  "logSha": "e8697d926b24c2cb52c540fd2e84421ec06a71f0ccccd31b5dc005bb562180ef",
+  "output": "Quality/evidence/R5-watch/clips.json",
+  "digest": "0ef6c22259458ea58e5a608b5705526ebc1e619e863c33578b53a961d8b54d73",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}

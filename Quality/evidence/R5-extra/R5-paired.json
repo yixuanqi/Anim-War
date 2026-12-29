@@ -1,0 +1,27 @@
+{
+  "id": "R5-paired",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/paired.cjs",
+  "scriptSha": "1bfa8578f196e35851729c9a1d6a4acb45804242fccc28ae7b204b1f8d433c3b",
+  "args": [
+    "R5-paired",
+    "D24R/dist/river.html"
+  ],
+  "started": "2026-12-29T04:07:49.413Z",
+  "ended": "2026-12-29T04:08:08.074Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-paired.log",
+  "logSha": "9fdbcf1a9e34c5bf8c779019d4696e19dece90cccf275b1934d9d03ba273903b",
+  "output": "Quality/evidence/R5-paired/checks.json",
+  "digest": "cfff9712f83b29448ad08aa2bdda4d14b82107a43db7c67f7c6b3ab64317d8f8",
+  "total": 4,
+  "passed": 4,
+  "failed": []
+}

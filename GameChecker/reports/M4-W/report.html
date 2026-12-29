@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SSB0lgxP8rTBARIXK/ccgOq/Em5xH3UnuPBRHLnXQ/Q='; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game Checker · 自检报告</title>
+<style>:root{
+  color-scheme:light;
+  font:15px/1.55 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+  --ink:#172442;--muted:#526483;--line:#d6dfec;--violet:#5146bf;
+  --panel:#232e4b;--green:#006a53;--amber:#8e4a0a;--red:#b12243;
+  color:var(--ink);background:#eff3f9;font-variant-numeric:tabular-nums;
+}
+*{box-sizing:border-box}
+#cases{margin-top:28px}
+#cases h2{margin-bottom:12px}
+.example{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 145px 145px 90px;gap:12px;padding:12px 18px;background:white;border-bottom:1px solid var(--line)}
+.example strong:not(:first-child){padding:4px 7px;border-radius:4px;margin-left:8px;font-weight:600}
+.example button{color:var(--violet);background:#f1f3ff}
+@media(max-width:800px){
+  .example{grid-template-columns:1fr 1fr auto;font-size:13px;padding:12px;gap:5px}
+  .example div:first-child{grid-column:1 / -1;margin-bottom:6px}
+  .example strong:not(:first-child){margin-left:0;display:block;width:fit-content}
+}
+[hidden]{display:none!important}
+body,h1,h2,h3,p,figure,pre{margin:0}
+a{color:var(--violet);text-decoration:none}
+a:hover{text-decoration:underline}
+button,select,input{font:inherit;border:0;border-radius:6px;background:white;color:inherit;padding:7px 12px;min-width:0}
+button,select,summary,input[type=range]{cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.45}
+button:enabled:hover{background:#edf1fd}
+:focus-visible{outline:3px solid #5673ef;outline-offset:3px}
+.muted,.hash,.meta,.source{color:var(--muted);font-size:13px}
+.good{color:var(--green);background:#d8f3e9}
+.warn{color:var(--amber);background:#fff0cf}
+.bad{color:var(--red);background:#ffe5eb}
+.wrap{max-width:1320px;margin:auto;padding:0 clamp(14px,3.2vw,48px)}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.row>*,section,pre,code,details,figure{min-width:0;overflow-wrap:anywhere}
+header{background:var(--ink);color:white}
+header .wrap{justify-content:space-between;height:54px}
+header a{color:inherit}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:19px;letter-spacing:-.5px}
+nav{display:flex;gap:24px;color:#e6ebfa;font-size:14px}
+#overview, .bar{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#overview{padding:22px 0;scroll-margin-top:65px;flex-wrap:wrap}
+h1{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-weight:680;font-size:clamp(22px,2.35vw,32px);line-height:1.25;overflow-wrap:anywhere}
+h1 span,.suite>summary span:last-child,.check summary span{font-size:13px;font-weight:600;padding:4px 9px;border-radius:6px;white-space:nowrap}
+h1 span{font-size:14px}
+h1+p:not(:empty){margin-top:6px}
+h2{font-size:20px;line-height:1.4}
+h3{font-size:15px;margin-top:16px}
+.totals{color:var(--muted);font-size:13px;gap:0}
+.totals div{border-left:1px solid #c8d3e6;padding:0 23px}
+.totals div:first-child{padding-left:0;border:none}
+.totals div:last-child{padding-right:0}
+.totals strong{font-size:25px;line-height:1.2;color:var(--ink)}
+.totals span:first-child{display:block}
+.totals strong+span{white-space:nowrap;margin-left:4px}
+.caption{flex-basis:100%}
+.alert{margin:0 0 14px;padding:12px 18px;border-radius:8px;overflow-wrap:anywhere}
+section{scroll-margin-top:12px}
+#review{border-radius:14px;background:var(--panel);color:#fff;padding:14px 16px 12px}
+#review :focus-visible{outline-color:#95e7ff}
+#review .bar{padding:0 1px 12px}
+#review h2{font-size:17px}
+#groups,#filters{gap:4px}
+#groups button{background:transparent;color:#e4eafd;padding:5px 11px;font-size:14px}
+#groups button:hover{background:#39496b}
+#groups button[aria-pressed=true]{background:#dae3ff;color:#182756;font-weight:600}
+#screens,.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+figure{border-radius:8px;background:#18233c;overflow:hidden}
+figure:only-child{grid-column:1/-1;width:min(100%,800px);justify-self:center}
+figcaption{padding:8px 12px;line-height:1.35;font-size:14px}
+figcaption a{color:#e3eaff;margin-left:auto;font-size:13px}
+figcaption .hash{color:#b6c3dc}
+.old{color:#ffcf8c}
+.new{color:#89ead2}
+.image,.image:enabled:hover{width:100%;aspect-ratio:16/9;display:grid;place-items:center;background:#0d162a;padding:0;cursor:zoom-in;border-radius:0;overflow:hidden}
+.image:focus-visible{outline-offset:-3px}
+.image img{width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+.frame-info{padding:9px 12px;font-size:14px;overflow-wrap:anywhere}
+.frame-info time{color:#c3d0ee;margin-right:14px}
+.frame-info strong{background:none;font-weight:500;margin-left:12px}
+.frame-info strong.warn{color:#ffd491}
+.frame-info strong.bad{color:#ffb0c7}
+#transport{display:flex;gap:7px;align-items:center;padding:13px 0 9px;flex-wrap:wrap;font-size:14px}
+#transport button,#transport select{width:36px;height:34px;background:#394665;color:#fff;padding:0;line-height:1;font-size:22px}
+#transport select{width:auto;font-size:13px;padding:0 6px}
+#transport option{background:white;color:var(--ink)}
+#transport button.primary{width:66px;background:#cecdff;color:#222554;font-size:14px;font-weight:650}
+#transport button:enabled:hover,#transport select:hover{filter:brightness(1.15)}
+#transport output{font-size:13px;text-align:center;min-width:82px}
+.scrub{flex:1;position:relative;align-self:stretch;min-width:120px;margin:0 7px;display:flex}
+input[type=range]{appearance:none;background:none;margin:0;width:100%;padding:0;accent-color:#bbb9ff}
+input[type=range]::-webkit-slider-runnable-track{height:5px;background:linear-gradient(to right,#b8b6ff var(--progress),#51617d var(--progress));border-radius:6px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:15px;height:15px;border-radius:50%;background:white;margin-top:-5px}
+.markers{position:absolute;pointer-events:none;left:7px;right:7px;top:calc(50% + 6px)}
+.markers i{position:absolute;width:4px;height:6px;transform:translateX(-50%);background:#ffc168;border-radius:2px}
+.markers i.bad{background:#ff84a8}
+#findings:not(:empty){gap:7px;margin:2px 0 11px}
+#findings button{font-size:13px;font-weight:600;padding:5px 10px}
+#findings select{background:#394665;color:white;padding:5px 10px;max-width:min(100%,340px);font-size:13px}
+.hint{font-size:13px;color:#d0d7ef;margin-left:auto}
+#inspect{border-top:1px solid #41506f;font-size:14px}
+#inspect summary{padding:10px 0 4px;color:#e4ebff;width:fit-content}
+#notes{color:#bfcbea;font-size:13px}
+#notes p{margin:4px 0 0}
+table{border-collapse:collapse;table-layout:fixed;width:100%;margin:7px 0}
+th,td{text-align:left;padding:6px 10px;vertical-align:top;overflow-wrap:anywhere;white-space:pre-wrap;border-bottom:1px solid #3a4e71}
+th{color:#e0e9ff}
+.different{background:#334164}
+dialog{background:var(--panel);color:white;border:none;border-radius:10px;padding:12px;max-width:96vw}
+dialog::backdrop{background:#0b1026cb}
+dialog .row{justify-content:space-between;padding-bottom:10px}
+dialog button{color:var(--ink)}
+dialog img{display:block;width:min(91vw,1600px);max-height:80vh;object-fit:contain}
+#results,#run{margin:28px 0}
+#results .bar{margin:14px 0}
+#filters button{font-size:14px;background:transparent}
+#filters button:hover{background:#e0e8f5}
+#filters button[aria-pressed=true]{background:var(--violet);color:white}
+input[type=search]{font-size:14px;min-width:225px;border:1px solid #c3cfe0;flex:0 1 280px;max-width:100%}
+.suite{border:1px solid var(--line);margin-top:6px;border-radius:8px;background:white}
+.suite>summary{padding:13px 16px;flex-wrap:nowrap;gap:14px}
+.suite>summary:hover{background:#f8faff}
+.suite>summary::before{content:"";width:6px;height:6px;border:solid #6a7e9d;border-width:2px 2px 0 0;transform:rotate(45deg);flex:none}
+.suite[open]>summary::before{transform:rotate(135deg)}
+.suite>summary span:last-child{margin-left:auto}
+.version{flex:0 1 135px;color:var(--muted);font-size:14px}
+.suite-body{padding:0 18px 10px}
+.meta,.source{padding:8px 0;border-top:1px solid var(--line)}
+.source p,.source div{margin-top:5px}
+.check{border-top:1px solid #e8edf4;font-size:14px}
+.check>summary{padding:9px 0}
+.check>summary span{margin:0 9px 0 5px;padding:2px 6px}
+.comparison{background:#f2f6fc;border-radius:6px;margin-bottom:9px}
+.comparison div{padding:12px;min-width:0}
+.comparison button{margin-top:9px;font-size:13px;color:var(--violet)}
+.comparison div:only-child{grid-column:1/-1}
+pre,code{font:13px/1.6 Consolas,"Microsoft YaHei UI",monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{margin:6px 0 0;max-height:300px;overflow:auto}
+#run{padding:20px;background:#fff;border-radius:10px;border:1px solid var(--line)}
+ul{padding-left:20px;margin:8px 0 14px}
+li{margin-bottom:5px}
+.copy{margin-top:8px;background:#edf2fb;padding:9px;border-radius:8px;flex-wrap:nowrap;justify-content:space-between}
+.copy button{font-size:13px;color:var(--violet);flex:none}
+@media(max-width:820px){
+  .totals{flex-basis:100%;margin-top:6px}
+  .totals div{padding:0 16px}
+  .totals strong{font-size:19px}
+  .totals span{font-size:12px}
+  #review{padding:11px}
+  #screens,.comparison{gap:8px}
+  #transport{gap:5px}
+  .suite>summary{padding:12px;gap:10px}
+  .version{flex:0 1 95px}
+}
+@media(max-width:650px){
+  header .wrap{height:45px}
+  .brand{font-size:16px;gap:6px}
+  nav{gap:12px;font-size:13px}
+  #overview{padding:16px 0}
+  #review .bar{align-items:start}
+  #groups{flex-wrap:nowrap;max-width:100%;overflow-x:auto;padding:2px}
+  #groups button{flex:none}
+  #screens,.comparison{display:block}
+  figure+figure{margin-top:9px}
+  .frame-info,figcaption{padding:6px 9px;font-size:13px}
+  #transport{justify-content:center;padding-top:4px}
+  #transport button{width:30px}
+  #transport button.primary{width:46px}
+  #transport output{min-width:0}
+  #transport select{padding:0 1px}
+  .scrub{order:-1;flex-basis:100%;height:33px}
+  #filters button{padding:6px 8px;font-size:13px}
+  input[type=search]{flex:auto}
+  .suite>summary{display:grid;grid-template-columns:auto 1fr auto;gap:3px 10px}
+  .suite>summary::before,.suite>summary span:last-child{grid-row:1/3}
+  .suite>summary span:last-child{grid-column:3}
+  .version{font-size:12px}
+  .suite-body,#run{padding:12px}
+}
+
+
+#audit{border-radius:14px;background:#fff;border:1px solid var(--line);overflow:hidden}
+.audit-issue{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;color:#8c1533;background:#ffedf1;border-left:5px solid var(--red);padding:14px 18px;overflow-wrap:anywhere}
+.audit-issue code{font-size:12px;margin-left:auto;color:#8c1533}
+.audit-tabs{padding:12px 14px;gap:6px;background:var(--panel)}
+.audit-tabs button{color:#e8ecff;font-weight:600;background:transparent}
+.audit-tabs button[aria-pressed=true]{background:#c9f8ee;color:#104e4b}
+.audit-tabs button:hover{background:#e7f0ff;color:#233b71}
+.audit-body{padding:20px;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.audit-body article{min-width:0}
+.audit-body h3{font-size:17px}
+.audit-body select{margin-left:auto;border:1px solid #c4cde3;color:var(--violet);max-width:100%;font-size:14px}
+.audit-count{font-size:13px;color:var(--muted);font-weight:600}
+.audit-body p{font-size:14px;margin:6px 0 14px;max-width:900px}
+.audit-scroll{overflow:auto;border:1px solid var(--line);border-radius:8px;max-height:440px}
+.audit-scroll table{font-size:14px;table-layout:auto;margin:0;border-collapse:separate;border-spacing:0}
+.audit-scroll :is(th,td){white-space:nowrap;color:inherit;padding:10px 13px;vertical-align:middle;border-bottom:1px solid #e2e8f2}
+.audit-scroll th{position:sticky;top:0;background:#eaf0fb;color:#3a4a6e;z-index:2;font-size:13px}
+.audit-scroll td{background:white}
+.audit-scroll td:first-child{position:sticky;left:0;font-weight:600}
+.audit-scroll th:first-child{left:0;z-index:3}
+.audit-scroll td:last-child{white-space:normal;min-width:85px}
+.audit-scroll tr:nth-child(even) td{background:#f7f9fd}
+.audit-scroll tbody tr:hover td{background:#eaf5fc}
+.audit-scroll tr.audit-fail td{background:#fff0f3;color:#a31c41;font-weight:600}
+.audit-scroll tr:last-child td{border-bottom:0}
+@media(max-width:680px){
+  .audit-body{padding:13px 10px}.audit-tabs{padding:8px;gap:4px}
+  .audit-tabs button{font-size:13px;padding:7px 8px}
+  .audit-scroll td:first-child{white-space:normal;min-width:72px;max-width:118px}
+  .audit-scroll :is(th,td){font-size:13px;padding:8px}
+  .audit-issue{padding:10px 12px}.audit-issue code{margin:0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap row">
+  <a class="brand" href="#overview">
+    <svg width="31" height="29" viewBox="0 0 32 30" aria-hidden="true" fill="none" stroke-width="2.5">
+      <path d="M3 21V5Q3 3 5 3H23" stroke="#9baffa"/>
+      <rect x="8" y="8" rx="4" width="21" height="19" stroke="white"/>
+      <path d="m13 17 4 4 7-8" stroke="#8befd6"/></svg>Game Checker
+  </a>
+  <nav aria-label="页面分区"><a href="#audit">对照</a><a href="#results">检查明细</a><a href="#run">复测</a></nav>
+</div></header>
+<main class="wrap">
+  <div id="overview"></div>
+  
+  <section id="audit" aria-label="逐项对照"></section>
+  <section id="review" aria-label="录制回放" hidden>
+    <div class="bar row"><h2>采样回放</h2><div id="groups" class="row"></div></div>
+    <div id="screens"></div>
+    <div id="transport"></div>
+    <div id="findings" class="row"></div>
+    <details id="inspect">
+      <summary>逐帧状态对照</summary>
+      <div id="state"></div>
+    </details>
+    <div id="notes"></div>
+  </section>
+  <section id="cases" hidden><h2>历史问题复测</h2></section>
+  <section id="results">
+    <h2>检查明细</h2>
+    <div class="row bar"><div id="filters" class="row"></div>
+      <input type="search" id="search" aria-label="搜索检查项" autocomplete="off" placeholder="查找版本、套件或检查项">
+    </div>
+    <div id="suites"></div>
+  </section>
+  <section id="run"><h2>复测与范围</h2></section>
+  <noscript>请在支持 JavaScript 的浏览器中打开本地报告。</noscript>
+</main>
+<dialog id="zoom"><div class="row"><strong></strong><button>关闭</button></div><img alt="放大采样画面"></dialog>
+<script type="application/json" id="report">{"schema":1,"adapter":"animwar-m4","label":"M4-W","createdAt":"2026-12-28T15:06:01.981Z","name":"世界、剧情与存档 · W","mode":"run","environment":{"node":"v24.15.0","platform":"win32 10.0.19045 x64","browser":"Chrome 159.0.8154.113"},"runCommand":"node GameChecker/cli.cjs run animwar-m4","replayCommand":"","driverSha256":"3a3b752b7d9c7bd136d8cbcb9b7bd16f970422cc64912fab0da5ab063dddb861","errors":[],"results":[{"id":"bridge-c","title":"西桥 A06、A07 旧版复现","suite":"bridge","version":"C","sha256":"410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4","kind":"history","checks":[{"id":"chapter still open","ok":false,"detail":{"tick":19020,"phase":"open","north":"help","ammo":4,"hp":52}},{"id":"fall over occupied ford","ok":false,"detail":{"tick":90,"phase":"broken","solid":false}}],"errors":[],"exitCode":0,"evidence":"raw/bridge-c.json","checkerSha256":"97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe","dependencies":{"qa/d-red.cjs":"97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe","qa/probe.cjs":"297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"},"command":"node GameChecker/cli.cjs run animwar-m4","expected":{"count":2,"idsSha256":"0ec8356a4ba3c83bd3620eb7f8c13bf161a9dcf8897eccf5019b3c23d6e59a29"},"durationMs":2110,"invocation":"node qa/d-red.cjs --c"},{"id":"bridge-w","title":"西桥时序与占用保护","suite":"bridge","version":"W","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","kind":"current","checks":[{"id":"chapter still open","ok":true,"detail":{"tick":19020,"phase":"broken","hit":18900,"closed":18900,"north":"help","ammo":4,"hp":52}},{"id":"fall over occupied ford","ok":true,"detail":{"tick":18990,"phase":"warning","solid":true}}],"errors":[],"exitCode":0,"evidence":"raw/bridge-w.json","checkerSha256":"97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe","dependencies":{"qa/d-red.cjs":"97f4a7081cd7ffe502094defec2ea6aaf63ee1e3fc5d7ef98e33a4b135f9c6fe","qa/probe.cjs":"297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"},"command":"node GameChecker/cli.cjs run animwar-m4","durationMs":2370,"invocation":"node qa/d-red.cjs"},{"id":"steps-w","title":"正常章节存档与双向离桥","suite":"steps","version":"W","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","kind":"current","checks":[{"id":"save fight","ok":true,"detail":{"tick":15240,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"停止等候 · 18:29","job":"到侧门传话","side":"south"}},{"id":"save approach","ok":true,"detail":{"tick":18350,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"停止等候 · 19:03","job":"开窗望桥面","side":"south"}},{"id":"save bank","ok":true,"detail":{"tick":18540,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"停止等候 · 19:06","job":"察看柳滩","side":"south"}},{"id":"save gap","ok":true,"detail":{"tick":18910,"x":-43.67067318742554,"z":-31.178574967132615,"hp":52,"layer":"land","phase":"broken","wait":0,"hold":false,"tip":"木梁掉进水里了。沿布桩能下水，想保干得绕东桥。","job":"到侧门传话","side":"south"}},{"id":"save view","ok":true,"detail":{"tick":18600,"x":-55.17859788380761,"z":-28.34507444968057,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"回到 19:03","job":"离窗传话","side":"south"}},{"id":"save wide","ok":true,"detail":{"tick":18609,"x":-55.17859788380761,"z":-28.34507444968057,"hp":52,"layer":"land","phase":"open","wait":0,"hold":false,"tip":"回到 19:03","job":"离窗传话","side":"south"}},{"id":"save on","ok":true,"detail":{"tick":18650,"x":-43.71882370389981,"z":-42.37847146342977,"hp":52,"layer":"timber","phase":"open","wait":0,"hold":false,"tip":"回到 19:03","job":"离窗传话","side":"south"}},{"id":"save warn","ok":true,"detail":{"tick":18720,"x":-43.71882370389981,"z":-42.37847146342977,"hp":52,"layer":"timber","phase":"warning","wait":0,"hold":false,"tip":"桥板在裂！沿桥走到岸上，或原路退回","job":"到侧门传话","side":"south"}},{"id":"save hold","ok":true,"detail":{"tick":18915,"x":-43.71882370389981,"z":-42.37847146342977,"hp":52,"layer":"timber","phase":"warning","wait":0,"hold":false,"tip":"桥板在裂！沿桥走到岸上，或原路退回","job":"到侧门传话","side":"south"}},{"id":"exit KeyS","ok":true,"detail":{"tick":19398,"x":-43.64178287754098,"z":-24.458637069354317,"hp":52,"layer":"land","phase":"broken","wait":0,"hold":false,"tip":"木梁掉进水里了。沿布桩能下水，想保干得绕东桥。","job":"察看柳滩","side":"south"}},{"id":"exit KeyW","ok":true,"detail":{"tick":19398,"x":-43.79586453025863,"z":-60.29830585750522,"hp":52,"layer":"land","phase":"broken","wait":0,"hold":false,"tip":"身后木梁落水。已经到了北岸，教堂在坡上。","job":"察看柳滩","side":"north"}}],"errors":[],"exitCode":0,"evidence":"raw/steps-w.json","checkerSha256":"054f9753dbcd92716fb33534a34cd2d7d3e06cb71566a45c48bb8c70bdda92a8","dependencies":{"qa/d-steps.cjs":"054f9753dbcd92716fb33534a34cd2d7d3e06cb71566a45c48bb8c70bdda92a8","qa/probe.cjs":"297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"},"command":"node GameChecker/cli.cjs run animwar-m4","durationMs":2479,"invocation":"node qa/d-steps.cjs"},{"id":"guard-w","title":"合法存档与损坏状态拒绝","suite":"guard","version":"W","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","kind":"current","checks":[{"id":"slot fight","ok":true},{"id":"slot approach","ok":true},{"id":"slot bank","ok":true},{"id":"slot gap","ok":true},{"id":"slot view","ok":true},{"id":"slot wide","ok":true},{"id":"slot on","ok":true},{"id":"slot warn","ok":true},{"id":"slot hold","ok":true},{"id":"reject future warning","ok":true},{"id":"reject retroactive warning","ok":true},{"id":"reject unmarked hit","ok":true},{"id":"reject shot before battle","ok":true},{"id":"reject early fall","ok":true},{"id":"reject future fall","ok":true},{"id":"reject lost closure","ok":true},{"id":"reject replayed fight","ok":true},{"id":"reject wrong shutter","ok":true},{"id":"reject old state","ok":true},{"id":"under span wakes -1","ok":true,"detail":"头顶在掉木屑！沿浅水离开桥底"},{"id":"hold while wet -1","ok":true},{"id":"ford escape -1","ok":true,"detail":{"z":-51.37600000000026,"hp":52}},{"id":"no ford entry until safe -1","ok":true,"detail":-41.679200000000016},{"id":"accessible after -1","ok":true,"detail":-43.983200000000046},{"id":"under span wakes 1","ok":true,"detail":"头顶在掉木屑！沿浅水离开桥底"},{"id":"hold while wet 1","ok":true},{"id":"ford escape 1","ok":true,"detail":{"z":-40.62399999999974,"hp":52}},{"id":"no ford entry until safe 1","ok":true,"detail":-50.320799999999984},{"id":"accessible after 1","ok":true,"detail":-48.016799999999954},{"id":"occupant watcher","ok":true},{"id":"clear watcher","ok":true},{"id":"occupant ford","ok":true},{"id":"clear ford","ok":true},{"id":"occupant head","ok":true},{"id":"clear head","ok":true},{"id":"occupant bearer-1","ok":true},{"id":"clear bearer-1","ok":true},{"id":"occupant bearer-2","ok":true},{"id":"clear bearer-2","ok":true},{"id":"house missing sentry","ok":true},{"id":"house remote","ok":true},{"id":"house no repeat","ok":true},{"id":"north missing sentry","ok":true},{"id":"north remote","ok":true},{"id":"north no repeat","ok":true},{"id":"south missing sentry","ok":true},{"id":"south remote","ok":true},{"id":"south no repeat","ok":true},{"id":"nearby wake not accelerated","ok":true},{"id":"hit and transfer","ok":true,"detail":{"shut":15582,"north":"help"}},{"id":"old sentinels","ok":true,"detail":40}],"errors":[],"exitCode":0,"evidence":"raw/guard-w.json","checkerSha256":"1c73053bda1d06f0bcf41feeff4b078299840f5146b387d10daaae2d601af584","dependencies":{"qa/d-guard.cjs":"1c73053bda1d06f0bcf41feeff4b078299840f5146b387d10daaae2d601af584","qa/probe.cjs":"297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"},"command":"node GameChecker/cli.cjs run animwar-m4","durationMs":1950,"invocation":"node qa/d-guard.cjs"},{"id":"continuity-w","title":"重开、续档与剧情连续性","suite":"continuity","version":"W","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","kind":"current","checks":[{"id":"ten restarts","ok":true,"detail":[[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61],[60,403,22,12,101,551,61]]},{"id":"crest optical lines to both standards and spire","ok":true,"detail":[{"x":-55,"z":-11,"occlusion":["post","post",""]},{"x":-52,"z":-11,"occlusion":["board","post",""]},{"x":-58,"z":-8,"occlusion":["post","post",""]},{"x":-56,"z":-13,"occlusion":["post","post",""]},{"x":-50,"z":-14,"occlusion":["post","post",""]}]},{"id":"no offer without identity","ok":true,"detail":null},{"id":"real offer","ok":true,"detail":null},{"id":"give once","ok":true,"detail":null},{"id":"saw cup","ok":true,"detail":null},{"id":"memory belongs to witness","ok":true,"detail":"水壶碰在腰上。我又想起那个喂水的狼兵。"},{"id":"no memory for bypass","ok":true,"detail":null},{"id":"1200 simulation seconds","ok":true,"detail":[[3600,405,22,12,101,551,50,52,980],[7200,406,22,12,101,551,49,52,1020],[10800,408,22,12,101,551,49,52,1060],[14400,408,22,12,101,551,49,52,1100],[18000,409,22,12,102,551,49,52,1140],[21600,410,22,12,102,551,30,52,1180],[25200,410,22,12,102,551,30,52,1220],[28800,410,22,12,102,551,30,52,1260],[32400,414,22,12,102,551,30,52,1300],[36000,414,22,12,102,551,22,52,1340]]},{"id":"late save","ok":true,"detail":null},{"id":"corrupt newest recovers same run","ok":true,"detail":35640},{"id":"both corrupt never wipe originals","ok":true,"detail":null},{"id":"after midnight record","ok":true,"detail":{"at":"00:12","tick":46100}},{"id":"resume after midnight","ok":true,"detail":null}],"errors":[],"exitCode":0,"evidence":"raw/continuity-w.json","checkerSha256":"d720ca5ab2745518cde5100094f1734dac2ba20d39a55d542308a354c1d883dd","dependencies":{"qa/continuity.cjs":"d720ca5ab2745518cde5100094f1734dac2ba20d39a55d542308a354c1d883dd","qa/probe.cjs":"297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"},"command":"node GameChecker/cli.cjs run animwar-m4","durationMs":3522,"invocation":"node qa/continuity.cjs"},{"id":"transport24-w","title":"运输、交接、等待与跨日一致性","suite":"transport24","version":"W","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","kind":"current","checks":[{"id":"normal walk","ok":true,"detail":{"tick":36000,"points":96,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"normal wait","ok":true,"detail":{"tick":36000,"points":96,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"normal split","ok":true,"detail":{"tick":36000,"points":96,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"normal resume","ok":true,"detail":{"tick":36000,"points":96,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"delayed walk","ok":true,"detail":{"tick":36000,"points":97,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"delayed wait","ok":true,"detail":{"tick":36000,"points":97,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"delayed split","ok":true,"detail":{"tick":36000,"points":97,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"delayed resume","ok":true,"detail":{"tick":36000,"points":97,"unequal":0,"maxDist":0,"phase":"gone","delivered":12}},{"id":"noDriver walk","ok":true,"detail":{"tick":36000,"points":80,"unequal":0,"maxDist":0,"phase":"parked","delivered":0}},{"id":"noDriver wait","ok":true,"detail":{"tick":36000,"points":80,"unequal":0,"maxDist":0,"phase":"parked","delivered":0}},{"id":"noDriver split","ok":true,"detail":{"tick":36000,"points":80,"unequal":0,"maxDist":0,"phase":"parked","delivered":0}},{"id":"noDriver resume","ok":true,"detail":{"tick":36000,"points":80,"unequal":0,"maxDist":0,"phase":"parked","delivered":0}},{"id":"no receiver, no exchange","ok":true},{"id":"receiver resumes and signs once","ok":true},{"id":"porter absent","ok":true},{"id":"bag put down at carrier","ok":true,"detail":{"id":12,"by":"ground","x":68.32,"z":-73.6}},{"id":"resume at ground","ok":true},{"id":"no extra sack after alarm","ok":true},{"id":"receiver interrupted","ok":true},{"id":"receiver back after alarm","ok":true},{"id":"relief actually checks","ok":true},{"id":"broken on deck","ok":true},{"id":"repair and finish bridge","ok":true},{"id":"player stops bridge crossing","ok":true,"detail":[-32.035266666666644,-32.035266666666644]},{"id":"clears when player moves","ok":true},{"id":"prior evacuation never respawns","ok":true},{"id":"missing second bearer","ok":true},{"id":"bed interrupted","ok":true,"detail":{"distance":0,"patient":0,"phase":"returnDown","threat":true,"legal":true}},{"id":"bed safe resumption","ok":true},{"id":"bed restored","ok":true},{"id":"slide interrupted","ok":true,"detail":{"distance":0,"patient":0,"phase":"returnDown","threat":false,"legal":true}},{"id":"slide restored","ok":true},{"id":"midnight","ok":true,"detail":{"at":"00:10","tick":45900}},{"id":"second night","ok":true,"detail":{"at":"21:20","tick":160200}},{"id":"reject duplicate receipt","ok":true},{"id":"reject wrong layer","ok":true},{"id":"reject second owner","ok":true},{"id":"reject lost pack","ok":true},{"id":"reject repeated bag","ok":true},{"id":"reject wrong passenger","ok":true},{"id":"reject wrong vehicle","ok":true}],"errors":[],"exitCode":0,"evidence":"raw/transport24-w.json","checkerSha256":"7c854a499a9c9d1f724667f49a50b74aab3caadda388fc31fbf026c851af6cbc","dependencies":{"qa/transport24.cjs":"7c854a499a9c9d1f724667f49a50b74aab3caadda388fc31fbf026c851af6cbc","qa/probe.cjs":"297f7b4ecf0f00b34ca8369d20983248dc1ca5e0df359aed5becd90e402b7e77"},"command":"node GameChecker/cli.cjs run animwar-m4","durationMs":79824,"invocation":"node qa/transport24.cjs"},{"id":"routes-w","title":"F04 原输入与六条剧情分支","suite":"routes","version":"W","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","kind":"current","checks":[{"id":"F04 prefix","ok":true,"detail":{"samples":33}},{"id":"early","ok":true,"detail":{"changed":[],"end":{"tick":20826,"time":"19:31","x":-43.3,"z":-64.84,"layer":"land","side":"north","phase":"broken","view":6.25,"stance":2,"hp":52,"ammo":4,"energy":87.42,"wet":false,"cold":0.22,"bleed":0,"page":"","hold":false,"finish":2730,"truck":["well",72.5,-73.6,""],"edge":"","tip":"","stall":false},"expectedEnd":{"tick":20826,"time":"19:31","x":-43.3,"z":-64.84,"layer":"land","side":"north","phase":"broken","view":6.25,"stance":2,"hp":52,"ammo":4,"energy":87.42,"wet":false,"cold":0.22,"bleed":0,"page":"","hold":false,"finish":2730,"truck":["well",72.5,-73.6,""],"edge":"","tip":"","stall":false}}},{"id":"replan","ok":true,"detail":{"changed":[],"end":{"tick":30231,"time":"21:15","x":1.91,"z":-73.9,"layer":"land","side":"north","phase":"broken","view":-3.86,"stance":0,"hp":16.5,"ammo":4,"energy":42.83,"wet":true,"cold":0.85,"bleed":0,"page":"pause","hold":false,"finish":30231,"truck":["return",67,-40.85,""],"edge":"","tip":"","stall":false},"expectedEnd":{"tick":30231,"time":"21:15","x":1.91,"z":-73.9,"layer":"land","side":"north","phase":"broken","view":-3.86,"stance":0,"hp":16.5,"ammo":4,"energy":42.83,"wet":true,"cold":0.85,"bleed":0,"page":"pause","hold":false,"finish":30231,"truck":["return",67,-40.85,""],"edge":"","tip":"","stall":false}}},{"id":"ford","ok":true,"detail":{"changed":[],"end":{"tick":29348,"time":"21:06","x":1.94,"z":-73.94,"layer":"land","side":"north","phase":"broken","view":2.41,"stance":0,"hp":39.9,"ammo":4,"energy":46.97,"wet":true,"cold":0.87,"bleed":0,"page":"pause","hold":false,"finish":29348,"truck":["return",81.87,-81.4,""],"edge":"","tip":"","stall":false},"expectedEnd":{"tick":29348,"time":"21:06","x":1.94,"z":-73.94,"layer":"land","side":"north","phase":"broken","view":2.41,"stance":0,"hp":39.9,"ammo":4,"energy":46.97,"wet":true,"cold":0.87,"bleed":0,"page":"pause","hold":false,"finish":29348,"truck":["return",81.87,-81.4,""],"edge":"","tip":"","stall":false}}},{"id":"wetEast","ok":true,"detail":{"changed":[],"end":{"tick":31458,"time":"21:29","x":2.1,"z":-73.93,"layer":"land","side":"north","phase":"broken","view":10.36,"stance":0,"hp":39.9,"ammo":4,"energy":67.24,"wet":false,"cold":0.43,"bleed":0,"page":"pause","hold":false,"finish":31458,"truck":["return",15.41,6.32,""],"edge":"","tip":"","stall":false},"expectedEnd":{"tick":31458,"time":"21:29","x":2.1,"z":-73.93,"layer":"land","side":"north","phase":"broken","view":10.36,"stance":0,"hp":39.9,"ammo":4,"energy":67.24,"wet":false,"cold":0.43,"bleed":0,"page":"pause","hold":false,"finish":31458,"truck":["return",15.41,6.32,""],"edge":"","tip":"","stall":false}}},{"id":"wetFord","ok":true,"detail":{"changed":[],"end":{"tick":29347,"time":"21:06","x":1.94,"z":-73.94,"layer":"land","side":"north","phase":"broken","view":8.7,"stance":0,"hp":39.9,"ammo":4,"energy":43.97,"wet":true,"cold":0.87,"bleed":0,"page":"pause","hold":false,"finish":29347,"truck":["return",81.91,-81.36,""],"edge":"","tip":"","stall":false},"expectedEnd":{"tick":29347,"time":"21:06","x":1.94,"z":-73.94,"layer":"land","side":"north","phase":"broken","view":8.7,"stance":0,"hp":39.9,"ammo":4,"energy":43.97,"wet":true,"cold":0.87,"bleed":0,"page":"pause","hold":false,"finish":29347,"truck":["return",81.91,-81.36,""],"edge":"","tip":"","stall":false}}},{"id":"east","ok":true,"detail":{"changed":[],"end":{"tick":31455,"time":"21:29","x":2.1,"z":-73.93,"layer":"land","side":"north","phase":"broken","view":4.08,"stance":0,"hp":39.9,"ammo":4,"energy":88.48,"wet":false,"cold":0.22,"bleed":0,"page":"pause","hold":false,"finish":31455,"truck":["return",15.56,6.32,""],"edge":"","tip":"","stall":false},"expectedEnd":{"tick":31455,"time":"21:29","x":2.1,"z":-73.93,"layer":"land","side":"north","phase":"broken","view":4.08,"stance":0,"hp":39.9,"ammo":4,"energy":88.48,"wet":false,"cold":0.22,"bleed":0,"page":"pause","hold":false,"finish":31455,"truck":["return",15.56,6.32,""],"edge":"","tip":"","stall":false}}}],"errors":[],"exitCode":0,"evidence":"raw/routes-w.json","checkerSha256":"c998a7c2e655075173dd6c2bb53b55e3fa06ed22991233821f037e39e51c7d5e","dependencies":{"qa/d-routes.cjs":"c998a7c2e655075173dd6c2bb53b55e3fa06ed22991233821f037e39e51c7d5e"},"command":"node GameChecker/cli.cjs run animwar-m4","referenceSha256":"b756e1d73df9810107c95bf56a1f09dcda1c3d94c901c6ee4d549c797a2c3e0b","durationMs":15533,"invocation":"node qa/d-routes.cjs m4 D"},{"id":"m4-world","kind":"current","suite":"world","version":"W","title":"断桥时序、占位与逐步差异","checks":[{"id":"world-deck-walk-state","ok":true,"step":19400,"message":"桥上 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-deck-walk-same","ok":true,"step":19400,"message":"桥上 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-deck-walk-bridgeWarn","ok":true,"step":18720,"message":"桥上 · 原速 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-deck-walk-bridgeHit","ok":true,"step":18900,"message":"桥上 · 原速 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-deck-walk-once","ok":true,"step":19194,"message":"桥上 · 原速 · 同局含读档只落板一次","detail":[{"tick":19194,"type":"bridgeClosed","detail":19194}]},{"id":"world-deck-walk-release","ok":true,"step":19194,"message":"桥上 · 原速 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19193,"closed":19194,"expectedClose":19194}},{"id":"world-deck-walk-edges","ok":true,"step":19194,"message":"桥上 · 原速 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19192,19193,19194,19195]},{"id":"world-deck-walk-wait","ok":true,"step":18720,"message":"桥上 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-deck-wait-state","ok":true,"step":19400,"message":"桥上 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-deck-wait-same","ok":true,"step":19400,"message":"桥上 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-deck-wait-bridgeWarn","ok":true,"step":18720,"message":"桥上 · 整段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-deck-wait-bridgeHit","ok":true,"step":18900,"message":"桥上 · 整段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-deck-wait-once","ok":true,"step":19194,"message":"桥上 · 整段等待 · 同局含读档只落板一次","detail":[{"tick":19194,"type":"bridgeClosed","detail":19194}]},{"id":"world-deck-wait-release","ok":true,"step":19194,"message":"桥上 · 整段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19193,"closed":19194,"expectedClose":19194}},{"id":"world-deck-wait-edges","ok":true,"step":19194,"message":"桥上 · 整段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19192,19193,19194,19195]},{"id":"world-deck-wait-wait","ok":true,"step":18720,"message":"桥上 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":60,"expectedWait":60,"stops":[{"tick":18720,"reason":"world"}],"wakeLog":[{"tick":18720,"type":"wakeBridge","detail":"timber"}]}},{"id":"world-deck-split-state","ok":true,"step":19400,"message":"桥上 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-deck-split-same","ok":true,"step":19400,"message":"桥上 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-deck-split-bridgeWarn","ok":true,"step":18720,"message":"桥上 · 分段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-deck-split-bridgeHit","ok":true,"step":18900,"message":"桥上 · 分段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-deck-split-once","ok":true,"step":19194,"message":"桥上 · 分段等待 · 同局含读档只落板一次","detail":[{"tick":19194,"type":"bridgeClosed","detail":19194}]},{"id":"world-deck-split-release","ok":true,"step":19194,"message":"桥上 · 分段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19193,"closed":19194,"expectedClose":19194}},{"id":"world-deck-split-edges","ok":true,"step":19194,"message":"桥上 · 分段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19192,19193,19194,19195]},{"id":"world-deck-split-wait","ok":true,"step":18720,"message":"桥上 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":45,"expectedWait":45,"stops":[{"tick":18675,"reason":"input"},{"tick":18720,"reason":"world"}],"wakeLog":[{"tick":18720,"type":"wakeBridge","detail":"timber"}]}},{"id":"world-deck-resume-state","ok":true,"step":19400,"message":"桥上 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-deck-resume-same","ok":true,"step":19400,"message":"桥上 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-deck-resume-bridgeWarn","ok":true,"step":18720,"message":"桥上 · 存读档 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-deck-resume-bridgeHit","ok":true,"step":18900,"message":"桥上 · 存读档 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-deck-resume-once","ok":true,"step":19194,"message":"桥上 · 存读档 · 同局含读档只落板一次","detail":[{"tick":19194,"type":"bridgeClosed","detail":19194}]},{"id":"world-deck-resume-release","ok":true,"step":19194,"message":"桥上 · 存读档 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19193,"closed":19194,"expectedClose":19194}},{"id":"world-deck-resume-edges","ok":true,"step":19194,"message":"桥上 · 存读档 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19192,19193,19194,19195]},{"id":"world-deck-resume-wait","ok":true,"step":18720,"message":"桥上 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-deck-resume-restore","ok":true,"step":19400,"message":"桥上 · 存读档 · 相邻步逐次同局保存、读取、恢复","detail":{"saves":[18719,18720,18721,18899,18900,18901,19192,19193,19194,19195],"missed":[],"targets":[18719,18720,18721,18899,18900,18901,19192,19193,19194,19195]}},{"id":"world-ford-walk-state","ok":true,"step":19400,"message":"桥下 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-ford-walk-same","ok":true,"step":19400,"message":"桥下 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-ford-walk-bridgeWarn","ok":true,"step":18720,"message":"桥下 · 原速 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-ford-walk-bridgeHit","ok":true,"step":18900,"message":"桥下 · 原速 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-ford-walk-once","ok":true,"step":19096,"message":"桥下 · 原速 · 同局含读档只落板一次","detail":[{"tick":19096,"type":"bridgeClosed","detail":19096}]},{"id":"world-ford-walk-release","ok":true,"step":19096,"message":"桥下 · 原速 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19095,"closed":19096,"expectedClose":19096}},{"id":"world-ford-walk-edges","ok":true,"step":19096,"message":"桥下 · 原速 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19094,19095,19096,19097]},{"id":"world-ford-walk-wait","ok":true,"step":18720,"message":"桥下 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-ford-walk-wet","ok":true,"step":18900,"message":"桥下 · 原速 · 涉水后出现湿冷及精力代价","detail":{"cold":0.9015333333333211,"energy":79.83164400000176}},{"id":"world-ford-wait-state","ok":true,"step":19400,"message":"桥下 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-ford-wait-same","ok":true,"step":19400,"message":"桥下 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-ford-wait-bridgeWarn","ok":true,"step":18720,"message":"桥下 · 整段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-ford-wait-bridgeHit","ok":true,"step":18900,"message":"桥下 · 整段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-ford-wait-once","ok":true,"step":19096,"message":"桥下 · 整段等待 · 同局含读档只落板一次","detail":[{"tick":19096,"type":"bridgeClosed","detail":19096}]},{"id":"world-ford-wait-release","ok":true,"step":19096,"message":"桥下 · 整段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19095,"closed":19096,"expectedClose":19096}},{"id":"world-ford-wait-edges","ok":true,"step":19096,"message":"桥下 · 整段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19094,19095,19096,19097]},{"id":"world-ford-wait-wait","ok":true,"step":18720,"message":"桥下 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":60,"expectedWait":60,"stops":[{"tick":18720,"reason":"world"}],"wakeLog":[{"tick":18720,"type":"wakeBridge","detail":"ford"}]}},{"id":"world-ford-wait-wet","ok":true,"step":18900,"message":"桥下 · 整段等待 · 涉水后出现湿冷及精力代价","detail":{"cold":0.9015333333333211,"energy":79.83164400000176}},{"id":"world-ford-split-state","ok":true,"step":19400,"message":"桥下 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-ford-split-same","ok":true,"step":19400,"message":"桥下 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-ford-split-bridgeWarn","ok":true,"step":18720,"message":"桥下 · 分段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-ford-split-bridgeHit","ok":true,"step":18900,"message":"桥下 · 分段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-ford-split-once","ok":true,"step":19096,"message":"桥下 · 分段等待 · 同局含读档只落板一次","detail":[{"tick":19096,"type":"bridgeClosed","detail":19096}]},{"id":"world-ford-split-release","ok":true,"step":19096,"message":"桥下 · 分段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19095,"closed":19096,"expectedClose":19096}},{"id":"world-ford-split-edges","ok":true,"step":19096,"message":"桥下 · 分段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19094,19095,19096,19097]},{"id":"world-ford-split-wait","ok":true,"step":18720,"message":"桥下 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":45,"expectedWait":45,"stops":[{"tick":18675,"reason":"input"},{"tick":18720,"reason":"world"}],"wakeLog":[{"tick":18720,"type":"wakeBridge","detail":"ford"}]}},{"id":"world-ford-split-wet","ok":true,"step":18900,"message":"桥下 · 分段等待 · 涉水后出现湿冷及精力代价","detail":{"cold":0.9015333333333211,"energy":79.83164400000176}},{"id":"world-ford-resume-state","ok":true,"step":19400,"message":"桥下 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-ford-resume-same","ok":true,"step":19400,"message":"桥下 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-ford-resume-bridgeWarn","ok":true,"step":18720,"message":"桥下 · 存读档 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-ford-resume-bridgeHit","ok":true,"step":18900,"message":"桥下 · 存读档 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-ford-resume-once","ok":true,"step":19096,"message":"桥下 · 存读档 · 同局含读档只落板一次","detail":[{"tick":19096,"type":"bridgeClosed","detail":19096}]},{"id":"world-ford-resume-release","ok":true,"step":19096,"message":"桥下 · 存读档 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":19095,"closed":19096,"expectedClose":19096}},{"id":"world-ford-resume-edges","ok":true,"step":19096,"message":"桥下 · 存读档 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901,19094,19095,19096,19097]},{"id":"world-ford-resume-wait","ok":true,"step":18720,"message":"桥下 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-ford-resume-restore","ok":true,"step":19400,"message":"桥下 · 存读档 · 相邻步逐次同局保存、读取、恢复","detail":{"saves":[18719,18720,18721,18899,18900,18901,19094,19095,19096,19097],"missed":[],"targets":[18719,18720,18721,18899,18900,18901,19094,19095,19096,19097]}},{"id":"world-ford-resume-wet","ok":true,"step":18900,"message":"桥下 · 存读档 · 涉水后出现湿冷及精力代价","detail":{"cold":0.9015333333333211,"energy":79.83164400000176}},{"id":"world-bank-walk-state","ok":true,"step":19400,"message":"岸边 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-bank-walk-same","ok":true,"step":19400,"message":"岸边 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-bank-walk-bridgeWarn","ok":true,"step":18720,"message":"岸边 · 原速 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-bank-walk-bridgeHit","ok":true,"step":18900,"message":"岸边 · 原速 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-bank-walk-once","ok":true,"step":18900,"message":"岸边 · 原速 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-bank-walk-release","ok":true,"step":18900,"message":"岸边 · 原速 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-bank-walk-edges","ok":true,"step":18900,"message":"岸边 · 原速 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-bank-walk-wait","ok":true,"step":18720,"message":"岸边 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-bank-wait-state","ok":true,"step":19400,"message":"岸边 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-bank-wait-same","ok":true,"step":19400,"message":"岸边 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-bank-wait-bridgeWarn","ok":true,"step":18720,"message":"岸边 · 整段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-bank-wait-bridgeHit","ok":true,"step":18900,"message":"岸边 · 整段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-bank-wait-once","ok":true,"step":18900,"message":"岸边 · 整段等待 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-bank-wait-release","ok":true,"step":18900,"message":"岸边 · 整段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-bank-wait-edges","ok":true,"step":18900,"message":"岸边 · 整段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-bank-wait-wait","ok":true,"step":18720,"message":"岸边 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":60,"expectedWait":60,"stops":[{"tick":18720,"reason":"world"}],"wakeLog":[{"tick":18720,"type":"wakeBridge","detail":"land"}]}},{"id":"world-bank-split-state","ok":true,"step":19400,"message":"岸边 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-bank-split-same","ok":true,"step":19400,"message":"岸边 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-bank-split-bridgeWarn","ok":true,"step":18720,"message":"岸边 · 分段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-bank-split-bridgeHit","ok":true,"step":18900,"message":"岸边 · 分段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-bank-split-once","ok":true,"step":18900,"message":"岸边 · 分段等待 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-bank-split-release","ok":true,"step":18900,"message":"岸边 · 分段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-bank-split-edges","ok":true,"step":18900,"message":"岸边 · 分段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-bank-split-wait","ok":true,"step":18720,"message":"岸边 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":45,"expectedWait":45,"stops":[{"tick":18675,"reason":"input"},{"tick":18720,"reason":"world"}],"wakeLog":[{"tick":18720,"type":"wakeBridge","detail":"land"}]}},{"id":"world-bank-resume-state","ok":true,"step":19400,"message":"岸边 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-bank-resume-same","ok":true,"step":19400,"message":"岸边 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-bank-resume-bridgeWarn","ok":true,"step":18720,"message":"岸边 · 存读档 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-bank-resume-bridgeHit","ok":true,"step":18900,"message":"岸边 · 存读档 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-bank-resume-once","ok":true,"step":18900,"message":"岸边 · 存读档 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-bank-resume-release","ok":true,"step":18900,"message":"岸边 · 存读档 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-bank-resume-edges","ok":true,"step":18900,"message":"岸边 · 存读档 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-bank-resume-wait","ok":true,"step":18720,"message":"岸边 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-bank-resume-restore","ok":true,"step":19400,"message":"岸边 · 存读档 · 相邻步逐次同局保存、读取、恢复","detail":{"saves":[18719,18720,18721,18899,18900,18901],"missed":[],"targets":[18719,18720,18721,18899,18900,18901]}},{"id":"world-far-walk-state","ok":true,"step":19400,"message":"远处 · 原速 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-far-walk-same","ok":true,"step":19400,"message":"远处 · 原速 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-far-walk-bridgeWarn","ok":true,"step":18720,"message":"远处 · 原速 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-far-walk-bridgeHit","ok":true,"step":18900,"message":"远处 · 原速 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-far-walk-once","ok":true,"step":18900,"message":"远处 · 原速 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-far-walk-release","ok":true,"step":18900,"message":"远处 · 原速 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-far-walk-edges","ok":true,"step":18900,"message":"远处 · 原速 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-far-walk-wait","ok":true,"step":18720,"message":"远处 · 原速 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-far-wait-state","ok":true,"step":19400,"message":"远处 · 整段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-far-wait-same","ok":true,"step":19400,"message":"远处 · 整段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-far-wait-bridgeWarn","ok":true,"step":18720,"message":"远处 · 整段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-far-wait-bridgeHit","ok":true,"step":18900,"message":"远处 · 整段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-far-wait-once","ok":true,"step":18900,"message":"远处 · 整段等待 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-far-wait-release","ok":true,"step":18900,"message":"远处 · 整段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-far-wait-edges","ok":true,"step":18900,"message":"远处 · 整段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-far-wait-wait","ok":true,"step":18720,"message":"远处 · 整段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":740,"expectedWait":740,"stops":[],"wakeLog":[]}},{"id":"world-far-split-state","ok":true,"step":19400,"message":"远处 · 分段等待 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-far-split-same","ok":true,"step":19400,"message":"远处 · 分段等待 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-far-split-bridgeWarn","ok":true,"step":18720,"message":"远处 · 分段等待 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-far-split-bridgeHit","ok":true,"step":18900,"message":"远处 · 分段等待 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-far-split-once","ok":true,"step":18900,"message":"远处 · 分段等待 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-far-split-release","ok":true,"step":18900,"message":"远处 · 分段等待 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-far-split-edges","ok":true,"step":18900,"message":"远处 · 分段等待 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-far-split-wait","ok":true,"step":18720,"message":"远处 · 分段等待 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":725,"expectedWait":725,"stops":[{"tick":18675,"reason":"input"}],"wakeLog":[]}},{"id":"world-far-resume-state","ok":true,"step":19400,"message":"远处 · 存读档 · 每步时钟、支撑面、通行、物资和远处记忆","detail":{"end":19400}},{"id":"world-far-resume-same","ok":true,"step":19400,"message":"远处 · 存读档 · 同初态相同绝对步的世界、随机序列与资源一致","detail":{"differences":0}},{"id":"world-far-resume-bridgeWarn","ok":true,"step":18720,"message":"远处 · 存读档 · 西桥按时预警一次","detail":{"actual":18720,"log":[{"tick":18720,"type":"bridgeWarn","detail":18720}]}},{"id":"world-far-resume-bridgeHit","ok":true,"step":18900,"message":"远处 · 存读档 · 西桥按时受击一次","detail":{"actual":18900,"log":[{"tick":18900,"type":"bridgeHit","detail":18900}]}},{"id":"world-far-resume-once","ok":true,"step":18900,"message":"远处 · 存读档 · 同局含读档只落板一次","detail":[{"tick":18900,"type":"bridgeClosed","detail":18900}]},{"id":"world-far-resume-release","ok":true,"step":18900,"message":"远处 · 存读档 · 有占位时保护，步首步尾均净空才落板","detail":{"clear":null,"closed":18900,"expectedClose":18900}},{"id":"world-far-resume-edges","ok":true,"step":18900,"message":"远处 · 存读档 · 核对相邻步实体射线、可通行层及占位","detail":[18719,18720,18721,18899,18900,18901]},{"id":"world-far-resume-wait","ok":true,"step":18720,"message":"远处 · 存读档 · 按实际中断步对齐等待，远处不因断桥唤醒","detail":{"waitSteps":0,"expectedWait":0,"stops":[],"wakeLog":[]}},{"id":"world-far-resume-restore","ok":true,"step":19400,"message":"远处 · 存读档 · 相邻步逐次同局保存、读取、恢复","detail":{"saves":[18719,18720,18721,18899,18900,18901],"missed":[],"targets":[18719,18720,18721,18899,18900,18901]}}],"errors":[],"evidence":"raw/world.json","command":"node GameChecker/cli.cjs run animwar-m4","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","checkerSha256":"bbddf71fbd9b738e391b8b1a2103ae23056b1e636661afc1450e3526c1c855b1","durationMs":2978,"invocation":"QA · world"},{"id":"m4-ledger","kind":"current","suite":"ledger","version":"W","title":"粮袋、人物、见闻与物资收支","checks":[{"id":"total","message":"18 袋粮食在库、搬运、地面及两辆车之间守恒","ok":true,"step":36000,"detail":{"records":69}},{"id":"journal","message":"每条交接凭据都对应发生当步的实物与装载数","ok":true,"step":36000,"detail":{"events":47}},{"id":"bags","message":"逐袋交接的来源、去向、实物数量与签收次序","ok":true,"step":36000,"detail":{"received":[12,11,10,9,8,7,6,5,4,3,2,1]}},{"id":"roster","message":"12 人身份完整且每人只归属一处","ok":true,"step":36000,"detail":{"observations":11}},{"id":"manifest","message":"返程、南行与离场名单逐人与车上人员核对","ok":true,"step":36000,"detail":{"events":3}},{"id":"passenger/north24","message":"北坡伤员只登车一次，离场名单与座位一致","ok":true,"step":19186,"detail":{"seat":[{"tick":19186,"what":"northSeat","vehicle":"mill24","layer":"land","x":72.5,"z":-73.6,"loaded":0,"delivered":12,"who":"north24","seat":"cab-right"}],"moves":[{"id":"north24","owner":"mill24","from":"field","to":"mill24","event":"north24/19186","step":19186},{"id":"north24","owner":"exit","from":"mill24","to":"exit","event":"north24/33318","step":33318}]}},{"id":"passenger/patient","message":"毯中伤员只登车一次，离场名单与座位一致","ok":true,"step":32177,"detail":{"seat":[{"tick":32177,"what":"loadedDoor","vehicle":"mill24","layer":"land","x":4,"z":6.2,"loaded":0,"delivered":12,"who":"patient","from":"shed","to":"mill24"}],"moves":[{"id":"patient","owner":"mill24","from":"field","to":"mill24","event":"patient/32177","step":32177},{"id":"patient","owner":"exit","from":"mill24","to":"exit","event":"patient/33318","step":33318}]}},{"id":"pauses","message":"搬运、扶伤、装车期间暂停和合法恢复不重算","ok":true,"step":36000,"detail":[{"step":14590,"paused":true,"still":true,"loaded":true,"same":true},{"step":19190,"paused":true,"still":true,"loaded":true,"same":true},{"step":32180,"paused":true,"still":true,"loaded":true,"same":true}]},{"id":"sound","message":"远处不记入交接，近处引擎声只提供听觉线索","ok":true,"step":32760,"detail":[{"step":32760,"lines":["隔着河风，听到了引擎声。"],"known":{"engine":32760},"distance":25.464707705829024,"speed":1.42}]},{"id":"memory/front","message":"正视井台 · 见闻与记忆对应","ok":true,"step":14586,"detail":{"name":"front","step":14586,"x":46.5,"z":-80.6,"view":1.3078015951139772,"blocked":false,"distance":26.92582403567252,"story":["井旁停着一辆缠蓝布的车。"],"known":{"well":14586},"events":[{"tick":14586,"time":1102.0666666666666,"type":"witness","detail":"well"}],"visible":true,"phase":"well"}},{"id":"memory/back","message":"同位置背向 · 见闻与记忆对应","ok":true,"step":14586,"detail":{"name":"back","step":14586,"x":46.5,"z":-80.6,"view":4.44939424870377,"blocked":false,"distance":26.92582403567252,"story":[],"known":{},"events":[],"visible":false,"phase":"well"}},{"id":"memory/far","message":"远处朝向 · 见闻与记忆对应","ok":true,"step":14586,"detail":{"name":"far","step":14586,"x":6.42,"z":34,"view":2.590850799101982,"blocked":false,"distance":126.2708454077979,"story":[],"known":{},"events":[],"visible":false,"phase":"well"}},{"id":"source","message":"记忆由同一观察者先前或当步取得的事实支持","ok":true,"step":14586,"detail":[{"fact":"well","step":14586,"source":"front","allowed":true,"observer":"front"},{"fact":"well","step":14586,"source":"back","allowed":false,"observer":"back"},{"fact":"well","step":14586,"source":"far","allowed":false,"observer":"far"}]},{"id":"quantity/gauze","message":"资源收支有据，弹药不变，血量与精力在范围内","ok":true,"step":164,"detail":{"blocked":null,"start":{"step":0,"source":"初始","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":52,"energy":68,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":false,"gauze":false,"page":""},"end":{"step":164,"source":"再次包扎","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":70,"energy":73.95812266666603,"clean":false,"wrap":0,"bound":true,"bleed":0,"press":0,"flask":false,"gauze":true,"page":""}}},{"id":"gauze","message":"取消不耗药，净纱只在完成时扣一卷并额外恢复 5 点","ok":true,"step":163,"detail":[{"step":59,"source":"移动打断","delta":{},"values":{"roll":2,"water":1,"ammo":4},"hp":52,"energy":70.10476266666643,"clean":true,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":false,"gauze":true,"page":""},{"step":162,"source":"完成前一刻","delta":{},"values":{"roll":2,"water":1,"ammo":4},"hp":52,"energy":73.88445066666604,"clean":true,"wrap":0.9961690821256056,"bound":false,"bleed":0,"press":0,"flask":false,"gauze":true,"page":""},{"step":163,"source":"包扎完成","delta":{"roll":-1},"once":"wrap","values":{"roll":1,"water":1,"ammo":4},"hp":70,"energy":73.9212853333327,"clean":false,"wrap":0,"bound":true,"bleed":0,"press":0,"flask":false,"gauze":true,"page":""},{"step":164,"source":"再次包扎","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":70,"energy":73.95812266666603,"clean":false,"wrap":0,"bound":true,"bleed":0,"press":0,"flask":false,"gauze":true,"page":""}]},{"id":"quantity/flask","message":"资源收支有据，弹药不变，血量与精力在范围内","ok":true,"step":92,"detail":{"blocked":null,"start":{"step":0,"source":"初始","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":52,"energy":68,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":false,"gauze":false,"page":""},"end":{"step":92,"source":"空壶","delta":{},"values":{"roll":1,"water":0,"ammo":4},"hp":52,"energy":100,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":true,"gauze":false,"page":""}}},{"id":"flask","message":"补水、喝水、读档与重复拾取无额外收益","ok":true,"step":46,"detail":[{"step":0,"source":"初始","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":52,"energy":68,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":false,"gauze":false,"page":""},{"step":46,"source":"取水","delta":{"water":1},"once":"flask","values":{"roll":1,"water":2,"ammo":4},"hp":52,"energy":69.67728266666649,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":true,"gauze":false,"page":""},{"step":46,"source":"喝水","delta":{"water":-1},"values":{"roll":1,"water":1,"ammo":4},"hp":52,"energy":97.67728266666649,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":true,"gauze":false,"page":""},{"step":46,"source":"恢复","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":52,"energy":97.67728266666649,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":true,"gauze":false,"page":""},{"step":92,"source":"重复取用","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":52,"energy":99.36020799999962,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":true,"gauze":false,"page":""},{"step":92,"source":"最后一份","delta":{"water":-1},"values":{"roll":1,"water":0,"ammo":4},"hp":52,"energy":100,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":true,"gauze":false,"page":""},{"step":92,"source":"空壶","delta":{},"values":{"roll":1,"water":0,"ammo":4},"hp":52,"energy":100,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":true,"gauze":false,"page":""}]},{"id":"quantity/pressure","message":"资源收支有据，弹药不变，血量与精力在范围内","ok":true,"step":229,"detail":{"blocked":null,"start":{"step":0,"source":"受伤","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":48,"energy":68,"clean":false,"wrap":0,"bound":false,"bleed":1,"press":0,"flask":false,"gauze":false,"page":""},"end":{"step":229,"source":"恢复","delta":{},"values":{"roll":0,"water":1,"ammo":4},"hp":61,"energy":76.08980666666581,"clean":false,"wrap":0,"bound":true,"bleed":0,"press":0,"flask":false,"gauze":false,"page":""}}},{"id":"pressure","message":"按压止血不扣药，普通包扎恢复 13 点且读档不重复","ok":true,"step":229,"detail":[{"step":0,"source":"受伤","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":48,"energy":68,"clean":false,"wrap":0,"bound":false,"bleed":1,"press":0,"flask":false,"gauze":false,"page":""},{"step":125,"source":"按压止血","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":48,"energy":72.47649999999952,"clean":false,"wrap":0,"bound":false,"bleed":0,"press":0,"flask":false,"gauze":false,"page":""},{"step":229,"source":"普通包扎","delta":{"roll":-1},"once":"wrap","values":{"roll":0,"water":1,"ammo":4},"hp":61,"energy":76.08980666666581,"clean":false,"wrap":0,"bound":true,"bleed":0,"press":0,"flask":false,"gauze":false,"page":""},{"step":229,"source":"恢复","delta":{},"values":{"roll":0,"water":1,"ammo":4},"hp":61,"energy":76.08980666666581,"clean":false,"wrap":0,"bound":true,"bleed":0,"press":0,"flask":false,"gauze":false,"page":""}]},{"id":"quantity/risk","message":"资源收支有据，弹药不变，血量与精力在范围内","ok":true,"step":57,"detail":{"blocked":null,"start":{"step":0,"source":"重伤","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":1,"energy":68,"clean":false,"wrap":0,"bound":false,"bleed":1,"press":0,"flask":false,"gauze":false,"page":""},"end":{"step":57,"source":"终局冻结","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":0,"energy":70.05937199999977,"clean":false,"wrap":0,"bound":false,"bleed":1,"press":0,"flask":false,"gauze":false,"page":"dead"}}},{"id":"risk","message":"未处理致命出血允许死亡，终局不再推进","ok":true,"step":57,"detail":[{"step":0,"source":"重伤","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":1,"energy":68,"clean":false,"wrap":0,"bound":false,"bleed":1,"press":0,"flask":false,"gauze":false,"page":""},{"step":57,"source":"未止血","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":0,"energy":70.05937199999977,"clean":false,"wrap":0,"bound":false,"bleed":1,"press":0,"flask":false,"gauze":false,"page":"dead"},{"step":57,"source":"终局冻结","delta":{},"values":{"roll":1,"water":1,"ammo":4},"hp":0,"energy":70.05937199999977,"clean":false,"wrap":0,"bound":false,"bleed":1,"press":0,"flask":false,"gauze":false,"page":"dead"}]}],"errors":[],"evidence":"raw/ledger.json","command":"node GameChecker/cli.cjs run animwar-m4","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","checkerSha256":"bbddf71fbd9b738e391b8b1a2103ae23056b1e636661afc1450e3526c1c855b1","durationMs":1532,"invocation":"QA · ledger"},{"id":"m4-saves","kind":"current","suite":"saves","version":"W","title":"读写失败与跨局恢复","checks":[{"id":"save:first:legacy","ok":true,"step":90,"message":"首次保存 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":0,"tick":90},"observed":{"id":"first","step":90,"saved":true,"slot":0,"tick":90,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:first:record","ok":true,"step":90,"message":"首次保存 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":0,"tick":90},"observed":{"id":"first","step":90,"saved":true,"slot":0,"tick":90,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:first:write","ok":true,"step":90,"message":"首次保存 · 安全点应当能保存","detail":{"expected":{"slot":0,"tick":90},"observed":{"id":"first","step":90,"saved":true,"slot":0,"tick":90,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:second:legacy","ok":true,"step":180,"message":"轮换保存 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":1,"tick":180},"observed":{"id":"second","step":180,"saved":true,"slot":1,"tick":180,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:second:record","ok":true,"step":180,"message":"轮换保存 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":1,"tick":180},"observed":{"id":"second","step":180,"saved":true,"slot":1,"tick":180,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:second:write","ok":true,"step":180,"message":"轮换保存 · 安全点应当能保存","detail":{"expected":{"slot":1,"tick":180},"observed":{"id":"second","step":180,"saved":true,"slot":1,"tick":180,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:resume:legacy","ok":true,"step":180,"message":"合法续档 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":1,"tick":180,"notice":""},"observed":{"id":"resume","step":180,"tip":"","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:resume:notice","ok":true,"step":180,"message":"合法续档 · 界面提示与异常类型一致","detail":{"expected":{"slot":1,"tick":180,"notice":""},"observed":{"id":"resume","step":180,"tip":"","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:resume:preserve","ok":true,"step":180,"message":"合法续档 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":1,"tick":180,"notice":""},"observed":{"id":"resume","step":180,"tip":"","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:resume:record","ok":true,"step":180,"message":"合法续档 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":1,"tick":180,"notice":""},"observed":{"id":"resume","step":180,"tip":"","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:resume:load","ok":true,"step":180,"message":"合法续档 · 菜单提供正确的恢复入口","detail":{"expected":{"slot":1,"tick":180,"notice":""},"observed":{"id":"resume","step":180,"tip":"","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:resume:input","ok":true,"step":180,"message":"合法续档 · 读档清空动作、等待、键鼠与摇杆状态","detail":{"expected":{"slot":1,"tick":180,"notice":""},"observed":{"id":"resume","step":180,"tip":"","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:missing-pointer:legacy","ok":true,"step":0,"message":"主键缺失，仅槽 1 可用 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":1,"tick":180,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"missing-pointer","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:missing-pointer:notice","ok":true,"step":0,"message":"主键缺失，仅槽 1 可用 · 界面提示与异常类型一致","detail":{"expected":{"slot":1,"tick":180,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"missing-pointer","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:missing-pointer:preserve","ok":true,"step":0,"message":"主键缺失，仅槽 1 可用 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":1,"tick":180,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"missing-pointer","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:missing-pointer:record","ok":true,"step":0,"message":"主键缺失，仅槽 1 可用 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":1,"tick":180,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"missing-pointer","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:missing-pointer:load","ok":true,"step":0,"message":"主键缺失，仅槽 1 可用 · 菜单提供正确的恢复入口","detail":{"expected":{"slot":1,"tick":180,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"missing-pointer","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:missing-pointer:input","ok":true,"step":0,"message":"主键缺失，仅槽 1 可用 · 读档清空动作、等待、键鼠与摇杆状态","detail":{"expected":{"slot":1,"tick":180,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"missing-pointer","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:42","loaded":true,"saved":null,"slot":1,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:latest:legacy","ok":true,"step":0,"message":"最新槽损坏 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"latest","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:latest:notice","ok":true,"step":0,"message":"最新槽损坏 · 界面提示与异常类型一致","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"latest","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:latest:preserve","ok":true,"step":0,"message":"最新槽损坏 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"latest","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:latest:record","ok":true,"step":0,"message":"最新槽损坏 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"latest","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:latest:load","ok":true,"step":0,"message":"最新槽损坏 · 菜单提供正确的恢复入口","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"latest","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:latest:input","ok":true,"step":0,"message":"最新槽损坏 · 读档清空动作、等待、键鼠与摇杆状态","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"latest","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:broken:legacy","ok":true,"step":0,"message":"双槽损坏 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"broken","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:broken:notice","ok":true,"step":0,"message":"双槽损坏 · 界面提示与异常类型一致","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"broken","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:broken:preserve","ok":true,"step":0,"message":"双槽损坏 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"broken","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:broken:block","ok":true,"step":0,"message":"双槽损坏 · 无继续入口且拒绝覆盖坏档","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"broken","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:version:legacy","ok":true,"step":0,"message":"最新槽版本不符 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"version","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:version:notice","ok":true,"step":0,"message":"最新槽版本不符 · 界面提示与异常类型一致","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"version","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:version:preserve","ok":true,"step":0,"message":"最新槽版本不符 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"version","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:version:record","ok":true,"step":0,"message":"最新槽版本不符 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"version","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:version:load","ok":true,"step":0,"message":"最新槽版本不符 · 菜单提供正确的恢复入口","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"version","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:version:input","ok":true,"step":0,"message":"最新槽版本不符 · 读档清空动作、等待、键鼠与摇杆状态","detail":{"expected":{"slot":0,"tick":90,"notice":"最近记录异常，已找到另一份有效记录"},"observed":{"id":"version","step":0,"tip":"最近记录异常，已找到另一份有效记录","label":"继续 · 15:41","loaded":true,"saved":null,"slot":0,"tick":90,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:incompatible:legacy","ok":true,"step":0,"message":"双槽版本不符 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"incompatible","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:incompatible:notice","ok":true,"step":0,"message":"双槽版本不符 · 界面提示与异常类型一致","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"incompatible","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:incompatible:preserve","ok":true,"step":0,"message":"双槽版本不符 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"incompatible","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:incompatible:block","ok":true,"step":0,"message":"双槽版本不符 · 无继续入口且拒绝覆盖坏档","detail":{"expected":{"slot":null,"tick":null,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"incompatible","step":0,"tip":"记录损坏或版本不兼容，未清除原件","label":"","loaded":false,"saved":false,"slot":null,"tick":null,"exact":false,"sameRun":null,"inputReset":null,"preserved":true,"changed":[]}}},{"id":"save:new-run:legacy","ok":true,"step":90,"message":"另开一局 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":0,"tick":90},"observed":{"id":"new-run","step":90,"saved":true,"slot":0,"tick":90,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:new-run:record","ok":true,"step":90,"message":"另开一局 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":0,"tick":90},"observed":{"id":"new-run","step":90,"saved":true,"slot":0,"tick":90,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:new-run:write","ok":true,"step":90,"message":"另开一局 · 安全点应当能保存","detail":{"expected":{"slot":0,"tick":90},"observed":{"id":"new-run","step":90,"saved":true,"slot":0,"tick":90,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:origin:legacy","ok":true,"step":90,"message":"本局槽损坏，备用属前局 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":null,"tick":0,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"origin","step":90,"tip":"记录损坏或版本不兼容，未清除原件","label":"本局 · 回到起点","loaded":true,"saved":null,"slot":null,"tick":0,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:origin:notice","ok":true,"step":90,"message":"本局槽损坏，备用属前局 · 界面提示与异常类型一致","detail":{"expected":{"slot":null,"tick":0,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"origin","step":90,"tip":"记录损坏或版本不兼容，未清除原件","label":"本局 · 回到起点","loaded":true,"saved":null,"slot":null,"tick":0,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:origin:preserve","ok":true,"step":90,"message":"本局槽损坏，备用属前局 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":null,"tick":0,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"origin","step":90,"tip":"记录损坏或版本不兼容，未清除原件","label":"本局 · 回到起点","loaded":true,"saved":null,"slot":null,"tick":0,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:origin:record","ok":true,"step":90,"message":"本局槽损坏，备用属前局 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":null,"tick":0,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"origin","step":90,"tip":"记录损坏或版本不兼容，未清除原件","label":"本局 · 回到起点","loaded":true,"saved":null,"slot":null,"tick":0,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:origin:load","ok":true,"step":90,"message":"本局槽损坏，备用属前局 · 菜单提供正确的恢复入口","detail":{"expected":{"slot":null,"tick":0,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"origin","step":90,"tip":"记录损坏或版本不兼容，未清除原件","label":"本局 · 回到起点","loaded":true,"saved":null,"slot":null,"tick":0,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:origin:input","ok":true,"step":90,"message":"本局槽损坏，备用属前局 · 读档清空动作、等待、键鼠与摇杆状态","detail":{"expected":{"slot":null,"tick":0,"notice":"记录损坏或版本不兼容，未清除原件"},"observed":{"id":"origin","step":90,"tip":"记录损坏或版本不兼容，未清除原件","label":"本局 · 回到起点","loaded":true,"saved":null,"slot":null,"tick":0,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:rotate:legacy","ok":true,"step":180,"message":"新局覆盖双槽 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":1,"tick":180},"observed":{"id":"rotate","step":180,"saved":true,"slot":1,"tick":180,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:rotate:record","ok":true,"step":180,"message":"新局覆盖双槽 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":1,"tick":180},"observed":{"id":"rotate","step":180,"saved":true,"slot":1,"tick":180,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:rotate:write","ok":true,"step":180,"message":"新局覆盖双槽 · 安全点应当能保存","detail":{"expected":{"slot":1,"tick":180},"observed":{"id":"rotate","step":180,"saved":true,"slot":1,"tick":180,"sameRun":true,"exact":true,"changed":[]}}},{"id":"save:history:legacy","ok":true,"step":180,"message":"主动回顾前局 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":null,"tick":180,"notice":""},"observed":{"id":"history","step":180,"tip":"","label":"历史存档 · 15:42","loaded":true,"saved":null,"slot":null,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:history:notice","ok":true,"step":180,"message":"主动回顾前局 · 界面提示与异常类型一致","detail":{"expected":{"slot":null,"tick":180,"notice":""},"observed":{"id":"history","step":180,"tip":"","label":"历史存档 · 15:42","loaded":true,"saved":null,"slot":null,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:history:preserve","ok":true,"step":180,"message":"主动回顾前局 · 读档与失败恢复保留原槽","detail":{"expected":{"slot":null,"tick":180,"notice":""},"observed":{"id":"history","step":180,"tip":"","label":"历史存档 · 15:42","loaded":true,"saved":null,"slot":null,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:history:record","ok":true,"step":180,"message":"主动回顾前局 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":null,"tick":180,"notice":""},"observed":{"id":"history","step":180,"tip":"","label":"历史存档 · 15:42","loaded":true,"saved":null,"slot":null,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:history:load","ok":true,"step":180,"message":"主动回顾前局 · 菜单提供正确的恢复入口","detail":{"expected":{"slot":null,"tick":180,"notice":""},"observed":{"id":"history","step":180,"tip":"","label":"历史存档 · 15:42","loaded":true,"saved":null,"slot":null,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:history:input","ok":true,"step":180,"message":"主动回顾前局 · 读档清空动作、等待、键鼠与摇杆状态","detail":{"expected":{"slot":null,"tick":180,"notice":""},"observed":{"id":"history","step":180,"tip":"","label":"历史存档 · 15:42","loaded":true,"saved":null,"slot":null,"tick":180,"exact":true,"sameRun":true,"inputReset":true,"preserved":true,"changed":[]}}},{"id":"save:write-denied:legacy","ok":true,"step":270,"message":"写入载荷被拒 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":false,"exact":true,"changed":[]}}},{"id":"save:write-denied:notice","ok":true,"step":270,"message":"写入载荷被拒 · 界面提示与异常类型一致","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":false,"exact":true,"changed":[]}}},{"id":"save:write-denied:preserve","ok":true,"step":270,"message":"写入载荷被拒 · 拒写保留原主键及已提交记录","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":false,"exact":true,"changed":[]}}},{"id":"save:write-denied:record","ok":true,"step":270,"message":"写入载荷被拒 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":false,"exact":true,"changed":[]}}},{"id":"save:pointer-denied:legacy","ok":true,"step":270,"message":"提交主键被拒 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"pointer-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":true,"exact":true,"changed":[]}}},{"id":"save:pointer-denied:notice","ok":true,"step":270,"message":"提交主键被拒 · 界面提示与异常类型一致","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"pointer-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":true,"exact":true,"changed":[]}}},{"id":"save:pointer-denied:preserve","ok":true,"step":270,"message":"提交主键被拒 · 拒写保留原主键及已提交记录","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"pointer-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":true,"exact":true,"changed":[]}}},{"id":"save:pointer-denied:record","ok":true,"step":270,"message":"提交主键被拒 · 目标槽、局身份与完整状态正确","detail":{"expected":{"slot":1,"tick":180,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"pointer-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":1,"tick":180,"label":"继续 · 15:42","sameRun":true,"preserved":true,"alternateChanged":true,"exact":true,"changed":[]}}},{"id":"save:first-write-denied:legacy","ok":true,"step":270,"message":"首次写入载荷被拒 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":null,"tick":null,"label":"","sameRun":null,"preserved":true,"alternateChanged":false,"exact":false,"changed":[]}}},{"id":"save:first-write-denied:notice","ok":true,"step":270,"message":"首次写入载荷被拒 · 界面提示与异常类型一致","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":null,"tick":null,"label":"","sameRun":null,"preserved":true,"alternateChanged":false,"exact":false,"changed":[]}}},{"id":"save:first-write-denied:preserve","ok":true,"step":270,"message":"首次写入载荷被拒 · 拒写保留原主键及已提交记录","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":null,"tick":null,"label":"","sameRun":null,"preserved":true,"alternateChanged":false,"exact":false,"changed":[]}}},{"id":"save:first-write-denied:commit","ok":true,"step":270,"message":"首次写入载荷被拒 · 失败的首次提交不应作为可继续的存档","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-write-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"","denied":1,"slot":null,"tick":null,"label":"","sameRun":null,"preserved":true,"alternateChanged":false,"exact":false,"changed":[]}}},{"id":"save:first-denied:legacy","ok":true,"step":270,"message":"首次提交主键被拒 · 旧版、片段、练习及其他章节的存档原值不变","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"最近记录异常，已找到另一份有效记录","denied":1,"slot":0,"tick":270,"label":"继续 · 15:43","sameRun":true,"preserved":true,"alternateChanged":true,"exact":false,"changed":[]}}},{"id":"save:first-denied:notice","ok":true,"step":270,"message":"首次提交主键被拒 · 界面提示与异常类型一致","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"最近记录异常，已找到另一份有效记录","denied":1,"slot":0,"tick":270,"label":"继续 · 15:43","sameRun":true,"preserved":true,"alternateChanged":true,"exact":false,"changed":[]}}},{"id":"save:first-denied:preserve","ok":true,"step":270,"message":"首次提交主键被拒 · 拒写保留原主键及已提交记录","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"最近记录异常，已找到另一份有效记录","denied":1,"slot":0,"tick":270,"label":"继续 · 15:43","sameRun":true,"preserved":true,"alternateChanged":true,"exact":false,"changed":[]}}},{"id":"save:first-denied:commit","ok":false,"step":270,"message":"首次提交主键被拒 · 失败的首次提交不应作为可继续的存档","detail":{"expected":{"slot":null,"tick":null,"notice":"记录失败，存储空间不足或写入被拒绝"},"observed":{"id":"first-denied","step":270,"tip":"记录失败，存储空间不足或写入被拒绝","reopenTip":"最近记录异常，已找到另一份有效记录","denied":1,"slot":0,"tick":270,"label":"继续 · 15:43","sameRun":true,"preserved":true,"alternateChanged":true,"exact":false,"changed":[]}}}],"errors":[],"evidence":"raw/saves.json","command":"node GameChecker/cli.cjs run animwar-m4","sha256":"ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf","checkerSha256":"bbddf71fbd9b738e391b8b1a2103ae23056b1e636661afc1450e3526c1c855b1","durationMs":1612,"invocation":"QA · saves"}],"recordings":[],"limitations":["种子 38293，固定 30 Hz。桥下、井台观察、补给和重伤使用受控初态。等待提示与存档时间戳允许不同。","运输前段只核对总量和携带者，车队交接段使用原生袋号。见闻抽查井台与引擎声，未遍历所有角色记忆和任务分支。","主键拒写为隔离浏览器的同步故障。未模拟进程崩溃、并发标签页、真实设备断电和完整战役。未修改发行版。","固定步进的图像采样不能用于测定实机帧率。"],"caption":"同局逐步对照与故障恢复。旧版异常、6 个校准反例和独立补救实验均与当前断言分开统计。","status":"fail","stats":{"current":{"passed":354,"total":355},"history":{"detected":2,"total":2},"invalid":0},"breakdown":{"suite":{"currentPassed":354,"currentTotal":355,"historicalTriggers":2,"historicalExpected":2},"capture":{"currentPassed":0,"currentTotal":0,"historicalTriggers":0,"historicalExpected":0}},"finishedAt":"2026-12-28T15:07:56.980Z"}</script>
+
+<script type="application/json" id="audit-data">{"browser":"159.0.8154.113","tabs":[{"label":"存档恢复","tables":[{"title":"存档恢复表","note":"隔离实验只改变空白档的首次写入顺序。原版在拒写后仍展示第 270 步的孤立记录，实验版移除了该入口。其他 15 个场景的逐项观测一致。实验结果未计入原版。","columns":["场景","预期恢复","实际入口","读取步","目标局","输入复位","旧键完好","实际提示","结论"],"rows":[{"cells":["首次提交主键被拒","无继续入口","继续 · 15:43",270,"是","—","是","记录失败，存储空间不足或写入被拒绝","异常"],"ok":false},{"cells":["首次保存","槽 0 · 第 90 步","槽 0 · 第 90 步",90,"是","—","是","","通过"],"ok":true},{"cells":["轮换保存","槽 1 · 第 180 步","槽 1 · 第 180 步",180,"是","—","是","","通过"],"ok":true},{"cells":["合法续档","槽 1 · 第 180 步","继续 · 15:42",180,"是","是","是","","通过"],"ok":true},{"cells":["主键缺失，仅槽 1 可用","槽 1 · 第 180 步","继续 · 15:42",180,"是","是","是","最近记录异常，已找到另一份有效记录","通过"],"ok":true},{"cells":["最新槽损坏","槽 0 · 第 90 步","继续 · 15:41",90,"是","是","是","最近记录异常，已找到另一份有效记录","通过"],"ok":true},{"cells":["双槽损坏","无继续入口","无继续入口",null,"—","—","是","记录损坏或版本不兼容，未清除原件","通过"],"ok":true},{"cells":["最新槽版本不符","槽 0 · 第 90 步","继续 · 15:41",90,"是","是","是","最近记录异常，已找到另一份有效记录","通过"],"ok":true},{"cells":["双槽版本不符","无继续入口","无继续入口",null,"—","—","是","记录损坏或版本不兼容，未清除原件","通过"],"ok":true},{"cells":["另开一局","槽 0 · 第 90 步","槽 0 · 第 90 步",90,"是","—","是","","通过"],"ok":true},{"cells":["本局槽损坏，备用属前局","本局起点","本局 · 回到起点",0,"是","是","是","记录损坏或版本不兼容，未清除原件","通过"],"ok":true},{"cells":["新局覆盖双槽","槽 1 · 第 180 步","槽 1 · 第 180 步",180,"是","—","是","","通过"],"ok":true},{"cells":["主动回顾前局","前局第 180 步","历史存档 · 15:42",180,"是","是","是","","通过"],"ok":true},{"cells":["写入载荷被拒","槽 1 · 第 180 步","继续 · 15:42",180,"是","—","是","记录失败，存储空间不足或写入被拒绝","通过"],"ok":true},{"cells":["提交主键被拒","槽 1 · 第 180 步","继续 · 15:42",180,"是","—","是","记录失败，存储空间不足或写入被拒绝","通过"],"ok":true},{"cells":["首次写入载荷被拒","无继续入口","无继续入口",null,"—","—","是","记录失败，存储空间不足或写入被拒绝","通过"],"ok":true}]},{"title":"首次拒写前后","note":"只在新建的空白存储中注入。原版和实验都由暂停菜单触发写入。","columns":["环境","提交步","是否拒写","打开菜单","重新进入时的提示","通过项"],"rows":[{"cells":["原版",270,"是","继续 · 15:43","最近记录异常，已找到另一份有效记录","71 / 72"],"ok":false},{"cells":["隔离实验",270,"是","无继续入口","","72 / 72"],"ok":true}]}]},{"label":"世界事件","tables":[{"title":"事件差异表","note":"步号均为模拟步。逐步对照同一位置的原速轨迹。预警可打断近处等待，远处保持等待。允许等待标记、读档提示和保存时间不同。","columns":["位置","推进","等待步数","唤醒","预警","受击","净空","落板","落板次数","恢复次数","首个分歧"],"rows":[{"cells":["桥上","原速",0,null,18720,18900,19193,19194,1,0,"无"],"ok":true,"group":"桥上"},{"cells":["桥上","整段等待",60,18720,18720,18900,19193,19194,1,0,"无"],"ok":true,"group":"桥上"},{"cells":["桥上","分段等待",45,18720,18720,18900,19193,19194,1,0,"无"],"ok":true,"group":"桥上"},{"cells":["桥上","存读档",0,null,18720,18900,19193,19194,1,10,"无"],"ok":true,"group":"桥上"},{"cells":["桥下","原速",0,null,18720,18900,19095,19096,1,0,"无"],"ok":true,"group":"桥下"},{"cells":["桥下","整段等待",60,18720,18720,18900,19095,19096,1,0,"无"],"ok":true,"group":"桥下"},{"cells":["桥下","分段等待",45,18720,18720,18900,19095,19096,1,0,"无"],"ok":true,"group":"桥下"},{"cells":["桥下","存读档",0,null,18720,18900,19095,19096,1,10,"无"],"ok":true,"group":"桥下"},{"cells":["岸边","原速",0,null,18720,18900,null,18900,1,0,"无"],"ok":true,"group":"岸边"},{"cells":["岸边","整段等待",60,18720,18720,18900,null,18900,1,0,"无"],"ok":true,"group":"岸边"},{"cells":["岸边","分段等待",45,18720,18720,18900,null,18900,1,0,"无"],"ok":true,"group":"岸边"},{"cells":["岸边","存读档",0,null,18720,18900,null,18900,1,6,"无"],"ok":true,"group":"岸边"},{"cells":["远处","原速",0,null,18720,18900,null,18900,1,0,"无"],"ok":true,"group":"远处"},{"cells":["远处","整段等待",740,null,18720,18900,null,18900,1,0,"无"],"ok":true,"group":"远处"},{"cells":["远处","分段等待",725,null,18720,18900,null,18900,1,0,"无"],"ok":true,"group":"远处"},{"cells":["远处","存读档",0,null,18720,18900,null,18900,1,6,"无"],"ok":true,"group":"远处"}]},{"title":"相邻模拟步","note":"按场景筛选。净空后的下一步允许落板，未占位时受击当步落板。数值显示保留两位小数。","columns":["位置","推进","步号","桥面实体","占位","通行层","湿冷","寒冷","精力","生命","弹药","水","纱布","警报"],"rows":[{"cells":["桥上","原速",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",18719,"是","是","timber","否",0.22,99.48,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",18720,"是","是","timber","否",0.22,99.52,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",18721,"是","是","timber","否",0.22,99.56,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",18899,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",18900,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",18901,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",19192,"是","是","timber","否",0.22,96.93,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",19193,"是","否","timber","否",0.22,96.92,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",19194,"否","否","","否",0.22,96.96,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",19195,"否","否","","否",0.22,97,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","原速",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 原速"},{"cells":["桥上","整段等待",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",18719,"是","是","timber","否",0.22,99.48,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",18720,"是","是","timber","否",0.22,99.52,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",18721,"是","是","timber","否",0.22,99.56,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",18899,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",18900,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",18901,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",19192,"是","是","timber","否",0.22,96.93,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",19193,"是","否","timber","否",0.22,96.92,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",19194,"否","否","","否",0.22,96.96,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",19195,"否","否","","否",0.22,97,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","整段等待",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 整段等待"},{"cells":["桥上","分段等待",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",18719,"是","是","timber","否",0.22,99.48,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",18720,"是","是","timber","否",0.22,99.52,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",18721,"是","是","timber","否",0.22,99.56,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",18899,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",18900,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",18901,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",19192,"是","是","timber","否",0.22,96.93,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",19193,"是","否","timber","否",0.22,96.92,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",19194,"否","否","","否",0.22,96.96,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",19195,"否","否","","否",0.22,97,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","分段等待",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 分段等待"},{"cells":["桥上","存读档",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",18719,"是","是","timber","否",0.22,99.48,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",18720,"是","是","timber","否",0.22,99.52,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",18721,"是","是","timber","否",0.22,99.56,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",18899,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",18900,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",18901,"是","是","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",19192,"是","是","timber","否",0.22,96.93,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",19193,"是","否","timber","否",0.22,96.92,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",19194,"否","否","","否",0.22,96.96,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",19195,"否","否","","否",0.22,97,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥上","存读档",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"桥上 · 存读档"},{"cells":["桥下","原速",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",18719,"是","是","timber","是",0.82,92.9,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",18720,"是","是","timber","是",0.82,92.83,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",18721,"是","是","timber","是",0.82,92.76,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",18899,"是","是","timber","是",0.9,79.9,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",18900,"是","是","timber","是",0.9,79.83,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",18901,"是","是","timber","是",0.9,79.76,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",19094,"是","是","timber","是",0.99,55.82,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",19095,"是","否","timber","是",0.99,55.7,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",19096,"否","否","","是",0.99,55.6,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",19097,"否","否","","是",0.99,55.51,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","原速",19400,"否","否","","是",1,32.77,52,4,1,1,"否"],"group":"桥下 · 原速"},{"cells":["桥下","整段等待",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",18719,"是","是","timber","是",0.82,92.9,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",18720,"是","是","timber","是",0.82,92.83,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",18721,"是","是","timber","是",0.82,92.76,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",18899,"是","是","timber","是",0.9,79.9,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",18900,"是","是","timber","是",0.9,79.83,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",18901,"是","是","timber","是",0.9,79.76,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",19094,"是","是","timber","是",0.99,55.82,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",19095,"是","否","timber","是",0.99,55.7,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",19096,"否","否","","是",0.99,55.6,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",19097,"否","否","","是",0.99,55.51,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","整段等待",19400,"否","否","","是",1,32.77,52,4,1,1,"否"],"group":"桥下 · 整段等待"},{"cells":["桥下","分段等待",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",18719,"是","是","timber","是",0.82,92.9,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",18720,"是","是","timber","是",0.82,92.83,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",18721,"是","是","timber","是",0.82,92.76,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",18899,"是","是","timber","是",0.9,79.9,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",18900,"是","是","timber","是",0.9,79.83,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",18901,"是","是","timber","是",0.9,79.76,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",19094,"是","是","timber","是",0.99,55.82,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",19095,"是","否","timber","是",0.99,55.7,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",19096,"否","否","","是",0.99,55.6,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",19097,"否","否","","是",0.99,55.51,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","分段等待",19400,"否","否","","是",1,32.77,52,4,1,1,"否"],"group":"桥下 · 分段等待"},{"cells":["桥下","存读档",18660,"是","是","timber","否",0.22,97.08,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",18719,"是","是","timber","是",0.82,92.9,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",18720,"是","是","timber","是",0.82,92.83,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",18721,"是","是","timber","是",0.82,92.76,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",18899,"是","是","timber","是",0.9,79.9,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",18900,"是","是","timber","是",0.9,79.83,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",18901,"是","是","timber","是",0.9,79.76,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",19094,"是","是","timber","是",0.99,55.82,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",19095,"是","否","timber","是",0.99,55.7,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",19096,"否","否","","是",0.99,55.6,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",19097,"否","否","","是",0.99,55.51,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["桥下","存读档",19400,"否","否","","是",1,32.77,52,4,1,1,"否"],"group":"桥下 · 存读档"},{"cells":["岸边","原速",18660,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","原速",18719,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","原速",18720,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","原速",18721,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","原速",18899,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","原速",18900,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","原速",18901,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","原速",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 原速"},{"cells":["岸边","整段等待",18660,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","整段等待",18719,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","整段等待",18720,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","整段等待",18721,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","整段等待",18899,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","整段等待",18900,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","整段等待",18901,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","整段等待",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 整段等待"},{"cells":["岸边","分段等待",18660,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","分段等待",18719,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","分段等待",18720,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","分段等待",18721,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","分段等待",18899,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","分段等待",18900,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","分段等待",18901,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","分段等待",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 分段等待"},{"cells":["岸边","存读档",18660,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["岸边","存读档",18719,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["岸边","存读档",18720,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["岸边","存读档",18721,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["岸边","存读档",18899,"是","否","timber","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["岸边","存读档",18900,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["岸边","存读档",18901,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["岸边","存读档",19400,"否","否","","否",0.22,99.97,52,4,1,1,"否"],"group":"岸边 · 存读档"},{"cells":["远处","原速",18660,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","原速",18719,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","原速",18720,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","原速",18721,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","原速",18899,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","原速",18900,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","原速",18901,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","原速",19400,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 原速"},{"cells":["远处","整段等待",18660,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","整段等待",18719,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","整段等待",18720,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","整段等待",18721,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","整段等待",18899,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","整段等待",18900,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","整段等待",18901,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","整段等待",19400,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 整段等待"},{"cells":["远处","分段等待",18660,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","分段等待",18719,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","分段等待",18720,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","分段等待",18721,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","分段等待",18899,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","分段等待",18900,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","分段等待",18901,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","分段等待",19400,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 分段等待"},{"cells":["远处","存读档",18660,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"},{"cells":["远处","存读档",18719,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"},{"cells":["远处","存读档",18720,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"},{"cells":["远处","存读档",18721,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"},{"cells":["远处","存读档",18899,"是","否","timber","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"},{"cells":["远处","存读档",18900,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"},{"cells":["远处","存读档",18901,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"},{"cells":["远处","存读档",19400,"否","否","","否",1,99.96,52,4,1,1,"否"],"group":"远处 · 存读档"}]}]},{"label":"物资与人员","tables":[{"title":"所有权流转","note":"从车队交接开始采用游戏原生袋号。乘员变动取自实际位置状态，返程、南行和离场与事件名单逐一核对。","columns":["步号","对象","先前归属","当前归属","来源"],"rows":[{"cells":[10800,"driver","场内","蓝布车","乘员状态"],"group":"人员"},{"cells":[10800,"oak","场内","蓝布车","乘员状态"],"group":"人员"},{"cells":[14521,"oak","蓝布车","场内","乘员状态"],"group":"人员"},{"cells":[14583,"粮袋 #12","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[14759,"粮袋 #12","押车人","红栏车","received"],"group":"粮袋"},{"cells":[14901,"粮袋 #11","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[15076,"粮袋 #11","押车人","红栏车","received"],"group":"粮袋"},{"cells":[15218,"粮袋 #10","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[15393,"粮袋 #10","押车人","红栏车","received"],"group":"粮袋"},{"cells":[15535,"粮袋 #9","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[15710,"粮袋 #9","押车人","红栏车","received"],"group":"粮袋"},{"cells":[15853,"粮袋 #8","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[16029,"粮袋 #8","押车人","红栏车","received"],"group":"粮袋"},{"cells":[16172,"粮袋 #7","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[16348,"粮袋 #7","押车人","红栏车","received"],"group":"粮袋"},{"cells":[16491,"粮袋 #6","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[16667,"粮袋 #6","押车人","红栏车","received"],"group":"粮袋"},{"cells":[16810,"粮袋 #5","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[16986,"粮袋 #5","押车人","红栏车","received"],"group":"粮袋"},{"cells":[17129,"粮袋 #4","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[17304,"粮袋 #4","押车人","红栏车","received"],"group":"粮袋"},{"cells":[17446,"粮袋 #3","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[17621,"粮袋 #3","押车人","红栏车","received"],"group":"粮袋"},{"cells":[17763,"粮袋 #2","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[17938,"粮袋 #2","押车人","红栏车","received"],"group":"粮袋"},{"cells":[18080,"粮袋 #1","蓝布车","押车人","take"],"group":"粮袋"},{"cells":[18255,"粮袋 #1","押车人","红栏车","received"],"group":"粮袋"},{"cells":[18642,"relay24","红栏车","离场","乘员状态"],"group":"人员"},{"cells":[19186,"north24","场内","蓝布车","乘员状态"],"group":"人员"},{"cells":[29040,"oak","场内","蓝布车","乘员状态"],"group":"人员"},{"cells":[31577,"oak","蓝布车","场内","乘员状态"],"group":"人员"},{"cells":[32177,"patient","场内","蓝布车","乘员状态"],"group":"人员"},{"cells":[32358,"man","场内","蓝布车","乘员状态"],"group":"人员"},{"cells":[33318,"driver","蓝布车","离场","乘员状态"],"group":"人员"},{"cells":[33318,"man","蓝布车","离场","乘员状态"],"group":"人员"},{"cells":[33318,"patient","蓝布车","离场","乘员状态"],"group":"人员"},{"cells":[33318,"north24","蓝布车","离场","乘员状态"],"group":"人员"}]},{"title":"全程数量","note":"前段物资只有数量和搬运人。已签收计入红栏车，押车人背袋只算一次。下表保留所有变化和终点。","columns":["步号","仓库","散落","搬运者","蓝布车","中转袋号","红栏车","合计"],"rows":[{"cells":[0,17,0,"oak",0,null,0,18],"ok":true},{"cells":[66,16,0,"man、oak",0,null,0,18],"ok":true},{"cells":[81,16,0,"man",1,null,0,18],"ok":true},{"cells":[290,15,0,"oak",2,null,0,18],"ok":true},{"cells":[462,14,0,"man、oak",2,null,0,18],"ok":true},{"cells":[555,14,0,"man",3,null,0,18],"ok":true},{"cells":[682,14,0,"",4,null,0,18],"ok":true},{"cells":[761,13,0,"oak",4,null,0,18],"ok":true},{"cells":[1026,13,0,"",5,null,0,18],"ok":true},{"cells":[1232,12,0,"oak",5,null,0,18],"ok":true},{"cells":[1267,11,0,"man、oak",5,null,0,18],"ok":true},{"cells":[1486,11,0,"oak",6,null,0,18],"ok":true},{"cells":[1496,11,0,"",7,null,0,18],"ok":true},{"cells":[1657,10,0,"man",7,null,0,18],"ok":true},{"cells":[1702,9,0,"man、oak",7,null,0,18],"ok":true},{"cells":[1876,9,0,"oak",8,null,0,18],"ok":true},{"cells":[1967,9,0,"",9,null,0,18],"ok":true},{"cells":[2047,8,0,"man",9,null,0,18],"ok":true},{"cells":[2173,7,0,"man、oak",9,null,0,18],"ok":true},{"cells":[2266,7,0,"oak",10,null,0,18],"ok":true},{"cells":[2437,6,0,"man、oak",10,null,0,18],"ok":true},{"cells":[2438,6,0,"man",11,null,0,18],"ok":true},{"cells":[2656,6,0,"",12,null,0,18],"ok":true},{"cells":[5542,6,0,"",12,null,0,18],"ok":true},{"cells":[6581,6,0,"",12,null,0,18],"ok":true},{"cells":[10800,6,0,"",12,null,0,18],"ok":true},{"cells":[11136,6,0,"",12,null,0,18],"ok":true},{"cells":[11940,6,0,"",12,null,0,18],"ok":true},{"cells":[12427,6,0,"",12,null,0,18],"ok":true},{"cells":[13106,6,0,"",12,null,0,18],"ok":true},{"cells":[13265,6,0,"",12,null,0,18],"ok":true},{"cells":[13999,6,0,"",12,null,0,18],"ok":true},{"cells":[14478,6,0,"",12,null,0,18],"ok":true},{"cells":[14583,6,0,"",11,12,0,18],"ok":true},{"cells":[14759,6,0,"",11,null,1,18],"ok":true},{"cells":[14901,6,0,"",10,11,1,18],"ok":true},{"cells":[15076,6,0,"",10,null,2,18],"ok":true},{"cells":[15218,6,0,"",9,10,2,18],"ok":true},{"cells":[15393,6,0,"",9,null,3,18],"ok":true},{"cells":[15535,6,0,"",8,9,3,18],"ok":true},{"cells":[15710,6,0,"",8,null,4,18],"ok":true},{"cells":[15853,6,0,"",7,8,4,18],"ok":true},{"cells":[16029,6,0,"",7,null,5,18],"ok":true},{"cells":[16172,6,0,"",6,7,5,18],"ok":true},{"cells":[16348,6,0,"",6,null,6,18],"ok":true},{"cells":[16491,6,0,"",5,6,6,18],"ok":true},{"cells":[16667,6,0,"",5,null,7,18],"ok":true},{"cells":[16810,6,0,"",4,5,7,18],"ok":true},{"cells":[16986,6,0,"",4,null,8,18],"ok":true},{"cells":[17129,6,0,"",3,4,8,18],"ok":true},{"cells":[17304,6,0,"",3,null,9,18],"ok":true},{"cells":[17446,6,0,"",2,3,9,18],"ok":true},{"cells":[17621,6,0,"",2,null,10,18],"ok":true},{"cells":[17763,6,0,"",1,2,10,18],"ok":true},{"cells":[17938,6,0,"",1,null,11,18],"ok":true},{"cells":[18080,6,0,"",0,1,11,18],"ok":true},{"cells":[18255,6,0,"",0,null,12,18],"ok":true},{"cells":[18642,6,0,"",0,null,12,18],"ok":true},{"cells":[18900,6,0,"",0,null,12,18],"ok":true},{"cells":[19186,6,0,"",0,null,12,18],"ok":true},{"cells":[29040,6,0,"",0,null,12,18],"ok":true},{"cells":[29945,6,0,"",0,null,12,18],"ok":true},{"cells":[30388,6,0,"",0,null,12,18],"ok":true},{"cells":[31534,6,0,"",0,null,12,18],"ok":true},{"cells":[31738,6,0,"",0,null,12,18],"ok":true},{"cells":[32177,6,0,"",0,null,12,18],"ok":true},{"cells":[32370,6,0,"",0,null,12,18],"ok":true},{"cells":[33318,6,0,"",0,null,12,18],"ok":true},{"cells":[36000,6,0,"",0,null,12,18],"ok":true}]}]},{"label":"资源收支","tables":[{"title":"补给与消耗","note":"按动作和模拟步列出背包实数。包扎完成才消耗，按压或中断不扣药。未止血导致死亡属于合法结果。","columns":["场景","步号","动作","纱布","水","弹药","净纱","生命","精力","出血","已包扎","界面"],"rows":[{"cells":["净纱",0,"初始",1,1,4,"否",52,68,"否","否","游戏中"],"group":"净纱"},{"cells":["净纱",46,"取净纱",2,1,4,"是",52,69.68,"否","否","游戏中"],"group":"净纱"},{"cells":["净纱",46,"重复取用",2,1,4,"是",52,69.68,"否","否","游戏中"],"group":"净纱"},{"cells":["净纱",58,"开始包扎",2,1,4,"是",52,70.12,"否","否","游戏中"],"group":"净纱"},{"cells":["净纱",59,"移动打断",2,1,4,"是",52,70.1,"否","否","游戏中"],"group":"净纱"},{"cells":["净纱",162,"完成前一刻",2,1,4,"是",52,73.88,"否","否","游戏中"],"group":"净纱"},{"cells":["净纱",163,"包扎完成",1,1,4,"否",70,73.92,"否","是","游戏中"],"group":"净纱"},{"cells":["净纱",164,"再次包扎",1,1,4,"否",70,73.96,"否","是","游戏中"],"group":"净纱"},{"cells":["水壶",0,"初始",1,1,4,"否",52,68,"否","否","游戏中"],"group":"水壶"},{"cells":["水壶",46,"取水",1,2,4,"否",52,69.68,"否","否","游戏中"],"group":"水壶"},{"cells":["水壶",46,"喝水",1,1,4,"否",52,97.68,"否","否","游戏中"],"group":"水壶"},{"cells":["水壶",46,"恢复",1,1,4,"否",52,97.68,"否","否","游戏中"],"group":"水壶"},{"cells":["水壶",92,"重复取用",1,1,4,"否",52,99.36,"否","否","游戏中"],"group":"水壶"},{"cells":["水壶",92,"最后一份",1,0,4,"否",52,100,"否","否","游戏中"],"group":"水壶"},{"cells":["水壶",92,"空壶",1,0,4,"否",52,100,"否","否","游戏中"],"group":"水壶"},{"cells":["止血",0,"受伤",1,1,4,"否",48,68,"是","否","游戏中"],"group":"止血"},{"cells":["止血",125,"按压止血",1,1,4,"否",48,72.48,"否","否","游戏中"],"group":"止血"},{"cells":["止血",229,"普通包扎",0,1,4,"否",61,76.09,"否","是","游戏中"],"group":"止血"},{"cells":["止血",229,"恢复",0,1,4,"否",61,76.09,"否","是","游戏中"],"group":"止血"},{"cells":["重伤",0,"重伤",1,1,4,"否",1,68,"是","否","游戏中"],"group":"重伤"},{"cells":["重伤",57,"未止血",1,1,4,"否",0,70.06,"是","否","dead"],"group":"重伤"},{"cells":["重伤",57,"终局冻结",1,1,4,"否",0,70.06,"是","否","dead"],"group":"重伤"}]}]},{"label":"剧情见闻","tables":[{"title":"同一输入起点的六条路线","note":"与已锁定的 TPS 原始事件、阶段、背包及终态逐字段比较。抵达步与记录结束步分开列出。","columns":["路线","结束步","抵达步","河岸","湿身","寒冷","精力","生命","水","纱布","差异字段"],"rows":[{"cells":["early",20826,2730,"north","否",0.22,87.42,52,1,1,"无"],"ok":true},{"cells":["replan",30231,30231,"north","是",0.85,42.83,16.5,1,0,"无"],"ok":true},{"cells":["ford",29348,29348,"north","是",0.87,46.97,39.9,1,0,"无"],"ok":true},{"cells":["wetEast",31458,31458,"north","否",0.43,67.24,39.9,1,0,"无"],"ok":true},{"cells":["wetFord",29347,29347,"north","是",0.87,43.97,39.9,1,0,"无"],"ok":true},{"cells":["east",31455,31455,"north","否",0.22,88.48,39.9,1,0,"无"],"ok":true}]},{"title":"玩家获得的见闻","note":"同一井台场景分别正视、背向和远观。远处世界仍在运行，听到引擎只提供听觉线索。","columns":["场景","步号","来源","距离","可见","记入的内容"],"rows":[{"cells":["正视",14586,"井台粮车",26.93,"是","井旁停着一辆缠蓝布的车。"]},{"cells":["背向",14586,"井台粮车",26.93,"否","无"]},{"cells":["远处",14586,"井台粮车",126.27,"否","无"]},{"cells":["原地等待",32760,"引擎声",25.46,null,"隔着河风，听到了引擎声。"]}]}]},{"label":"运输对照","tables":[{"title":"三种运输条件 × 四种推进方式","note":"以相同条件下原速轨迹为基准。无司机时车辆应留在原地。","columns":["条件","推进","结束步","对照点","等待步数","保存次数","交付袋数","终态","差异点","首次分歧"],"rows":[{"cells":["正常发车","原速",36000,96,0,0,12,"gone",0,"无"],"ok":true,"group":"正常发车"},{"cells":["正常发车","整段等待",36000,96,35983,0,12,"gone",0,"无"],"ok":true,"group":"正常发车"},{"cells":["正常发车","分段等待",36000,96,31030,0,12,"gone",0,"无"],"ok":true,"group":"正常发车"},{"cells":["正常发车","存读档",36000,96,0,8,12,"gone",0,"无"],"ok":true,"group":"正常发车"},{"cells":["延迟发车","原速",36000,97,0,0,12,"gone",0,"无"],"ok":true,"group":"延迟发车"},{"cells":["延迟发车","整段等待",36000,97,35983,0,12,"gone",0,"无"],"ok":true,"group":"延迟发车"},{"cells":["延迟发车","分段等待",36000,97,31030,0,12,"gone",0,"无"],"ok":true,"group":"延迟发车"},{"cells":["延迟发车","存读档",36000,97,0,8,12,"gone",0,"无"],"ok":true,"group":"延迟发车"},{"cells":["无司机","原速",36000,80,0,0,0,"parked",0,"无"],"ok":true,"group":"无司机"},{"cells":["无司机","整段等待",36000,80,36000,0,0,"parked",0,"无"],"ok":true,"group":"无司机"},{"cells":["无司机","分段等待",36000,80,30998,0,0,"parked",0,"无"],"ok":true,"group":"无司机"},{"cells":["无司机","存读档",36000,80,0,2,0,"parked",0,"无"],"ok":true,"group":"无司机"}]}]},{"label":"反例校准","tables":[{"title":"独立注入","note":"在隔离轨迹或临时存储里制造故障。只有命中规定规则才认可该次检测。此表不计入当前通过项，也不计入历史异常。","columns":["注入项","模拟步","预期规则","命中规则"],"rows":[{"cells":["恢复后重复落板",19195,"world-deck-resume-once","world-deck-resume-once"],"ok":true},{"cells":["原车复制粮袋",14759,"count","count"],"ok":true},{"cells":["伤员重复占位",33318,"manifest","manifest"],"ok":true},{"cells":["背向获得目击记忆",14586,"unwitnessed","unwitnessed"],"ok":true},{"cells":["包扎重复扣药",163,"balance/roll","balance/roll"],"ok":true},{"cells":["旧键被污染",180,"save:resume:legacy","save:resume:legacy"],"ok":true}]}]}],"problems":[{"suite":"读写失败与跨局恢复","id":"save:first-denied:commit","step":270,"message":"首次提交主键被拒 · 失败的首次提交不应作为可继续的存档"}]}</script>
+<script>(() => {
+  'use strict';
+  const $ = selector => document.querySelector(selector);
+  const report = JSON.parse($('#report').textContent);
+  $('#report').remove();
+  const { results = [], recordings = [], errors = [], limitations = [] } = report;
+  const historic = r => r.kind === 'history';
+  const checks = r => (r.checks || []).filter(c => c && typeof c === 'object');
+  const failed = r => checks(r).filter(c => !c.ok);
+  const version = r => (historic(r) ? '历史' : '当前') + ' · ' + r.version;
+  const pretty = value => typeof value === 'string' ? value : (JSON.stringify(value, null, 2) ?? '—');
+  function node(tag, text, cls) {
+    const el = document.createElement(tag);
+    if (text != null) el.textContent = text;
+    if (cls) el.className = cls;
+    return el;
+  }
+  function button(label, action, cls) {
+    const b = node('button', label, cls);
+    b.type = 'button';
+    b.onclick = action;
+    return b;
+  }
+  function link(path, label, ext) {
+    // No schemes, encoded paths, traversal, backslashes or HTML payloads.
+    if (!path || !/^(?:[a-z0-9_-]+\/)*[a-z0-9_.-]+$/i.test(path) || !ext.test(path)) {
+      return node('span', path, 'muted');
+    }
+    const a = node('a', label);
+    a.href = './' + path;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    return a;
+  }
+  function copyable(value) {
+    const row = node('div', null, 'copy row');
+    const code = node('code', pretty(value));
+    const copy = button('复制', async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        copy.textContent = '已复制';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(range);
+        copy.textContent = '请手动复制';
+      }
+    });
+    row.append(code, copy);
+    return row;
+  }
+
+  const valid = results.filter(r => !r.errors?.length);
+  const current = valid.filter(r => !historic(r));
+  const past = valid.filter(historic);
+  const split = valid.some(r=>r.source==='capture') && valid.some(r=>r.source!=='capture');
+  const main = rows => split ? rows.filter(r=>r.source!=='capture') : rows;
+  const recorded = rows => rows.filter(r=>r.source==='capture');
+  const errorCount = errors.length + results.reduce((n,r) => n + (r.errors?.length || 0), 0);
+  const verdict = errorCount || report.status === 'error' ? ['执行异常', 'bad']
+    : report.status === 'fail' || current.some(r => failed(r).length) ? ['未通过', 'bad']
+    : !current.flatMap(checks).length || report.status !== 'pass' ? ['未判定', 'muted'] : ['本轮通过', 'good'];
+  const project = report.name || '自检报告';
+  document.title = project + ' · Game Checker';
+  const title = node('div');
+  const name = node('h1', project);
+  name.append(node('span', ...verdict));
+  title.append(name, node('p', report.label, 'muted'));
+  const overview = $('#overview');
+  const summary = node('div', null, 'row totals');
+  for (const [caption, count, total] of [
+    [split?'专项通过':'当前通过', main(current).flatMap(checks).length - main(current).flatMap(failed).length, main(current).flatMap(checks).length],
+    ['历史异常命中', main(past).flatMap(failed).length, results.filter(historic).filter(r=>!split || r.source!=='capture').reduce((n,r)=>n+(r.expected?.count||0),0)],
+    ['执行错误', errorCount]
+  ]) {
+    const metric = node('div');
+    metric.append(node('span', caption), node('strong', total === 0 ? '—' : count));
+    if (total) metric.append(node('span', ' / ' + total));
+    summary.append(metric);
+  }
+  overview.append(title, summary);
+  if (split) {
+    const n = recorded(current).flatMap(checks).length;
+    const recap = '录像检查通过 ' + (n-recorded(current).flatMap(failed).length) + ' / ' + n +
+      ' 项，重现历史异常 ' + recorded(past).flatMap(failed).length + ' 项。';
+    report.caption = recap + (report.caption || '');
+  }
+  if (report.caption) overview.append(node('p', report.caption, 'muted caption'));
+  if (errorCount) {
+    const box = node('div', null, 'alert bad');
+    box.append(node('strong', '执行错误影响结果可信度'));
+    errors.forEach(msg => box.append(node('pre', pretty(msg))));
+    results.forEach(r => r.errors?.forEach(msg => box.append(node('pre', version(r) + ' · ' + r.title + '　' + pretty(msg)))));
+    overview.after(box);
+  }
+
+  const groups = new Map();
+  for (const record of recordings) {
+    if (!groups.has(record.group)) groups.set(record.group, []);
+    groups.get(record.group).push(Array.isArray(record.frames) ? record : {...record, frames:[]});
+  }
+  const tabs = $('#groups'), screens = $('#screens'), controls = $('#transport');
+  const zoom = $('#zoom'), zoomImage = $('#zoom img');
+  let tracks, player, index = 0, count, timer, images, enlarged;
+  const issue = f => f?.issues?.length > 0;
+  const first = r => r.frames.findIndex(issue);
+  const frameLabel = i => '采样 ' + (i + 1) + ' / ' + count;
+  const clock = f => Number.isFinite(f?.t) ? (f.t / 1000).toFixed(3) + ' s' : '—';
+  const slider = node('input');
+  slider.type = 'range';
+  slider.setAttribute('aria-label', '采样位置');
+  slider.min = 0;
+  slider.step = 1;
+  slider.oninput = () => seek(Number(slider.value));
+  const position = node('output');
+  const previous = button('‹', () => seek(index - 1));
+  const next = button('›', () => seek(index + 1));
+  function shortcut(el, text, keys) {
+    el.title = text;
+    el.setAttribute('aria-label', text);
+    el.setAttribute('aria-keyshortcuts', keys);
+  }
+  shortcut(previous, '上一帧 ←', 'ArrowLeft');
+  shortcut(next, '下一帧 →', 'ArrowRight');
+  const restart = button('↺', () => { seek(0); play.click(); });
+  restart.title = '从头播放';
+  restart.setAttribute('aria-label', restart.title);
+  const play = button('播放', () => {
+    if (timer) return stop();
+    if (index === count - 1) draw(0);
+    play.textContent = '暂停';
+    schedule();
+  }, 'primary');
+  shortcut(play, '播放或暂停（空格）', 'Space');
+  const speed = node('select');
+  speed.setAttribute('aria-label', '播放倍速');
+  for (const scale of [.25, .5, 1, 2]) speed.add(new Option(scale + '×', scale, scale === .5, scale === .5));
+  const markers = node('div', null, 'markers');
+  const scrub = node('div', null, 'scrub');
+  scrub.append(slider, markers);
+  function stop() {
+    clearTimeout(timer);
+    timer = null;
+    play.textContent = '播放';
+  }
+  function schedule() {
+    if (index >= count - 1) return stop();
+    const delay = player.frames[index + 1].t - player.frames[index].t;
+    timer = setTimeout(() => {
+      draw(index + 1);
+      schedule();
+    }, Math.max(16, (delay > 0 ? delay : 150) / Number(speed.value)));
+  }
+  function seek(i) {
+    stop();
+    draw(Math.max(0, Math.min(count - 1, i)));
+  }
+  function openImage(i) {
+    stop();
+    enlarged = i;
+    zoom.showModal();
+    draw(index);
+  }
+  $('#zoom button').onclick = () => zoom.close();
+  zoom.onclose = stop;
+  function selectGroup(key) {
+    stop();
+    tracks = groups.get(key);
+    for (const tab of tabs.children) tab.setAttribute('aria-pressed', String(tab.groupKey === key));
+    screens.replaceChildren();
+    controls.replaceChildren();
+    $('#findings').replaceChildren();
+    $('#state').replaceChildren();
+    markers.replaceChildren();
+    $('#notes').replaceChildren(...[...new Set(tracks.map(r => r.notes).filter(Boolean))].map(msg => node('p', msg)));
+    player = tracks.reduce((a,b) => a.frames.length >= b.frames.length ? a : b);
+    count = player.frames.length;
+    $('#inspect').hidden = !count;
+    if (!count) {
+      controls.append(node('p', '这一组没有可用的采样画面。'));
+      return;
+    }
+    images = tracks.map((r,i) => {
+      const figure = node('figure');
+      const caption = node('figcaption', null, 'row');
+      caption.append(node('strong', version(r), historic(r) ? 'old' : 'new'));
+      if (r.sha256) {
+        const hash = node('span', r.sha256.slice(0, 10), 'hash');
+        hash.title = r.sha256;
+        caption.append(hash);
+      }
+      if (r.video) caption.append(link(r.video, '查看视频 ↗', /\.mp4$/i));
+      const view = button('', () => openImage(i), 'image');
+      view.title = '放大画面';
+      const image = node('img');
+      image.alt = version(r) + '，放大画面';
+      const fallback = node('span', '采样图片缺失');
+      image.onerror = () => {
+        image.hidden = true;
+        fallback.hidden = false;
+        view.disabled = true;
+      };
+      view.append(image, fallback);
+      const info = node('div', null, 'frame-info');
+      figure.append(caption, view, info);
+      screens.append(figure);
+      return { image, fallback, view, info };
+    });
+    slider.max = count - 1;
+    slider.disabled = play.disabled = restart.disabled = count <= 1;
+    controls.append(restart, previous, play, next, scrub, position, speed);
+
+    // Show the first flagged sample of each track and mark all on the timeline.
+    for (const r of tracks) {
+      const i = first(r);
+      const tone = historic(r) ? 'warn' : 'bad';
+      if (i >= 0) {
+        const text = historic(r) ? '首个历史异常' : '首个当前异常';
+        $('#findings').append(button(text + ' · ' + clock(r.frames[i]), () => seek(i), tone));
+      }
+      const flagged = r.frames.map((f,j)=>issue(f)?j:-1).filter(j=>j>=0);
+      if (flagged.length > 1) {
+        const menu = node('select');
+        menu.setAttribute('aria-label', version(r)+' · 跳转到异常');
+        menu.add(new Option('查看 '+flagged.length+' 个异常时刻',''));
+        for (const j of flagged) menu.add(new Option('第 '+(j+1)+' 帧 · '+r.frames[j].issues.join('、'),j));
+        menu.onchange=()=>{if (menu.value!=='') seek(Number(menu.value));menu.value='';};
+        $('#findings').append(menu);
+      }
+      r.frames.forEach((f,j) => {
+        if (!issue(f)) return;
+        const tick = node('i', null, tone);
+        tick.style.left = 100 * j / Math.max(1,count - 1) + '%';
+        markers.append(tick);
+      });
+    }
+    $('#findings').append(node('span', '← → 逐帧查看　点击画面放大', 'hint'));
+    const start = tracks.map(first).find(i => i >= 0);
+    seek(start ?? Math.floor(count / 2));
+  }
+  function draw(i) {
+    index = i;
+    slider.value = i;
+    slider.setAttribute('aria-valuetext', frameLabel(i));
+    slider.style.setProperty('--progress', 100 * i / Math.max(1,count - 1) + '%');
+    position.textContent = frameLabel(i);
+    previous.disabled = i === 0;
+    next.disabled = i === count - 1;
+    tracks.forEach((r,j) => {
+      const f = r.frames[i];
+      const { image, fallback, view, info } = images[j];
+      const ok = /^data:image\/(?:jpeg|png|webp);base64,[A-Za-z0-9+/]+=*$/i.test(f?.image);
+      image.hidden = view.disabled = !ok;
+      fallback.hidden = ok;
+      if (ok) image.src = f.image;
+      else image.removeAttribute('src');
+      info.replaceChildren(node('time', clock(f)), node('span', f?.label || '—'));
+      if (issue(f)) info.append(node('strong', f.issues.join(' · '), historic(r) ? 'warn' : 'bad'));
+      if (zoom.open && j === enlarged) {
+        $('#zoom strong').textContent = [version(r), frameLabel(i), clock(f), f?.label].join('　');
+        if (ok) zoomImage.src = f.image;
+        else zoomImage.removeAttribute('src');
+      }
+    });
+    if ($('#inspect').open) stateTable();
+  }
+  function stateTable() {
+    if (!count) return;
+    const states = tracks.map(r => r.frames[index]?.state || {});
+    const keys = new Set(states.flatMap(s => Object.keys(s)));
+    const table = node('table');
+    const head = table.createTHead().insertRow();
+    head.append(node('th', '状态量'), ...tracks.map(r => node('th', version(r))));
+    const body = table.createTBody();
+    for (const key of keys) {
+      const values = states.map(s => Object.hasOwn(s,key) ? pretty(s[key]) : '—');
+      const row = body.insertRow();
+      if (new Set(values).size > 1) row.className = 'different';
+      row.append(node('th', key), ...values.map(v => node('td', v)));
+    }
+    $('#state').replaceChildren(keys.size ? table : node('p', '此采样没有附带状态。'));
+  }
+  $('#inspect').ontoggle = () => { if ($('#inspect').open) stateTable(); };
+  for (const [key, records] of groups) {
+    const b = button(records[0].title || key, () => selectGroup(key));
+    b.groupKey = key;
+    tabs.append(b);
+  }
+  if (groups.size) selectGroup(groups.keys().next().value);
+  else {
+    controls.append(node('p', '本轮未采集回放。'));
+    $('#inspect').hidden = true;
+  }
+  document.addEventListener('keydown', e => {
+    if (!count || e.altKey || e.metaKey || e.ctrlKey || e.target.matches('input,select,textarea')) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') seek(index + (e.key === 'ArrowLeft' ? -1 : 1));
+    else if (e.code === 'Space' && !e.target.closest('button,summary,a')) play.click();
+    else return;
+    e.preventDefault();
+  });
+
+  const filters = [
+    ['all', '全部', () => true],
+    ['fail', '当前失败', (r,c) => !historic(r) && !c.ok],
+    ['past', '历史触发', (r,c) => historic(r) && !c.ok],
+    ['error', '执行错误', r => !!r.errors?.length]
+  ];
+  let filter = 'all';
+  function suiteRow(r, list, expanded) {
+    const box = node('details', null, 'suite');
+    const bar = node('summary', null, 'row');
+    const nFail = failed(r).length;
+    const label = historic(r) ? '触发 ' + nFail : '通过 ' + (checks(r).length - nFail);
+    const tone = r.errors?.length ? 'bad' : historic(r) ? 'warn' : nFail ? 'bad' : 'good';
+    bar.append(node('span', version(r), 'version'), node('strong', r.title || r.suite),
+      node('span', r.errors?.length ? '执行异常' : label + ' / ' + checks(r).length, tone));
+    const section = node('div', null, 'suite-body');
+    if (r.errors?.length) r.errors.forEach(msg => section.append(node('pre', pretty(msg), 'bad')));
+    const meta = node('div', null, 'row meta');
+    meta.append(node('span', r.id));
+    if (r.evidence) meta.append(link(r.evidence, r.evidence + ' ↗', /\.json$/i));
+    if (Number.isFinite(r.durationMs)) meta.append(node('span', (r.durationMs / 1000).toFixed(2) + ' s'));
+    if (r.exitCode != null) meta.append(node('span', '退出码 ' + r.exitCode));
+    if (list.length !== checks(r).length) meta.append(node('span', '筛选后 ' + list.length + ' 项'));
+    section.append(meta);
+    const source = node('details', null, 'source');
+    source.append(node('summary', '构建指纹与执行命令'));
+    if (r.sha256) source.append(node('p', '构建 SHA-256　' + r.sha256));
+    if (r.checkerSha256) source.append(node('p', '检查器 SHA-256　' + r.checkerSha256));
+    if (r.invocation) source.append(node('p', '隔离副本内的调用记录　' + r.invocation));
+    if (r.command) source.append(node('p','从仓根执行'));
+    if (r.command) source.append(copyable(r.command));
+    if (source.childElementCount > 1) section.append(source);
+    // Retain the adapter's ordering and pair only identically named checks.
+    const other = !r.errors?.length && r.checkerSha256 && valid.find(t => t.suite === r.suite && t.kind !== r.kind && t.checkerSha256 === r.checkerSha256);
+    for (const c of list) {
+      const item = node('details', null, 'check');
+      const title = node('summary');
+      const badge = r.errors?.length ? ['无效','bad'] : c.ok ? ['通过','good'] : historic(r) ? ['触发','warn'] : ['失败','bad'];
+      title.append(node('span', ...badge), document.createTextNode(c.message ? c.message+' · '+c.id : c.id));
+      item.append(title);
+      const comparison = node('div', null, 'comparison');
+      const paired = other && checks(other).find(item => item.id === c.id);
+      const pair = [[r, c]];
+      if (paired) pair.push([other, paired]);
+      if (paired && !historic(r)) pair.reverse();
+      for (const [match, check] of pair) {
+        const side = node('div');
+        side.append(node('strong', version(match) + ' · ' + (match.errors?.length ? '无效' : check.ok ? '通过' : historic(match) ? '触发' : '失败')),
+          node('pre', pretty(check.detail)));
+        const clip = recordings.find(rec => rec.tape && rec.tape === match.evidence);
+        if (Number.isInteger(check.step) && check.step > 0 && check.step <= clip?.frames?.length) {
+          side.append(button('查看第 ' + check.step + ' 帧', () => {
+            selectGroup(clip.group);
+            seek(check.step - 1);
+            $('#review').scrollIntoView();
+            slider.focus({preventScroll:true});
+          }));
+        }
+        comparison.append(side);
+      }
+      item.append(comparison);
+      section.append(item);
+    }
+    box.append(bar, section);
+    box.open = expanded;
+    return box;
+  }
+  function showResults(preferGroup) {
+    const section = $('#suites');
+    const search = $('#search').value.trim().toLowerCase();
+    section.replaceChildren();
+    for (const b of $('#filters').children) b.setAttribute('aria-pressed', String(b.value === filter));
+    const allow = filters.find(f => f[0] === filter)[2];
+    const ordered = typeof preferGroup==='string'
+      ? [...results].sort((a,b)=>Number(b.suite==='capture-'+preferGroup)-Number(a.suite==='capture-'+preferGroup))
+      : results;
+    for (const r of ordered) {
+      const match = [r.suite, r.title, r.id, r.version, ...(r.errors || [])].join(' ').toLowerCase().includes(search);
+      const list = checks(r).filter(c => allow(r,c) && (match || [c.id,c.message].join(' ').toLowerCase().includes(search))
+        && (!r.errors?.length || filter === 'error' || filter === 'all'));
+      if (!list.length && !(match && (filter === 'all' || (filter === 'error' && r.errors?.length)))) continue;
+      section.append(suiteRow(r, list, !!search || filter !== 'all' || !!r.errors?.length || (!historic(r) && failed(r).length)));
+    }
+    if (filter === 'error') {
+      for (const msg of errors) if (pretty(msg).toLowerCase().includes(search)) section.append(node('pre', pretty(msg), 'bad'));
+    }
+    if (!section.childElementCount) {
+      section.append(node('p', results.length ? '没有符合条件的检查项。' : '本轮没有可用的检查结果。'));
+    }
+  }
+  for (const [key, caption, allow] of filters) {
+    const n = key === 'error' ? errorCount : (key === 'all' ? results : valid).reduce((n,r) => n + checks(r).filter(c => allow(r,c)).length, 0);
+    const b = button(caption + ' ' + n, () => { filter = key; showResults(); });
+    b.value = key;
+    $('#filters').append(b);
+  }
+  $('#search').oninput = showResults;
+  showResults();
+  if (report.highlights?.length) {
+    const section = $('#cases');
+    section.hidden=false;
+    for (const example of report.highlights) {
+      const line = node('div', null, 'example');
+      const intro = node('div');
+      intro.append(node('strong',example.title), node('p',example.rule,'muted'));
+      line.append(intro);
+      for (const [value,previous] of [[example.old,true],[example.current,false]]) {
+        const part = node('div');
+        part.append(node('span',value.version,'muted'),
+          node('strong',value.value,value.ok?'good':previous?'warn':'bad'));
+        line.append(part);
+      }
+      line.append(button('查看原值',()=>{
+        filter='all';
+        $('#search').value = example.id;
+        showResults(example.group);
+        const item = $('#suites .check');
+        if (item) item.open=true;
+        $('#results').scrollIntoView();
+      }));
+      section.append(line);
+    }
+  }
+  const run = $('#run');
+  if (limitations.length) {
+    run.append(node('h3', '未覆盖与限制'));
+    const list = node('ul');
+    for (const item of limitations) list.append(node('li', pretty(item)));
+    run.append(list);
+  }
+  const date = new Date(report.createdAt);
+  const stamp = Number.isFinite(date.getTime()) ? date.toLocaleString('zh-CN', {hour12:false}) : report.createdAt;
+  run.append(node('p', [stamp, report.environment?.platform, report.environment?.browser].filter(Boolean).join('　'), 'muted'));
+  if (report.runCommand) {
+    run.append(node('h3', '完整复测'), copyable(report.runCommand));
+  }
+  if (report.replayCommand) {
+    run.append(node('h3', '仅重放录制输入'), copyable(report.replayCommand));
+  }
+})();
+
+
+;(() => {
+  'use strict';
+  const model=JSON.parse(document.getElementById('audit-data').textContent);
+  const root=document.getElementById('audit');
+  function node(tag,value,cls){
+    const n=document.createElement(tag);
+    if(value!==undefined)n.textContent=value;
+    if(cls)n.className=cls;
+    return n;
+  }
+  const tabs=node('div',undefined,'audit-tabs row'),body=node('div',undefined,'audit-body');
+  for(const p of model.problems){
+    const issue=node('div',undefined,'audit-issue');
+    issue.append(node('strong',p.suite+(Number.isInteger(p.step)?' · 第 '+p.step+' 步':'')),
+      node('span',p.message),node('code',p.id));
+    root.append(issue);
+  }
+  root.append(tabs,body);
+  function table(part){
+    const container=node('article');
+    const bar=node('div',undefined,'row');
+    const count=node('span',undefined,'audit-count');
+    const box=node('div',undefined,'audit-scroll');
+    box.tabIndex=0;
+    const grid=node('table'),head=node('tr'),rows=node('tbody');
+    grid.setAttribute('aria-label',part.title);
+    for(const name of part.columns)head.append(node('th',name));
+    grid.createTHead().append(head);
+    grid.append(rows);
+    box.append(grid);
+    bar.append(node('h3',part.title),count);
+    container.append(bar,node('p',part.note,'muted'),box);
+    function show(group){
+      rows.replaceChildren();
+      let n=0;
+      for(const r of part.rows){
+        if(group&&r.group!==group)continue;
+        const tr=node('tr');
+        if(r.ok===false)tr.className='audit-fail';
+        for(const c of r.cells)tr.append(node('td',c==null||c===''?'—':c));
+        rows.append(tr);
+        n++;
+      }
+      count.textContent=n+' 条';
+      box.scrollTop=0;
+    }
+    const groups=[...new Set(part.rows.map(r=>r.group).filter(Boolean))];
+    if(groups.length){
+      const select=node('select');
+      select.setAttribute('aria-label','筛选'+part.title);
+      select.append(new Option('全部记录',''));
+      for(const g of groups)select.append(new Option(g,g));
+      select.onchange=()=>show(select.value);
+      bar.append(select);
+    }
+    show();
+    return container;
+  }
+  function choose(tab){
+    for(const b of tabs.children)b.setAttribute('aria-pressed',String(b.textContent===tab.label));
+    body.replaceChildren(...tab.tables.map(table));
+  }
+  for(const tab of model.tabs){
+    const b=node('button',tab.label);
+    b.onclick=()=>choose(tab);
+    tabs.append(b);
+  }
+  choose(model.tabs[0]);
+})();
+</script>
+</body>
+</html>

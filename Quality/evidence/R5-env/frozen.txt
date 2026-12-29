@@ -1,0 +1,2 @@
+c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8
+{ headless: true, input: 'playwright', pointerLock: 'virtual-v1' }

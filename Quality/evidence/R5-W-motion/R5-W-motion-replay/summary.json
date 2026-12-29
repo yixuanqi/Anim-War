@@ -1,0 +1,2843 @@
+{
+  "schema": 1,
+  "adapter": "animwar-m2",
+  "label": "R5-W-motion-replay",
+  "createdAt": "2026-12-29T04:13:52.510Z",
+  "name": "归途 · 角色与操作连续检测",
+  "mode": "replay",
+  "source": "R5-W-motion",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32 10.0.19045 x64",
+    "browser": "Chrome 159.0.8154.113",
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "runCommand": "node GameChecker/cli.cjs run animwar-m2",
+  "replayCommand": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+  "driverSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+  "errors": [],
+  "results": [
+    {
+      "id": "capture-wall-D1",
+      "title": "录像核对 · 贴墙射击",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "suite": "capture-wall",
+      "expected": {
+        "count": 5,
+        "idsSha256": "da4be6e5b0593b3ec17fdde3b461446fbb7b12744f2e563bb1813f8a2964ca6d"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wall/ammo",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 52,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": [
+                4,
+                4,
+                0,
+                "手枪　4 / 0"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sprint",
+          "ok": true,
+          "step": 12,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 12,
+              "detail": [
+                1,
+                -23.328,
+                2.38
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/draw",
+          "ok": true,
+          "step": 13,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 13,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/ads",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 8,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                true,
+                true,
+                true,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/warning",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 4,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                {
+                  "muzzle": [
+                    -21.6998,
+                    0.9861,
+                    2.6324
+                  ],
+                  "near": true,
+                  "aim": "wall",
+                  "hit": "wall",
+                  "point": [
+                    -21.87,
+                    1.3213,
+                    3.0106
+                  ]
+                },
+                "枪口受阻 · 离墙角太近了"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/reticle",
+          "ok": false,
+          "step": 18,
+          "message": "受阻状态与准星标记不一致",
+          "detail": {
+            "采样次数": 4,
+            "异常次数": 4,
+            "首次异常": {
+              "step": 18,
+              "detail": [
+                true,
+                false
+              ],
+              "message": "受阻状态与准星标记不一致"
+            },
+            "末次异常步": 21,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                true,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/context",
+          "ok": false,
+          "step": 18,
+          "message": "枪口受阻时仍提示靠近窗洞",
+          "detail": {
+            "采样次数": 4,
+            "异常次数": 4,
+            "首次异常": {
+              "step": 18,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                "对准窗洞正中，再靠近一点"
+              ],
+              "message": "枪口受阻时仍提示靠近窗洞"
+            },
+            "末次异常步": 21,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                "对准窗洞正中，再靠近一点"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sightline",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": {
+                "muzzle": [
+                  -21.6998,
+                  0.9861,
+                  2.6324
+                ],
+                "near": true,
+                "aim": "wall",
+                "hit": "wall",
+                "point": [
+                  -21.87,
+                  1.3213,
+                  3.0106
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "wall/fire",
+          "ok": false,
+          "step": 22,
+          "message": "扣动扳机这一拍没有正常开火",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 1,
+            "首次异常": {
+              "step": 22,
+              "detail": [
+                true,
+                0,
+                0,
+                0
+              ],
+              "message": "扣动扳机这一拍没有正常开火"
+            },
+            "末次异常步": 22,
+            "末次采样": {
+              "step": 22,
+              "detail": [
+                true,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/release",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 26,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": false
+            }
+          }
+        },
+        {
+          "id": "wall/rest",
+          "ok": false,
+          "step": 37,
+          "message": "松键后仍在瞄准或准星没有消失",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 16,
+            "首次异常": {
+              "step": 37,
+              "detail": [
+                0,
+                true
+              ],
+              "message": "松键后仍在瞄准或准星没有消失"
+            },
+            "末次异常步": 52,
+            "末次采样": {
+              "step": 52,
+              "detail": [
+                0,
+                true
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/charge",
+          "ok": false,
+          "step": 52,
+          "message": "一次完整操作应只开火一次并消耗一发",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 1,
+            "首次异常": {
+              "step": 52,
+              "detail": [
+                0,
+                4,
+                4
+              ],
+              "message": "一次完整操作应只开火一次并消耗一发"
+            },
+            "末次异常步": 52,
+            "末次采样": {
+              "step": 52,
+              "detail": [
+                0,
+                4,
+                4
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/restore",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": "对准窗洞正中，再靠近一点"
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 52,
+          "detail": {
+            "开关监测一致步数": 52,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/wall-D1.json",
+      "durationMs": 5730,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-wall-TPS",
+      "title": "录像核对 · 贴墙射击",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "suite": "capture-wall",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wall/ammo",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 52,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": [
+                3,
+                3,
+                0,
+                "手枪　3 / 0"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sprint",
+          "ok": true,
+          "step": 12,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 12,
+              "detail": [
+                1,
+                -23.328,
+                2.38
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/draw",
+          "ok": true,
+          "step": 13,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 13,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/ads",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 8,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                true,
+                true,
+                true,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/warning",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 4,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                {
+                  "muzzle": [
+                    -21.7218,
+                    0.9415,
+                    2.657
+                  ],
+                  "near": true,
+                  "aim": "wall",
+                  "hit": "wall",
+                  "point": [
+                    -21.87,
+                    1.2653,
+                    2.9952
+                  ]
+                },
+                "枪口受阻 · 离墙角太近了"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/reticle",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 4,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                true,
+                true
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/context",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 4,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sightline",
+          "ok": true,
+          "step": 21,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 21,
+              "detail": {
+                "muzzle": [
+                  -21.7218,
+                  0.9415,
+                  2.657
+                ],
+                "near": true,
+                "aim": "wall",
+                "hit": "wall",
+                "point": [
+                  -21.87,
+                  1.2653,
+                  2.9952
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "wall/fire",
+          "ok": true,
+          "step": 22,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 22,
+              "detail": [
+                true,
+                0,
+                0.4267,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/impact",
+          "ok": true,
+          "step": 22,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 22,
+              "detail": [
+                {
+                  "muzzle": [
+                    -21.7218,
+                    0.9415,
+                    2.657
+                  ],
+                  "near": true,
+                  "aim": "wall",
+                  "hit": "wall"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/outcome",
+          "ok": true,
+          "step": 22,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 22,
+              "detail": [
+                [
+                  "wall"
+                ],
+                "枪口受阻 · 离墙角太近了"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/cooldown",
+          "ok": true,
+          "step": 34,
+          "message": "",
+          "detail": {
+            "采样次数": 13,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 34,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                "",
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/release",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 26,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": false
+            }
+          }
+        },
+        {
+          "id": "wall/rest",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": [
+                0,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/charge",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": [
+                1,
+                4,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/restore",
+          "ok": true,
+          "step": 52,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 52,
+              "detail": "对准窗洞正中，再靠近一点"
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 52,
+          "detail": {
+            "开关监测一致步数": 52,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/wall-TPS.json",
+      "durationMs": 5633,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-window-D1",
+      "title": "录像核对 · 接近、往返翻窗与脱离",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "suite": "capture-window",
+      "expected": {
+        "count": 3,
+        "idsSha256": "33b57dc3d7f89e73f67c21791b800bef28a014f48a466ea039a2987fed8f856b"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wrist/snap",
+          "ok": true,
+          "step": 57,
+          "message": "",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 0,
+            "峰值": {
+              "step": 57,
+              "detail": {
+                "局部位移": 0.04243624987993724
+              },
+              "score": 0.04243624987993724
+            },
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "局部位移": 0.016995198311955697
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/camera",
+          "ok": false,
+          "step": 57,
+          "message": "镜头转角或位移突变",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 1,
+            "首次异常": {
+              "step": 57,
+              "detail": {
+                "转角": 180,
+                "位移": 10.31724215830156
+              },
+              "message": "镜头转角或位移突变"
+            },
+            "末次异常步": 57,
+            "峰值": {
+              "step": 57,
+              "detail": {
+                "转角": 180,
+                "位移": 10.31724215830156
+              },
+              "score": 11.25
+            },
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "转角": 0,
+                "位移": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/view",
+          "ok": false,
+          "step": 57,
+          "message": "未转镜时观察方向被改写",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 1,
+            "首次异常": {
+              "step": 57,
+              "detail": {
+                "变化角": 180
+              },
+              "message": "未转镜时观察方向被改写"
+            },
+            "末次异常步": 57,
+            "峰值": {
+              "step": 57,
+              "detail": {
+                "变化角": 180
+              },
+              "score": 180
+            },
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "变化角": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/resource",
+          "ok": true,
+          "step": 100,
+          "message": "",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "弹药": 4,
+                "开枪次数": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "move/approach",
+          "ok": true,
+          "step": 1,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 1,
+              "detail": {
+                "位移": 0.09600000000000009
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/start",
+          "ok": true,
+          "step": 57,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 57,
+              "detail": {
+                "进度": 0.035722222222222225,
+                "提示": "F　越窗离开柴房"
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/prompt",
+          "ok": true,
+          "step": 57,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 57,
+              "detail": "F　越窗离开柴房"
+            }
+          }
+        },
+        {
+          "id": "vault/progress",
+          "ok": true,
+          "step": 84,
+          "message": "",
+          "detail": {
+            "采样次数": 54,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 84,
+              "detail": 0.973222222222222
+            }
+          }
+        },
+        {
+          "id": "vault/reentry",
+          "ok": true,
+          "step": 31,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 31,
+              "detail": {
+                "前": 0.34822222222222216,
+                "后": 0.38294444444444437
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/support",
+          "ok": false,
+          "step": 49,
+          "message": "窗台支撑或跨腿高度不足",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 2,
+            "首次异常": {
+              "step": 49,
+              "detail": {
+                "接触帧": 5,
+                "双脚高度差": 0.10865680744359807
+              },
+              "message": "窗台支撑或跨腿高度不足"
+            },
+            "末次异常步": 85,
+            "末次采样": {
+              "step": 85,
+              "detail": {
+                "接触帧": 5,
+                "双脚高度差": 0.10803489700053104
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/visible",
+          "ok": true,
+          "step": 85,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 85,
+              "detail": {
+                "可见": 28,
+                "有效": 28
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/landing",
+          "ok": true,
+          "step": 85,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 85,
+              "detail": {
+                "持续": 28,
+                "落点": -23.28,
+                "碰撞": false
+              }
+            }
+          }
+        },
+        {
+          "id": "move/leave",
+          "ok": true,
+          "step": 87,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 87,
+              "detail": {
+                "位移": 0.05899999999999999
+              }
+            }
+          }
+        },
+        {
+          "id": "move/exit",
+          "ok": true,
+          "step": 97,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 97,
+              "detail": {
+                "位移": 0.6489999999999998,
+                "碰撞": false
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/count",
+          "ok": true,
+          "step": 100,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "应完成": 2,
+                "实际": 2
+              }
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 100,
+          "detail": {
+            "开关监测一致步数": 100,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/window-D1.json",
+      "durationMs": 7101,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-window-TPS",
+      "title": "录像核对 · 接近、往返翻窗与脱离",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "suite": "capture-window",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wrist/snap",
+          "ok": true,
+          "step": 64,
+          "message": "",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 0,
+            "峰值": {
+              "step": 64,
+              "detail": {
+                "局部位移": 0.2096804534125726
+              },
+              "score": 0.2096804534125726
+            },
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "局部位移": 0.009808161593190942
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/camera",
+          "ok": true,
+          "step": 25,
+          "message": "",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 0,
+            "峰值": {
+              "step": 25,
+              "detail": {
+                "转角": 4.885972086001179,
+                "位移": 0.4864018687430489
+              },
+              "score": 0.5120019670979462
+            },
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "转角": 0,
+                "位移": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/view",
+          "ok": true,
+          "step": 1,
+          "message": "",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 0,
+            "峰值": {
+              "step": 1,
+              "detail": {
+                "变化角": 0
+              },
+              "score": 0
+            },
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "变化角": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/resource",
+          "ok": true,
+          "step": 100,
+          "message": "",
+          "detail": {
+            "采样次数": 100,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "弹药": 4,
+                "开枪次数": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "move/approach",
+          "ok": true,
+          "step": 1,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 1,
+              "detail": {
+                "位移": 0.09600000000000009
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/start",
+          "ok": true,
+          "step": 57,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 57,
+              "detail": {
+                "进度": 0.035722222222222225,
+                "提示": "F　越窗离开柴房"
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/prompt",
+          "ok": true,
+          "step": 57,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 57,
+              "detail": "F　越窗离开柴房"
+            }
+          }
+        },
+        {
+          "id": "vault/progress",
+          "ok": true,
+          "step": 84,
+          "message": "",
+          "detail": {
+            "采样次数": 54,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 84,
+              "detail": 0.973222222222222
+            }
+          }
+        },
+        {
+          "id": "vault/reentry",
+          "ok": true,
+          "step": 31,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 31,
+              "detail": {
+                "前": 0.34822222222222216,
+                "后": 0.38294444444444437
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/support",
+          "ok": true,
+          "step": 85,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 85,
+              "detail": {
+                "接触帧": 11,
+                "双脚高度差": 0.8249120931346461
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/visible",
+          "ok": true,
+          "step": 85,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 85,
+              "detail": {
+                "可见": 28,
+                "有效": 28
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/landing",
+          "ok": true,
+          "step": 85,
+          "message": "",
+          "detail": {
+            "采样次数": 2,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 85,
+              "detail": {
+                "持续": 28,
+                "落点": -23.28,
+                "碰撞": false
+              }
+            }
+          }
+        },
+        {
+          "id": "move/leave",
+          "ok": true,
+          "step": 87,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 87,
+              "detail": {
+                "位移": 0.05899999999999999
+              }
+            }
+          }
+        },
+        {
+          "id": "move/exit",
+          "ok": true,
+          "step": 97,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 97,
+              "detail": {
+                "位移": 0.6489999999999998,
+                "碰撞": false
+              }
+            }
+          }
+        },
+        {
+          "id": "vault/count",
+          "ok": true,
+          "step": 100,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 100,
+              "detail": {
+                "应完成": 2,
+                "实际": 2
+              }
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 100,
+          "detail": {
+            "开关监测一致步数": 100,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/window-TPS.json",
+      "durationMs": 7790,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-wall-shift-D1",
+      "title": "录像核对 · 墙角斜入 · 先松右键",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "suite": "capture-wall-shift",
+      "expected": {
+        "count": 5,
+        "idsSha256": "7bf37b14bb5648876cd3dd4d2b94553a85eadc58b150306a30e951b6089ef097"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wall/ammo",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 55,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": [
+                3,
+                3,
+                0,
+                "手枪　3 / 0"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sprint",
+          "ok": true,
+          "step": 12,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 12,
+              "detail": [
+                1,
+                -23.3296,
+                2.3011
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/draw",
+          "ok": true,
+          "step": 13,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 13,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/ads",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 11,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                true,
+                true,
+                true,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/warning",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 7,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                {
+                  "muzzle": [
+                    -21.6294,
+                    0.9846,
+                    2.5052
+                  ],
+                  "near": true,
+                  "aim": "wall",
+                  "hit": "wall",
+                  "point": [
+                    -21.87,
+                    1.3979,
+                    2.9728
+                  ]
+                },
+                "枪口受阻 · 离墙角太近了"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/reticle",
+          "ok": false,
+          "step": 18,
+          "message": "受阻状态与准星标记不一致",
+          "detail": {
+            "采样次数": 7,
+            "异常次数": 7,
+            "首次异常": {
+              "step": 18,
+              "detail": [
+                true,
+                false
+              ],
+              "message": "受阻状态与准星标记不一致"
+            },
+            "末次异常步": 24,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                true,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/context",
+          "ok": false,
+          "step": 18,
+          "message": "枪口受阻时仍提示靠近窗洞",
+          "detail": {
+            "采样次数": 7,
+            "异常次数": 7,
+            "首次异常": {
+              "step": 18,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                "对准窗洞正中，再靠近一点"
+              ],
+              "message": "枪口受阻时仍提示靠近窗洞"
+            },
+            "末次异常步": 24,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                "对准窗洞正中，再靠近一点"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sightline",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": {
+                "muzzle": [
+                  -21.6294,
+                  0.9846,
+                  2.5052
+                ],
+                "near": true,
+                "aim": "wall",
+                "hit": "wall",
+                "point": [
+                  -21.87,
+                  1.3979,
+                  2.9728
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "wall/fire",
+          "ok": false,
+          "step": 25,
+          "message": "扣动扳机这一拍没有正常开火",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 1,
+            "首次异常": {
+              "step": 25,
+              "detail": [
+                true,
+                0,
+                0,
+                0
+              ],
+              "message": "扣动扳机这一拍没有正常开火"
+            },
+            "末次异常步": 25,
+            "末次采样": {
+              "step": 25,
+              "detail": [
+                true,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/release",
+          "ok": false,
+          "step": 28,
+          "message": "松开右键后瞄准输入仍有效",
+          "detail": {
+            "采样次数": 28,
+            "异常次数": 28,
+            "首次异常": {
+              "step": 28,
+              "detail": true,
+              "message": "松开右键后瞄准输入仍有效"
+            },
+            "末次异常步": 55,
+            "末次采样": {
+              "step": 55,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/impact",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                {
+                  "muzzle": [
+                    -21.6457,
+                    1.017,
+                    2.5307
+                  ],
+                  "near": true,
+                  "aim": "wall",
+                  "hit": "wall"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/outcome",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                [
+                  "wall"
+                ],
+                "枪口受阻 · 离墙角太近了"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/cooldown",
+          "ok": true,
+          "step": 42,
+          "message": "",
+          "detail": {
+            "采样次数": 13,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 42,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                "",
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/rest",
+          "ok": false,
+          "step": 40,
+          "message": "松键后仍在瞄准或准星没有消失",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 16,
+            "首次异常": {
+              "step": 40,
+              "detail": [
+                1,
+                true
+              ],
+              "message": "松键后仍在瞄准或准星没有消失"
+            },
+            "末次异常步": 55,
+            "末次采样": {
+              "step": 55,
+              "detail": [
+                1,
+                true
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/charge",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": [
+                1,
+                4,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/restore",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": "对准窗洞正中，再靠近一点"
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 55,
+          "detail": {
+            "开关监测一致步数": 55,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/wall-shift-D1.json",
+      "durationMs": 4562,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-wall-shift-TPS",
+      "title": "录像核对 · 墙角斜入 · 先松右键",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "suite": "capture-wall-shift",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wall/ammo",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 55,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": [
+                3,
+                3,
+                0,
+                "手枪　3 / 0"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sprint",
+          "ok": true,
+          "step": 12,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 12,
+              "detail": [
+                1,
+                -23.3296,
+                2.3011
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/draw",
+          "ok": true,
+          "step": 13,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 13,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/ads",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 11,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                true,
+                true,
+                true,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/warning",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 7,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                {
+                  "muzzle": [
+                    -21.6453,
+                    0.9844,
+                    2.5253
+                  ],
+                  "near": true,
+                  "aim": "wall",
+                  "hit": "wall",
+                  "point": [
+                    -21.87,
+                    1.3831,
+                    2.9669
+                  ]
+                },
+                "枪口受阻 · 离墙角太近了"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/reticle",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 7,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                true,
+                true
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/context",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 7,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sightline",
+          "ok": true,
+          "step": 24,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 24,
+              "detail": {
+                "muzzle": [
+                  -21.6453,
+                  0.9844,
+                  2.5253
+                ],
+                "near": true,
+                "aim": "wall",
+                "hit": "wall",
+                "point": [
+                  -21.87,
+                  1.3831,
+                  2.9669
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "wall/fire",
+          "ok": true,
+          "step": 25,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 25,
+              "detail": [
+                true,
+                0,
+                0.4267,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/impact",
+          "ok": true,
+          "step": 25,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 25,
+              "detail": [
+                {
+                  "muzzle": [
+                    -21.6498,
+                    0.9831,
+                    2.5335
+                  ],
+                  "near": true,
+                  "aim": "wall",
+                  "hit": "wall"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/outcome",
+          "ok": true,
+          "step": 25,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 25,
+              "detail": [
+                [
+                  "wall"
+                ],
+                "枪口受阻 · 离墙角太近了"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/cooldown",
+          "ok": true,
+          "step": 37,
+          "message": "",
+          "detail": {
+            "采样次数": 13,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 37,
+              "detail": [
+                "枪口受阻 · 离墙角太近了",
+                "",
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/release",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 28,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": false
+            }
+          }
+        },
+        {
+          "id": "wall/rest",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": [
+                0,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/charge",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": [
+                1,
+                4,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/restore",
+          "ok": true,
+          "step": 55,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 55,
+              "detail": "对准窗洞正中，再靠近一点"
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 55,
+          "detail": {
+            "开关监测一致步数": 55,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/wall-shift-TPS.json",
+      "durationMs": 4923,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-clear-D1",
+      "title": "录像核对 · 无遮挡瞄准侧移 · 空格射击",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "suite": "capture-clear",
+      "expected": {
+        "count": 3,
+        "idsSha256": "27bf33d20e6ed9599b6f77bf97b1b8e7c3a3191d442b3190ac579a122d39ff4e"
+      },
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wall/ammo",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 60,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                3,
+                3,
+                0,
+                "手枪　3 / 0"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sprint",
+          "ok": true,
+          "step": 12,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 12,
+              "detail": [
+                1,
+                -27.272,
+                2.38
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/draw",
+          "ok": true,
+          "step": 13,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 13,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/ads",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                true,
+                true,
+                true,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/warning",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                {
+                  "muzzle": [
+                    -29.0113,
+                    0.9432,
+                    1.457
+                  ],
+                  "near": false,
+                  "aim": "bank",
+                  "hit": "",
+                  "point": [
+                    -36.9835,
+                    1.0135,
+                    0.4024
+                  ]
+                },
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/reticle",
+          "ok": false,
+          "step": 18,
+          "message": "受阻状态与准星标记不一致",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 2,
+            "首次异常": {
+              "step": 18,
+              "detail": [
+                true,
+                false
+              ],
+              "message": "受阻状态与准星标记不一致"
+            },
+            "末次异常步": 19,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                false,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/context",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                "",
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sightline",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": {
+                "muzzle": [
+                  -29.0113,
+                  0.9432,
+                  1.457
+                ],
+                "near": false,
+                "aim": "bank",
+                "hit": "",
+                "point": [
+                  -36.9835,
+                  1.0135,
+                  0.4024
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "wall/strafe",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                0.5789,
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/fire",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                true,
+                0,
+                0.4267,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/impact",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                {
+                  "muzzle": [
+                    -29.0113,
+                    0.9432,
+                    1.457
+                  ],
+                  "near": false,
+                  "aim": "bank",
+                  "hit": "bank"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/outcome",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                [
+                  "bank"
+                ],
+                "击中掩体"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/cooldown",
+          "ok": false,
+          "step": 30,
+          "message": "冷却期间下一枪预警与上一枪结果冲突",
+          "detail": {
+            "采样次数": 13,
+            "异常次数": 2,
+            "首次异常": {
+              "step": 30,
+              "detail": [
+                "击中掩体",
+                "枪口受阻 · 离近处掩体太近了",
+                false
+              ],
+              "message": "冷却期间下一枪预警与上一枪结果冲突"
+            },
+            "末次异常步": 33,
+            "末次采样": {
+              "step": 42,
+              "detail": [
+                "击中掩体",
+                "",
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/release",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 26,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": false
+            }
+          }
+        },
+        {
+          "id": "wall/rest",
+          "ok": false,
+          "step": 45,
+          "message": "松键后仍在瞄准或准星没有消失",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 16,
+            "首次异常": {
+              "step": 45,
+              "detail": [
+                0,
+                true
+              ],
+              "message": "松键后仍在瞄准或准星没有消失"
+            },
+            "末次异常步": 60,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                0,
+                true
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/charge",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                1,
+                4,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 60,
+          "detail": {
+            "开关监测一致步数": 60,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/clear-D1.json",
+      "durationMs": 5798,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    },
+    {
+      "id": "capture-clear-TPS",
+      "title": "录像核对 · 无遮挡瞄准侧移 · 空格射击",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "suite": "capture-clear",
+      "source": "capture",
+      "checks": [
+        {
+          "id": "wall/ammo",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 60,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                3,
+                3,
+                0,
+                "手枪　3 / 0"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sprint",
+          "ok": true,
+          "step": 12,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 12,
+              "detail": [
+                1,
+                -27.272,
+                2.38
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/draw",
+          "ok": true,
+          "step": 13,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 13,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/ads",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                true,
+                true,
+                true,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/warning",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                {
+                  "muzzle": [
+                    -29.0151,
+                    0.974,
+                    1.5026
+                  ],
+                  "near": false,
+                  "aim": "bank",
+                  "hit": "",
+                  "point": [
+                    -36.9835,
+                    1.0135,
+                    0.4024
+                  ]
+                },
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/reticle",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                false,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/context",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                "",
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sightline",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": {
+                "muzzle": [
+                  -29.0151,
+                  0.974,
+                  1.5026
+                ],
+                "near": false,
+                "aim": "bank",
+                "hit": "",
+                "point": [
+                  -36.9835,
+                  1.0135,
+                  0.4024
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "wall/strafe",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                0.5789,
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/fire",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                true,
+                0,
+                0.4267,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/impact",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                {
+                  "muzzle": [
+                    -29.0151,
+                    0.974,
+                    1.5026
+                  ],
+                  "near": false,
+                  "aim": "bank",
+                  "hit": "bank"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/outcome",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                [
+                  "bank"
+                ],
+                "击中掩体"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/cooldown",
+          "ok": true,
+          "step": 42,
+          "message": "",
+          "detail": {
+            "采样次数": 13,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 42,
+              "detail": [
+                "击中掩体",
+                "",
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/release",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 26,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": false
+            }
+          }
+        },
+        {
+          "id": "wall/rest",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                0,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/charge",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                1,
+                4,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 60,
+          "detail": {
+            "开关监测一致步数": 60,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ],
+      "errors": [],
+      "evidence": "tapes/clear-TPS.json",
+      "durationMs": 5137,
+      "checkerSha256": "b4b847add65f7668175aa31dfb57fdc7f9f3fdf5eccf38b29ad34f7f982b1f41",
+      "command": "node GameChecker/cli.cjs replay animwar-m2 --from R5-W-motion-replay",
+      "exitCode": 0
+    }
+  ],
+  "recordings": [
+    {
+      "group": "wall",
+      "title": "贴墙射击",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "video": "movies/wall-D1.mp4",
+      "tape": "tapes/wall-D1.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 52
+    },
+    {
+      "group": "wall",
+      "title": "贴墙射击",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "video": "movies/wall-TPS.mp4",
+      "tape": "tapes/wall-TPS.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 52
+    },
+    {
+      "group": "window",
+      "title": "接近、往返翻窗与脱离",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "video": "movies/window-D1.mp4",
+      "tape": "tapes/window-D1.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 100
+    },
+    {
+      "group": "window",
+      "title": "接近、往返翻窗与脱离",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "video": "movies/window-TPS.mp4",
+      "tape": "tapes/window-TPS.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 100
+    },
+    {
+      "group": "wall-shift",
+      "title": "墙角斜入 · 先松右键",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "video": "movies/wall-shift-D1.mp4",
+      "tape": "tapes/wall-shift-D1.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 55
+    },
+    {
+      "group": "wall-shift",
+      "title": "墙角斜入 · 先松右键",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "video": "movies/wall-shift-TPS.mp4",
+      "tape": "tapes/wall-shift-TPS.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 55
+    },
+    {
+      "group": "clear",
+      "title": "无遮挡瞄准侧移 · 空格射击",
+      "version": "D1",
+      "kind": "history",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "video": "movies/clear-D1.mp4",
+      "tape": "tapes/clear-D1.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 60
+    },
+    {
+      "group": "clear",
+      "title": "无遮挡瞄准侧移 · 空格射击",
+      "version": "TPS",
+      "kind": "current",
+      "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+      "video": "movies/clear-TPS.mp4",
+      "tape": "tapes/clear-TPS.json",
+      "notes": "实输键鼠，指定起点，30 Hz 静音。每步与关闭专项监测的独立运行核对。",
+      "frameCount": 60
+    }
+  ],
+  "limitations": [
+    "仅在固定起点、指定按键和模拟步内检查。录像外的相邻及留出用例有状态轨迹，未保存逐帧图片。",
+    "每步与独立关闭观测的运行对照输入、人物、资源、事件、碰撞和 NPC。未比较像素或音频。",
+    "动作与旧保护检查存在重叠。旧矩阵检查的是原版阈值，早期 TPS 的手腕异常只有归档，另在观测副本中验证注入异常。",
+    "未测试任意实玩流程、完整路线、真机性能或真人体验。D2 暂停。",
+    "本次浏览器执行使用无头模式、页内虚拟输入和虚拟指针锁。未验证系统原生锁定。历史证据沿用原测试环境。",
+    "固定步进的图像采样不能用于测定实机帧率。"
+  ],
+  "caption": "仅核对本次重放的输入、所采状态和异常位置。未重跑专项套件。 已逐步匹配 534 帧，未比较像素。",
+  "status": "pass",
+  "stats": {
+    "current": {
+      "passed": 67,
+      "total": 67
+    },
+    "history": {
+      "detected": 16,
+      "total": 64
+    },
+    "invalid": 0
+  },
+  "breakdown": {
+    "suite": {
+      "currentPassed": 0,
+      "currentTotal": 0,
+      "historicalTriggers": 0,
+      "historicalExpected": 0
+    },
+    "capture": {
+      "currentPassed": 67,
+      "currentTotal": 67,
+      "historicalTriggers": 16,
+      "historicalExpected": 16
+    }
+  },
+  "finishedAt": "2026-12-29T04:14:40.027Z"
+}

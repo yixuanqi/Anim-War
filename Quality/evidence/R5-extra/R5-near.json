@@ -1,0 +1,27 @@
+{
+  "id": "R5-near",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "script": "Quality/qa/near.cjs",
+  "scriptSha": "4b87c9c3b8dee37f9af366c50d35f0b7297a2d11097bd6fc7fe8a0fa4265773b",
+  "args": [
+    "R5-near",
+    "D24R/dist/river.html"
+  ],
+  "started": "2026-12-29T04:08:28.353Z",
+  "ended": "2026-12-29T04:08:36.570Z",
+  "code": 0,
+  "log": "Quality/evidence/R5-extra/R5-near.log",
+  "logSha": "052e5862b380d76cc075d50f9ec421e38a419260485fcf962a7553a785e8382e",
+  "output": "Quality/evidence/R5-near/camera.json",
+  "digest": "458b5bcd821ceeee653aef42b67749a11feb2b7f9ae7deeb6f2533f2e7c994de",
+  "total": 0,
+  "passed": 0,
+  "failed": []
+}
