@@ -29,6 +29,8 @@ const CHECKER_SCRIPTS = {
 // 历史完整重制所需但本轮不提交的伴随记录，仅作 C 类统计。
 const OPTIONAL_COMPANIONS = ['manifest.json', 'config.json', 'inputs.jsonl', 'frames.jsonl', 'progress.json'];
 const EXCLUDED_PREFIXES = ['M8/', '.m9-work/', '.git/', 'node_modules/', '__pycache__/'];
+// 这些协作文档会随轮次更新，原始清单散列保留在清单文件中，不作为后续提交的固定散列门禁。
+const LIVING_DOCS = new Set(['PROGRESS.md', 'ROADMAP.md', 'Quality/DEFECTS.csv']);
 
 function sha256(buf) {
   return crypto.createHash('sha256').update(buf).digest('hex');
@@ -104,6 +106,14 @@ function makeTreeReader(root, rev, { staged = false } = {}) {
     entries,
     has: p => entries.has(p),
     list: () => [...entries.keys()],
+    prefetch(paths) {
+      const shas = [];
+      for (const p of paths) {
+        const e = entries.get(p);
+        if (e && e.type === 'blob' && !blobBySha.has(e.sha)) shas.push(e.sha);
+      }
+      if (shas.length) prefetchBlobs(root, shas, blobBySha);
+    },
     read(p) {
       const e = entries.get(p);
       if (!e || e.type !== 'blob') return null;
@@ -439,7 +449,9 @@ function collectCheckerDeps(root, tree, reg) {
 function collectOptionalDeps(tree, reg) {
   const dirs = new Set();
   for (const dep of reg.map.values()) {
-    if (dep.required) dirs.add(path.posix.dirname(dep.path));
+    if (!dep.required) continue;
+    const dir = path.posix.dirname(dep.path);
+    if (dir.startsWith('Quality/evidence/') || dir.startsWith('GameChecker/reports/')) dirs.add(dir);
   }
   for (const dir of [...dirs].sort()) {
     for (const name of OPTIONAL_COMPANIONS) {
@@ -460,7 +472,7 @@ function collectAll(root, tree, { includeOptional = true } = {}) {
   if (manifestText) {
     const prior = JSON.parse(manifestText);
     for (const [p, h] of Object.entries(prior.files || {})) {
-      reg.add({ path: p, layer: 'A', required: true, module: 'prior-manifest', kind: 'delivery', source: PRIOR_MANIFEST, expectedSha256: h });
+      reg.add({ path: p, layer: 'A', required: true, module: 'prior-manifest', kind: 'delivery', source: PRIOR_MANIFEST, expectedSha256: LIVING_DOCS.has(p) ? null : h });
     }
   }
   for (const reportRel of REPORT_FILES) {
@@ -488,6 +500,9 @@ function evaluate({ root = REPO_ROOT, rev = 'HEAD', staged = false, verifyHashes
   const tree = makeTreeReader(root, resolved, { staged });
   const reg = collectAll(root, tree, { includeOptional });
   const results = [];
+  if (verifyHashes) {
+    tree.prefetch([...reg.map.values()].filter(d => d.expectedSha256 && tree.has(d.path)).map(d => d.path));
+  }
   for (const dep of reg.map.values()) {
     const local = localFile(root, dep.path);
     const localExists = fs.existsSync(local) && fs.statSync(local).isFile();
@@ -525,17 +540,19 @@ function evaluate({ root = REPO_ROOT, rev = 'HEAD', staged = false, verifyHashes
   };
 }
 
-function generateManifest({ root = REPO_ROOT, rev = 'HEAD' } = {}) {
+function generateManifest({ root = REPO_ROOT, rev = 'HEAD', worktree = false } = {}) {
   const ev = evaluate({ root, rev, verifyHashes: true, includeOptional: true });
   const bad = ev.issues.filter(r => r.required);
   if (bad.length) {
     throw new Error(`仍有 ${bad.length} 个必需资源未在 ${rev} 提交树中`);
   }
   const tree = makeTreeReader(root, revParse(root, rev));
+  tree.prefetch(ev.results.filter(r => r.required).map(r => r.path));
   const entries = [];
   for (const r of ev.results) {
     if (r.required) {
-      const buf = tree.read(r.path);
+      const lp = localFile(root, r.path);
+      const buf = worktree && fs.existsSync(lp) ? fs.readFileSync(lp) : tree.read(r.path);
       if (!buf) throw new Error('读取 blob 失败: ' + r.path);
       entries.push({
         path: r.path, sha256: sha256(buf), size: buf.length,
@@ -618,6 +635,7 @@ function parseArgs(argv) {
     const a = argv[i];
     if (a === '--staged') args.staged = true;
     else if (a === '--no-hash') args.noHash = true;
+    else if (a === '--worktree') args.worktree = true;
     else if (a.startsWith('--')) { args[a.slice(2)] = argv[++i]; }
     else args._.push(a);
   }
@@ -644,7 +662,7 @@ function main() {
     return ev.issues.length || ev.invalid.length ? 1 : 0;
   }
   if (cmd === 'manifest') {
-    const m = generateManifest({ rev });
+    const m = generateManifest({ rev, worktree: !!args.worktree });
     const text = JSON.stringify(m, null, 2) + '\n';
     if (args.out) fs.writeFileSync(args.out, text);
     else process.stdout.write(text);

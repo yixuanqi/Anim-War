@@ -287,3 +287,10 @@ fad77f4dc536ebd1。[动作记录](Quality/evidence/R6-20261229-152103-fad77f4d-a
 - 主批次 R6-20261229092027-1d203ee1-suiteB9、[账本](Quality/evidence/R6-20261229094014-1d203ee1-suiteLedger/ledger.json)和[复核](Quality/evidence/R6-20261229094015-1d203ee1-suiteAudit/audit.json)已落盘。1,696 条旧断言中 1,636 通过、18 失败、42 条缺有效旧结果。17 个转向冲突和 AW16 分开保留。旧 M2 仍拒签，另补 12 组姿态、20 组路径及注入、8 条录像与近镜、轮胎保护。AW15 夜空仍在。
 - [连续长测](Quality/evidence/R6-20261229094029-1d203ee1-suiteSoakB9/checks.json) 1,202.322 秒，71,860 帧，59.77 FPS，P99 16.8 ms，10 帧 ≥80 ms，最大 399.9 ms。复跑 B 92.10 秒最大 49.9 ms，A 第二次短测也出现 366.6 ms。没有崩溃或页面错误，卡顿根因未定位。[新档三局](Quality/evidence/R6-20261229-1d203ee1-blind/manifest.json) 126 组输入，含两次延长，封存后[交错对照](Quality/evidence/R6-20261229-1d203ee1-cross/manifest.json)。三人均偏好新版原地观察，近景占屏与字幕仍影响观察。
 - 仅技术候选，未签发完整通过结论。下一步复查 AW22、23、29 及人机体验，真实锁鼠、真实触屏、显示设备延迟和真人舒适度未测。恢复只需停用 D24R6，打开原 D24R，不迁移或清空玩家设置、存档。D2 继续暂停。未提交、推送或部署。
+## 2026-12-29 · R6 提交完整性修复与验收资源检查工具
+
+[工具说明](Quality/docs/R6.8-resource-integrity.md) · [完整资源清单](Quality/docs/R6.8-resource-manifest.json) · [补交白名单](Quality/docs/R6.8-supplement-whitelist.json)
+
+- 在 54aa8fd 基线上复现 798 个遗漏：R6.5 报告 654、R6.8 报告 91、Checker 输入 53，合计 128,935,353 字节。保留原 R6.8-manifest.json 的 1,768 项，按三组证据与工具/文档分笔补交，未修改游戏源码、单页、相机参数、原始证据或 M8。
+- 新增 Quality/qa/acceptance-deps.cjs 与 13 项回归测试：结构化解析 HTML/Markdown/JSON 与报告内嵌数据、参数图、轨迹 metrics、录像、冷启动、HUD 逐图散列、回放 actions.jsonl 与初始化夹具；支持任意 --rev、--staged 预检、清单生成、白名单与 A/B/C 分层。54aa8fd 检出 745+53 个遗漏；补交后 HEAD 2,693 项必需资源全部 committed，无缺失、散列不符或越界引用。可选历史归档 1,138 项单列，未纳入 Git。
+- D24R、D24R6、D24R68 单页与源码归档、Game Checker 1.1.0 冻结树保持不变。旧保护器拒签、旧失败与真人舒适度待确认结论照录。本地未跟踪的其余 R6 中间证据与其他历史产物原样保留。
