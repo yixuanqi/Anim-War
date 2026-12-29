@@ -258,9 +258,11 @@ test('完整清单可重复生成且不含绝对路径或自引用', () => {
   const head = deps.revParse(ROOT, 'HEAD');
   const base = deps.revParse(ROOT, BASELINE);
   if (head === base) return;
-  const a = JSON.stringify(deps.generateManifest({ root: ROOT, rev: 'HEAD' }));
-  const b = JSON.stringify(deps.generateManifest({ root: ROOT, rev: 'HEAD' }));
+  const a = JSON.stringify(deps.generateManifest({ root: ROOT, rev: 'HEAD' }), null, 2) + '\n';
+  const b = JSON.stringify(deps.generateManifest({ root: ROOT, rev: 'HEAD' }), null, 2) + '\n';
   assert.equal(a, b);
+  const committed = fs.readFileSync(path.join(ROOT, 'Quality/docs/R6.8-resource-manifest.json'), 'utf8');
+  assert.equal(a, committed);
   const m = JSON.parse(a);
   assert.equal(m.priorEntries, 1768);
   assert.ok(m.entries.some(e => e.path === 'Quality/evidence/R6-20261229-12deae50-startup-z1/checks.json' && e.required));
