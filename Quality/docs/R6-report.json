@@ -1,0 +1,112 @@
+{
+  "decision": "本地候选 · 专项 92,182 个采样帧未触发硬判据。急转收臂、近镜占屏与偶发长帧仍需关注。旧保护证书未通过，真人舒适度待确认。",
+  "checkNote": "<a href=\"docs/R6-acceptance.md\">查看完整验收记录</a>　·　旧版证书和补测分别计数。点击逐帧图下方的告警列表，核对每次异常前后各一秒。",
+  "checks": [
+    [
+      "输入对齐",
+      "230 对记录的按键、转镜量与相对时序相同。秤房桌边受攻击时间随伏姿朝向改变，三次均多记录 31 帧。",
+      "<a href=\"evidence/R6-20261229-1d203ee1-pairs/checks.json\">输入与帧数</a>"
+    ],
+    [
+      "相机检查",
+      "257 段，92,182 帧，含重复试次。硬门槛越界 0。六次暴露开箱未取得物品，一个起点与实体重叠。",
+      "<a href=\"evidence/R6-20261229-1d203ee1-metrics/checks.json\">逐项统计</a>"
+    ],
+    [
+      "连续性告警",
+      "111 段。105 段出现臂长反向或显隐反复，4 段来自同一树干急转，2 段为横竖屏切换。",
+      "<a href=\"#trajectory\">回看轨迹</a>"
+    ],
+    [
+      "枪口和输入",
+      "24 段射击测试共 30 发，最大误差小于 0.001 CSS px。单帧近 90° 急转时，树干迫使镜臂紧急缩短，保留 0.849 m 告警。",
+      "<a href=\"evidence/R6-20261229-1d203ee1-fire/fire.json\">弹道</a> · <a href=\"evidence/R6-20261229-1d203ee1-contact/clearance.json\">净空</a>"
+    ],
+    [
+      "设置与触摸",
+      "41 项设置检查、32 项虚拟锁检查。30 / 60 / 120 Hz 和抖动序列均在首个可用帧响应。",
+      "<a href=\"evidence/R6-20261229092043-1d203ee1c0-settings-final9/checks.json\">设置检查</a>"
+    ],
+    [
+      "全项目复扫",
+      "1,696 条旧断言中 1,636 条通过、18 条失败、42 条无有效旧结果。17 条是旧转身要求，1 条是既有车轮装配问题。 旧采样点漏判的夜间太阳仍可见。",
+      "<a href=\"evidence/R6-20261229094014-1d203ee1-suiteLedger/ledger.json\">分类账本</a> · <a href=\"evidence/R6-20261229094015-1d203ee1-suiteAudit/audit.json\">差异</a>"
+    ],
+    [
+      "动作与路径",
+      "M2 旧证书拒签。独立复查 12 个伏姿与 20 个场景，含 3 个故障注入。保留旧转向冲突。",
+      "<a href=\"evidence/R6-20261229092433-1d203ee1-suitePose/checks.json\">伏姿</a> · <a href=\"evidence/R6-20261229092501-1d203ee1-suitePaths/checks.json\">路径</a>"
+    ],
+    [
+      "同局切换",
+      "普通章和五个固定入口。交接只传世界状态和观察角。J 会重建渲染，换版后需点击接管。",
+      "<a href=\"evidence/R6-20261229-1d203ee1-ab/result.json\">交接和存档</a>"
+    ],
+    [
+      "绘制预热",
+      "上个候选在首次显示角色时两次停顿。把材质准备移到载入阶段后，两次首次渐显的绘制调用耗时 4.2 和 4.1 ms。",
+      "<a href=\"evidence/R6-20261229-1d203ee1-cold/checks.json\">冷启动检查</a>"
+    ],
+    [
+      "连续长测",
+      "1,202.32 秒，71,860 帧，59.77 FPS，P95 和 P99 均为 16.8 ms。10 帧达到 80 ms，最慢 399.9 ms。没有页面错误或崩溃。",
+      "<a href=\"evidence/R6-20261229094029-1d203ee1-suiteSoakB9/checks.json\">完整统计</a> · <a href=\"evidence/R6-20261229-1d203ee1-frame-time/checks.json\">前后帧</a>"
+    ],
+    [
+      "配对短测",
+      "同机各约 92 秒。A、B 最大均为 49.9 ms，A 再跑最高 366.6 ms。持续转镜时长帧仍可能造成不适。",
+      "<a href=\"evidence/R6-20261229100033-9a923517-suiteSoakA9/checks.json\">A</a> · <a href=\"evidence/R6-20261229100214-1d203ee1-suiteSoakB9short/checks.json\">B</a> · <a href=\"evidence/R6-20261229100418-9a923517-suiteSoakA9repeat/checks.json\">再测 A</a>"
+    ],
+    [
+      "验收边界",
+      "在 i7-14700KF、RTX 5060、1920×1080 的受控无头浏览器上运行。六个快照循环，输入计时不含设备到屏幕的完整链路。",
+      "<a href=\"evidence/R6-20261229094029-1d203ee1-suiteSoakB9/config.json\">测量环境</a>"
+    ]
+  ],
+  "playNote": "三名新会话从新档开始，共 126 组输入。先封存<a href=\"evidence/R6-20261229-1d203ee1-blind/manifest.json\">自由探索</a>，再做<a href=\"evidence/R6-20261229-1d203ee1-cross/manifest.json\">同操作交错对照</a>。输入时长含游戏内等待，墙钟另计。以下观察来自截图，不能推断真人是否会晕。",
+  "plays": [
+    [
+      "新档 A",
+      "32 组 · 104.4 秒。拿到外套后翻窗回院。墙边一度看丢角色，室内转身时烟管挡住左半屏。",
+      "<a href=\"../GameChecker/reports/R6-20261229-1d203ee1-blind/A/0021.jpg\">墙角</a> · <a href=\"../GameChecker/reports/R6-20261229-1d203ee1-blind/A/0024.jpg\">室内</a>"
+    ],
+    [
+      "延长 B",
+      "43 组 · 148.7 秒。失联后读档，伏低抄路单并成功撤出。按 E 没有明显放大，与默认固定视野一致。",
+      "<a href=\"../GameChecker/reports/R6-20261229-1d203ee1-blind/B/result.json\">决策记录</a>"
+    ],
+    [
+      "延长 C",
+      "51 组 · 175.2 秒。绕过风车岭从桥下到柳滩。桥板限制机位，头盔挡住部分水路。",
+      "<a href=\"../GameChecker/reports/R6-20261229-1d203ee1-blind/C/0043.jpg\">桥下</a> · <a href=\"evidence/R6-20261229-1d203ee1-feedback/checks.json\">重载前后</a>"
+    ],
+    [
+      "交错对照",
+      "三人都偏好新版原地观察，能转到角色正面后停住。旧版瞄准时目标更大，部分走停位置的地标更清楚。",
+      "<a href=\"../GameChecker/reports/R6-20261229-1d203ee1-cross/E/0006.jpg\">旧版</a> · <a href=\"../GameChecker/reports/R6-20261229-1d203ee1-cross/B/0006.jpg\">新版</a>"
+    ],
+    [
+      "旧候选复现",
+      "修复了风车岭树冠、狼兵贴镜和果园低枝遮屏。保留未插桩同输入截图。",
+      "<a href=\"evidence/R6-20261229-1d203ee1-millclean/13.jpg\">风车岭</a> · <a href=\"evidence/R6-20261229-1d203ee1-wolfclean/14.jpg\">狼兵</a> · <a href=\"evidence/R6-20261229-1d203ee1-treePlain/18.jpg\">低枝</a>"
+    ]
+  ],
+  "reviews": [
+    [
+      "closeA",
+      "C10 · 柴房墙角实录 A",
+      21
+    ],
+    [
+      "closeB",
+      "C14 · 细看实录 B",
+      4
+    ],
+    [
+      "closeC",
+      "C11 · 桥下浅滩实录 C",
+      43
+    ]
+  ],
+  "soak": "R6-20261229094029-1d203ee1-suiteSoakB9"
+}
