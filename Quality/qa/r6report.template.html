@@ -1,0 +1,164 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归途 · R6 镜头检验室</title>
+<style>
+:root{--ink:#183930;--line:#d2dacd;--bg:#f4f3e9;--paper:#fffef8;--red:#ab4822;--green:#007760;--mute:#577067;--mono:Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Microsoft YaHei UI",sans-serif}main,nav,header>div{width:min(1200px,92vw);margin:auto}header{background:#12362f;color:#fffef5;border-bottom:5px solid #d0a454}header>div,nav,.bar,.pair,.band,.screen,.flow{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}header>div{padding:25px 0}h1,h2,h3,p,figure{margin:0}h1,h2{font:700 32px/1.5 "STZhongsong","SimSun",serif;letter-spacing:.055em}h2{font-size:25px}h3{font-size:16px}small,figcaption,.note{color:var(--mute);font-size:13px}.k{font:600 12px var(--mono);letter-spacing:.16em;color:#e4c986}nav{justify-content:flex-start;gap:22px;padding:17px 0}a{color:var(--green);text-underline-offset:4px}nav a{text-decoration:none;font-weight:600}button,select,.cta{font:inherit;padding:8px 13px;border:1px solid #aabcb0;color:var(--ink);background:var(--paper);border-radius:5px;cursor:pointer;max-width:100%;text-decoration:none}.cta{background:#f9dc95;color:#193b32;border-color:transparent;font-weight:bold}button:hover,select:hover,.cta:hover{background:#e5ebdb}.band{background:var(--paper);padding:15px 20px;border:1px solid var(--line);border-radius:7px}.band>div{flex:1;min-width:150px}.band b{display:block;font:700 25px/1.4 var(--mono)}.tag{background:#f7e5ce;color:#883610;padding:4px 8px;border-radius:4px;font-size:13px}section{padding:23px 0;border-bottom:1px solid var(--line)}section p{margin:8px 0 13px}section h2 strong{font:600 14px var(--mono);color:var(--red);vertical-align:middle}.pair,.screen{flex-wrap:nowrap;align-items:start;margin:10px 0 6px}.pair>*,.screen>*{flex:1;min-width:0}img,video{width:100%;display:block;border-radius:5px;background:#153229;aspect-ratio:16/8.4;object-fit:contain}figcaption{padding-top:6px}video{aspect-ratio:auto;max-height:61vh;min-height:160px}#seek{display:block;flex:1;min-width:120px;accent-color:var(--green)}#plot{width:100%;display:block;cursor:crosshair;touch-action:pan-y}#charts{background:var(--paper);padding:12px 12px 3px;border:1px solid var(--line);border-radius:6px}.legend{display:flex;gap:15px;align-items:center;flex-wrap:wrap;font-size:13px}.legend i{display:inline-block;width:20px;height:3px;vertical-align:middle;margin-right:5px}.old{color:var(--red)}.new{color:var(--green)}#readout{font:14px var(--mono)}#mode,#pick{min-width:min(245px,90%)}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;background:var(--paper)}td,th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;min-width:80px}th{background:#e3e9de;white-space:nowrap}td:first-child{font-weight:bold}footer{padding:26px 0 45px;color:var(--mute)}.flow{justify-content:start;gap:9px}.flow button{padding:5px 10px}#filmbar [aria-pressed=true]{background:var(--ink);color:white}#frameA,#frameB{background:var(--paper);padding:8px;border:1px solid var(--line);border-radius:6px}.screen img{aspect-ratio:16/9}.hot{color:var(--red)}details{margin:9px 0}summary{cursor:pointer;color:var(--green)}.hint{padding:10px 13px;background:#f7e5ce;border-left:3px solid var(--red)}code{font-family:var(--mono);word-break:break-all}
+@media(max-width:680px){.pair,.screen{flex-direction:column}.pair>*,.screen>*{width:100%}h1{font-size:26px}h2{font-size:22px}.band{padding:13px}.band>div{min-width:115px}.band b{font-size:20px}nav{gap:12px}#charts{padding:7px 5px}#pick{width:100%}.cta{font-size:14px}.bar{gap:8px}}
+</style>
+<header><div><div><div class="k">ANIM WAR　/　FIELD NOTES　06</div><h1>归途 · 第三人称镜头检验室</h1></div><div class="flow"><a style="color:white" href="../D24R6/dist/river.html">单独打开 R6</a><a class="cta" href="../D24R6/dist/compare.html">进入同局对照　↗</a></div></div></header>
+<nav><a href="#trajectory">逐帧对照</a><a href="#movies">慢放回看</a><a href="#tune">参数取舍</a><a href="#checks">回归与长测</a><a href="#players">新档试玩</a><a href="docs/R6-acceptance.md">验收记录 ↗</a></nav>
+<main>
+<div class="band" id="brief"></div>
+<p class="hint" id="decision"></p>
+<section id="trajectory"><div class="bar"><h2><strong>01 / </strong>逐帧对照</h2><select id="pick" aria-label="选择情景"></select></div>
+<p class="note">C01–05 同输入对齐，A 为冻结的 R，B 为 R6。后续条目只展示 B。截图取最近留档帧，曲线显示实际选择帧。帧号从每段起点记为 0。</p>
+<div class="pair"><figure id="frameA"></figure><figure id="frameB"></figure></div>
+<div class="bar" style="margin:12px 0"><div class="flow"><button id="fail">首个异常</button><button id="spike">位移峰值</button><button id="narrow">前后各 1 秒</button><button id="all">全段</button></div><a id="raw">B 轨迹 ↗</a></div>
+<div id="charts">
+<div class="flow"><button id="prev" aria-label="上一帧">−1</button><input id="seek" type="range" min="0" value="0" aria-label="帧序号"><button id="next" aria-label="下一帧">+1</button><span id="readout"></span></div>
+<div class="legend"><span class="old" id="oldKey"><i style="background:#ba562f"></i>A 实际</span><span class="new"><i style="background:#007760"></i>B 实际</span><span>┄ 输入累计角</span><span>红虚线为 0.25 m 告警线</span></div><canvas id="plot"></canvas></div>
+<p id="event" class="note"></p><div class="scroll"><table id="sample"></table></div>
+<details style="margin-top:20px"><summary id="warningTitle" style="cursor:pointer"></summary>
+<p class="note">按相邻告警帧分段，保留重复试次。点击场景定位到告警前后各一秒。动作与显隐次数取告警前 300 毫秒至末帧，动作只表示同时发生。</p>
+<div class="scroll" style="max-height:360px"><table id="warnings"></table></div></details>
+</section>
+<section id="movies"><h2><strong>02 / </strong>慢放回看</h2><p>仅手动播放。对照录像左右两边使用相同操作，单独的急转录像记录树干挡住移动路径的瞬间。</p>
+<div class="flow" id="filmbar"></div><figure style="margin-top:12px"><video id="movie" controls preload="metadata" playsinline></video><figcaption id="caption"></figcaption></figure>
+</section>
+<section id="tune"><div class="bar"><h2><strong>03 / </strong>一次只改一个参数</h2><select id="mode" aria-label="参数样本"></select></div>
+<p>同一起点先看站姿，再看举枪。角色占屏按模型包围盒高度估算，可能超过画幅。目标大小按 15 米处 1 米高的物体折算。实际读数含镜臂缩短和移肩。</p>
+<div class="screen" id="pair"></div><div class="scroll"><table id="param"></table></div>
+<p class="note">默认横屏 54°，观察和举枪的放大倍率均为 1.00×。观察臂长 5.2 米。试过 4.0 和 4.6 米的瞄准距离后，为保留坡地射线和掩体边缘落点，取 4.4 米，右偏 1.4 米。举枪与放枪分别在 220 和 240 毫秒内完成约 95% 的过渡。固定距离、缩窄视野、灵敏度和反转均可在开始或暂停菜单调整。</p>
+</section>
+<section id="checks"><h2><strong>04 / </strong>保护项与性能</h2><div id="checklist"></div>
+<div id="live" hidden>
+<div class="bar"><h3>真实时间长帧 · 前后各一秒</h3><select id="livePick" aria-label="选择长测帧" style="max-width:100%"></select></div>
+<p class="note">按时间绘制，虚线为 80 毫秒。红色为选中帧，橙色为其他长帧。时间含快照切换开销，位移和方向变化只在同一片段内计算。</p>
+<div id="livePlot"></div>
+<div class="flow"><button id="livePrev">−1</button><input id="liveSeek" type="range" aria-label="选择实测帧"><button id="liveNext">+1</button><button id="liveReset">回长帧</button></div>
+<p id="liveLine"></p><div class="scroll"><table id="liveTable"></table></div></div></section>
+<section id="players"><h2><strong>05 / </strong>新档试玩</h2><div id="people"></div><p class="note">页面级虚拟键鼠和分步截图只反映输入、构图和反馈。玩家本人对连续视流的感受需另行确认。首屏不播放录像。</p></section>
+<footer>本地诊断 · 只读证据　<span id="build"></span><br>离线查看时保留本页与 evidence 目录的相对位置。原始失败及补测分开计数。</footer></main>
+<script>
+const {series,clips,params,build,A,B,meta,alerts,longFrames}=/*DATA*/;
+const $=s=>document.getElementById(s),n=(x,d=2)=>Number(x).toFixed(d),fmt=v=>v||'—';
+const table=(h,rows)=>'<thead><tr>'+h.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody>';
+$('brief').innerHTML=[['告示牌 · A 单帧位移','5.401 m'],['告示牌 · B 峰值','0.211 m'],['三姿态环视 · 身体偏转','0.00°'],['步行与跑步 · 高度残差','0.0 mm']].map(x=>'<div><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
+$('decision').textContent=meta.decision||'工程复测中 · 真人舒适度待确认';
+$('build').textContent='A '+build.baseline.slice(0,16)+'　/　B '+build.hash.slice(0,16);
+let active,idx,left,right,plotX;
+const plot=$('plot'),ctx=plot.getContext('2d');
+const labels=[['偏航累计 °',4],['锚点距离 m',5],['垂直视野 °',6],['实际帧间隔 ms',7],['避障修正 m',8],['身体转角 °',11]];
+function draw(){
+ const w=plot.clientWidth,dpr=devicePixelRatio||1,h=labels.length*70+24;
+ plot.width=w*dpr;plot.height=h*dpr;plot.style.height=h+'px';ctx.scale(dpr,dpr);
+ const x0=w<520?79:122,x1=w-12,x=i=>x0+(x1-x0)*(i-left)/Math.max(1,right-left);
+ plotX={x0,x1};ctx.font='12px Microsoft YaHei, sans-serif';
+ const show=(c,k)=>c.data.slice(left,right+1).map(v=>v[k]);
+ labels.forEach(([title,k],row)=>{
+  const low=row*70+64,high=low-50;
+  const values=show(active.B,k).concat(active.A?show(active.A,k):[],k===4?show(active.B,3):[],k===8?[.25,0]:[]);
+  let mn=Math.min(...values),mx=Math.max(...values);
+  if(mx-mn<.02){mx+=.05;mn-=.05}
+  const y=v=>low-(low-high)*(v-mn)/(mx-mn);
+  ctx.fillStyle='#f4f5ec';ctx.fillRect(x0,high-4,x1-x0,58);
+  ctx.fillStyle='#244237';ctx.fillText(title,3,high+20);ctx.fillStyle='#587064';ctx.font='10px Consolas';ctx.fillText(n(mn,2)+' ... '+n(mx,2),3,high+38,x0-5);ctx.font='12px Microsoft YaHei';
+  function line(values,color,dash,weight=1.75){
+   ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=weight;ctx.setLineDash(dash);
+   values.forEach((v,i)=>ctx.lineTo(x(left+i),y(v)));ctx.stroke();ctx.setLineDash([])
+  }
+  if(k===8)line(Array(right-left+1).fill(.25),'#c05230',[4,5],1);
+  if(active.A)line(show(active.A,k),'#bc572a',[],2.8);
+  line(show(active.B,k),'#007760',[]);
+  if(k===4)line(show(active.B,3),'#1d2331',[3,5],1.2);
+  ctx.fillStyle='#007760';ctx.beginPath();ctx.arc(x(idx),y(active.B.data[idx][k]),3.7,0,Math.PI*2);ctx.fill();
+ });
+ ctx.strokeStyle='#203f32';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x(idx),3);ctx.lineTo(x(idx),h-20);ctx.stroke();
+ ctx.fillText(n(active.B.data[left][2]/1000)+' s',x0,h-4);ctx.fillText(n(active.B.data[right][2]/1000)+' s',x1-54,h-4)
+}
+function render(i){
+ idx=Math.max(left,Math.min(right,i));$('seek').value=idx;
+ const s=active.B.data[idx];$('readout').textContent='#'+idx+'　'+n(s[2]/1000,3)+' s';
+ const data=[];
+ for(const k of ['A','B']){
+  const c=active[k],fig=$('frame'+k);
+  fig.hidden=!c?.images.length;
+  if(!c)continue;
+  const v=c.data[idx];
+  if(!fig.hidden){
+   const [j,url]=c.images.reduce((x,y)=>Math.abs(x[0]-idx)<=Math.abs(y[0]-idx)?x:y);
+   if(fig.dataset.url!==url){
+    fig.dataset.url=url;fig.innerHTML='<a href="'+url+'"><img alt="'+k+' 留档帧 '+j+'" src="'+url+'"></a><figcaption>'+k+' · '+(k==='A'?'原版':'候选')+'　留档帧 #'+j+'　点图查看原图</figcaption>'
+   }
+  }
+  data.push(['<a href="'+c.metrics+'">'+k+' · '+v[0]+'</a>',v[1],n(v[3])+' / '+n(v[4]),n(v[12],3),n(v[5],3),n(v[6]),n(v[9],3),n(v[8],3),v[10]||'无',v[13]?'显示':'隐藏'])
+ }
+ $('sample').innerHTML=table(['渲染帧','模拟步','输入 / 光轴 °','角误差 °','距离 m','视野 °','位移 m','修正 m','遮挡来源','角色'],data);
+ $('event').textContent=active.note||(active.A?'A 首个重点异常':'B 首个异常或修正峰值')+'在段内 #'+active.index+'。修正值已扣除主动转镜弧长、锚点平移和预定构图，折算至 16.7 毫秒。';
+ draw()
+}
+function range(narrow,target=idx){
+ const a=active.B.data,t=a[target][2];left=narrow?a.findIndex(v=>v[2]>=t-1000):0;right=narrow?a.findLastIndex(v=>v[2]<=t+1000):a.length-1;
+ $('seek').min=left;$('seek').max=right;render(target)
+}
+function choose(i){
+ active=series[i];$('pick').value=i;$('raw').href=active.B.metrics;$('oldKey').hidden=!active.A;
+ $('fail').textContent=active.note?'定位实录':Object.keys((active.A||active.B).first).length?'首个异常':'定位峰值';
+ range(false,active.index)
+}
+series.forEach((v,i)=>$('pick').add(new Option(v.name,i)));
+$('pick').onchange=e=>choose(+e.target.value);
+$('prev').onclick=()=>render(idx-1);$('next').onclick=()=>render(idx+1);
+$('seek').oninput=e=>render(+e.target.value);
+$('all').onclick=()=>range(false);$('narrow').onclick=()=>range(true);$('fail').onclick=()=>range(true,active.index);
+$('spike').onclick=()=>{const a=(active.A||active.B).data;range(true,a.reduce((j,v,i)=>v[8]>a[j][8]?i:j,0))};
+plot.onclick=e=>render(Math.round(left+(right-left)*(e.offsetX-plotX.x0)/(plotX.x1-plotX.x0)));
+window.addEventListener('resize',draw);choose(2);
+$('warningTitle').textContent='逐段回看 G5 告警（'+alerts.length+'）';
+$('warnings').innerHTML=table(['场景','输入 / 步 / 帧','动作','类型','修正峰值 m','臂长范围 m','显隐次数'],alerts.map((z,i)=>['<button data-go="'+i+'">'+series[z.si].name+'</button>',z.input+' / '+z.tick+' / '+z.start,z.states.join('、')||'保持',z.keys.join(' / '),n(z.peak,3),n(z.swing,3),z.flips]));
+$('warnings').onclick=e=>{
+ const a=alerts[e.target.dataset.go];if(!a)return;
+ choose(a.si);range(true,a.frame);$('trajectory').scrollIntoView()
+};
+function film(i){
+ const [t,url,tag]=clips[i];$('movie').pause();$('movie').src=url;
+ $('caption').innerHTML=tag+'　<a href="'+url+'">打开 '+t+' 录像 ↗</a>';
+ [...$('filmbar').children].forEach((el,j)=>el.setAttribute('aria-pressed',i===j))
+}
+clips.forEach(([t],i)=>{const el=document.createElement('button');el.textContent=t;el.onclick=()=>film(i);$('filmbar').append(el)});if(clips.length)film(0);
+const names={default:'舒适档',arm:'观察距离',fov:'垂直视野',look:'观察灵敏度',shoulder:'观察右偏',aimShoulder:'瞄准右偏',aimArm:'瞄准距离',aimIn:'举枪时间',aimOut:'放枪时间',zoom:'瞄准缩窄',fixed:'瞄准固定距离',release:'避障恢复'};
+function config(i){
+ const p=params[i],base='evidence/'+B+'-params/'+p.name;
+ $('pair').innerHTML=['free','aim'].map((k,j)=>'<figure><img alt="'+k+'" src="'+base+'-'+k+'.jpg"><figcaption>'+(j?'过肩瞄准':'自由观察')+'</figcaption></figure>').join('');
+ $('param').innerHTML=table(['机位','垂直 / 水平视野','臂长 / 实距','右偏','角色占屏','目标高度'],[p.free,p.ads].map((v,i)=>[i?'瞄准':'观察',n(v.fov,1)+'° / '+n(v.hFov,1)+'°',n(v.arm)+' / '+n(v.dist)+' m',n(v.side)+' m',n(v.height*100,1)+'%',n(v.pixelsAt15m,1)+' px']))
+}
+params.forEach((p,i)=>{const [k,v]=p.name.split('-');$('mode').add(new Option((names[k]||k)+(v&&v!=='true'?'　'+v:''),i))});
+$('mode').onchange=e=>config(+e.target.value);if(params.length)config(0);
+for(const [id,fields,rows,desc] of [['checklist',['领域','观测结果','边界及证据'],meta.checks,meta.checkNote],['people',['轮次','有效输入与结果','独立记录'],meta.plays,meta.playNote]]){
+ $(id).innerHTML='<p>'+(desc||'')+'</p><div class="scroll"><table>'+table(fields,rows||[])+'</table></div>'
+}
+if(longFrames.length){
+ $('live').hidden=false;
+ const names={inspection:'检查站',queue:'车队',transfer:'转移',injury:'伤员',bed:'卧铺',contact:'交火'};
+ const keys={ArrowRight:'右转',ArrowLeft:'左转',KeyW:'前进'};
+ const pick=$('livePick'),seek=$('liveSeek');
+ longFrames.forEach(({f},i)=>pick.add(new Option(n(f.t/1000,2)+' 秒 · '+names[f.scene]+' · '+f.ms+' ms',i)));
+ function plot(step=0,reset=false){
+  const {f,samples}=longFrames[+pick.value];
+  seek.max=samples.length-1;
+  seek.value=reset?samples.findIndex(x=>x.t===f.t):+seek.value+step;
+  const now=samples[+seek.value];
+  const pos=x=>500+(x.t-f.t)*.49;
+  const y=v=>167-v*150/Math.max(420,...samples.map(x=>x.ms));
+  $('livePlot').innerHTML='<svg role="img" aria-label="逐帧耗时分布" viewBox="0 0 1000 194" width="100%"><rect width="1000" height="194" fill="#f5f0df"/><path d="M0 '+y(80)+'h1000" stroke="#80694c" stroke-dasharray="6 6"/>'+
+   samples.map(x=>'<path d="M'+pos(x)+' 167V'+y(x.ms)+'" stroke="'+(x.t===f.t?'#a33728':x.ms>=80?'#c18525':'#27675a')+'" stroke-width="5"/>').join('')+
+   '<circle cx="'+pos(now)+'" cy="'+y(now.ms)+'" r="7" fill="none" stroke="#172c27" stroke-width="2"/><g font-size="16" fill="#36473d"><text x="6" y="188">−1 s</text><text x="495" y="188">0</text><text x="955" y="188">+1 s</text></g></svg>';
+  $('liveLine').textContent=names[now.scene]+' · 片段 '+now.group+' · 第 '+now.num+' 帧 · 逻辑步 '+now.tick+' · 计时 '+n(now.t/1000,3)+' 秒';
+  $('liveTable').innerHTML=table(['帧间隔 ms','输入','观察角变化 °','光轴误差 °','机位位移 m','垂直视野 °','遮挡'],[[now.ms,keys[now.key]||'无',now.turn,now.yawError,now.dist,now.fov,now.hit||'无']]);
+ }
+ $('livePrev').onclick=()=>plot(-1);$('liveNext').onclick=()=>plot(1);
+ $('liveReset').onclick=pick.onchange=()=>plot(0,true);seek.oninput=()=>plot();
+ pick.value=longFrames.findIndex(x=>x.f.ms===Math.max(...longFrames.map(v=>v.f.ms)));
+ plot(0,true);
+}
+</script></html>
