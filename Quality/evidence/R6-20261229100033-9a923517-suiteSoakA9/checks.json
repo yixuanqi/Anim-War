@@ -1,0 +1,282 @@
+{
+  "target": "D24R",
+  "sha256": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "seconds": 90,
+  "elapsedMs": 92067,
+  "wallMs": 92089,
+  "frameTime": {
+    "n": 5506,
+    "durationMs": 92067,
+    "fps": 59.8,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 49.9,
+    "firstFrame": 16.6,
+    "threshold": 80,
+    "count": 0,
+    "first": null,
+    "peak": 659,
+    "aboveMs": 0,
+    "buckets": [
+      5491,
+      12,
+      3,
+      0
+    ],
+    "meanMs": 16.721213221939703
+  },
+  "scenes": [
+    {
+      "name": "queue",
+      "n": 988,
+      "durationMs": 16516.7,
+      "fps": 59.82,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 49.8,
+      "firstFrame": 16.6,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 332,
+      "aboveMs": 0,
+      "buckets": [
+        986,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "inspection",
+      "n": 986,
+      "durationMs": 16500.2,
+      "fps": 59.76,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 49.9,
+      "firstFrame": 33.4,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 329,
+      "aboveMs": 0,
+      "buckets": [
+        983,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "transfer",
+      "n": 987,
+      "durationMs": 16516.7,
+      "fps": 59.76,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 49.9,
+      "firstFrame": 49.9,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 0,
+      "aboveMs": 0,
+      "buckets": [
+        984,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "injury",
+      "n": 988,
+      "durationMs": 16516.7,
+      "fps": 59.82,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 33.4,
+      "firstFrame": 33.3,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 659,
+      "aboveMs": 0,
+      "buckets": [
+        985,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bed",
+      "n": 989,
+      "durationMs": 16516.6,
+      "fps": 59.88,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 33.4,
+      "firstFrame": 33.2,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 660,
+      "aboveMs": 0,
+      "buckets": [
+        987,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "contact",
+      "n": 568,
+      "durationMs": 9500.1,
+      "fps": 59.79,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 33.4,
+      "firstFrame": 16.6,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 189,
+      "aboveMs": 0,
+      "buckets": [
+        566,
+        2,
+        0,
+        0
+      ]
+    }
+  ],
+  "memory": null,
+  "heapBytes": {
+    "start": 85573587,
+    "end": 66008799,
+    "growth": -19564788,
+    "peak": 103325954
+  },
+  "input": {
+    "samples": 15,
+    "ms": {
+      "n": 15,
+      "durationMs": 414.2,
+      "fps": 36.21,
+      "p50": 30.2,
+      "p95": 32.9,
+      "p99": 32.9,
+      "max": 32.9,
+      "firstFrame": 29.1,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 14,
+      "aboveMs": 0,
+      "buckets": [
+        3,
+        12,
+        0,
+        0
+      ]
+    },
+    "missing": []
+  },
+  "camera": {
+    "peaks": {
+      "translationM": {
+        "value": 3.10519,
+        "segment": 3,
+        "frame": 106,
+        "scene": "injury",
+        "tick": 18902,
+        "dt": 16.7,
+        "obstacle": ""
+      },
+      "yawDeg": {
+        "value": 3.70562,
+        "segment": 15,
+        "frame": 251,
+        "scene": "injury",
+        "tick": 18975,
+        "dt": 16.8,
+        "obstacle": ""
+      },
+      "pitchDeg": {
+        "value": 0,
+        "segment": 0,
+        "frame": 1,
+        "scene": "queue",
+        "tick": 11935,
+        "dt": 16.6,
+        "obstacle": ""
+      },
+      "residualYawDeg": {
+        "value": 0,
+        "segment": 0,
+        "frame": 1,
+        "scene": "queue",
+        "tick": 11935,
+        "dt": 16.6,
+        "obstacle": ""
+      },
+      "fovDeg": {
+        "value": 9.99446,
+        "segment": 15,
+        "frame": 149,
+        "scene": "injury",
+        "tick": 18923,
+        "dt": 16.5,
+        "obstacle": ""
+      },
+      "armM": {
+        "value": 2.35864,
+        "segment": 15,
+        "frame": 105,
+        "scene": "injury",
+        "tick": 18902,
+        "dt": 16.8,
+        "obstacle": ""
+      }
+    },
+    "contacts": {},
+    "hits": 0,
+    "disappear": 3
+  },
+  "movement": 3,
+  "combat": 3,
+  "bad": [],
+  "checks": [
+    {
+      "id": "elapsed",
+      "ok": true
+    },
+    {
+      "id": "scenes",
+      "ok": true
+    },
+    {
+      "id": "motion",
+      "ok": true
+    },
+    {
+      "id": "combat",
+      "ok": true
+    },
+    {
+      "id": "response",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,535 @@
+{
+  "target": "D24R6",
+  "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+  "seconds": 1200,
+  "elapsedMs": 1202321.5,
+  "wallMs": 1202338,
+  "frameTime": {
+    "n": 71860,
+    "durationMs": 1202321.5,
+    "fps": 59.77,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 399.9,
+    "firstFrame": 16.6,
+    "threshold": 80,
+    "count": 10,
+    "first": {
+      "index": 1836,
+      "atMs": 30683.500000000007,
+      "ms": 150
+    },
+    "peak": 42612,
+    "aboveMs": 1549.8,
+    "buckets": [
+      71665,
+      175,
+      10,
+      10
+    ],
+    "meanMs": 16.731443083774003
+  },
+  "scenes": [
+    {
+      "name": "queue",
+      "n": 13163,
+      "durationMs": 220101.2,
+      "fps": 59.8,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 150,
+      "firstFrame": 16.6,
+      "threshold": 80,
+      "count": 3,
+      "first": {
+        "index": 330,
+        "atMs": 5499.999999999993,
+        "ms": 150
+      },
+      "peak": 330,
+      "aboveMs": 316.5,
+      "buckets": [
+        13133,
+        27,
+        0,
+        3
+      ]
+    },
+    {
+      "name": "inspection",
+      "n": 12808,
+      "durationMs": 214701.9,
+      "fps": 59.65,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 399.9,
+      "firstFrame": 33.3,
+      "threshold": 80,
+      "count": 3,
+      "first": {
+        "index": 7654,
+        "atMs": 127967.10000000059,
+        "ms": 200
+      },
+      "peak": 7659,
+      "aboveMs": 700,
+      "buckets": [
+        12773,
+        30,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "transfer",
+      "n": 12830,
+      "durationMs": 214632.9,
+      "fps": 59.78,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 183.4,
+      "firstFrame": 33.2,
+      "threshold": 80,
+      "count": 2,
+      "first": {
+        "index": 10927,
+        "atMs": 182649.60000002076,
+        "ms": 183.4
+      },
+      "peak": 10927,
+      "aboveMs": 283.4,
+      "buckets": [
+        12797,
+        29,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "injury",
+      "n": 12842,
+      "durationMs": 214567.8,
+      "fps": 59.85,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 50,
+      "firstFrame": 33.4,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 658,
+      "aboveMs": 0,
+      "buckets": [
+        12812,
+        28,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "bed",
+      "n": 12829,
+      "durationMs": 214634,
+      "fps": 59.77,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 166.7,
+      "firstFrame": 33.3,
+      "threshold": 80,
+      "count": 2,
+      "first": {
+        "index": 11301,
+        "atMs": 188933.8000000236,
+        "ms": 166.7
+      },
+      "peak": 11301,
+      "aboveMs": 249.9,
+      "buckets": [
+        12795,
+        28,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "contact",
+      "n": 7388,
+      "durationMs": 123683.7,
+      "fps": 59.73,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 33.4,
+      "firstFrame": 33.3,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 569,
+      "aboveMs": 0,
+      "buckets": [
+        7355,
+        33,
+        0,
+        0
+      ]
+    }
+  ],
+  "memory": {
+    "marks": [
+      {
+        "elapsed": 5500,
+        "g": 454,
+        "t": 26
+      },
+      {
+        "elapsed": 36200,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 66883.5,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 97567,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 128267.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 158950.6,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 189617.4,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 220300.9,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 250984.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 281684.4,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 312384.6,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 343084.7,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 373751.5,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 404468.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 435135.1,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 465835.1,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 496501.9,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 527202.1,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 557885.5,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 588585.6,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 619252.4,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 649919.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 680602.7,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 711302.8,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 742003,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 772703,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 803419.8,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 834103.3,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 864770.1,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 895470.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 926120.4,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 956837.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 987537.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 1018254.2,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 1048937.6,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 1079637.7,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 1110304.4,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 1140971.3,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 1171654.9,
+        "g": 518,
+        "t": 28
+      },
+      {
+        "elapsed": 1202321.5,
+        "g": 518,
+        "t": 28
+      }
+    ],
+    "geometry": {
+      "floors": [
+        518,
+        518,
+        518
+      ],
+      "growing": false,
+      "min": 518,
+      "max": 518
+    },
+    "texture": {
+      "floors": [
+        28,
+        28,
+        28
+      ],
+      "growing": false,
+      "min": 28,
+      "max": 28
+    }
+  },
+  "heapBytes": {
+    "start": 107787393,
+    "end": 58734534,
+    "growth": -49052859,
+    "peak": 107787393
+  },
+  "input": {
+    "samples": 196,
+    "ms": {
+      "n": 196,
+      "durationMs": 5037.5,
+      "fps": 38.91,
+      "p50": 29.6,
+      "p95": 48.7,
+      "p99": 53.1,
+      "max": 53.4,
+      "firstFrame": 13.5,
+      "threshold": 80,
+      "count": 0,
+      "first": null,
+      "peak": 114,
+      "aboveMs": 0,
+      "buckets": [
+        88,
+        93,
+        15,
+        0
+      ]
+    },
+    "missing": []
+  },
+  "camera": {
+    "peaks": {
+      "translationM": {
+        "value": 1.98889,
+        "segment": 200,
+        "frame": 63,
+        "scene": "transfer",
+        "tick": 14836,
+        "dt": 183.4,
+        "obstacle": ""
+      },
+      "yawDeg": {
+        "value": 22.23107,
+        "segment": 139,
+        "frame": 83,
+        "scene": "inspection",
+        "tick": 12470,
+        "dt": 200,
+        "obstacle": "bank"
+      },
+      "pitchDeg": {
+        "value": 0,
+        "segment": 0,
+        "frame": 1,
+        "scene": "queue",
+        "tick": 11935,
+        "dt": 16.6,
+        "obstacle": ""
+      },
+      "residualYawDeg": {
+        "value": 0,
+        "segment": 0,
+        "frame": 1,
+        "scene": "queue",
+        "tick": 11935,
+        "dt": 16.6,
+        "obstacle": ""
+      },
+      "fovDeg": {
+        "value": 0,
+        "segment": 0,
+        "frame": 1,
+        "scene": "queue",
+        "tick": 11935,
+        "dt": 16.6,
+        "obstacle": ""
+      },
+      "armM": {
+        "value": 0.88909,
+        "segment": 139,
+        "frame": 83,
+        "scene": "inspection",
+        "tick": 12470,
+        "dt": 200,
+        "obstacle": "bank"
+      }
+    },
+    "contacts": {
+      "bank": 10849,
+      "leaf": 17655,
+      "stone": 1633,
+      "crate": 11053,
+      "post": 8758
+    },
+    "hits": 49948,
+    "disappear": 78
+  },
+  "movement": 39,
+  "combat": 39,
+  "bad": [],
+  "checks": [
+    {
+      "id": "elapsed",
+      "ok": true
+    },
+    {
+      "id": "scenes",
+      "ok": true
+    },
+    {
+      "id": "motion",
+      "ok": true
+    },
+    {
+      "id": "combat",
+      "ok": true
+    },
+    {
+      "id": "response",
+      "ok": true
+    },
+    {
+      "id": "growth",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

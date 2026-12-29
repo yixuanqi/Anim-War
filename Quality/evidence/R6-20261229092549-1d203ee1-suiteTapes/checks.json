@@ -1,0 +1,103 @@
+{
+  "id": "R6-20261229092027-1d203ee1-suiteB9",
+  "hash": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "dc2ee84fa964c152ff063d5bf6910e2f32c67a6a2f185acfd56d220c10d5079f",
+  "refusal": "录制不完整、适配器不一致或原运行存在执行错误",
+  "source": "ad39083ec3492f7c9eb5b8a6a4eec65f791b50dae90f986797d74ed5bd26f59d",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "rows": [
+    {
+      "group": "wall",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 52,
+      "tape": "tapes/wall-D1.json",
+      "before": "ceccc7734554879e56a3344fdbb33db1b45c29e5db434efa808593efaaf1cac2",
+      "after": "ceccc7734554879e56a3344fdbb33db1b45c29e5db434efa808593efaaf1cac2",
+      "video": "movies/wall-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "wall",
+      "version": "TPS",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "steps": 52,
+      "tape": "tapes/wall-TPS.json",
+      "before": "228eb0a9aac5aeae9f7802f9440aa32019144ce54966e30e2222401e014e4ac0",
+      "after": "228eb0a9aac5aeae9f7802f9440aa32019144ce54966e30e2222401e014e4ac0",
+      "video": "movies/wall-TPS.mp4",
+      "matched": true
+    },
+    {
+      "group": "window",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 100,
+      "tape": "tapes/window-D1.json",
+      "before": "b5572fa850a78fe2d6adbabe631b06cdc49a4c8821361199014765c73fae9cd0",
+      "after": "b5572fa850a78fe2d6adbabe631b06cdc49a4c8821361199014765c73fae9cd0",
+      "video": "movies/window-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "window",
+      "version": "TPS",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "steps": 100,
+      "tape": "tapes/window-TPS.json",
+      "before": "a63252712e50466b995ba54968ccc1a240d1fcae461f8b8ac0477920d4f34277",
+      "after": "a63252712e50466b995ba54968ccc1a240d1fcae461f8b8ac0477920d4f34277",
+      "video": "movies/window-TPS.mp4",
+      "matched": true
+    },
+    {
+      "group": "wall-shift",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 55,
+      "tape": "tapes/wall-shift-D1.json",
+      "before": "94934a025a800437f1cc9af41deac48a4f9e8531a8ef921491d98eed4b4e7052",
+      "after": "94934a025a800437f1cc9af41deac48a4f9e8531a8ef921491d98eed4b4e7052",
+      "video": "movies/wall-shift-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "wall-shift",
+      "version": "TPS",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "steps": 55,
+      "tape": "tapes/wall-shift-TPS.json",
+      "before": "2a6a51c65ad4eba1826a1e0431f4a77df2cc679054889b437f8cbb29c99b3d46",
+      "after": "2a6a51c65ad4eba1826a1e0431f4a77df2cc679054889b437f8cbb29c99b3d46",
+      "video": "movies/wall-shift-TPS.mp4",
+      "matched": true
+    },
+    {
+      "group": "clear",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 60,
+      "tape": "tapes/clear-D1.json",
+      "before": "e30f2c42a28a02e2c6a9e148685f967a1f244a76ec69ec80261e4bd9d17a789c",
+      "after": "e30f2c42a28a02e2c6a9e148685f967a1f244a76ec69ec80261e4bd9d17a789c",
+      "video": "movies/clear-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "clear",
+      "version": "TPS",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "steps": 60,
+      "tape": "tapes/clear-TPS.json",
+      "before": "ce1dbf37005361ac0bb8150ba5035089f614d5ff26ef88a6e2e0189967fd5552",
+      "after": "ce1dbf37005361ac0bb8150ba5035089f614d5ff26ef88a6e2e0189967fd5552",
+      "video": "movies/clear-TPS.mp4",
+      "matched": true
+    }
+  ]
+}

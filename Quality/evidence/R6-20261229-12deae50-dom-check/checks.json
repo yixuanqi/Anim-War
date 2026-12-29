@@ -1,0 +1,12 @@
+{
+  "id": "R6-20261229131252-12deae50-suiteB68dom",
+  "source": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "driver": "881993494cd29a5e6931239e4f8bcd04f940009aa8ff795756bdcde764cca56d",
+  "before": "eca9faf92683912ef8254d56ba6af16c56f8b0657966595348037c0634d3003e",
+  "after": "8e01620aa1a1edc6f34ed8ba497dda088b97c2f5b58d2bd1a4cf547b42ac50d8",
+  "original": "TypeError",
+  "beforeend": true,
+  "afterbegin": true,
+  "rejectsUnknown": true,
+  "html": "<i></i><u>before</u><span class=\"r68Edges\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i></span>"
+}

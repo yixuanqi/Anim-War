@@ -1,0 +1,38 @@
+{
+  "sha": "ca17b3fe2f9823ba28da95d3538ba2ac6f9bc04e7060b145a02028bfbc72aa2a",
+  "views": [
+    {
+      "width": 1440,
+      "height": 1040,
+      "cases": 111,
+      "params": 22,
+      "dur": [
+        7.744,
+        7.744,
+        7.936,
+        9.472,
+        5.952
+      ],
+      "overflow": 0,
+      "alerts": 124,
+      "live": 1
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cases": 111,
+      "params": 22,
+      "dur": [
+        7.744,
+        7.744,
+        7.936,
+        9.472,
+        5.952
+      ],
+      "overflow": 0,
+      "alerts": 124,
+      "live": 1
+    }
+  ],
+  "errors": []
+}

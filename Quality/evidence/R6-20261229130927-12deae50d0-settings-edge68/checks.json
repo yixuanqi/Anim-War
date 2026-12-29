@@ -1,0 +1,663 @@
+{
+  "target": "D24R6",
+  "sha256": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "driver": "bf5378449c63de9e0613128bfcd7e863b412d2c3d4d6cd77e0d13f6352336b6f",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "checks": [
+    {
+      "id": "desktop/accessible-from-start",
+      "ok": true
+    },
+    {
+      "id": "desktop/comfort-default",
+      "ok": true,
+      "actual": {
+        "fov": 54,
+        "arm": 5.2,
+        "fixed": false,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": false,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": false,
+        "aimIn": 220,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "desktop/desktop",
+      "ok": true,
+      "actual": {
+        "width": 1280,
+        "height": 720,
+        "dialog": [
+          231,
+          60,
+          1049,
+          660
+        ],
+        "overflow": [],
+        "buttons": [
+          [
+            "look",
+            254,
+            138,
+            350.90625,
+            173.5
+          ],
+          [
+            "aim",
+            354.90625,
+            138,
+            451.8125,
+            173.5
+          ],
+          [
+            "focus",
+            455.8125,
+            138,
+            552.71875,
+            173.5
+          ],
+          [
+            "reset",
+            254,
+            606,
+            363.5,
+            645
+          ],
+          [
+            "cancel",
+            886.1875,
+            606,
+            951.59375,
+            645
+          ],
+          [
+            "save",
+            960.59375,
+            606,
+            1026,
+            645
+          ]
+        ]
+      }
+    },
+    {
+      "id": "desktop/preview-frame-change",
+      "ok": true,
+      "actual": [
+        66214,
+        67670,
+        67602
+      ]
+    },
+    {
+      "id": "desktop/escape-cancels",
+      "ok": true
+    },
+    {
+      "id": "desktop/cancel-restore",
+      "ok": true
+    },
+    {
+      "id": "desktop/saved",
+      "ok": true,
+      "actual": {
+        "fov": 58,
+        "arm": 5.2,
+        "aimArm": 4.4,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "aimIn": 300,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "fixed": true,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": true,
+        "dot": true
+      }
+    },
+    {
+      "id": "desktop/reload",
+      "ok": true,
+      "actual": {
+        "fov": 58,
+        "arm": 5.2,
+        "fixed": true,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": true,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": true,
+        "aimIn": 300,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "desktop/guide-not-reticle",
+      "ok": true
+    },
+    {
+      "id": "desktop/pause-unlocked",
+      "ok": true
+    },
+    {
+      "id": "desktop/no-input-leak",
+      "ok": true
+    },
+    {
+      "id": "desktop/reset-is-draft",
+      "ok": true,
+      "actual": {
+        "fov": 54,
+        "arm": 5.2,
+        "fixed": false,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": false,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": false,
+        "aimIn": 220,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "desktop/resume-no-shot",
+      "ok": true,
+      "actual": "手枪　4 / 0"
+    },
+    {
+      "id": "desktop/old-key-intact",
+      "ok": true
+    },
+    {
+      "id": "touch/accessible-from-start",
+      "ok": true
+    },
+    {
+      "id": "touch/comfort-default",
+      "ok": true,
+      "actual": {
+        "fov": 54,
+        "arm": 5.2,
+        "fixed": false,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": false,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": false,
+        "aimIn": 220,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "touch/portrait",
+      "ok": true,
+      "actual": {
+        "width": 320,
+        "height": 640,
+        "dialog": [
+          6.40625,
+          20,
+          313.59375,
+          620
+        ],
+        "overflow": [],
+        "buttons": [
+          [
+            "look",
+            19.40625,
+            72,
+            110.46875,
+            107.5
+          ],
+          [
+            "aim",
+            114.46875,
+            72,
+            205.53125,
+            107.5
+          ],
+          [
+            "focus",
+            209.53125,
+            72,
+            300.59375,
+            107.5
+          ],
+          [
+            "reset",
+            19.40625,
+            571.5,
+            109.65625,
+            609
+          ],
+          [
+            "cancel",
+            192.96875,
+            571.5,
+            242.28125,
+            609
+          ],
+          [
+            "save",
+            251.28125,
+            571.5,
+            300.59375,
+            609
+          ]
+        ]
+      }
+    },
+    {
+      "id": "touch/landscape",
+      "ok": true,
+      "actual": {
+        "width": 640,
+        "height": 320,
+        "dialog": [
+          12.796875,
+          9.59375,
+          627.1875,
+          310.390625
+        ],
+        "overflow": [],
+        "buttons": [
+          [
+            "look",
+            20.796875,
+            51.59375,
+            93.0625,
+            87.09375
+          ],
+          [
+            "aim",
+            97.0625,
+            53.59375,
+            169.34375,
+            89.09375
+          ],
+          [
+            "focus",
+            173.34375,
+            51.59375,
+            245.609375,
+            87.09375
+          ],
+          [
+            "reset",
+            25.796875,
+            268.390625,
+            121.296875,
+            303.390625
+          ],
+          [
+            "cancel",
+            502.375,
+            268.390625,
+            553.78125,
+            303.390625
+          ],
+          [
+            "save",
+            562.78125,
+            268.390625,
+            614.1875,
+            303.390625
+          ]
+        ]
+      }
+    },
+    {
+      "id": "touch/no-pointerlock",
+      "ok": true
+    },
+    {
+      "id": "touch/pause-portrait",
+      "ok": true,
+      "actual": {
+        "width": 320,
+        "height": 640,
+        "dialog": [
+          6.40625,
+          20,
+          313.59375,
+          620
+        ],
+        "overflow": [],
+        "buttons": [
+          [
+            "look",
+            19.40625,
+            72,
+            110.46875,
+            107.5
+          ],
+          [
+            "aim",
+            114.46875,
+            72,
+            205.53125,
+            107.5
+          ],
+          [
+            "focus",
+            209.53125,
+            72,
+            300.59375,
+            107.5
+          ],
+          [
+            "reset",
+            19.40625,
+            571.5,
+            109.65625,
+            609
+          ],
+          [
+            "cancel",
+            192.96875,
+            571.5,
+            242.28125,
+            609
+          ],
+          [
+            "save",
+            251.28125,
+            571.5,
+            300.59375,
+            609
+          ]
+        ]
+      }
+    },
+    {
+      "id": "touch/old-key-intact",
+      "ok": true
+    },
+    {
+      "id": "invalid/accessible-from-start",
+      "ok": true
+    },
+    {
+      "id": "invalid/comfort-default",
+      "ok": true,
+      "actual": {
+        "fov": 54,
+        "arm": 5.2,
+        "fixed": false,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": false,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": false,
+        "aimIn": 220,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "invalid/no-silent-write",
+      "ok": true
+    },
+    {
+      "id": "invalid/old-key-intact",
+      "ok": true
+    },
+    {
+      "id": "malformed/accessible-from-start",
+      "ok": true
+    },
+    {
+      "id": "malformed/comfort-default",
+      "ok": true,
+      "actual": {
+        "fov": 54,
+        "arm": 5.2,
+        "fixed": false,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": false,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": false,
+        "aimIn": 220,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "malformed/no-silent-write",
+      "ok": true
+    },
+    {
+      "id": "malformed/old-key-intact",
+      "ok": true
+    },
+    {
+      "id": "denied/accessible-from-start",
+      "ok": true
+    },
+    {
+      "id": "denied/comfort-default",
+      "ok": true,
+      "actual": {
+        "fov": 54,
+        "arm": 5.2,
+        "fixed": false,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": false,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": false,
+        "aimIn": 220,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "denied/volatile-disclosed",
+      "ok": true,
+      "actual": "浏览器未能保存镜头设置，调整仅在本页有效。"
+    },
+    {
+      "id": "denied/usable-this-session",
+      "ok": true
+    },
+    {
+      "id": "denied/reload-fallback",
+      "ok": true
+    },
+    {
+      "id": "denied/old-key-intact",
+      "ok": true
+    },
+    {
+      "id": "gain/accessible-from-start",
+      "ok": true
+    },
+    {
+      "id": "gain/comfort-default",
+      "ok": true,
+      "actual": {
+        "fov": 54,
+        "arm": 5.2,
+        "fixed": false,
+        "aimArm": 4.4,
+        "zoom": 0,
+        "focusZoom": 0,
+        "dot": false,
+        "look": 1,
+        "aim": 1,
+        "focus": 1,
+        "x": 1,
+        "y": 1,
+        "invert": false,
+        "aimIn": 220,
+        "aimOut": 240,
+        "focusTime": 220,
+        "release": 100,
+        "shoulder": 0.15,
+        "aimShoulder": 1.4
+      }
+    },
+    {
+      "id": "gain/look",
+      "ok": true,
+      "actual": {
+        "before": [
+          2.2352176535897934,
+          0.253,
+          0,
+          false,
+          4
+        ],
+        "after": [
+          2.1812176535897936,
+          0.262,
+          0,
+          false,
+          4
+        ],
+        "gain": 0.00225
+      }
+    },
+    {
+      "id": "gain/aim",
+      "ok": true,
+      "actual": {
+        "before": [
+          2.1812176535897936,
+          0.262,
+          1,
+          false,
+          4
+        ],
+        "after": [
+          2.1212176535897935,
+          0.272,
+          1,
+          false,
+          4
+        ],
+        "gain": 0.0025
+      }
+    },
+    {
+      "id": "gain/focus",
+      "ok": true,
+      "actual": {
+        "before": [
+          2.1212176535897935,
+          0.272,
+          0,
+          true,
+          4
+        ],
+        "after": [
+          2.0330176535897935,
+          0.2867,
+          0,
+          true,
+          4
+        ],
+        "gain": 0.003675
+      }
+    },
+    {
+      "id": "gain/old-key-intact",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "images": [
+    {
+      "image": "desktop-explore.png",
+      "sha256": "761534e7010c1cd4da09cddd85d626c96efa7b69e626f9a19dd6f05a28bb8684"
+    },
+    {
+      "image": "desktop-aim.png",
+      "sha256": "5189012991cf53246089fdb45eb62c41fef40fb019e7cf368c1f7fdc532f6ef2"
+    },
+    {
+      "image": "touch-portrait.png",
+      "sha256": "3ba5c4879957741f58fe4e00d0ab68c3fea30e9b4b5ecd3e5750e63251546d6d"
+    },
+    {
+      "image": "touch-landscape.png",
+      "sha256": "263bfb755b188a11a54bdc0dacf2ae3a9c0b6713b1b7d1d370ad173316c5ca10"
+    }
+  ],
+  "started": "2026-12-29T13:09:27.631Z",
+  "chrome": "159.0.8154.113",
+  "finished": "2026-12-29T13:09:38.825Z"
+}

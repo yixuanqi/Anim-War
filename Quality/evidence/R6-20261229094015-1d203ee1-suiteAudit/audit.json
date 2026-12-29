@@ -1,0 +1,1500 @@
+{
+  "id": "R6-20261229092027-1d203ee1-suiteB9",
+  "hash": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "0ce133c9e91e2709b865255f07f086cdfb9ba026b14d5ce2fdfbedc75d9bdf0c",
+  "policy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "reference": "53f875f8835efedc08348837bac84fe7db3176e84d7ae82f89d86a094bdbb970",
+  "jobs": [
+    {
+      "id": "R5-box-plus",
+      "version": "R",
+      "task": "box-plus",
+      "output": "Quality/evidence/R5-boxaligned/box.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 3,
+      "passed": 3,
+      "failed": [],
+      "receipt": "9f4218a87d764618bcfa61592a19c3422c033067c29a924cf50d56692dcfa8d0"
+    },
+    {
+      "id": "R5-W-box-plus",
+      "version": "W",
+      "task": "box-plus",
+      "output": "Quality/evidence/R5-W-boxaligned/box.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 3,
+      "passed": 1,
+      "failed": [
+        "meds-original",
+        "meds-retry"
+      ],
+      "receipt": "af9b47f69372e3210169e49c0f94d117c205f441dbc77e618bbc526622f9c503"
+    },
+    {
+      "id": "R5-paired",
+      "version": "R",
+      "task": "paired",
+      "output": "Quality/evidence/R5-paired/checks.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 4,
+      "passed": 4,
+      "failed": [],
+      "receipt": "9cafb1db16047362b2bbd5d53d9c5cf735fe5e999b3871e28c2272ce31c43d6a"
+    },
+    {
+      "id": "R5-camera-probe",
+      "version": "R",
+      "task": "camera-probe",
+      "output": "Quality/evidence/R5-camera/camera.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "38c5a1a02f21dedf939536f62673247707351081d3f49271300d8c67e39c73b2"
+    },
+    {
+      "id": "R5-sight-probe",
+      "version": "R",
+      "task": "sight-probe",
+      "output": "Quality/evidence/R5-sight/sight.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 5,
+      "passed": 5,
+      "failed": [],
+      "receipt": "71fe570859b276395ff9081322dd11603a541e833db77bd5641702385d533385"
+    },
+    {
+      "id": "R5-near",
+      "version": "R",
+      "task": "near",
+      "output": "Quality/evidence/R5-near/camera.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "057bd4c047a03f21a5a628a0f298d6a737b55a1c86c87e62d2dc425f0bd5a30a"
+    },
+    {
+      "id": "R5-access3",
+      "version": "R",
+      "task": "access3",
+      "output": "Quality/evidence/R5-tips8/checks.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 3,
+      "passed": 3,
+      "failed": [],
+      "receipt": "a57bf202d8fc4b4a1147edbe3408b2c7525800b324e1a43a3ff4b391f4940c2c"
+    },
+    {
+      "id": "R5-church-probe",
+      "version": "R",
+      "task": "church-probe",
+      "output": "Quality/evidence/R5-church/camera.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "0771be4d6aa7128c61a56140d41d01eea92847f288f6e1f1f744bec25e28c84f"
+    },
+    {
+      "id": "R5-W-paired",
+      "version": "W",
+      "task": "paired",
+      "output": "Quality/evidence/R5-W-paired/checks.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 4,
+      "passed": 0,
+      "failed": [
+        "conflict/earlier",
+        "conflict/later",
+        "conflict/another",
+        "board/late"
+      ],
+      "receipt": "19fc02a4f4f12a1287cfed51d2e3c87411f124dcd1862c6c77d06deba77f1302"
+    },
+    {
+      "id": "R5-W-camera-probe",
+      "version": "W",
+      "task": "camera-probe",
+      "output": "Quality/evidence/R5-W-camera/camera.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "dec7a3bc2b8d6f4036a0993a66f6f064b3f6689e72b90676ca8471e6ee7ac333"
+    },
+    {
+      "id": "R5-W-sight-probe",
+      "version": "W",
+      "task": "sight-probe",
+      "output": "Quality/evidence/R5-W-sight/sight.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 5,
+      "passed": 5,
+      "failed": [],
+      "receipt": "27e1f48f7446bb3a93855839f7674383a6f4ad795784e0fbb3b38433d15344bc"
+    },
+    {
+      "id": "R5-W-near",
+      "version": "W",
+      "task": "near",
+      "output": "Quality/evidence/R5-W-near/camera.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "5b86864cbd2907192d38474c68f36dbc963ba3e6b3770130f35bc49ab53bd68a"
+    },
+    {
+      "id": "R5-W-near-check",
+      "version": "W",
+      "task": "near-check",
+      "output": "Quality/evidence/R5-W-near/checks.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 2,
+      "passed": 0,
+      "failed": [
+        "hay/exit",
+        "hay/hold"
+      ],
+      "receipt": "cc8639c5221fdc26f87fa1c1e001b03607032d9d04a2a23b1f5319ca9d16605a"
+    },
+    {
+      "id": "R5-W-access3",
+      "version": "W",
+      "task": "access3",
+      "output": "Quality/evidence/R5-W-tips8/checks.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 3,
+      "passed": 0,
+      "failed": [
+        "turn-first",
+        "retry-no-target",
+        "exit-camera"
+      ],
+      "receipt": "e5d9a319508f5eb2aec2b832345165e402361f463d486b60e8226f45ffef1dc7"
+    },
+    {
+      "id": "R5-W-church-probe",
+      "version": "W",
+      "task": "church-probe",
+      "output": "Quality/evidence/R5-W-church/camera.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "771dfc7fe8f443a59b5a1f258079d8eedeb287e45ff636ec04c2b6bdc67d3e24"
+    },
+    {
+      "id": "R5-east-depth",
+      "version": "R",
+      "task": "east-depth",
+      "output": "Quality/evidence/R5-east/east.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "513e21de22f9e671dc1a739594933eab00e3a4c6257a64eeee26077a7a154074"
+    },
+    {
+      "id": "R5-wheel",
+      "version": "R",
+      "task": "wheel",
+      "output": "Quality/evidence/R5-wheel/wheel.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 5,
+      "passed": 5,
+      "failed": [],
+      "receipt": "cf79a7056a56769fe6401a983f53cb99b014dc2340b9be8fbf4d169faa36cac3"
+    },
+    {
+      "id": "R5-W-east-depth",
+      "version": "W",
+      "task": "east-depth",
+      "output": "Quality/evidence/R5-W-east/east.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "035145acba8e696dfdd7d6d7cfe1a6893e24f4fb7edf078b997c995ecd4a9f4c"
+    },
+    {
+      "id": "R5-W-tyre",
+      "version": "W",
+      "task": "tyre",
+      "output": "Quality/evidence/R5-W-east/tyre.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 12,
+      "passed": 0,
+      "failed": [
+        "B52/wheel1",
+        "B52/wheel2",
+        "B52/wheel3",
+        "B52/wheel4",
+        "B53/wheel1",
+        "B53/wheel2",
+        "B53/wheel3",
+        "B53/wheel4",
+        "B54/wheel1",
+        "B54/wheel2",
+        "B54/wheel3",
+        "B54/wheel4"
+      ],
+      "receipt": "7eace81227eecc648455b24ec67f7f236dd1c20bfaca77751c0474ed71e2a893"
+    },
+    {
+      "id": "R5-W-wheel",
+      "version": "W",
+      "task": "wheel",
+      "output": "Quality/evidence/R5-W-wheel/wheel.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 5,
+      "passed": 3,
+      "failed": [
+        "ground",
+        "logical"
+      ],
+      "receipt": "033d20f21236e609e319617fc452a9d07e247f46a6365965177aa6b139819777"
+    },
+    {
+      "id": "R5-ledger-fix",
+      "version": "R",
+      "task": "ledger-fix",
+      "output": "Quality/evidence/R5-pouch/checks.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 6,
+      "passed": 6,
+      "failed": [],
+      "receipt": "ed01fde26ef0ed8eb7343e574b1fac4a5f336b09c84f37fb4ec89efe16502fca"
+    },
+    {
+      "id": "R5-bag-release2",
+      "version": "R",
+      "task": "bag-release2",
+      "output": "Quality/evidence/R5-plain2/result.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 2,
+      "passed": 2,
+      "failed": [],
+      "receipt": "4c9b6960ee837710433e54630b4a360e748af30f32482fcf3b3aa945deb4b191"
+    },
+    {
+      "id": "R5-bag-film",
+      "version": "R",
+      "task": "bag-film",
+      "output": "Quality/evidence/R5-film/result.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "561d331718c03210030003e388ec6255a1a7df4642338c1342eed365b57ca604"
+    },
+    {
+      "id": "R5-W-ledger-fix",
+      "version": "W",
+      "task": "ledger-fix",
+      "output": "Quality/evidence/R5-W-pouch/checks.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 6,
+      "passed": 4,
+      "failed": [
+        "B17",
+        "B35"
+      ],
+      "receipt": "3eac9b56d92c74e9f699575687cecf92f4cde2ca49b51a884251de71f4448050"
+    },
+    {
+      "id": "R5-W-bag-release2",
+      "version": "W",
+      "task": "bag-release2",
+      "output": "Quality/evidence/R5-W-plain2/result.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 2,
+      "passed": 0,
+      "failed": [
+        "release/17",
+        "release/35"
+      ],
+      "receipt": "9fff68d829df251619cb431178170b48f3a33dd73bcd46f9c12f32195f4b0788"
+    },
+    {
+      "id": "R5-W-bag-film",
+      "version": "W",
+      "task": "bag-film",
+      "output": "Quality/evidence/R5-W-film/result.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "c1f099ca61a11e6f3a63219952c3e265d49cbfeb3ea6d8566eeced4ffa7f0b5a"
+    },
+    {
+      "id": "R5-watch",
+      "version": "R",
+      "task": "watch",
+      "output": "Quality/evidence/R5-watch/clips.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "467341a27a37f1de0a7b32788ba4abd3cc4d37c112d080af557d8cc47e7d3aaf"
+    },
+    {
+      "id": "R5-W-proof",
+      "version": "W",
+      "task": "proof",
+      "output": "GameChecker/reports/R5-W-proof/proof.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "d24d8179795b8d0938015fff73551bd2adf99186e1776e7cfd266bba64160b42"
+    },
+    {
+      "id": "R5-W-meter",
+      "version": "W",
+      "task": "meter",
+      "output": "GameChecker/reports/R5-W-meter/meter.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 0,
+      "passed": 0,
+      "failed": [],
+      "receipt": "a6c6c02877b1856c4c19aefe8236e6a7ca2860a2a1f63726ea411253ad5ab34c"
+    },
+    {
+      "id": "R5-experience",
+      "version": "R",
+      "task": "experience",
+      "output": "Quality/evidence/R5-experience/checks.json",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "total": 5,
+      "passed": 5,
+      "failed": [],
+      "receipt": "97d715f3d8153d9ecfb5c3921f8c648816b2dafceb2c23d4df592110f0cd4652"
+    },
+    {
+      "id": "R5-W-experience",
+      "version": "W",
+      "task": "experience",
+      "output": "Quality/evidence/R5-W-experience/checks.json",
+      "sha256": "ce75d205967f62fcf82576d24af0e38648769877926d7ea08d5c39f9b58e75bf",
+      "total": 5,
+      "passed": 1,
+      "failed": [
+        "camera/desk",
+        "camera/bank",
+        "sight/explanation",
+        "water/energy"
+      ],
+      "receipt": "d34feedfeb2dcc24bd62c2ccfc2074bb48f1ea9d88afd80b5a63d09c9ba2b415"
+    }
+  ],
+  "missing": [
+    {
+      "id": "R5-near-check",
+      "count": 2,
+      "log": "4af78f12d2f12a13a8a9b6440a1ebb89f1508545967bf0a884542b9dc80f1e74"
+    },
+    {
+      "id": "R5-tyre",
+      "count": 12,
+      "log": "ca31c3bc41bbb8dc9173087d455d1d2b9722c14825fcd61f848d5bdf3d0c47a7"
+    }
+  ],
+  "pairs": [
+    {
+      "task": "bag-film",
+      "same": true,
+      "W": "0817575169d70f07f1f53ff1731b7f3f2a212e1d72b6f09c670c770f11e8bde6",
+      "B": "0817575169d70f07f1f53ff1731b7f3f2a212e1d72b6f09c670c770f11e8bde6"
+    },
+    {
+      "task": "ledger-fix",
+      "same": true,
+      "W": "6eab9b6eb833a3d7117a33305ce8f3b9d445b1dd65c3396fe22961142b7d7282",
+      "B": "6eab9b6eb833a3d7117a33305ce8f3b9d445b1dd65c3396fe22961142b7d7282"
+    },
+    {
+      "task": "east-depth",
+      "same": false,
+      "W": "bcc7e4f501e9a976ac5f48f00745f2e016670e68eeb38d4b9546d169ad6e7d9b",
+      "B": "68f1f67ca42c45d09cc39af9f35da32ae8e08d54d3420e157df058d38fd78653"
+    },
+    {
+      "task": "near",
+      "same": false,
+      "W": "be7316af2e56ca00f8ac0060e9969c2010f4856f121d5571531201af9f180606",
+      "B": "bd0b822d438bf5a3ddcc967b8422f9229d2b7bf02d575dab44661566c31d4890"
+    },
+    {
+      "task": "wheel",
+      "same": true,
+      "W": "3868a9a77af7a29e0969a84b3594b17bf59f12015ec3a161755e0f756135837a",
+      "B": "3868a9a77af7a29e0969a84b3594b17bf59f12015ec3a161755e0f756135837a"
+    }
+  ],
+  "near": {
+    "source": "ce1e3451928ba7a109951a6a6d7d81d7f3bb24fa522534b8996d7114d20fb963",
+    "replay": "2b9035c5cf252bb63f00b1eb97b02f59fad74b14e5d8514009a27d6df8a903a5",
+    "baseline": "74be1d5c42d0d43c925b5b27bee33a0aab21980b31a0077a6a72b564766da785",
+    "rows": [
+      {
+        "id": "hay/exit",
+        "recorded": {
+          "fixedCoordinates": false,
+          "hitHay": false,
+          "fixedDistance": false,
+          "oldVisibility": true
+        },
+        "checks": {
+          "sameWorldSamples": true,
+          "sameReplayFrames": true,
+          "clear": true,
+          "torsoInFrame": true,
+          "visible": true
+        },
+        "first": {
+          "op": 0,
+          "baseline": [
+            1,
+            0,
+            [
+              "Enter"
+            ],
+            80,
+            6.42,
+            34,
+            52,
+            [
+              8.13875,
+              0.06987,
+              37.72201
+            ],
+            1,
+            3.29159,
+            0.1
+          ],
+          "actual": [
+            1,
+            0,
+            [
+              "Enter"
+            ],
+            80,
+            6.42,
+            34,
+            52,
+            [
+              7.33876,
+              -0.08242,
+              39.07827
+            ],
+            1,
+            3.29159,
+            0.1
+          ]
+        },
+        "oldArm": {
+          "id": "hay",
+          "box": [
+            -14.96,
+            18.14
+          ],
+          "ray": 1.2989
+        },
+        "oldDistance": 1.59006,
+        "arm": {
+          "id": "stone",
+          "box": null,
+          "ray": 4.60714,
+          "clear": true
+        },
+        "distance": 4.60714,
+        "subject": [
+          -0.03126,
+          -0.36209,
+          0.97897
+        ],
+        "frames": 430,
+        "clearFrames": 430,
+        "visible": 57,
+        "hold": 57,
+        "overlaps": 0,
+        "images": [
+          "C-8-1.jpg",
+          "C-9-1.jpg",
+          "C-10-1.jpg"
+        ]
+      },
+      {
+        "id": "hay/hold",
+        "recorded": {
+          "fixedCoordinates": false,
+          "hitHay": false,
+          "fixedDistance": false,
+          "oldVisibility": true
+        },
+        "checks": {
+          "sameWorldSamples": true,
+          "sameReplayFrames": true,
+          "clear": true,
+          "torsoInFrame": true,
+          "visible": true
+        },
+        "first": {
+          "op": 0,
+          "baseline": [
+            1,
+            0,
+            [
+              "Enter"
+            ],
+            80,
+            6.42,
+            34,
+            52,
+            [
+              8.13875,
+              0.06987,
+              37.72201
+            ],
+            1,
+            3.29159,
+            0.1
+          ],
+          "actual": [
+            1,
+            0,
+            [
+              "Enter"
+            ],
+            80,
+            6.42,
+            34,
+            52,
+            [
+              7.33876,
+              -0.08242,
+              39.07827
+            ],
+            1,
+            3.29159,
+            0.1
+          ]
+        },
+        "oldArm": {
+          "id": "hay",
+          "box": [
+            -14.96,
+            18.14
+          ],
+          "ray": 1.2989
+        },
+        "oldDistance": 1.59006,
+        "arm": {
+          "id": "stone",
+          "box": null,
+          "ray": 4.60714,
+          "clear": true
+        },
+        "distance": 4.60714,
+        "subject": [
+          -0.03126,
+          -0.36209,
+          0.97897
+        ],
+        "frames": 475,
+        "clearFrames": 475,
+        "visible": 45,
+        "hold": 45,
+        "overlaps": 0,
+        "images": [
+          "C-alt-8-1.jpg",
+          "C-alt-9-1.jpg",
+          "C-alt-10-0.jpg",
+          "C-alt-10-1.jpg",
+          "C-alt-10-2.jpg"
+        ]
+      }
+    ]
+  },
+  "vehicle": {
+    "reference": "e35408785e5920a350fea3b43f318f12c3271f1694cd3e399fe2452b733ef26c",
+    "baseline": "bbb98eceee68d135850bbe61edbc809381b46a87106147d53d9b7b4d2065054a",
+    "driver": "7f5bbd321d756c9b716457bfa9d0d3ef39fba29d3eba3cf122b4a295047fcb34",
+    "inputSteps": 54,
+    "changes": [
+      {
+        "seq": 33,
+        "tick": 2410,
+        "input": "left 780;w 2400",
+        "old": [
+          30.476209,
+          19.457699
+        ],
+        "now": [
+          30.444515,
+          19.457699
+        ],
+        "gap": 0.031694000000001665
+      },
+      {
+        "seq": 34,
+        "tick": 2490,
+        "input": "z;shift+w 3200",
+        "old": [
+          36.693013,
+          14.627713
+        ],
+        "now": [
+          36.747001,
+          14.627713
+        ],
+        "gap": 0.053987999999996816
+      },
+      {
+        "seq": 50,
+        "tick": 11221,
+        "input": "w 3200;left 490",
+        "old": [
+          57.830978,
+          -29.153529
+        ],
+        "now": [
+          57.830978,
+          -29.130291
+        ],
+        "gap": 0.023237999999999204
+      },
+      {
+        "seq": 51,
+        "tick": 11383,
+        "input": "d 1900;w 3500",
+        "old": [
+          61.791461,
+          -27.325095
+        ],
+        "now": [
+          61.791461,
+          -27.327768
+        ],
+        "gap": 0.002672999999997927
+      },
+      {
+        "seq": 52,
+        "tick": 11469,
+        "input": "w 2350;left 510",
+        "old": [
+          64.370218,
+          -27.575568
+        ],
+        "now": [
+          64.370218,
+          -27.578241
+        ],
+        "gap": 0.002672999999997927
+      },
+      {
+        "seq": 53,
+        "tick": 11605,
+        "input": "left 155;c;w 4300",
+        "old": [
+          64.696655,
+          -34.989802
+        ],
+        "now": [
+          64.696655,
+          -34.992475
+        ],
+        "gap": 0.0026730000000014797
+      },
+      {
+        "seq": 54,
+        "tick": 11813,
+        "input": "d 960;right 65;w 5800;z",
+        "old": [
+          68.176542,
+          -45.02671
+        ],
+        "now": [
+          68.176542,
+          -45.029383
+        ],
+        "gap": 0.0026730000000014797
+      }
+    ],
+    "world": [
+      {
+        "seq": 52,
+        "legacyPatient": false,
+        "projection": [
+          [
+            437.77036,
+            190.770247
+          ],
+          [
+            463.629329,
+            203.799275
+          ]
+        ],
+        "legacyPatientWorld": true,
+        "matchedPatientWorld": true,
+        "matchedVehicleWorld": true
+      },
+      {
+        "seq": 53,
+        "legacyPatient": false,
+        "projection": [
+          [
+            667.790071,
+            182.896297
+          ],
+          [
+            656.341003,
+            192.345678
+          ]
+        ],
+        "legacyPatientWorld": true,
+        "matchedPatientWorld": true,
+        "matchedVehicleWorld": true
+      },
+      {
+        "seq": 54,
+        "legacyPatient": false,
+        "projection": [
+          [
+            579.717354,
+            173.331251
+          ],
+          [
+            580.788114,
+            184.306384
+          ]
+        ],
+        "legacyPatientWorld": true,
+        "matchedPatientWorld": true,
+        "matchedVehicleWorld": true
+      }
+    ],
+    "support": [
+      {
+        "id": "B52/wheel1",
+        "vertices": 652,
+        "gap": 0.001454,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B52/wheel2",
+        "vertices": 652,
+        "gap": 0.001663,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B52/wheel3",
+        "vertices": 652,
+        "gap": 0.000821,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B52/wheel4",
+        "vertices": 652,
+        "gap": 0.000996,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B53/wheel1",
+        "vertices": 652,
+        "gap": 0.001454,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B53/wheel2",
+        "vertices": 652,
+        "gap": 0.001663,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B53/wheel3",
+        "vertices": 652,
+        "gap": 0.000821,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B53/wheel4",
+        "vertices": 652,
+        "gap": 0.000996,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B54/wheel1",
+        "vertices": 652,
+        "gap": 0.001454,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B54/wheel2",
+        "vertices": 652,
+        "gap": 0.001663,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B54/wheel3",
+        "vertices": 652,
+        "gap": 0.000821,
+        "logical": 0,
+        "ok": true
+      },
+      {
+        "id": "B54/wheel4",
+        "vertices": 652,
+        "gap": 0.000996,
+        "logical": 0,
+        "ok": true
+      }
+    ]
+  },
+  "m3": {
+    "id": "R6-20261229092027-1d203ee1-suiteB9",
+    "sha256": "24d46ea4f55a9731318a837c98b57a31812cf592d855a344f583fb934d0ea713",
+    "baseline": "d3133c311ef370199f9dff8fb8ec36ed30c0bf52b7b0a82b1e21d852e473b936",
+    "pairs": [
+      {
+        "id": "rail",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666710341,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "crate",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "table",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666710341,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "post",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "board",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "wall",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666710341,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "sill",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666710341,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "window",
+        "kind": "current",
+        "start": 50,
+        "mid": 74,
+        "end": 98,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666710341,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "timber-open",
+        "kind": "current",
+        "start": 300,
+        "mid": 324,
+        "end": 348,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "stone-open",
+        "kind": "current",
+        "start": 300,
+        "mid": 324,
+        "end": 348,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "ford-open",
+        "kind": "current",
+        "start": 541,
+        "mid": 565,
+        "end": 589,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "timber-broken",
+        "kind": "current",
+        "start": 145,
+        "mid": 169,
+        "end": 193,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "stone-broken",
+        "kind": "current",
+        "start": 300,
+        "mid": 324,
+        "end": 348,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "ford-broken",
+        "kind": "current",
+        "start": 541,
+        "mid": 565,
+        "end": 589,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "evacuate",
+        "kind": "current",
+        "start": 28,
+        "mid": 52,
+        "end": 76,
+        "body": 0,
+        "travel": 0,
+        "error": 0.0000033333333333551707,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "dock",
+        "kind": "current",
+        "start": 30,
+        "mid": 54,
+        "end": 78,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "corridor",
+        "kind": "current",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [],
+        "failed": [
+          "motion/turn"
+        ],
+        "allInjectedDetected": null,
+        "decoupled": true
+      },
+      {
+        "id": "false-block",
+        "kind": "injected",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666932386,
+        "keys": true,
+        "turn": -1.5519999999999998,
+        "return": 0,
+        "baselineTurn": -1.5519999999999998,
+        "expected": [
+          "reach/open"
+        ],
+        "failed": [
+          "reach/open",
+          "motion/turn"
+        ],
+        "allInjectedDetected": true,
+        "decoupled": true
+      },
+      {
+        "id": "jam",
+        "kind": "injected",
+        "start": 36,
+        "mid": 60,
+        "end": 84,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666710341,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [
+          "motion/retreat"
+        ],
+        "failed": [
+          "motion/retreat",
+          "motion/turn"
+        ],
+        "allInjectedDetected": true,
+        "decoupled": true
+      },
+      {
+        "id": "through",
+        "kind": "injected",
+        "start": 45,
+        "mid": 69,
+        "end": 93,
+        "body": 0,
+        "travel": 0,
+        "error": 0.000006666666666710341,
+        "keys": true,
+        "turn": -1.552,
+        "return": 0,
+        "baselineTurn": -1.552,
+        "expected": [
+          "boundary/wall"
+        ],
+        "failed": [
+          "boundary/wall",
+          "motion/turn"
+        ],
+        "allInjectedDetected": true,
+        "decoupled": true
+      }
+    ],
+    "calibration": [
+      "注入故障签名变化 false-block\n+ actual - expected\n\n  [\n    'reach/open',\n+   'motion/turn'\n  ]\n",
+      "注入故障签名变化 jam\n+ actual - expected\n\n  [\n    'motion/retreat',\n+   'motion/turn'\n  ]\n",
+      "注入故障签名变化 through\n+ actual - expected\n\n  [\n    'boundary/wall',\n+   'motion/turn'\n  ]\n"
+    ]
+  },
+  "pointer": {
+    "passed": 32,
+    "cases": 32,
+    "systemLockTested": false
+  },
+  "replay": [
+    {
+      "id": "R5-m1-replay/capture-vault",
+      "total": 4,
+      "passed": 4,
+      "failed": [],
+      "origin": "Quality/evidence/R5-m1/R5-m1-replay/summary.json"
+    },
+    {
+      "id": "R5-m1-replay/capture-back",
+      "total": 2,
+      "passed": 2,
+      "failed": [],
+      "origin": "Quality/evidence/R5-m1/R5-m1-replay/summary.json"
+    },
+    {
+      "id": "R5-m8-replay/capture-chapter",
+      "total": 5,
+      "passed": 5,
+      "failed": [],
+      "origin": "Quality/evidence/R5-m8/R5-m8-replay/summary.json"
+    }
+  ],
+  "ancillary": [
+    {
+      "id": "pointer",
+      "total": 32,
+      "passed": 32,
+      "failed": [],
+      "origin": "pointer.log"
+    },
+    {
+      "id": "preview",
+      "total": 18,
+      "passed": 18,
+      "failed": [],
+      "origin": "Quality/evidence/R5-wolf/extra/bridge/preview/report.json"
+    },
+    {
+      "id": "M8-transfer",
+      "total": 3,
+      "passed": 3,
+      "failed": [],
+      "origin": "Quality/evidence/R5-portable/checks.json"
+    }
+  ],
+  "invalid": [
+    {
+      "job": "motion",
+      "reason": "exit 2"
+    },
+    {
+      "job": "motion",
+      "reason": "run incomplete"
+    },
+    {
+      "job": "extra-camera",
+      "reason": "exit 2"
+    },
+    {
+      "job": "extra-vehicle",
+      "reason": "exit 2"
+    },
+    {
+      "job": "m3-w",
+      "reason": "exit 2"
+    },
+    {
+      "job": "m3-w",
+      "reason": "run incomplete"
+    },
+    {
+      "job": "R5-m3-w",
+      "reason": "checker",
+      "errors": [],
+      "invalid": 1
+    },
+    {
+      "job": "R5-m3-w",
+      "reason": [
+        "注入故障签名变化 false-block\n+ actual - expected\n\n  [\n    'reach/open',\n+   'motion/turn'\n  ]\n",
+        "注入故障签名变化 jam\n+ actual - expected\n\n  [\n    'motion/retreat',\n+   'motion/turn'\n  ]\n",
+        "注入故障签名变化 through\n+ actual - expected\n\n  [\n    'boundary/wall',\n+   'motion/turn'\n  ]\n",
+        "没有可用断言",
+        "没有可用断言"
+      ]
+    },
+    {
+      "job": "R5-motion",
+      "reason": "checker",
+      "errors": [],
+      "invalid": 1
+    },
+    {
+      "job": "R5-motion",
+      "reason": [
+        "完整保护无法签发证书 · qa/protect.py · suites,pose",
+        "没有可用断言",
+        "没有可用断言"
+      ]
+    }
+  ],
+  "directFailures": [
+    [
+      "R5-m3-w/paths",
+      [
+        {
+          "id": "rail/motion/turn",
+          "ok": false,
+          "step": 60
+        },
+        {
+          "id": "crate/motion/turn",
+          "ok": false,
+          "step": 60
+        },
+        {
+          "id": "table/motion/turn",
+          "ok": false,
+          "step": 60
+        },
+        {
+          "id": "post/motion/turn",
+          "ok": false,
+          "step": 60
+        },
+        {
+          "id": "board/motion/turn",
+          "ok": false,
+          "step": 60
+        },
+        {
+          "id": "wall/motion/turn",
+          "ok": false,
+          "step": 60
+        },
+        {
+          "id": "sill/motion/turn",
+          "ok": false,
+          "step": 60
+        },
+        {
+          "id": "window/motion/turn",
+          "ok": false,
+          "step": 74
+        },
+        {
+          "id": "timber-open/motion/turn",
+          "ok": false,
+          "step": 324
+        },
+        {
+          "id": "stone-open/motion/turn",
+          "ok": false,
+          "step": 324
+        },
+        {
+          "id": "ford-open/motion/turn",
+          "ok": false,
+          "step": 565
+        },
+        {
+          "id": "timber-broken/motion/turn",
+          "ok": false,
+          "step": 169
+        },
+        {
+          "id": "stone-broken/motion/turn",
+          "ok": false,
+          "step": 324
+        },
+        {
+          "id": "ford-broken/motion/turn",
+          "ok": false,
+          "step": 565
+        },
+        {
+          "id": "evacuate/motion/turn",
+          "ok": false,
+          "step": 52
+        },
+        {
+          "id": "dock/motion/turn",
+          "ok": false,
+          "step": 54
+        },
+        {
+          "id": "corridor/motion/turn",
+          "ok": false,
+          "step": 60
+        }
+      ]
+    ],
+    [
+      "axle",
+      [
+        {
+          "id": "axle/body-reaches-hubs",
+          "ok": false
+        }
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "driver": "1160129736cdfa73f9caaedf8368c020f1e73ab1b5f978c8ccffe6e08ec48630",
+  "sha": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "old": {
+    "sha": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+    "types": {
+      "G5-zoom": {
+        "intervals": 2,
+        "frames": 2,
+        "flips": 0,
+        "peak": 0
+      },
+      "G5-cycle": {
+        "intervals": 105,
+        "frames": 1278,
+        "flips": 15,
+        "peak": 0.20708000000000143
+      },
+      "G5-arm": {
+        "intervals": 4,
+        "frames": 4,
+        "flips": 0,
+        "peak": 0.8489777833499954
+      }
+    },
+    "cases": {
+      "C09-touch-rotate": {
+        "intervals": 2,
+        "frames": 2,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-variable": {
+        "intervals": 2,
+        "frames": 14,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-0": {
+        "intervals": 6,
+        "frames": 75,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-90": {
+        "intervals": 6,
+        "frames": 66,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-180": {
+        "intervals": 6,
+        "frames": 54,
+        "flips": 0,
+        "peak": 0
+      },
+      "C08-turn": {
+        "intervals": 8,
+        "frames": 72,
+        "flips": 0,
+        "peak": 0.8489777833499954
+      },
+      "C10-tree": {
+        "intervals": 6,
+        "frames": 159,
+        "flips": 0,
+        "peak": 0.2070800000000007
+      },
+      "C11-window": {
+        "intervals": 3,
+        "frames": 24,
+        "flips": 0,
+        "peak": 0.15572179775244233
+      },
+      "C11-church": {
+        "intervals": 9,
+        "frames": 126,
+        "flips": 0,
+        "peak": 0.20708000000000143
+      },
+      "C11-wheel": {
+        "intervals": 3,
+        "frames": 87,
+        "flips": 3,
+        "peak": 0.20708000000000065
+      },
+      "C11-scale": {
+        "intervals": 6,
+        "frames": 75,
+        "flips": 0,
+        "peak": 0.0052455318106853
+      },
+      "C11-ford": {
+        "intervals": 15,
+        "frames": 81,
+        "flips": 0,
+        "peak": 0.190693125000003
+      },
+      "C11-bend": {
+        "intervals": 6,
+        "frames": 111,
+        "flips": 0,
+        "peak": 0.06882310355070302
+      },
+      "C11-unseen": {
+        "intervals": 3,
+        "frames": 6,
+        "flips": 0,
+        "peak": 0.02226495311087394
+      },
+      "C11-corner": {
+        "intervals": 6,
+        "frames": 66,
+        "flips": 0,
+        "peak": 0.1906931250000033
+      },
+      "C12-overhead": {
+        "intervals": 6,
+        "frames": 24,
+        "flips": 12,
+        "peak": 0.07908708842253795
+      },
+      "C13-front": {
+        "intervals": 3,
+        "frames": 57,
+        "flips": 0,
+        "peak": 0.19205000000000028
+      },
+      "C13-side": {
+        "intervals": 6,
+        "frames": 93,
+        "flips": 0,
+        "peak": 0.1800216841201051
+      },
+      "arm-4.6": {
+        "intervals": 1,
+        "frames": 13,
+        "flips": 0,
+        "peak": 0
+      },
+      "C10-desk": {
+        "intervals": 1,
+        "frames": 14,
+        "flips": 0,
+        "peak": 0.1774673039098541
+      },
+      "retrace-D": {
+        "intervals": 4,
+        "frames": 49,
+        "flips": 0,
+        "peak": 0.19205000000000252
+      },
+      "C10-orchard": {
+        "intervals": 3,
+        "frames": 16,
+        "flips": 0,
+        "peak": 0.12837338833161713
+      }
+    },
+    "result": {
+      "intervals": 111,
+      "frames": 1284,
+      "flips": 15,
+      "peak": 0.8489777833499954
+    }
+  },
+  "latest": {
+    "sha": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+    "types": {
+      "G5-cycle": {
+        "intervals": 122,
+        "frames": 1506,
+        "flips": 12,
+        "peak": 0.20708000000000143
+      },
+      "G5-zoom": {
+        "intervals": 2,
+        "frames": 2,
+        "flips": 0,
+        "peak": 0
+      }
+    },
+    "cases": {
+      "C05": {
+        "intervals": 3,
+        "frames": 57,
+        "flips": 0,
+        "peak": 0.060941795626440004
+      },
+      "C09-touch-rotate": {
+        "intervals": 2,
+        "frames": 2,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-variable": {
+        "intervals": 2,
+        "frames": 14,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-0": {
+        "intervals": 6,
+        "frames": 75,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-90": {
+        "intervals": 6,
+        "frames": 66,
+        "flips": 0,
+        "peak": 0
+      },
+      "C07-180": {
+        "intervals": 6,
+        "frames": 54,
+        "flips": 0,
+        "peak": 0
+      },
+      "C08-wall": {
+        "intervals": 6,
+        "frames": 99,
+        "flips": 0,
+        "peak": 0.2070799999999992
+      },
+      "C10-tree": {
+        "intervals": 15,
+        "frames": 156,
+        "flips": 0,
+        "peak": 0.1920500000000001
+      },
+      "C11-window": {
+        "intervals": 6,
+        "frames": 81,
+        "flips": 0,
+        "peak": 0.15572179775244233
+      },
+      "C11-church": {
+        "intervals": 9,
+        "frames": 126,
+        "flips": 0,
+        "peak": 0.20708000000000143
+      },
+      "C11-wheel": {
+        "intervals": 3,
+        "frames": 102,
+        "flips": 6,
+        "peak": 0.20708000000000065
+      },
+      "C11-scale": {
+        "intervals": 6,
+        "frames": 75,
+        "flips": 0,
+        "peak": 0.0052455318106853
+      },
+      "C11-ford": {
+        "intervals": 15,
+        "frames": 81,
+        "flips": 0,
+        "peak": 0.190693125000003
+      },
+      "C11-bend": {
+        "intervals": 6,
+        "frames": 111,
+        "flips": 0,
+        "peak": 0.06882310355070302
+      },
+      "C11-unseen": {
+        "intervals": 3,
+        "frames": 6,
+        "flips": 0,
+        "peak": 0.02226495311087394
+      },
+      "C11-corner": {
+        "intervals": 9,
+        "frames": 105,
+        "flips": 6,
+        "peak": 0.19724987531311397
+      },
+      "C13-front": {
+        "intervals": 3,
+        "frames": 57,
+        "flips": 0,
+        "peak": 0.19205000000000028
+      },
+      "C13-side": {
+        "intervals": 6,
+        "frames": 93,
+        "flips": 0,
+        "peak": 0.1800216841201051
+      },
+      "C13-back": {
+        "intervals": 3,
+        "frames": 48,
+        "flips": 0,
+        "peak": 0.06497569533213844
+      },
+      "arm-4.6": {
+        "intervals": 1,
+        "frames": 13,
+        "flips": 0,
+        "peak": 0
+      },
+      "C10-desk": {
+        "intervals": 1,
+        "frames": 14,
+        "flips": 0,
+        "peak": 0.1774673039098541
+      },
+      "retrace-D": {
+        "intervals": 4,
+        "frames": 43,
+        "flips": 0,
+        "peak": 0.19205000000000044
+      },
+      "C10-orchard": {
+        "intervals": 3,
+        "frames": 30,
+        "flips": 0,
+        "peak": 0.058408137517047105
+      }
+    },
+    "result": {
+      "intervals": 124,
+      "frames": 1508,
+      "flips": 12,
+      "peak": 0.20708000000000143
+    }
+  },
+  "rows": [
+    {
+      "name": "lastA",
+      "file": "83e871cbc78a1a12ab6dd6ece2dfa56817cce869abcd11a5887ef9042ec9f661",
+      "frames": 4854,
+      "original": {
+        "G5-cycle": {
+          "key": "G5-cycle",
+          "i": 913,
+          "tick": 437,
+          "input": 23,
+          "t": 15152,
+          "value": [
+            0,
+            2
+          ]
+        }
+      },
+      "findings": [],
+      "transfers": [],
+      "sameWorldHits": [],
+      "hidden": 0
+    },
+    {
+      "name": "lastB",
+      "file": "1d3f3a719712f3105b43a91725dd790b6e37ee4ce0144446a33fe64b0723ca9f",
+      "frames": 11742,
+      "original": {
+        "G4": {
+          "key": "G4",
+          "i": 2417,
+          "tick": 0,
+          "input": 70,
+          "t": 41515,
+          "value": [
+            "",
+            "",
+            "stone",
+            "",
+            0.7388963888825203
+          ]
+        },
+        "G5-cycle": {
+          "key": "G5-cycle",
+          "i": 2788,
+          "tick": 177,
+          "input": 79,
+          "t": 47440,
+          "value": [
+            0,
+            2
+          ]
+        }
+      },
+      "findings": [
+        {
+          "i": 2417,
+          "tick": 0,
+          "inside": "",
+          "clip": "",
+          "wall": "",
+          "clear": 0.7388963888825203,
+          "path": "stone",
+          "reset": true
+        }
+      ],
+      "transfers": [
+        {
+          "group": 17,
+          "input": "click 284 306;wait 340",
+          "from": 1158,
+          "to": 0,
+          "i": 2417,
+          "source": [
+            19.286185494475863,
+            1.7422958988492752,
+            3.9288207880916017
+          ],
+          "destination": [
+            7.3387552592717915,
+            -0.08241912860943568,
+            39.078270943933646
+          ],
+          "originalChord": "stone",
+          "clear": 0.7388963888825203
+        }
+      ],
+      "sameWorldHits": [],
+      "hidden": 80
+    },
+    {
+      "name": "lastC",
+      "file": "b4d55b302d6d07ccf336351d8a8a325efba77eb892c35b986bbf40f35f399992",
+      "frames": 4914,
+      "original": {
+        "G5-cycle": {
+          "key": "G5-cycle",
+          "i": 1626,
+          "tick": 779,
+          "input": 39,
+          "t": 26304,
+          "value": [
+            0,
+            2
+          ]
+        }
+      },
+      "findings": [],
+      "transfers": [],
+      "sameWorldHits": [],
+      "hidden": 34
+    }
+  ]
+}

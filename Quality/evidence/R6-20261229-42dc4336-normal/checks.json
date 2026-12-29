@@ -1,0 +1,141 @@
+{
+  "id": "R6-20261229-42dc4336-normal",
+  "mode": "1200",
+  "target": "D24R68",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "probe": "742c2d88f73e829568d497bc1deac2e899b44902fea5181197b5828a3857aad1",
+  "driver": "719a37fbff180632ac9582317de9e904ef2556d22312909b3daeb619cab56e13",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "columns": "time dt cpu tick run page hidden hp view yawError pitchError sight fov x y z hit visible geometries textures bound locked playerX playerZ heap",
+  "errors": [],
+  "started": "2026-12-29T11:58:49.787Z",
+  "duration": 1200421.7999999998,
+  "wall": 1200414,
+  "frameTime": {
+    "n": 72004,
+    "durationMs": 1200421.8,
+    "fps": 59.98,
+    "p50": 16.699999999953434,
+    "p95": 16.80000000000291,
+    "p99": 16.800000000046566,
+    "max": 233.20000000000073,
+    "firstFrame": 16.700000000000045,
+    "threshold": 80,
+    "count": 2,
+    "first": {
+      "index": 522,
+      "atMs": 8700.100000000002,
+      "ms": 100
+    },
+    "peak": 1079,
+    "aboveMs": 333.2,
+    "buckets": [
+      72001,
+      0,
+      1,
+      2
+    ]
+  },
+  "slow": [
+    [
+      10122.2,
+      100,
+      4.100000001490116,
+      264
+    ],
+    [
+      19622.2,
+      233.20000000000073,
+      4.700000002980232,
+      548
+    ]
+  ],
+  "geometry": {
+    "first": 421,
+    "last": 523,
+    "max": 523,
+    "middle": 519
+  },
+  "textures": {
+    "first": 24,
+    "last": 28,
+    "max": 28,
+    "middle": 28
+  },
+  "heap": {
+    "first": 101136818,
+    "last": 72882253,
+    "max": 101136818,
+    "middle": 59024152
+  },
+  "cpu": {
+    "first": 2.600000001490116,
+    "last": 2.8000000044703484,
+    "max": 75.79999999701977,
+    "middle": 3.600000001490116
+  },
+  "finished": "2026-12-29T12:18:50.237Z",
+  "yawResidual": 3.774758283725532e-15,
+  "pitchResidual": 3.608224830031759e-16,
+  "frames": 72005,
+  "last": [
+    1201743.9,
+    16.699999999953434,
+    2.8000000044703484,
+    36011,
+    "my8nkkbr-1-7v046mudot7",
+    "",
+    false,
+    65,
+    3.291592653589793,
+    2.4492935982947064e-16,
+    2.7755575615628914e-17,
+    6.164172043834489e-55,
+    54,
+    7.3387552592717915,
+    -0.08241912860943568,
+    39.078270943933646,
+    "bank",
+    true,
+    523,
+    28,
+    true,
+    true,
+    6.42,
+    34,
+    72882253
+  ],
+  "checks": [
+    {
+      "tag": "elapsed",
+      "ok": true
+    },
+    {
+      "tag": "continuous",
+      "ok": true
+    },
+    {
+      "tag": "active",
+      "ok": true
+    },
+    {
+      "tag": "storage",
+      "ok": true
+    },
+    {
+      "tag": "orientation",
+      "ok": true
+    },
+    {
+      "tag": "foreground",
+      "ok": true
+    },
+    {
+      "tag": "errors",
+      "ok": true
+    }
+  ]
+}

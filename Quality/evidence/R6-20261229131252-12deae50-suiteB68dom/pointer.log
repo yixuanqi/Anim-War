@@ -1,0 +1,19 @@
+{
+  "version": "D24R6",
+  "sha256": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "checkerSha256": "a1231d2f7cae42820ee2274556870988b9291eaec5693520c08f92e5723ac0d8",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "chrome": "159.0.8154.113",
+  "cases": 32,
+  "passed": 32,
+  "groups": [
+    "native",
+    "absent",
+    "denied",
+    "late",
+    "touch"
+  ],
+  "nativeSystemLockTested": false
+}

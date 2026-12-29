@@ -1,0 +1,135 @@
+{
+  "id": "R6-20261229-42dc4336-startup-b1",
+  "mode": "31",
+  "target": "D24R68",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "probe": "742c2d88f73e829568d497bc1deac2e899b44902fea5181197b5828a3857aad1",
+  "driver": "719a37fbff180632ac9582317de9e904ef2556d22312909b3daeb619cab56e13",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "columns": "time dt cpu tick run page hidden hp view yawError pitchError sight fov x y z hit visible geometries textures bound locked playerX playerZ heap",
+  "errors": [],
+  "started": "2026-12-29T12:19:58.449Z",
+  "duration": 31333.5,
+  "wall": 31310,
+  "frameTime": {
+    "n": 1870,
+    "durationMs": 31333.5,
+    "fps": 59.68,
+    "p50": 16.69999999999891,
+    "p95": 16.799999999999272,
+    "p99": 16.80000000000291,
+    "max": 133.3000000000029,
+    "firstFrame": 16.600000000000136,
+    "threshold": 80,
+    "count": 1,
+    "first": {
+      "index": 1081,
+      "atMs": 18066.799999999996,
+      "ms": 133.3000000000029
+    },
+    "peak": 1081,
+    "aboveMs": 133.3,
+    "buckets": [
+      1867,
+      1,
+      1,
+      1
+    ]
+  },
+  "slow": [
+    [
+      19604.4,
+      133.3000000000029,
+      2.2000000029802322,
+      546
+    ]
+  ],
+  "geometry": {
+    "first": 421,
+    "last": 515,
+    "max": 515,
+    "middle": 513
+  },
+  "textures": {
+    "first": 24,
+    "last": 28,
+    "max": 28,
+    "middle": 28
+  },
+  "heap": {
+    "first": 95147506,
+    "last": 62959508,
+    "max": 95147506,
+    "middle": 67077054
+  },
+  "cpu": {
+    "first": 2.7000000029802322,
+    "last": 2,
+    "max": 6.700000002980232,
+    "middle": 2.1999999955296516
+  },
+  "finished": "2026-12-29T12:20:29.761Z",
+  "yawResidual": 3.774758283725532e-15,
+  "pitchResidual": 3.608224830031759e-16,
+  "frames": 1871,
+  "last": [
+    32737.8,
+    16.700000000000728,
+    2,
+    940,
+    "my8obrcp-1-lpc1gorkjq",
+    "",
+    false,
+    65,
+    -3.9510740130768722,
+    -2.021286199229721e-15,
+    -2.220446049250313e-16,
+    0.000010730192477756665,
+    54,
+    2.7912831381871452,
+    -0.08278348074582687,
+    37.664470636534574,
+    "bank",
+    true,
+    515,
+    28,
+    true,
+    true,
+    6.42,
+    34,
+    62959508
+  ],
+  "checks": [
+    {
+      "tag": "elapsed",
+      "ok": true
+    },
+    {
+      "tag": "continuous",
+      "ok": true
+    },
+    {
+      "tag": "active",
+      "ok": true
+    },
+    {
+      "tag": "storage",
+      "ok": true
+    },
+    {
+      "tag": "orientation",
+      "ok": true
+    },
+    {
+      "tag": "foreground",
+      "ok": true
+    },
+    {
+      "tag": "errors",
+      "ok": true
+    }
+  ]
+}

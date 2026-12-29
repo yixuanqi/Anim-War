@@ -1,0 +1,1041 @@
+{
+  "sources": [
+    "R6-20261229131252-12deae50-suiteB68dom"
+  ],
+  "sha256": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "0e6ac98602d651a1c725d2a248733516c7a59ce884b6427a2fcd0c48225d1561",
+  "totals": {
+    "planned": 1696,
+    "executed": 1651,
+    "passed": 1633,
+    "failed": 18,
+    "unresolved": 45
+  },
+  "rows": [
+    {
+      "name": "M1",
+      "planned": 252,
+      "executed": 252,
+      "passed": 252,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-m1/animation",
+          "total": 69,
+          "passed": 69,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m1/bridge",
+          "total": 2,
+          "passed": 2,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m1/feedback",
+          "total": 9,
+          "passed": 9,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m1/input",
+          "total": 32,
+          "passed": 32,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m1/continuity",
+          "total": 14,
+          "passed": 14,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m1/layers",
+          "total": 120,
+          "passed": 120,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m1/capture-vault",
+          "total": 4,
+          "passed": 4,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m1/capture-back",
+          "total": 2,
+          "passed": 2,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M2",
+      "planned": 421,
+      "executed": 393,
+      "passed": 393,
+      "failed": 0,
+      "unresolved": 28,
+      "groups": [
+        {
+          "id": "R5-motion/animation",
+          "total": 69,
+          "passed": 69,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/bridge",
+          "total": 2,
+          "passed": 2,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/feedback",
+          "total": 9,
+          "passed": 9,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/input",
+          "total": 32,
+          "passed": 32,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/continuity",
+          "total": 14,
+          "passed": 14,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/layers",
+          "total": 120,
+          "passed": 120,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/stream-wall-blind",
+          "total": 17,
+          "passed": 17,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/stream-windowEdge",
+          "total": 16,
+          "passed": 16,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/stream-windowLater",
+          "total": 16,
+          "passed": 16,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/stream-windowNew",
+          "total": 16,
+          "passed": 16,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/stream-four",
+          "total": 11,
+          "passed": 11,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/stream-stride",
+          "total": 4,
+          "passed": 4,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/capture-wall",
+          "total": 17,
+          "passed": 17,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/capture-window",
+          "total": 16,
+          "passed": 16,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/capture-wall-shift",
+          "total": 17,
+          "passed": 17,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-motion/capture-clear",
+          "total": 17,
+          "passed": 17,
+          "failed": [],
+          "origin": "Quality/evidence/R5-motion/R5-motion/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M3",
+      "planned": 416,
+      "executed": 416,
+      "passed": 399,
+      "failed": 17,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-m3-w/tuck24",
+          "total": 45,
+          "passed": 45,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/retreat24",
+          "total": 27,
+          "passed": 27,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/layers",
+          "total": 120,
+          "passed": 120,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/posts",
+          "total": 33,
+          "passed": 33,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/rise",
+          "total": 7,
+          "passed": 7,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/side",
+          "total": 36,
+          "passed": 36,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/paths",
+          "total": 116,
+          "passed": 99,
+          "failed": [
+            {
+              "id": "rail/motion/turn",
+              "ok": false,
+              "step": 60
+            },
+            {
+              "id": "crate/motion/turn",
+              "ok": false,
+              "step": 60
+            },
+            {
+              "id": "table/motion/turn",
+              "ok": false,
+              "step": 60
+            },
+            {
+              "id": "post/motion/turn",
+              "ok": false,
+              "step": 60
+            },
+            {
+              "id": "board/motion/turn",
+              "ok": false,
+              "step": 60
+            },
+            {
+              "id": "wall/motion/turn",
+              "ok": false,
+              "step": 60
+            },
+            {
+              "id": "sill/motion/turn",
+              "ok": false,
+              "step": 60
+            },
+            {
+              "id": "window/motion/turn",
+              "ok": false,
+              "step": 74
+            },
+            {
+              "id": "timber-open/motion/turn",
+              "ok": false,
+              "step": 324
+            },
+            {
+              "id": "stone-open/motion/turn",
+              "ok": false,
+              "step": 324
+            },
+            {
+              "id": "ford-open/motion/turn",
+              "ok": false,
+              "step": 565
+            },
+            {
+              "id": "timber-broken/motion/turn",
+              "ok": false,
+              "step": 169
+            },
+            {
+              "id": "stone-broken/motion/turn",
+              "ok": false,
+              "step": 324
+            },
+            {
+              "id": "ford-broken/motion/turn",
+              "ok": false,
+              "step": 565
+            },
+            {
+              "id": "evacuate/motion/turn",
+              "ok": false,
+              "step": 52
+            },
+            {
+              "id": "dock/motion/turn",
+              "ok": false,
+              "step": 54
+            },
+            {
+              "id": "corridor/motion/turn",
+              "ok": false,
+              "step": 60
+            }
+          ],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/vision",
+          "total": 26,
+          "passed": 26,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/edges",
+          "total": 3,
+          "passed": 3,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m3-w/map",
+          "total": 3,
+          "passed": 3,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m3-w/R5-m3-w/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M4",
+      "planned": 355,
+      "executed": 355,
+      "passed": 355,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-m4/bridge",
+          "total": 2,
+          "passed": 2,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/steps",
+          "total": 11,
+          "passed": 11,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/guard",
+          "total": 51,
+          "passed": 51,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/continuity",
+          "total": 14,
+          "passed": 14,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/transport24",
+          "total": 41,
+          "passed": 41,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/routes",
+          "total": 7,
+          "passed": 7,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/world",
+          "total": 136,
+          "passed": 136,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/ledger",
+          "total": 21,
+          "passed": 21,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4/saves",
+          "total": 72,
+          "passed": 72,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4/R5-m4/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M4-restore",
+      "planned": 51,
+      "executed": 51,
+      "passed": 51,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-m4-restore/pages",
+          "total": 1,
+          "passed": 1,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4-restore/R5-m4-restore/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4-restore/reload",
+          "total": 17,
+          "passed": 17,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4-restore/R5-m4-restore/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4-restore/integrity",
+          "total": 11,
+          "passed": 11,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4-restore/R5-m4-restore/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m4-restore/witness",
+          "total": 22,
+          "passed": 22,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m4-restore/R5-m4-restore/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M5-short",
+      "planned": 60,
+      "executed": 60,
+      "passed": 60,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "perf",
+          "total": 4,
+          "passed": 4,
+          "failed": [],
+          "origin": "Quality/evidence/R5-perf/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "av",
+          "total": 56,
+          "passed": 56,
+          "failed": [],
+          "origin": "Quality/evidence/R5-av/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M6",
+      "planned": 48,
+      "executed": 48,
+      "passed": 48,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-m6/study",
+          "total": 4,
+          "passed": 4,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m6/R5-m6/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m6/hazards",
+          "total": 21,
+          "passed": 21,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m6/R5-m6/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m6/focus",
+          "total": 4,
+          "passed": 4,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m6/R5-m6/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m6/confirm",
+          "total": 1,
+          "passed": 1,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m6/R5-m6/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-m6/faults",
+          "total": 18,
+          "passed": 18,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m6/R5-m6/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M7-automated",
+      "planned": 10,
+      "executed": 10,
+      "passed": 10,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-box-plus",
+          "total": 3,
+          "passed": 3,
+          "failed": [],
+          "origin": "Quality/evidence/R5-boxaligned/box.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "M7-controls",
+          "total": 7,
+          "passed": 7,
+          "failed": [],
+          "origin": "GameChecker/reports/R5-proof/proof.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "M8",
+      "planned": 5,
+      "executed": 5,
+      "passed": 5,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-m8/capture-chapter",
+          "total": 5,
+          "passed": 5,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m8/R5-m8/summary.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "R5-supplement",
+      "planned": 9,
+      "executed": 9,
+      "passed": 9,
+      "failed": 0,
+      "unresolved": 0,
+      "groups": [
+        {
+          "id": "R5-experience",
+          "total": 5,
+          "passed": 5,
+          "failed": [],
+          "origin": "Quality/evidence/R5-experience/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-paired",
+          "total": 4,
+          "passed": 4,
+          "failed": [],
+          "origin": "Quality/evidence/R5-paired/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    },
+    {
+      "name": "R5-additional",
+      "planned": 69,
+      "executed": 52,
+      "passed": 51,
+      "failed": 1,
+      "unresolved": 17,
+      "groups": [
+        {
+          "id": "title",
+          "total": 1,
+          "passed": 1,
+          "failed": [],
+          "origin": "Quality/evidence/R5-title/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "night",
+          "total": 1,
+          "passed": 1,
+          "failed": [],
+          "origin": "Quality/evidence/R5-night/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "dusk",
+          "total": 3,
+          "passed": 3,
+          "failed": [],
+          "origin": "Quality/evidence/R5-dusk/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "axle",
+          "total": 1,
+          "passed": 0,
+          "failed": [
+            {
+              "id": "axle/body-reaches-hubs",
+              "ok": false
+            }
+          ],
+          "origin": "Quality/evidence/R5-axle/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "night-sun",
+          "total": 1,
+          "passed": 1,
+          "failed": [],
+          "origin": "Quality/evidence/R5-night/sun.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "wolf",
+          "total": 27,
+          "passed": 27,
+          "failed": [],
+          "origin": "Quality/evidence/R5-wolf/wolf.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-bag-release2",
+          "total": 2,
+          "passed": 2,
+          "failed": [],
+          "origin": "Quality/evidence/R5-plain2/result.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-ledger-fix",
+          "total": 6,
+          "passed": 6,
+          "failed": [],
+          "origin": "Quality/evidence/R5-pouch/checks.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-sight-probe",
+          "total": 5,
+          "passed": 5,
+          "failed": [],
+          "origin": "Quality/evidence/R5-sight/sight.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        },
+        {
+          "id": "R5-wheel",
+          "total": 5,
+          "passed": 5,
+          "failed": [],
+          "origin": "Quality/evidence/R5-wheel/wheel.json",
+          "source": "R6-20261229131252-12deae50-suiteB68dom"
+        }
+      ]
+    }
+  ],
+  "prior": [
+    {
+      "task": "near-check",
+      "digest": "32215a91c004b43d3c9e210608c2afe65d7a2a250bfd46a8989cf575815355de",
+      "error": "  throw new AssertionError(obj);"
+    },
+    {
+      "task": "access3",
+      "digest": "49808ed10e28cc7804ab74710efbf3c9d8985099bd8cb64af3783f0194037799",
+      "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:"
+    }
+  ],
+  "receipts": [
+    {
+      "source": "R6-20261229131252-12deae50-suiteB68dom",
+      "manifest": "91360e96fc2ac98e3f09773c0165b50a947d2498ebce8d121655122fd9cd4d0d",
+      "status": "complete",
+      "invalid": [
+        {
+          "job": "motion",
+          "reason": "exit 2"
+        },
+        {
+          "job": "motion",
+          "reason": "run incomplete"
+        },
+        {
+          "job": "extra-camera",
+          "reason": "exit 2"
+        },
+        {
+          "job": "extra-vehicle",
+          "reason": "exit 2"
+        },
+        {
+          "job": "m3-w",
+          "reason": "exit 2"
+        },
+        {
+          "job": "m3-w",
+          "reason": "run incomplete"
+        },
+        {
+          "job": "R5-m3-w",
+          "reason": "checker",
+          "errors": [],
+          "invalid": 1
+        },
+        {
+          "job": "R5-m3-w",
+          "reason": [
+            "注入故障签名变化 false-block\n+ actual - expected\n\n  [\n    'reach/open',\n+   'motion/turn'\n  ]\n",
+            "注入故障签名变化 jam\n+ actual - expected\n\n  [\n    'motion/retreat',\n+   'motion/turn'\n  ]\n",
+            "注入故障签名变化 through\n+ actual - expected\n\n  [\n    'boundary/wall',\n+   'motion/turn'\n  ]\n",
+            "没有可用断言",
+            "没有可用断言"
+          ]
+        },
+        {
+          "job": "R5-motion",
+          "reason": "checker",
+          "errors": [],
+          "invalid": 1
+        },
+        {
+          "job": "R5-motion",
+          "reason": [
+            "完整保护无法签发证书 · qa/protect.py · suites,pose",
+            "没有可用断言",
+            "没有可用断言"
+          ]
+        }
+      ],
+      "replays": [
+        {
+          "id": "R5-m1-replay/capture-vault",
+          "total": 4,
+          "passed": 4,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1-replay/summary.json"
+        },
+        {
+          "id": "R5-m1-replay/capture-back",
+          "total": 2,
+          "passed": 2,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m1/R5-m1-replay/summary.json"
+        },
+        {
+          "id": "R5-m8-replay/capture-chapter",
+          "total": 5,
+          "passed": 5,
+          "failed": [],
+          "origin": "Quality/evidence/R5-m8/R5-m8-replay/summary.json"
+        }
+      ],
+      "ancillary": [
+        {
+          "id": "pointer",
+          "total": 32,
+          "passed": 32,
+          "failed": [],
+          "origin": "pointer.log"
+        },
+        {
+          "id": "preview",
+          "total": 18,
+          "passed": 18,
+          "failed": [],
+          "origin": "Quality/evidence/R5-wolf/extra/bridge/preview/report.json"
+        },
+        {
+          "id": "M8-transfer",
+          "total": 3,
+          "passed": 3,
+          "failed": [],
+          "origin": "Quality/evidence/R5-portable/checks.json"
+        }
+      ]
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "sweep",
+      "total": 6,
+      "passed": 6,
+      "failed": [],
+      "origin": "Quality/evidence/R5-sweep/retest.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    },
+    {
+      "id": "wolf-terrain",
+      "total": 1,
+      "passed": 1,
+      "failed": [],
+      "origin": "Quality/evidence/R5-wolf/terrain.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    },
+    {
+      "id": "wolf-clearance",
+      "total": 1,
+      "passed": 1,
+      "failed": [],
+      "origin": "Quality/evidence/R5-wolf/clearance.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    },
+    {
+      "id": "wolf-long",
+      "total": 1,
+      "passed": 1,
+      "failed": [],
+      "origin": "Quality/evidence/R5-wolf/long.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    },
+    {
+      "id": "launch",
+      "total": 30,
+      "passed": 30,
+      "failed": [],
+      "origin": "Quality/evidence/R5-wolf/extra/banks/launch.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    },
+    {
+      "id": "crew",
+      "total": 1,
+      "passed": 1,
+      "failed": [],
+      "origin": "Quality/evidence/R5-wolf/extra/haul/crew.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    },
+    {
+      "id": "steps",
+      "total": 1,
+      "passed": 1,
+      "failed": [],
+      "origin": "Quality/evidence/R5-wolf/extra/bridge/steps.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    },
+    {
+      "id": "R6-near",
+      "total": 2,
+      "passed": 2,
+      "failed": [],
+      "origin": "Quality/evidence/R5-near/camera.json",
+      "source": "R6-20261229131252-12deae50-suiteB68dom"
+    }
+  ],
+  "extras": [
+    {
+      "id": "R6-access",
+      "origin": "R5-tips8/observed.json",
+      "nativeReceipt": false,
+      "checks": [
+        {
+          "id": "turn-first",
+          "ok": true
+        },
+        {
+          "id": "retry-no-target",
+          "ok": true
+        },
+        {
+          "id": "board-world",
+          "ok": true
+        },
+        {
+          "id": "board-visible",
+          "applicable": true,
+          "observed": true,
+          "ok": true
+        },
+        {
+          "id": "board-exit",
+          "ok": true
+        }
+      ],
+      "samples": [
+        {
+          "seq": 48,
+          "i": 1,
+          "tick": 4057,
+          "x": -3.3474253539581262,
+          "z": -77.66929394743447,
+          "hp": 52,
+          "visible": true,
+          "cmd": "",
+          "tip": "得靠近能拿到的东西。",
+          "listen": "",
+          "road": false,
+          "page": "",
+          "image": "B-48-1.jpg",
+          "sha": "2eb909ba0b0bde2fb3cd45e161e503997d37be67da511ab79f5b15f99421d6f7",
+          "same": false
+        },
+        {
+          "seq": 49,
+          "i": 1,
+          "tick": 4122,
+          "x": -6.901220068118568,
+          "z": -74.6639321413839,
+          "hp": 52,
+          "visible": true,
+          "cmd": "",
+          "tip": "得靠近能拿到的东西。",
+          "listen": "",
+          "road": false,
+          "page": "",
+          "image": "B-49-1.jpg",
+          "sha": "06c84b10e948cc08157a8efff3e286d47532a98d58025bb1fc17088aadb02fae",
+          "same": false
+        },
+        {
+          "seq": 50,
+          "i": 2,
+          "tick": 4215,
+          "x": -0.3020072310272785,
+          "z": -72.89653043140521,
+          "hp": 52,
+          "visible": true,
+          "cmd": "F　辨认教堂外岔路 · 本段可折返",
+          "tip": "",
+          "listen": "",
+          "road": false,
+          "page": "",
+          "image": "B-50-2.jpg",
+          "sha": "adead3d99151e9ed733d31f064c4aadaff152cca4cbf15193e34c4a0314bef4e",
+          "same": false
+        }
+      ]
+    }
+  ]
+}

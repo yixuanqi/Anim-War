@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\0qyx\dev\0Idea\0Game\AnimWar\Quality\evidence\R6-20261229131025-12deae50-suiteGuardReview\observe.py", line 22, in <module>
+    exec(compile(root,str(file),'exec'),ns)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\0qyx\dev\0Idea\0Game\AnimWar\.m9-work\g6Gi6HnE\D24TPS\qa\protect_check.py", line 46, in <module>
+    assert raw["m6-core"]["bad"]==[{"name":k,"pass":False} for k in
+           ~~~^^^^^^^^^^^
+KeyError: 'm6-core'

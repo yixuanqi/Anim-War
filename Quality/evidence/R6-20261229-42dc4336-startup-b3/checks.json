@@ -1,0 +1,141 @@
+{
+  "id": "R6-20261229-42dc4336-startup-b3",
+  "mode": "31",
+  "target": "D24R68",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "probe": "742c2d88f73e829568d497bc1deac2e899b44902fea5181197b5828a3857aad1",
+  "driver": "719a37fbff180632ac9582317de9e904ef2556d22312909b3daeb619cab56e13",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "columns": "time dt cpu tick run page hidden hp view yawError pitchError sight fov x y z hit visible geometries textures bound locked playerX playerZ heap",
+  "errors": [],
+  "started": "2026-12-29T12:22:11.685Z",
+  "duration": 31350.2,
+  "wall": 31321,
+  "frameTime": {
+    "n": 1861,
+    "durationMs": 31350.2,
+    "fps": 59.36,
+    "p50": 16.69999999999891,
+    "p95": 16.799999999999272,
+    "p99": 16.80000000000291,
+    "max": 233.29999999999927,
+    "firstFrame": 50.100000000000136,
+    "threshold": 80,
+    "count": 2,
+    "first": {
+      "index": 522,
+      "atMs": 8733.5,
+      "ms": 100
+    },
+    "peak": 1079,
+    "aboveMs": 333.3,
+    "buckets": [
+      1858,
+      0,
+      1,
+      2
+    ]
+  },
+  "slow": [
+    [
+      10171.3,
+      100,
+      3.4000000059604645,
+      265
+    ],
+    [
+      19671.3,
+      233.29999999999927,
+      4,
+      549
+    ]
+  ],
+  "geometry": {
+    "first": 421,
+    "last": 515,
+    "max": 515,
+    "middle": 513
+  },
+  "textures": {
+    "first": 24,
+    "last": 28,
+    "max": 28,
+    "middle": 28
+  },
+  "heap": {
+    "first": 93482230,
+    "last": 76714288,
+    "max": 93482230,
+    "middle": 65360478
+  },
+  "cpu": {
+    "first": 3.899999998509884,
+    "last": 3.5,
+    "max": 6.5,
+    "middle": 3.100000001490116
+  },
+  "finished": "2026-12-29T12:22:43.010Z",
+  "yawResidual": 3.774758283725532e-15,
+  "pitchResidual": 3.608224830031759e-16,
+  "frames": 1862,
+  "last": [
+    32688,
+    16.700000000000728,
+    3.5,
+    939,
+    "my8oem1i-1-khluvm2x8h",
+    "",
+    false,
+    65,
+    -4.015740679743539,
+    -2.021286199229721e-15,
+    -1.6653345369377348e-16,
+    0.00001321714079293032,
+    54,
+    2.5623951467825523,
+    -0.08282868157779455,
+    37.42202804411511,
+    "bank",
+    true,
+    515,
+    28,
+    true,
+    true,
+    6.42,
+    34,
+    76714288
+  ],
+  "checks": [
+    {
+      "tag": "elapsed",
+      "ok": true
+    },
+    {
+      "tag": "continuous",
+      "ok": true
+    },
+    {
+      "tag": "active",
+      "ok": true
+    },
+    {
+      "tag": "storage",
+      "ok": true
+    },
+    {
+      "tag": "orientation",
+      "ok": true
+    },
+    {
+      "tag": "foreground",
+      "ok": true
+    },
+    {
+      "tag": "errors",
+      "ok": true
+    }
+  ]
+}

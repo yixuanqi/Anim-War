@@ -1,0 +1,780 @@
+{
+  "driver": "cec1111dffc5229c30d2bbb27894d9959fd5b991067dcea961a09ace1c1179d6",
+  "strictDriver": "d99415ef51c84336347375148b5405ca7f963945c9c50711111fea147bcfed72",
+  "review": "R6-20261229111535-42dc4336-suiteReview",
+  "main": "R6-20261229111526-42dc4336-suiteB68final",
+  "candidate": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "originalCertificate": false,
+  "originalCompatibility": false,
+  "stop": "ledger/groups",
+  "missing": [
+    "R5-access3/3"
+  ],
+  "ledger": {
+    "planned": 1696,
+    "executed": 1651,
+    "passed": 1633,
+    "failed": 18,
+    "unresolved": 45
+  },
+  "unresolved": [
+    {
+      "id": "R5-near-check",
+      "count": 2,
+      "log": "ec6b6535c36246b2098b4d27faeaf50f3cb7110a5cb962df4e55a5342bce10c3"
+    },
+    {
+      "id": "R5-access3",
+      "count": 3,
+      "log": "7cd2b0d2ffa24bda4cc921c86d548a6606510951c124332f24e153a959471d91"
+    },
+    {
+      "id": "R5-tyre",
+      "count": 12,
+      "log": "4e03500c1f74037d809baa0a44271c0f75b3ccd928357631c3a29c4dc07591de"
+    }
+  ],
+  "log": "7cd2b0d2ffa24bda4cc921c86d548a6606510951c124332f24e153a959471d91",
+  "observation": "f66fcb7685e3e7fe7300de95b72b4922f31c2accac90d9d0e8ab5f0663afc19b",
+  "originalFromObservation": [
+    {
+      "id": "turn-first",
+      "ok": true
+    },
+    {
+      "id": "retry-no-target",
+      "ok": true
+    },
+    {
+      "id": "exit-camera",
+      "ok": false
+    }
+  ],
+  "access": {
+    "id": "R6-access",
+    "origin": "R5-tips8/observed.json",
+    "nativeReceipt": false,
+    "checks": [
+      {
+        "id": "turn-first",
+        "ok": true
+      },
+      {
+        "id": "retry-no-target",
+        "ok": true
+      },
+      {
+        "id": "board-world",
+        "ok": true
+      },
+      {
+        "id": "board-visible",
+        "applicable": true,
+        "observed": true,
+        "ok": true
+      },
+      {
+        "id": "board-exit",
+        "ok": true
+      }
+    ],
+    "samples": [
+      {
+        "seq": 48,
+        "i": 1,
+        "tick": 4057,
+        "x": -3.3474253539581262,
+        "z": -77.66929394743447,
+        "hp": 52,
+        "visible": true,
+        "cmd": "",
+        "tip": "得靠近能拿到的东西。",
+        "listen": "",
+        "road": false,
+        "page": "",
+        "image": "B-48-1.jpg",
+        "sha": "2eb909ba0b0bde2fb3cd45e161e503997d37be67da511ab79f5b15f99421d6f7",
+        "same": false
+      },
+      {
+        "seq": 49,
+        "i": 1,
+        "tick": 4122,
+        "x": -6.901220068118568,
+        "z": -74.6639321413839,
+        "hp": 52,
+        "visible": true,
+        "cmd": "",
+        "tip": "得靠近能拿到的东西。",
+        "listen": "",
+        "road": false,
+        "page": "",
+        "image": "B-49-1.jpg",
+        "sha": "06c84b10e948cc08157a8efff3e286d47532a98d58025bb1fc17088aadb02fae",
+        "same": false
+      },
+      {
+        "seq": 50,
+        "i": 2,
+        "tick": 4215,
+        "x": -0.3020072310272785,
+        "z": -72.89653043140521,
+        "hp": 52,
+        "visible": true,
+        "cmd": "F　辨认教堂外岔路 · 本段可折返",
+        "tip": "",
+        "listen": "",
+        "road": false,
+        "page": "",
+        "image": "B-50-2.jpg",
+        "sha": "adead3d99151e9ed733d31f064c4aadaff152cca4cbf15193e34c4a0314bef4e",
+        "same": false
+      }
+    ]
+  },
+  "counts": [
+    12,
+    17,
+    2,
+    12
+  ],
+  "checks": {
+    "guard": {
+      "diagnosticOnly": true,
+      "originalSigned": false,
+      "diagnostics": 300,
+      "failed": [
+        {
+          "line": 21,
+          "source": "assert meta[\"complete\"] and not meta[\"failures\"],meta.get(\"failures\")",
+          "ok": false,
+          "detail": "['suites', 'pose']"
+        },
+        {
+          "line": 34,
+          "source": "assert not any(cert[\"executions\"].values())",
+          "ok": false,
+          "detail": ""
+        },
+        {
+          "line": 44,
+          "source": "assert all(x[\"n\"]==reference[k][\"n\"] and x[\"n\"]>0 and not x[\"bad\"] for k,x in world.items())",
+          "ok": false,
+          "detail": ""
+        },
+        {
+          "line": 64,
+          "source": "if k not in exceptions:assert not r[\"bad\"],k",
+          "ok": false,
+          "detail": "pose"
+        },
+        {
+          "line": 29,
+          "source": "assert not v.get(field),(path,field,v.get(field))",
+          "ok": false,
+          "detail": "('game/qa/sx/pose.json', 'failures', ['truck/healthy turn', 'truck/wound turn', 'window/healthy turn', 'window/wound turn', 'sandbag/healthy turn', 'sandbag/wound turn', 'slope/healthy turn', 'slope/wound turn', 'step/healthy turn', 'step/wound turn', 'ditch/healthy turn', 'ditch/wound turn'])"
+        }
+      ],
+      "originalExits": {
+        "suites": 1,
+        "inventory": 0,
+        "art": 0,
+        "clearance": 0,
+        "core": 0,
+        "smoke": 0,
+        "start": 0,
+        "routes": 0,
+        "routes-careful": 0,
+        "pose": 1,
+        "goods": 0,
+        "details": 0,
+        "gaps": 0,
+        "perch": 0,
+        "duty": 0,
+        "lines": 0,
+        "scene": 0,
+        "body": 0,
+        "zones": 0,
+        "inject": 0,
+        "live": 0,
+        "workers": 0,
+        "matrix": 0,
+        "thresholds": 0,
+        "parity": 0,
+        "interaction-0": 0,
+        "interaction-1": 0,
+        "interaction-2": 0
+      },
+      "faults": [
+        "neck.gap",
+        "face.buried",
+        "arm.length",
+        "leg.length",
+        "hand.snap",
+        "pistol",
+        "rifle",
+        "hip.open",
+        "glove.missing",
+        "tool",
+        "skull.socket",
+        "boot.buried",
+        "arm.stretch"
+      ],
+      "workers": {
+        "frames": 328944,
+        "switches": 12,
+        "failed": 0,
+        "liveShots": 3
+      },
+      "matrixFrames": 273885,
+      "matchedSamples": 24325
+    },
+    "pose": [
+      {
+        "id": "truck/healthy",
+        "frames": 111,
+        "forward": 0.7466666666666719,
+        "reverse": -0.7466666666666719,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      },
+      {
+        "id": "truck/wound",
+        "frames": 111,
+        "forward": 0.7466666666666719,
+        "reverse": -0.7466666666666719,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      },
+      {
+        "id": "window/healthy",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      },
+      {
+        "id": "window/wound",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      },
+      {
+        "id": "sandbag/healthy",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      },
+      {
+        "id": "sandbag/wound",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      },
+      {
+        "id": "slope/healthy",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666666,
+        "body": 0,
+        "turn": -0.8406666666666666
+      },
+      {
+        "id": "slope/wound",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666666,
+        "body": 0,
+        "turn": -0.8406666666666666
+      },
+      {
+        "id": "step/healthy",
+        "frames": 111,
+        "forward": 0.7466666666666644,
+        "reverse": -0.7466666666666644,
+        "oldYaw": 0.8406666666666666,
+        "body": 0,
+        "turn": -0.8406666666666666
+      },
+      {
+        "id": "step/wound",
+        "frames": 111,
+        "forward": 0.7466666666666644,
+        "reverse": -0.7466666666666644,
+        "oldYaw": 0.8406666666666666,
+        "body": 0,
+        "turn": -0.8406666666666666
+      },
+      {
+        "id": "ditch/healthy",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      },
+      {
+        "id": "ditch/wound",
+        "frames": 111,
+        "forward": 0.7466666666666555,
+        "reverse": -0.7466666666666555,
+        "oldYaw": 0.8406666666666665,
+        "body": 0,
+        "turn": -0.8406666666666665
+      }
+    ],
+    "turn": [
+      {
+        "id": "rail",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "crate",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "table",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "post",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "board",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "wall",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "sill",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "window",
+        "kind": "current",
+        "midpoint": 74,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "timber-open",
+        "kind": "current",
+        "midpoint": 324,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "stone-open",
+        "kind": "current",
+        "midpoint": 324,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "ford-open",
+        "kind": "current",
+        "midpoint": 565,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "timber-broken",
+        "kind": "current",
+        "midpoint": 169,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "stone-broken",
+        "kind": "current",
+        "midpoint": 324,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "ford-broken",
+        "kind": "current",
+        "midpoint": 565,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "evacuate",
+        "kind": "current",
+        "midpoint": 52,
+        "turn": -1.5519999999999998,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "dock",
+        "kind": "current",
+        "midpoint": 54,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "corridor",
+        "kind": "current",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": null
+      },
+      {
+        "id": "false-block",
+        "kind": "injected",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": {
+          "expected": "reach/open",
+          "step": 15
+        }
+      },
+      {
+        "id": "jam",
+        "kind": "injected",
+        "midpoint": 60,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": {
+          "expected": "motion/retreat",
+          "step": 85
+        }
+      },
+      {
+        "id": "through",
+        "kind": "injected",
+        "midpoint": 69,
+        "turn": -1.5519999999999996,
+        "body": 0,
+        "frames": 49,
+        "hidden": [],
+        "control": {
+          "expected": "boundary/wall",
+          "step": 29
+        }
+      }
+    ],
+    "near": [
+      {
+        "id": "hay/exit",
+        "frames": 430,
+        "hold": 57,
+        "distance": 4.60714,
+        "visible": 57,
+        "legacy": {
+          "fixedCoordinates": false,
+          "hitHay": false,
+          "fixedDistance": false,
+          "oldVisibility": true
+        }
+      },
+      {
+        "id": "hay/hold",
+        "frames": 475,
+        "hold": 45,
+        "distance": 4.60714,
+        "visible": 45,
+        "legacy": {
+          "fixedCoordinates": false,
+          "hitHay": false,
+          "fixedDistance": false,
+          "oldVisibility": true
+        }
+      }
+    ],
+    "wheel": [
+      {
+        "id": "B52/wheel1",
+        "gap": 0.001454,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B52/wheel2",
+        "gap": 0.001663,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B52/wheel3",
+        "gap": 0.000821,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B52/wheel4",
+        "gap": 0.000996,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B53/wheel1",
+        "gap": 0.001454,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B53/wheel2",
+        "gap": 0.001663,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B53/wheel3",
+        "gap": 0.000821,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B53/wheel4",
+        "gap": 0.000996,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B54/wheel1",
+        "gap": 0.001454,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B54/wheel2",
+        "gap": 0.001663,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B54/wheel3",
+        "gap": 0.000821,
+        "logical": 0,
+        "vertices": 652
+      },
+      {
+        "id": "B54/wheel4",
+        "gap": 0.000996,
+        "logical": 0,
+        "vertices": 652
+      }
+    ]
+  },
+  "tapes": [
+    {
+      "group": "wall",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 52,
+      "tape": "tapes/wall-D1.json",
+      "before": "3739607f775308b49d4aa0618090488d29ea834ffe117324e274bb5f650a6604",
+      "after": "3739607f775308b49d4aa0618090488d29ea834ffe117324e274bb5f650a6604",
+      "video": "movies/wall-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "wall",
+      "version": "TPS",
+      "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+      "steps": 52,
+      "tape": "tapes/wall-TPS.json",
+      "before": "ed4d91fd57e27493668ab1d3909c8e344b4809e5e7bef5283939635983865706",
+      "after": "ed4d91fd57e27493668ab1d3909c8e344b4809e5e7bef5283939635983865706",
+      "video": "movies/wall-TPS.mp4",
+      "matched": true
+    },
+    {
+      "group": "window",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 100,
+      "tape": "tapes/window-D1.json",
+      "before": "7edc34e3a741bdce97d96ccaba132057c1205fedde438405340892bc8991e17d",
+      "after": "7edc34e3a741bdce97d96ccaba132057c1205fedde438405340892bc8991e17d",
+      "video": "movies/window-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "window",
+      "version": "TPS",
+      "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+      "steps": 100,
+      "tape": "tapes/window-TPS.json",
+      "before": "46ac8bf1a552a9f2ee550a1e659560dfdf3914b62d23b4e70c606a1db3fce456",
+      "after": "46ac8bf1a552a9f2ee550a1e659560dfdf3914b62d23b4e70c606a1db3fce456",
+      "video": "movies/window-TPS.mp4",
+      "matched": true
+    },
+    {
+      "group": "wall-shift",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 55,
+      "tape": "tapes/wall-shift-D1.json",
+      "before": "69b9c0e95008b0786c741d9a4fc4e4f799e479850b5eaa3fe3b2113643c6cd20",
+      "after": "69b9c0e95008b0786c741d9a4fc4e4f799e479850b5eaa3fe3b2113643c6cd20",
+      "video": "movies/wall-shift-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "wall-shift",
+      "version": "TPS",
+      "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+      "steps": 55,
+      "tape": "tapes/wall-shift-TPS.json",
+      "before": "7877ba0f8b70a2d03e19bacd713df4c96550f724ceca368825dc6d2684ac3ce0",
+      "after": "7877ba0f8b70a2d03e19bacd713df4c96550f724ceca368825dc6d2684ac3ce0",
+      "video": "movies/wall-shift-TPS.mp4",
+      "matched": true
+    },
+    {
+      "group": "clear",
+      "version": "D1",
+      "sha256": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "steps": 60,
+      "tape": "tapes/clear-D1.json",
+      "before": "19705a83089a4131f351e2b049aa7541813b7025b2a9a7f3c26e15d6d37b4b4d",
+      "after": "19705a83089a4131f351e2b049aa7541813b7025b2a9a7f3c26e15d6d37b4b4d",
+      "video": "movies/clear-D1.mp4",
+      "matched": true
+    },
+    {
+      "group": "clear",
+      "version": "TPS",
+      "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+      "steps": 60,
+      "tape": "tapes/clear-TPS.json",
+      "before": "1d1f362278bf6a88a588aa9410257e2f9a854d964d41d2c7d6232c16d1ef8b65",
+      "after": "1d1f362278bf6a88a588aa9410257e2f9a854d964d41d2c7d6232c16d1ef8b65",
+      "video": "movies/clear-TPS.mp4",
+      "matched": true
+    }
+  ],
+  "refs": {
+    "R6-20261229111535-42dc4336-suiteReview/checks.json": "1d81de11b10c8622f7e2b8b38686f4e92449d91dfe364b943c67a8ec946e90f9",
+    "R6-20261229111535-42dc4336-suiteGuardRaw/manifest.json": "b4109e48b84d5b121c9e25a0769433f17e5278d01239607d047c99c3fac36554",
+    "R6-20261229112405-42dc4336-suiteGuardReview/manifest.json": "d91fa12f62f7ed9da7b7b104a2e20c53bde327b91afa3cd84a17f00ed5980896",
+    "R6-20261229112231-42dc4336-suitePose/manifest.json": "a30c65319dc554324f3509dd4317bcadfa869ed2997fddb6968d9859412f6c83",
+    "R6-20261229112310-42dc4336-suitePaths/manifest.json": "7f4729045b761d18e1b21bd84100e7687c6dde5a097c7e2cd555373300bf2a52",
+    "R6-20261229112407-42dc4336-suiteTapes/manifest.json": "2e9023b28de0a792b187308cdd613ba27b93394388f795a087aa2f5f1885d213",
+    "R6-20261229113742-42dc4336-suiteLedger/ledger.json": "c938f906e288daf8f75436c88cb2d7bf5232bdb713d591e12e543f6d5c6b3f9f",
+    "R6-20261229113742-42dc4336-suiteAudit/audit.json": "5902e760a5796e44f4a699f3b3e5b554a110657a3c45fc283873854029dabcfd",
+    "R6-20261229111526-42dc4336-suiteB68final/manifest.json": "ae8add835c24ad918fd9d7bf65b896096a22d2053e99092d518f7368a78ba2f4",
+    "R6-20261229094014-1d203ee1-suiteLedger/ledger.json": "32f77173d93c28085226ab886290b890cf0345de923945dbf4d98b7f53d30b61",
+    "R6-20261229092547-1d203ee1-suiteGuardReview/review.json": "3ec195e2e20e1c606173e1dd7e1c48d28d9b2df846b67f65e7b24da745791b01",
+    "R6-20261229112405-42dc4336-suiteGuardReview/checks.json": "cd5d1a1ea9a94affb21a81b8207bb66653a13144937ce9979135403bf173ba68",
+    "R6-20261229112405-42dc4336-suiteGuardReview/review.json": "5ef08c303b80f5220eac40e1484ae42ea470a0816e39c47ad6923d118d2b9fdf",
+    "R6-20261229111535-42dc4336-suiteGuardRaw/game/qa/sx/pose.json": "1e02b1ad6e395aa45a48735bad97ab55f278dd143daf195f46b3dfdd114ee992",
+    "R6-20261229112231-42dc4336-suitePose/checks.json": "063466e0a7e5d865582f09e4a86dd194448a1c4b2fdc0b5fd7c0edd57f1ed6d5",
+    "R6-20261229112310-42dc4336-suitePaths/checks.json": "fa66c6d1b8a670494be22f2b671d27ef7f9f697f03c8877e5b4316299d0c2f4a",
+    "R6-20261229112407-42dc4336-suiteTapes/checks.json": "d048b0eae94b5676a9ad80bebefe27b2f937a6585b172a78f144ea77b1179a36",
+    "R6-20261229112310-42dc4336-suitePaths/plain.json": "6029e36c1c8914879013ae3a4ac1553c268ef3d9bf74c87d45d4936703696ba1",
+    "R6-20261229112310-42dc4336-suitePaths/look.json": "393fc84cf80ba7044613a27db40857c879be8f7835ea7fa8af29cf5f8feabfc1",
+    "R6-20261229112310-42dc4336-suitePaths/quiet.json": "d366bc94fa2b35f03c5ca0c2126721543da9c4d581574f3eb5be4dc597ea9431",
+    "R6-20261229092501-1d203ee1-suitePaths/look.json": "a9cff7fadaa34b0a2c63ab52aa7b9287e57826c064534087db1474d68d25b0e1",
+    "R6-20261229070837-9a923517-suiteA1partial/Quality/evidence/R5-near/camera.json": "2b9035c5cf252bb63f00b1eb97b02f59fad74b14e5d8514009a27d6df8a903a5",
+    "R6-20261229070837-9a923517-suiteA1partial/Quality/evidence/R5-east/east.json": "bbb98eceee68d135850bbe61edbc809381b46a87106147d53d9b7b4d2065054a",
+    "QF-near/camera.json": "74be1d5c42d0d43c925b5b27bee33a0aab21980b31a0077a6a72b564766da785",
+    "Q0-east/east.json": "e35408785e5920a350fea3b43f318f12c3271f1694cd3e399fe2452b733ef26c",
+    "R6-20261229111535-42dc4336-suiteGuardRaw/reports/world.json": "a578c8bf8a5e7ea7552ea14a47bf778f2dd279e3351bb94106019b3240274955",
+    "R6-20261229111535-42dc4336-suiteGuardRaw/reports/world-raw.json": "92629b739845c9ee6b5f5d9cc03e8c61123ff0c4b89381bc60c85d739a100e84",
+    "R6-20261229111535-42dc4336-suiteGuardRaw/reference.json": "3b94c0f05a1ef1bfdebfb0ddeb043e803725b18d3bf380d4ae7355135afe57c7",
+    "R6-20261229112231-42dc4336-suitePose/B-look.json": "7066cfe0761f1cc5ff669c27a39d9ff3a2654d2884ffb116cdc1479e39297b33",
+    "R6-20261229112231-42dc4336-suitePose/B-control.json": "139b3d408716f02c0499101ed07fb85e68d8f977957b02069f8d28d6e6c08c73",
+    "R6-20261229112231-42dc4336-suitePose/A-look.json": "9f9efdd59c3a32267f27a220a6de676c9a54934c1f2ff87be2e81ba26663ac95",
+    "R6-20261229112231-42dc4336-suitePose/A-control.json": "fdc15c2e395ca64e66cc076ecd340d5cd030692156171f6aa03bcaccf06ae65f"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "driver": "0a40a2d6b9dcece12df8ea930a02ad1a69b2a90347fc046e280449c5c5e6a1d3",
+  "cold": [
+    {
+      "label": "R6.5",
+      "n": 1878,
+      "id": "R6-20261229-1d203ee1-startup-a1",
+      "digest": "b5399f89455a661f66c84c10394ce08a38caa766c371ce30b24a89ac339f732b",
+      "raw": 0,
+      "max": 50,
+      "x": {
+        "ms": 50,
+        "tick": 260,
+        "inputAt": 512,
+        "peak": 518
+      },
+      "e": {
+        "ms": 16.8,
+        "tick": 542,
+        "inputAt": 1080,
+        "peak": 1081
+      },
+      "checks": [],
+      "fps": 59.9,
+      "seconds": 31.3335
+    },
+    {
+      "label": "R6.5",
+      "n": 1877,
+      "id": "R6-20261229-1d203ee1-startup-a2",
+      "digest": "62d7a12905dfb4e757bf3f49a39e244fce948e7edd5c0d3e9a5befcdd3e4a2c7",
+      "raw": 0,
+      "max": 66.6,
+      "x": {
+        "ms": 66.6,
+        "tick": 260,
+        "inputAt": 511,
+        "peak": 518
+      },
+      "e": {
+        "ms": 16.8,
+        "tick": 542,
+        "inputAt": 1078,
+        "peak": 1081
+      },
+      "checks": [],
+      "fps": 59.87,
+      "seconds": 31.3334
+    },
+    {
+      "label": "R6.5",
+      "n": 1878,
+      "id": "R6-20261229-1d203ee1-startup-a3",
+      "digest": "b13066de28297d6483aa6c2f66b6fc36d787f13c8548b0ff7838b31790726910",
+      "raw": 0,
+      "max": 50,
+      "x": {
+        "ms": 49.9,
+        "tick": 263,
+        "inputAt": 512,
+        "peak": 523
+      },
+      "e": {
+        "ms": 16.8,
+        "tick": 543,
+        "inputAt": 1080,
+        "peak": 1082
+      },
+      "checks": [],
+      "fps": 59.87,
+      "seconds": 31.3502
+    },
+    {
+      "label": "渐变角标",
+      "n": 1871,
+      "id": "R6-20261229-42dc4336-startup-b1",
+      "digest": "0a97b4ede4c04138693e8e5d80be55d81a0ea6353df946084bf77dcb4d09591c",
+      "raw": 1,
+      "max": 133.3,
+      "x": {
+        "ms": 50,
+        "tick": 260,
+        "inputAt": 511,
+        "peak": 518
+      },
+      "e": {
+        "ms": 133.3,
+        "tick": 546,
+        "inputAt": 1079,
+        "peak": 1082
+      },
+      "checks": [],
+      "fps": 59.68,
+      "seconds": 31.3335
+    },
+    {
+      "label": "渐变角标",
+      "n": 1871,
+      "id": "R6-20261229-42dc4336-startup-b2",
+      "digest": "fb2d21adcfda559216e7d2b72d409e20e68d7f08543d424de8be435a3d14b3fe",
+      "raw": 1,
+      "max": 133.2,
+      "x": {
+        "ms": 50,
+        "tick": 264,
+        "inputAt": 512,
+        "peak": 526
+      },
+      "e": {
+        "ms": 133.2,
+        "tick": 546,
+        "inputAt": 1080,
+        "peak": 1083
+      },
+      "checks": [],
+      "fps": 59.68,
+      "seconds": 31.3335
+    },
+    {
+      "label": "渐变角标",
+      "n": 1862,
+      "id": "R6-20261229-42dc4336-startup-b3",
+      "digest": "8f14bf69541ea0b73da6ea22f612a21114e319ff0d33468833e161e137bd35db",
+      "raw": 2,
+      "max": 233.3,
+      "x": {
+        "ms": 100,
+        "tick": 265,
+        "inputAt": 512,
+        "peak": 523
+      },
+      "e": {
+        "ms": 233.3,
+        "tick": 549,
+        "inputAt": 1077,
+        "peak": 1080
+      },
+      "checks": [],
+      "fps": 59.36,
+      "seconds": 31.3502
+    },
+    {
+      "label": "实线角标",
+      "n": 1878,
+      "id": "R6-20261229-12deae50-startup-z1",
+      "digest": "d4c65bd41d5845c5c88d0465033d360c9e12b361599957555fab04c94bfbf5e8",
+      "raw": 0,
+      "max": 50,
+      "x": {
+        "ms": 50,
+        "tick": 260,
+        "inputAt": 512,
+        "peak": 518
+      },
+      "e": {
+        "ms": 16.8,
+        "tick": 542,
+        "inputAt": 1080,
+        "peak": 1081
+      },
+      "checks": [],
+      "fps": 59.9,
+      "seconds": 31.3334
+    },
+    {
+      "label": "实线角标",
+      "n": 1878,
+      "id": "R6-20261229-12deae50-startup-z2",
+      "digest": "3bdc436b517f3efbd13c49411ce23871dbb1dc233b7c49b493952ee13108c3f6",
+      "raw": 0,
+      "max": 50,
+      "x": {
+        "ms": 50,
+        "tick": 260,
+        "inputAt": 511,
+        "peak": 518
+      },
+      "e": {
+        "ms": 16.8,
+        "tick": 549,
+        "inputAt": 1080,
+        "peak": 1096
+      },
+      "checks": [],
+      "fps": 59.9,
+      "seconds": 31.3335
+    },
+    {
+      "label": "实线角标",
+      "n": 1878,
+      "id": "R6-20261229-12deae50-startup-z3",
+      "digest": "4d9885fe12d623b237152fc9ef312274d385a472d8befa9c645ee7a149ea3154",
+      "raw": 0,
+      "max": 50.1,
+      "x": {
+        "ms": 50.1,
+        "tick": 262,
+        "inputAt": 512,
+        "peak": 523
+      },
+      "e": {
+        "ms": 16.8,
+        "tick": 554,
+        "inputAt": 1080,
+        "peak": 1107
+      },
+      "checks": [],
+      "fps": 59.94,
+      "seconds": 31.316899999999997
+    }
+  ],
+  "story": [
+    {
+      "id": "R6-20261229-42dc4336-normal",
+      "digest": "ea1141fb27f101bce3bde3a54bd2bbefe3ec06c79d871f030bff721ebb684e05",
+      "n": 72005,
+      "raw": 2,
+      "max": 233.2,
+      "x": {
+        "ms": 100,
+        "tick": 264,
+        "inputAt": 512,
+        "peak": 523
+      },
+      "e": {
+        "ms": 233.2,
+        "tick": 548,
+        "inputAt": 1077,
+        "peak": 1080
+      },
+      "checks": [],
+      "fps": 59.98,
+      "seconds": 1200.4217999999998
+    },
+    {
+      "id": "R6-20261229-12deae50-normal",
+      "digest": "51569c21fa541bd17c1155b95452e3f6e921983a3d0deb3982624931cc246f54",
+      "n": 72020,
+      "raw": 1,
+      "max": 83.4,
+      "x": {
+        "ms": 50,
+        "tick": 264,
+        "inputAt": 512,
+        "peak": 523
+      },
+      "e": {
+        "ms": 16.7,
+        "tick": 543,
+        "inputAt": 1080,
+        "peak": 1081
+      },
+      "checks": [],
+      "fps": 59.99,
+      "seconds": 1200.4716
+    }
+  ]
+}

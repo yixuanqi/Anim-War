@@ -1,0 +1,337 @@
+{
+  "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+  "driver": "5c17704bf9f53eea505ea515e87e5275e157fd8fef387110fe00ead231120ba5",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "rows": [
+    {
+      "suite": "clear",
+      "sha256": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "errors": [],
+      "checks": [
+        {
+          "id": "wall/ammo",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 60,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                3,
+                3,
+                0,
+                "手枪　3 / 0"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sprint",
+          "ok": true,
+          "step": 12,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 12,
+              "detail": [
+                1,
+                -27.272,
+                2.38
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/draw",
+          "ok": true,
+          "step": 13,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 13,
+              "detail": true
+            }
+          }
+        },
+        {
+          "id": "wall/ads",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                true,
+                true,
+                true,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/warning",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                {
+                  "muzzle": [
+                    -29.0151,
+                    0.974,
+                    1.5026
+                  ],
+                  "near": false,
+                  "aim": "bank",
+                  "hit": "",
+                  "point": [
+                    -37.0013,
+                    1.0117,
+                    0.4055
+                  ]
+                },
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/reticle",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                false,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/context",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 12,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                "",
+                ""
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/sightline",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": {
+                "muzzle": [
+                  -29.0151,
+                  0.974,
+                  1.5026
+                ],
+                "near": false,
+                "aim": "bank",
+                "hit": "",
+                "point": [
+                  -37.0013,
+                  1.0117,
+                  0.4055
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "wall/strafe",
+          "ok": true,
+          "step": 29,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 29,
+              "detail": [
+                0.5789,
+                0,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/fire",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                true,
+                0,
+                0.4267,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/impact",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                {
+                  "muzzle": [
+                    -29.0151,
+                    0.974,
+                    1.5026
+                  ],
+                  "near": false,
+                  "aim": "bank",
+                  "hit": "bank"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/outcome",
+          "ok": true,
+          "step": 30,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 30,
+              "detail": [
+                [
+                  "bank"
+                ],
+                "击中掩体"
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/cooldown",
+          "ok": true,
+          "step": 42,
+          "message": "",
+          "detail": {
+            "采样次数": 13,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 42,
+              "detail": [
+                "击中掩体",
+                "",
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/release",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 26,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": false
+            }
+          }
+        },
+        {
+          "id": "wall/rest",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 16,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                0,
+                false
+              ]
+            }
+          }
+        },
+        {
+          "id": "wall/charge",
+          "ok": true,
+          "step": 60,
+          "message": "",
+          "detail": {
+            "采样次数": 1,
+            "异常次数": 0,
+            "末次采样": {
+              "step": 60,
+              "detail": [
+                1,
+                4,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "id": "monitor/parity",
+          "ok": true,
+          "step": 60,
+          "detail": {
+            "开关监测一致步数": 60,
+            "逐步对照": "人物、输入、资源、碰撞、事件、NPC 与随机状态"
+          }
+        }
+      ]
+    }
+  ]
+}

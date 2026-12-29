@@ -1,0 +1,204 @@
+{
+ "id": "R6-20261229113841-42dc4336-profileFinal68",
+ "sha256": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+ "driver": "15f1558299541be2120d9942fabb125ce52115c9eaf657ebb7a5ad6bdcdf3ded",
+ "manifest": "72cd238d9d060ab2340c41d2d822d55090c37a2ee3f7dafa9ffa0d7f4d8c373a",
+ "total": {
+  "n": 71773,
+  "durationMs": 1202971.7,
+  "fps": 59.66,
+  "p50": 16.7,
+  "p95": 16.8,
+  "p99": 16.8,
+  "max": 83.4,
+  "firstFrame": 16.7,
+  "threshold": 80,
+  "count": 3,
+  "first": {
+   "index": 18975,
+   "atMs": 318001.30000004167,
+   "ms": 83.3
+  },
+  "peak": 25970,
+  "aboveMs": 250,
+  "buckets": [
+   71538,
+   86,
+   146,
+   3
+  ],
+  "meanMs": 16.76078330291335
+ },
+ "timelineMs": 1202971.7,
+ "rafCount": 72176,
+ "measured": 71773,
+ "miss": 0,
+ "discrepancies": [],
+ "actualIntervals": {
+  "n": 72175,
+  "p50": 16.7,
+  "p95": 16.8,
+  "p99": 16.8,
+  "max": 50,
+  "ge80": 0
+ },
+ "byStep": {
+  "gameMs": {
+   "n": 72176,
+   "p50": 3.1,
+   "p95": 4.8,
+   "p99": 5.9,
+   "max": 9.4,
+   "ge80": 0
+  },
+  "stepMs": {
+   "n": 72176,
+   "p50": 0,
+   "p95": 0.2,
+   "p99": 0.3,
+   "max": 2.7,
+   "ge80": 0
+  },
+  "aiDutyMs": {
+   "n": 72176,
+   "p50": 0,
+   "p95": 0.1,
+   "p99": 0.2,
+   "max": 2.7,
+   "ge80": 0
+  },
+  "renderTotalMs": {
+   "n": 72176,
+   "p50": 3,
+   "p95": 4.7,
+   "p99": 5.7,
+   "max": 9.1,
+   "ge80": 0
+  },
+  "camMs": {
+   "n": 72176,
+   "p50": 0.1,
+   "p95": 0.2,
+   "p99": 0.2,
+   "max": 0.7,
+   "ge80": 0
+  },
+  "submitMs": {
+   "n": 72176,
+   "p50": 2.2,
+   "p95": 3.6,
+   "p99": 4.5,
+   "max": 7.9,
+   "ge80": 0
+  },
+  "hudMs": {
+   "n": 72176,
+   "p50": 0.1,
+   "p95": 0.2,
+   "p99": 0.3,
+   "max": 0.7,
+   "ge80": 0
+  },
+  "drawDutyMs": {
+   "n": 72176,
+   "p50": 0.3,
+   "p95": 0.5,
+   "p99": 0.6,
+   "max": 1.8,
+   "ge80": 0
+  },
+  "resetMs": {
+   "n": 72176,
+   "p50": 0,
+   "p95": 0,
+   "p99": 0,
+   "max": 9.4,
+   "ge80": 0
+  },
+  "bridgeMs": {
+   "n": 72176,
+   "p50": 0,
+   "p95": 0,
+   "p99": 0,
+   "max": 68.8,
+   "ge80": 0
+  }
+ },
+ "long": [
+  {
+   "segment": 62,
+   "scene": "transfer",
+   "frame": 1,
+   "tick": 14800,
+   "at": 318084.6,
+   "gap": 83.3,
+   "realGap": 16.6,
+   "mainBefore": 3.7,
+   "mainAfter": 2.1,
+   "stepBefore": 0.1,
+   "camBefore": 0,
+   "submitBefore": 2.7,
+   "reset": 2.6,
+   "bridge": 68.5,
+   "heapChange": 0,
+   "programDelta": 0,
+   "gapOutside": 10.3,
+   "optical": 0,
+   "yawDeg": 0,
+   "longTask": 0,
+   "blocking": 0,
+   "clockLate": [],
+   "tasks": []
+  },
+  {
+   "segment": 85,
+   "scene": "inspection",
+   "frame": 1,
+   "tick": 12424,
+   "at": 435435.2,
+   "gap": 83.4,
+   "realGap": 16.7,
+   "mainBefore": 3.8,
+   "mainAfter": 2.5,
+   "stepBefore": 0,
+   "camBefore": 0.1,
+   "submitBefore": 2.8,
+   "reset": 3.5,
+   "bridge": 68.8,
+   "heapChange": 0,
+   "programDelta": 0,
+   "gapOutside": 9.1,
+   "optical": 0,
+   "yawDeg": 0,
+   "longTask": 0,
+   "blocking": 0,
+   "clockLate": [],
+   "tasks": []
+  },
+  {
+   "segment": 145,
+   "scene": "inspection",
+   "frame": 1,
+   "tick": 12424,
+   "at": 742453.1,
+   "gap": 83.3,
+   "realGap": 16.5,
+   "mainBefore": 4.7,
+   "mainAfter": 2.1,
+   "stepBefore": 0.3,
+   "camBefore": 0.1,
+   "submitBefore": 3.4,
+   "reset": 2.7,
+   "bridge": 68.6,
+   "heapChange": 0,
+   "programDelta": 0,
+   "gapOutside": 9,
+   "optical": 0,
+   "yawDeg": 0,
+   "longTask": 0,
+   "blocking": 0,
+   "clockLate": [],
+   "tasks": []
+  }
+ ]
+}

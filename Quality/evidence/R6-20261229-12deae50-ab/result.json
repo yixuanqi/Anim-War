@@ -1,0 +1,2009 @@
+{
+  "label": "R6-20261229-12deae50-ab",
+  "baseline": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+  "candidate": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "digest": "036ed5e65dcd2a71bcc2307b0cef7aa3445f564c3a8378780d5e8cc96a7472dd",
+  "driver": "b736893430a51afe53253ab249d2e7b420d4318efedfa017308e463c1f23c75f",
+  "errors": [],
+  "browser": "159.0.8154.113",
+  "sameRun": {
+    "before": {
+      "tick": 20,
+      "run": "my8oyibt-1-a3hjpfsc4q",
+      "x": 6.313998551365395,
+      "z": 33.298631715384,
+      "yaw": 3.291592653589793,
+      "view": 3.291592653589793,
+      "pitch": 0.1,
+      "stance": 2,
+      "time": 940.2222222222222,
+      "hp": 52,
+      "ammo": 4,
+      "seed": 38293,
+      "river": {
+        "v": 2,
+        "phase": "open",
+        "fightAt": -1,
+        "shutAt": -1,
+        "warnAt": -1,
+        "hitAt": -1,
+        "closedAt": -1,
+        "journey": [],
+        "side": "south",
+        "tracks": {},
+        "wet": false,
+        "stamp": 0,
+        "posts": {
+          "officer": "check24",
+          "signal": 0,
+          "inspect": 0,
+          "unavailable": 0,
+          "ready": false,
+          "late": false,
+          "seen": false,
+          "cleared": 0
+        }
+      },
+      "bag": {
+        "coat": false,
+        "letter": true,
+        "food": false,
+        "road": false,
+        "water": 1,
+        "roll": 1,
+        "flask": false,
+        "gauze": false,
+        "clean": false,
+        "foodGone": false,
+        "ate": false,
+        "wrapping": false
+      },
+      "units": [
+        [
+          "guard",
+          9,
+          3,
+          "duty",
+          80
+        ],
+        [
+          "driver",
+          2.2,
+          2.1,
+          "duty",
+          80
+        ],
+        [
+          "man",
+          -5,
+          -6.25,
+          "duty",
+          80
+        ],
+        [
+          "oak",
+          -4.3,
+          0.7,
+          "duty",
+          80
+        ],
+        [
+          "clerk",
+          15,
+          0,
+          "duty",
+          80
+        ],
+        [
+          "patient",
+          -4.8,
+          4.6,
+          "duty",
+          25
+        ],
+        [
+          "west24",
+          -39.12,
+          -62.72,
+          "duty",
+          80
+        ],
+        [
+          "east24",
+          72.8,
+          -30.6,
+          "duty",
+          80
+        ],
+        [
+          "check24",
+          74.66,
+          -26.7,
+          "duty",
+          80
+        ],
+        [
+          "receive24",
+          73.82,
+          -67.5,
+          "duty",
+          80
+        ],
+        [
+          "north24",
+          78.3,
+          -75.95,
+          "duty",
+          32
+        ],
+        [
+          "relay24",
+          74.4,
+          -78.46,
+          "duty",
+          80
+        ]
+      ],
+      "story": []
+    },
+    "after": {
+      "tick": 20,
+      "run": "my8oyibt-1-a3hjpfsc4q",
+      "x": 6.313998551365395,
+      "z": 33.298631715384,
+      "yaw": 3.291592653589793,
+      "view": 3.291592653589793,
+      "pitch": 0.1,
+      "stance": 2,
+      "time": 940.2222222222222,
+      "hp": 52,
+      "ammo": 4,
+      "seed": 38293,
+      "river": {
+        "v": 2,
+        "phase": "open",
+        "fightAt": -1,
+        "shutAt": -1,
+        "warnAt": -1,
+        "hitAt": -1,
+        "closedAt": -1,
+        "journey": [],
+        "side": "south",
+        "tracks": {},
+        "wet": false,
+        "stamp": 0,
+        "posts": {
+          "officer": "check24",
+          "signal": 0,
+          "inspect": 0,
+          "unavailable": 0,
+          "ready": false,
+          "late": false,
+          "seen": false,
+          "cleared": 0
+        }
+      },
+      "bag": {
+        "coat": false,
+        "letter": true,
+        "food": false,
+        "road": false,
+        "water": 1,
+        "roll": 1,
+        "flask": false,
+        "gauze": false,
+        "clean": false,
+        "foodGone": false,
+        "ate": false,
+        "wrapping": false
+      },
+      "units": [
+        [
+          "guard",
+          9,
+          3,
+          "duty",
+          80
+        ],
+        [
+          "driver",
+          2.2,
+          2.1,
+          "duty",
+          80
+        ],
+        [
+          "man",
+          -5,
+          -6.25,
+          "duty",
+          80
+        ],
+        [
+          "oak",
+          -4.3,
+          0.7,
+          "duty",
+          80
+        ],
+        [
+          "clerk",
+          15,
+          0,
+          "duty",
+          80
+        ],
+        [
+          "patient",
+          -4.8,
+          4.6,
+          "duty",
+          25
+        ],
+        [
+          "west24",
+          -39.12,
+          -62.72,
+          "duty",
+          80
+        ],
+        [
+          "east24",
+          72.8,
+          -30.6,
+          "duty",
+          80
+        ],
+        [
+          "check24",
+          74.66,
+          -26.7,
+          "duty",
+          80
+        ],
+        [
+          "receive24",
+          73.82,
+          -67.5,
+          "duty",
+          80
+        ],
+        [
+          "north24",
+          78.3,
+          -75.95,
+          "duty",
+          32
+        ],
+        [
+          "relay24",
+          74.4,
+          -78.46,
+          "duty",
+          80
+        ]
+      ],
+      "story": []
+    }
+  },
+  "shot": {
+    "tick": 53,
+    "run": "my8oyibt-1-a3hjpfsc4q",
+    "x": 6.313998551365395,
+    "z": 33.298631715384,
+    "yaw": 3.291592653589793,
+    "view": 3.291592653589793,
+    "pitch": 0.1,
+    "stance": 2,
+    "time": 940.5888888888888,
+    "hp": 52,
+    "ammo": 3,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false,
+      "wrapping": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "pointer": true,
+  "live": {
+    "tick": 53,
+    "run": "my8oyibt-1-a3hjpfsc4q",
+    "x": 6.313998551365395,
+    "z": 33.298631715384,
+    "yaw": 3.291592653589793,
+    "view": 3.291592653589793,
+    "pitch": 0.1,
+    "stance": 2,
+    "time": 940.5888888888888,
+    "hp": 52,
+    "ammo": 3,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false,
+      "wrapping": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "ditch": {
+    "tick": 0,
+    "run": "my8oymqe-1-527twa2ls4w",
+    "x": 6.42,
+    "z": 34,
+    "yaw": 3.291592653589793,
+    "view": 3.291592653589793,
+    "pitch": 0.1,
+    "stance": 2,
+    "time": 940,
+    "hp": 52,
+    "ammo": 4,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "desk": {
+    "tick": 0,
+    "run": "my8oyom7-1-njhjfjvpqmi",
+    "x": 19.82338,
+    "z": 0.01389,
+    "yaw": 3.29159,
+    "view": 3.29159,
+    "pitch": 0.1,
+    "stance": 2,
+    "time": 940,
+    "hp": 52,
+    "ammo": 4,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "yard": {
+    "tick": 0,
+    "run": "my8oyqkg-1-m5u13n2fdze",
+    "x": -9.4,
+    "z": 12,
+    "yaw": 2.62,
+    "view": 2.62,
+    "pitch": 0.12,
+    "stance": 0,
+    "time": 940,
+    "hp": 52,
+    "ammo": 4,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "board": {
+    "tick": 0,
+    "run": "my8oysi1-1-tbsp2jdq8ce",
+    "x": 16,
+    "z": -30.95,
+    "yaw": 3.141592653589793,
+    "view": 3.141592653589793,
+    "pitch": 0.1,
+    "stance": 0,
+    "time": 940,
+    "hp": 52,
+    "ammo": 4,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "window": {
+    "tick": 0,
+    "run": "my8oyzcp-1-3miligpat7a",
+    "x": -23.35,
+    "z": 0,
+    "yaw": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "pitch": 0.1,
+    "stance": 0,
+    "time": 940,
+    "hp": 52,
+    "ammo": 4,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "landing": {
+    "tick": 29,
+    "run": "my8oyzcp-1-3miligpat7a",
+    "x": -20.76,
+    "z": 0,
+    "yaw": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "pitch": 0.1,
+    "stance": 1,
+    "time": 940.3222222222222,
+    "hp": 52,
+    "ammo": 4,
+    "seed": 38293,
+    "river": {
+      "v": 2,
+      "phase": "open",
+      "fightAt": -1,
+      "shutAt": -1,
+      "warnAt": -1,
+      "hitAt": -1,
+      "closedAt": -1,
+      "journey": [],
+      "side": "south",
+      "tracks": {},
+      "wet": false,
+      "stamp": 0,
+      "posts": {
+        "officer": "check24",
+        "signal": 0,
+        "inspect": 0,
+        "unavailable": 0,
+        "ready": false,
+        "late": false,
+        "seen": false,
+        "cleared": 0
+      }
+    },
+    "bag": {
+      "coat": false,
+      "letter": true,
+      "food": false,
+      "road": false,
+      "water": 1,
+      "roll": 1,
+      "flask": false,
+      "gauze": false,
+      "clean": false,
+      "foodGone": false,
+      "ate": false,
+      "wrapping": false
+    },
+    "units": [
+      [
+        "guard",
+        9,
+        3,
+        "duty",
+        80
+      ],
+      [
+        "driver",
+        2.2,
+        2.1,
+        "duty",
+        80
+      ],
+      [
+        "man",
+        -5,
+        -6.25,
+        "duty",
+        80
+      ],
+      [
+        "oak",
+        -4.3,
+        0.7,
+        "duty",
+        80
+      ],
+      [
+        "clerk",
+        15,
+        0,
+        "duty",
+        80
+      ],
+      [
+        "patient",
+        -4.8,
+        4.6,
+        "duty",
+        25
+      ],
+      [
+        "west24",
+        -39.12,
+        -62.72,
+        "duty",
+        80
+      ],
+      [
+        "east24",
+        72.8,
+        -30.6,
+        "duty",
+        80
+      ],
+      [
+        "check24",
+        74.66,
+        -26.7,
+        "duty",
+        80
+      ],
+      [
+        "receive24",
+        73.82,
+        -67.5,
+        "duty",
+        80
+      ],
+      [
+        "north24",
+        78.3,
+        -75.95,
+        "duty",
+        32
+      ],
+      [
+        "relay24",
+        74.4,
+        -78.46,
+        "duty",
+        80
+      ]
+    ],
+    "story": []
+  },
+  "storage": [
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "setItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "setItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.1"
+    ],
+    [
+      "setItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "setItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.story.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.ditch.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.ditch.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.ditch.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.ditch.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.ditch.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.ditch.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.ditch.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.ditch.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.ditch.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.ditch.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.ditch.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.ditch.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.ditch.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.ditch.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.desk.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.desk.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.desk.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.desk.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.desk.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.desk.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.desk.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.desk.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.desk.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.desk.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.desk.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.desk.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.desk.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.desk.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.yard.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.yard.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.yard.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.yard.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.yard.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.yard.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.yard.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.yard.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.yard.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.yard.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.yard.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.yard.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.yard.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.yard.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.board.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.window.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.window.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.window.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.window.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.window.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.window.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R6.window.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.camera.v1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.1"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.0"
+    ],
+    [
+      "getItem",
+      "animwar.shuangxi.d24.qr68.R65.window.banks.chapter.D.1"
+    ]
+  ],
+  "sentinels": [
+    [
+      "animwar.shuangxi.d24.tps.banks.chapter.D",
+      "sentinel"
+    ],
+    [
+      "animwar.shuangxi.d24.tps.banks.chapter.D.0",
+      "sentinel"
+    ],
+    [
+      "animwar.shuangxi.d24.qr5.R.story.banks.chapter.D",
+      "sentinel"
+    ],
+    [
+      "animwar.shuangxi.d24.r6.banks.chapter.D",
+      "sentinel"
+    ],
+    [
+      "animwar.shuangxi.d24.r6.camera.v1",
+      "sentinel"
+    ],
+    [
+      "animwar.shuangxi.d24.r68.banks.chapter.D",
+      "sentinel"
+    ],
+    [
+      "animwar.shuangxi.d24.r68.camera.v1",
+      "sentinel"
+    ],
+    [
+      "animwar.shuangxi.d24.qr6.R6.story.banks.chapter.D",
+      "sentinel"
+    ]
+  ]
+}

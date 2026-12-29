@@ -1,0 +1,130 @@
+{
+  "id": "R6-20261229131252-12deae50-suiteB68dom",
+  "rawID": "R6-20261229131304-12deae50-suiteGuardRaw",
+  "driver": "99bc13d03ff895c07baa22c7243ce513f615fff7b9dabd9bcbd0dee1f708969b",
+  "hash": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "raw": "ed62eec70e7c1cd404567002ddef893434d2cbe349d3e4de836789b5920138fd",
+  "summary": "c2aeae10bf0b92993aa51f367fa859f86edfd90ce393e52d780dcb39055b7cbf",
+  "verifier": "1f265d9f1cc5b697be49579d768b3ad1a2f2a351c4a277af4e847212285cb9ee",
+  "status": 1,
+  "diagnostic": 1,
+  "verified": false,
+  "executions": {
+    "suites": 1,
+    "inventory": 0,
+    "art": 0,
+    "clearance": 0,
+    "core": 0,
+    "smoke": 0,
+    "start": 0,
+    "routes": 0,
+    "routes-careful": 0,
+    "pose": 1,
+    "goods": 0,
+    "details": 0,
+    "gaps": 0,
+    "perch": 0,
+    "duty": 0,
+    "lines": 0,
+    "scene": 0,
+    "body": 0,
+    "zones": 0,
+    "inject": 0,
+    "live": 0,
+    "workers": 0,
+    "matrix": 0,
+    "thresholds": 0,
+    "parity": 0,
+    "interaction-0": 0,
+    "interaction-1": 0,
+    "interaction-2": 0
+  },
+  "checks": 300,
+  "failed": [
+    {
+      "line": 21,
+      "source": "assert meta[\"complete\"] and not meta[\"failures\"],meta.get(\"failures\")",
+      "ok": false,
+      "detail": "['suites', 'pose']"
+    },
+    {
+      "line": 34,
+      "source": "assert not any(cert[\"executions\"].values())",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "line": 44,
+      "source": "assert all(x[\"n\"]==reference[k][\"n\"] and x[\"n\"]>0 and not x[\"bad\"] for k,x in world.items())",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "line": 64,
+      "source": "if k not in exceptions:assert not r[\"bad\"],k",
+      "ok": false,
+      "detail": "pose"
+    },
+    {
+      "line": 29,
+      "source": "assert not v.get(field),(path,field,v.get(field))",
+      "ok": false,
+      "detail": "('game/qa/sx/pose.json', 'failures', ['truck/healthy turn', 'truck/wound turn', 'window/healthy turn', 'window/wound turn', 'sandbag/healthy turn', 'sandbag/wound turn', 'slope/healthy turn', 'slope/wound turn', 'step/healthy turn', 'step/wound turn', 'ditch/healthy turn', 'ditch/wound turn'])"
+    }
+  ],
+  "rawWorld": {
+    "m6-core": [
+      60,
+      0
+    ],
+    "details": [
+      21,
+      0
+    ],
+    "pose": [
+      20,
+      12
+    ],
+    "duty": [
+      33,
+      0
+    ],
+    "gaps": [
+      6,
+      0
+    ],
+    "goods": [
+      23,
+      0
+    ],
+    "start": [
+      22,
+      0
+    ],
+    "lines": [
+      79,
+      0
+    ],
+    "perch": [
+      23,
+      0
+    ],
+    "routes": [
+      5,
+      0
+    ],
+    "routes-careful": [
+      5,
+      0
+    ]
+  },
+  "matrix": 273885,
+  "worker": {
+    "frames": 328944,
+    "switches": 12,
+    "failed": 0,
+    "liveShots": 3
+  },
+  "parity": 24325
+}

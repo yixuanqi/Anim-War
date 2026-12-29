@@ -1,0 +1,114 @@
+[
+ {
+  "target": "D24R",
+  "tag": "wake",
+  "hash": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R",
+  "tag": "side",
+  "hash": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "world": true,
+  "byteEqual": false,
+  "ssim": 1
+ },
+ {
+  "target": "D24R",
+  "tag": "stand",
+  "hash": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R",
+  "tag": "front",
+  "hash": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "world": true,
+  "byteEqual": false,
+  "ssim": 1
+ },
+ {
+  "target": "D24R",
+  "tag": "walk",
+  "hash": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R",
+  "tag": "aim",
+  "hash": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R",
+  "tag": "release",
+  "hash": "9a92351729e596f2a210b6799f0d88224f2d6a6ee9dd0b34ce30043ac2d045fe",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R6",
+  "tag": "wake",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "world": true,
+  "byteEqual": false,
+  "ssim": 0.999804
+ },
+ {
+  "target": "D24R6",
+  "tag": "side",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "world": true,
+  "byteEqual": false,
+  "ssim": 1
+ },
+ {
+  "target": "D24R6",
+  "tag": "stand",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "world": true,
+  "byteEqual": false,
+  "ssim": 1
+ },
+ {
+  "target": "D24R6",
+  "tag": "front",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R6",
+  "tag": "walk",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R6",
+  "tag": "aim",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "world": true,
+  "byteEqual": true,
+  "ssim": 1
+ },
+ {
+  "target": "D24R6",
+  "tag": "release",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "world": true,
+  "byteEqual": false,
+  "ssim": 0.999939
+ }
+]

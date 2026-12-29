@@ -1,0 +1,11195 @@
+[
+ {
+  "label": "C07-0-1",
+  "length": 167,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 49,
+    "tick": 14,
+    "input": 4,
+    "t": 880,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 49,
+    "tick": 14,
+    "input": 4,
+    "t": 880,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.094943962367021,
+    "now": 4.979632876802918,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 50,
+    "tick": 15,
+    "input": 4,
+    "t": 896,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.979632876802918,
+    "now": 4.894083210919734,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 51,
+    "tick": 15,
+    "input": 4,
+    "t": 912,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.894083210919734,
+    "now": 4.830183011882574,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 52,
+    "tick": 16,
+    "input": 4,
+    "t": 928,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.830183011882574,
+    "now": 4.78209278728502,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 53,
+    "tick": 16,
+    "input": 4,
+    "t": 944,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.78209278728502,
+    "now": 4.745618095764032,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 54,
+    "tick": 17,
+    "input": 4,
+    "t": 960,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.745618095764032,
+    "now": 4.717741313219714,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 55,
+    "tick": 17,
+    "input": 4,
+    "t": 976,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.717741313219714,
+    "now": 4.696281642781131,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 56,
+    "tick": 18,
+    "input": 4,
+    "t": 992,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.696281642781131,
+    "now": 4.67965255055482,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 57,
+    "tick": 18,
+    "input": 4,
+    "t": 1008,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.67965255055482,
+    "now": 4.666690474017842,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 722,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 58,
+    "tick": 19,
+    "input": 4,
+    "t": 1024,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.666690474017842,
+    "now": 4.656534427216069,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 59,
+    "tick": 19,
+    "input": 4,
+    "t": 1040,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.656534427216069,
+    "now": 4.648541416070247,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 60,
+    "tick": 20,
+    "input": 4,
+    "t": 1056,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.648541416070247,
+    "now": 4.642226841867341,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 61,
+    "tick": 20,
+    "input": 4,
+    "t": 1072,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.642226841867341,
+    "now": 4.637222282619837,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 777,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 877,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 137,
+    "tick": 57,
+    "input": 14,
+    "t": 2288,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.710536247410627,
+    "now": 4.7823519185506695,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 138,
+    "tick": 57,
+    "input": 14,
+    "t": 2304,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7823519185506695,
+    "now": 4.847188653150161,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 139,
+    "tick": 58,
+    "input": 14,
+    "t": 2320,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.847188653150161,
+    "now": 4.904165784413639,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 140,
+    "tick": 58,
+    "input": 14,
+    "t": 2336,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.904165784413639,
+    "now": 4.953338705194753,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 141,
+    "tick": 59,
+    "input": 14,
+    "t": 2352,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.953338705194753,
+    "now": 4.995243325414724,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 142,
+    "tick": 59,
+    "input": 14,
+    "t": 2368,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.995243325414724,
+    "now": 5.0306298189077285,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 143,
+    "tick": 60,
+    "input": 14,
+    "t": 2384,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.0306298189077285,
+    "now": 5.060311281671346,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 144,
+    "tick": 60,
+    "input": 14,
+    "t": 2400,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.060311281671346,
+    "now": 5.08508129706273,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 145,
+    "tick": 60,
+    "input": 14,
+    "t": 2416,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.08508129706273,
+    "now": 5.1056723258225665,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 146,
+    "tick": 61,
+    "input": 14,
+    "t": 2432,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.1056723258225665,
+    "now": 5.122737887734059,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 147,
+    "tick": 61,
+    "input": 14,
+    "t": 2448,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.122737887734059,
+    "now": 5.136848248949243,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 148,
+    "tick": 62,
+    "input": 14,
+    "t": 2464,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.136848248949243,
+    "now": 5.1484934383918635,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2173,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2276,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   1.1324045315148154e-14
+  ],
+  "attempts": [
+   {
+    "t": 2228,
+    "id": 12,
+    "frame": 133,
+    "tick": 55,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 3.141592653589793,
+    "after": 3,
+    "fired": true,
+    "yaw": 3.1415926535897936,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 22.00334946099843,
+     "actor": "",
+     "range": 22.00334946099843,
+     "L": 22.00334946099843
+    },
+    "direction": 21.946322977122897,
+    "shot": {
+     "t": 2228,
+     "frame": 133,
+     "tick": 55,
+     "a": [
+      -30.605445861405897,
+      3.244934093839986,
+      39.09507944598675
+     ],
+     "dir": [
+      0,
+      -0.099833416646828,
+      -0.9950041652780258
+     ],
+     "m": [
+      -31.347575905690327,
+      1.8771550027206687,
+      33.4718229771229
+     ],
+     "q": [
+      -30.605445861405897,
+      0.47874938059313266,
+      11.525500000000001
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C07-90-1",
+  "length": 174,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 239,
+    "tick": 16,
+    "input": 19,
+    "t": 3904,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 239,
+    "tick": 16,
+    "input": 19,
+    "t": 3904,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.030880190483354,
+    "now": 4.932169617179769,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3684,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 240,
+    "tick": 17,
+    "input": 19,
+    "t": 3920,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.932169617179769,
+    "now": 4.858688625264536,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3684,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 241,
+    "tick": 17,
+    "input": 19,
+    "t": 3936,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.858688625264536,
+    "now": 4.803591741800415,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3684,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 242,
+    "tick": 18,
+    "input": 19,
+    "t": 3952,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.803591741800415,
+    "now": 4.7619593473114135,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3684,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 243,
+    "tick": 18,
+    "input": 19,
+    "t": 3968,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7619593473114135,
+    "now": 4.7302562876140115,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3684,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 244,
+    "tick": 19,
+    "input": 19,
+    "t": 3984,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7302562876140115,
+    "now": 4.705934097795971,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 245,
+    "tick": 19,
+    "input": 19,
+    "t": 4000,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.705934097795971,
+    "now": 4.6871450946107105,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 246,
+    "tick": 20,
+    "input": 19,
+    "t": 4016,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.6871450946107105,
+    "now": 4.672539637720807,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 247,
+    "tick": 20,
+    "input": 19,
+    "t": 4032,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.672539637720807,
+    "now": 4.661123395242988,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 248,
+    "tick": 21,
+    "input": 19,
+    "t": 4048,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.661123395242988,
+    "now": 4.652157089813241,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 249,
+    "tick": 21,
+    "input": 19,
+    "t": 4064,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.652157089813241,
+    "now": 4.645085984844569,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 250,
+    "tick": 22,
+    "input": 19,
+    "t": 4080,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.645085984844569,
+    "now": 4.639490076208781,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3794,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 251,
+    "tick": 22,
+    "input": 19,
+    "t": 4096,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.639490076208781,
+    "now": 4.635048680104639,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3894,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 330,
+    "tick": 60,
+    "input": 29,
+    "t": 5360,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.663299167193695,
+    "now": 4.738311930125631,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 331,
+    "tick": 60,
+    "input": 29,
+    "t": 5376,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.738311930125631,
+    "now": 4.807686910389059,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 332,
+    "tick": 61,
+    "input": 29,
+    "t": 5392,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.807686910389059,
+    "now": 4.869601071640945,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 333,
+    "tick": 61,
+    "input": 29,
+    "t": 5408,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.869601071640945,
+    "now": 4.923596392424457,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 334,
+    "tick": 62,
+    "input": 29,
+    "t": 5424,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.923596392424457,
+    "now": 4.969950647458235,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 335,
+    "tick": 62,
+    "input": 29,
+    "t": 5440,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.969950647458235,
+    "now": 5.009304312409848,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 336,
+    "tick": 63,
+    "input": 29,
+    "t": 5456,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.009304312409848,
+    "now": 5.042444556948239,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 337,
+    "tick": 63,
+    "input": 29,
+    "t": 5472,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.042444556948239,
+    "now": 5.070184126884127,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 338,
+    "tick": 64,
+    "input": 29,
+    "t": 5488,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.070184126884127,
+    "now": 5.093296881805325,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5190,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5348,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   3.726868409155539e-14
+  ],
+  "attempts": [
+   {
+    "t": 5300,
+    "id": 27,
+    "frame": 326,
+    "tick": 58,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5710926535897933,
+    "view": 1.5710926535897933,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5710926535897962,
+    "tip": "枪口受阻 · 离近处掩体太近了",
+    "proof": {
+     "solid": "bank",
+     "object": 47.05864978931587,
+     "actor": "",
+     "range": 47.49845025463658,
+     "L": 47.49845025463658
+    },
+    "direction": 47.32328966986753,
+    "shot": {
+     "t": 5300,
+     "frame": 326,
+     "tick": 58,
+     "a": [
+      -36.9356980680731,
+      3.3065754988425584,
+      35.64553518440015
+     ],
+     "dir": [
+      0.9950041215925824,
+      -0.0998334166468283,
+      -0.0002948463908934995
+     ],
+     "m": [
+      -31.463134756270815,
+      1.968644652463906,
+      34.67822237182745
+     ],
+     "q": [
+      15.860438996023113,
+      -1.9907078334381265,
+      35.62989027386295
+     ],
+     "solid": "bank",
+     "hit": "bank",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C07-180-1",
+  "length": 181,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 435,
+    "tick": 18,
+    "input": 34,
+    "t": 7024,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 435,
+    "tick": 18,
+    "input": 34,
+    "t": 7024,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.0094324809933095,
+    "now": 4.916244471659874,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 31,
+      "frame": 419,
+      "t": 6756,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 436,
+    "tick": 18,
+    "input": 34,
+    "t": 7040,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.916244471659874,
+    "now": 4.846781889590195,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 31,
+      "frame": 419,
+      "t": 6756,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 437,
+    "tick": 19,
+    "input": 34,
+    "t": 7056,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.846781889590195,
+    "now": 4.794621446756157,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 438,
+    "tick": 19,
+    "input": 34,
+    "t": 7072,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.794621446756157,
+    "now": 4.755148426859972,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 439,
+    "tick": 20,
+    "input": 34,
+    "t": 7088,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.755148426859972,
+    "now": 4.725045488385902,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 440,
+    "tick": 20,
+    "input": 34,
+    "t": 7104,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.725045488385902,
+    "now": 4.701918954677419,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 441,
+    "tick": 21,
+    "input": 34,
+    "t": 7120,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.701918954677419,
+    "now": 4.684031062044837,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 442,
+    "tick": 21,
+    "input": 34,
+    "t": 7136,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.684031062044837,
+    "now": 4.670110442298959,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 443,
+    "tick": 22,
+    "input": 34,
+    "t": 7152,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.670110442298959,
+    "now": 4.659218802070648,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 444,
+    "tick": 22,
+    "input": 34,
+    "t": 7168,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.659218802070648,
+    "now": 4.650657280439829,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 445,
+    "tick": 23,
+    "input": 34,
+    "t": 7184,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.650657280439829,
+    "now": 4.643900544401645,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 446,
+    "tick": 23,
+    "input": 34,
+    "t": 7200,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.643900544401645,
+    "now": 4.638550185033883,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 447,
+    "tick": 24,
+    "input": 34,
+    "t": 7216,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.638550185033883,
+    "now": 4.634301535123329,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6921,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7021,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 530,
+    "tick": 63,
+    "input": 44,
+    "t": 8544,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.6358999901215405,
+    "now": 4.712068527624287,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8317,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8530,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 531,
+    "tick": 64,
+    "input": 44,
+    "t": 8560,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.712068527624287,
+    "now": 4.783759261336671,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8317,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8530,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 532,
+    "tick": 64,
+    "input": 44,
+    "t": 8576,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.783759261336671,
+    "now": 4.848439166814754,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8317,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8530,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 533,
+    "tick": 65,
+    "input": 44,
+    "t": 8592,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.848439166814754,
+    "now": 4.90525316996739,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8317,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8530,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 534,
+    "tick": 65,
+    "input": 44,
+    "t": 8608,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.90525316996739,
+    "now": 4.954270306106607,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8317,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8530,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   0
+  ],
+  "attempts": [
+   {
+    "t": 8482,
+    "id": 42,
+    "frame": 526,
+    "tick": 61,
+    "before": 4,
+    "cool": 0,
+    "body": 0.0005926535897935459,
+    "view": 0.0005926535897935459,
+    "after": 3,
+    "fired": true,
+    "yaw": 0.0005926535897903608,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.986981696587595,
+     "actor": "",
+     "range": 17.986981696587595,
+     "L": 17.986981696587595
+    },
+    "direction": 17.926733759197308,
+    "shot": {
+     "t": 8482,
+     "frame": 526,
+     "tick": 61,
+     "a": [
+      -33.739990982417936,
+      3.305993487210189,
+      29.100715955044517
+     ],
+     "dir": [
+      0.0005896927558879375,
+      -0.09983341664682784,
+      0.9950039905362564
+     ],
+     "m": [
+      -32.67941555486413,
+      1.9889421453234943,
+      34.491649482561236
+     ],
+     "q": [
+      -33.72617131205036,
+      0.9663600154528971,
+      52.41900675366631
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-free-1",
+  "length": 240,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   1.3140656394777689e-14,
+   6.69429665394335e-15,
+   6.69429665394335e-15,
+   6.69429665394335e-15
+  ],
+  "attempts": [
+   {
+    "t": 9906,
+    "id": 47,
+    "frame": 616,
+    "tick": 9,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 0.07259265358979354,
+    "after": 3,
+    "fired": true,
+    "yaw": 0.0005926535897904373,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 18.061570337731464,
+     "actor": "",
+     "range": 18.061570337731464,
+     "L": 18.061570337731464
+    },
+    "direction": 18.035725038815077,
+    "shot": {
+     "t": 9906,
+     "frame": 616,
+     "tick": 9,
+     "a": [
+      -32.15306637598776,
+      3.3366864687274567,
+      28.826068147244733
+     ],
+     "dir": [
+      0.0005896927558879375,
+      -0.09983341664682784,
+      0.9950039905362564
+     ],
+     "m": [
+      -32.59330580838462,
+      1.8108931948585005,
+      34.54886774487217
+     ],
+     "q": [
+      -32.138985957122685,
+      0.9529089692011592,
+      52.58432669678392
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   },
+   {
+    "t": 9938,
+    "id": 49,
+    "frame": 618,
+    "tick": 10,
+    "before": 3,
+    "cool": 0.4266666666666667,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 3,
+    "fired": false,
+    "yaw": 0.07259265358979354,
+    "tip": "击中掩体"
+   },
+   {
+    "t": 10482,
+    "id": 51,
+    "frame": 652,
+    "tick": 26,
+    "before": 3,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 2,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.251264884049995,
+     "actor": "",
+     "range": 17.251264884049995,
+     "L": 17.251264884049995
+    },
+    "direction": 17.217342830101707,
+    "shot": {
+     "t": 10482,
+     "frame": 652,
+     "tick": 26,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05715904995293,
+      1.9148217894965764,
+      34.91637040915295
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 2
+    }
+   },
+   {
+    "t": 11026,
+    "id": 53,
+    "frame": 686,
+    "tick": 42,
+    "before": 2,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 1,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.24991019145917,
+     "actor": "",
+     "range": 17.24991019145917,
+     "L": 17.24991019145917
+    },
+    "direction": 17.216164298261404,
+    "shot": {
+     "t": 11026,
+     "frame": 686,
+     "tick": 42,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05742292310167,
+      1.911978508348798,
+      34.9175712420474
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 1
+    }
+   },
+   {
+    "t": 11570,
+    "id": 55,
+    "frame": 720,
+    "tick": 59,
+    "before": 1,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 0,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.250157407477495,
+     "actor": "",
+     "range": 17.250157407477495,
+     "L": 17.250157407477495
+    },
+    "direction": 17.216249161533206,
+    "shot": {
+     "t": 11570,
+     "frame": 720,
+     "tick": 59,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05666204256156,
+      1.9145567343607675,
+      34.91743082311678
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 0
+    }
+   },
+   {
+    "t": 12114,
+    "id": 57,
+    "frame": 754,
+    "tick": 75,
+    "before": 0,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 0,
+    "fired": false,
+    "yaw": 0.07259265358979354,
+    "tip": "空膛 · 没有备用弹"
+   }
+  ]
+ },
+ {
+  "label": "C08-wall-1",
+  "length": 116,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   2.9431950471807956e-16
+  ],
+  "attempts": [
+   {
+    "t": 14718,
+    "id": 66,
+    "frame": 917,
+    "tick": 29,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5707963267948968,
+    "tip": "枪口受阻 · 离墙角太近了",
+    "proof": {
+     "solid": "wall",
+     "object": 0.5243524374481446,
+     "actor": "",
+     "range": 1.439472578276065,
+     "L": 1.439472578276065
+    },
+    "direction": -0.40897676015869794,
+    "shot": {
+     "t": 14718,
+     "frame": 917,
+     "tick": 29,
+     "a": [
+      -23.46883201973097,
+      1.9677561621364186,
+      3.701919230637646
+     ],
+     "dir": [
+      0.9950041652780259,
+      -0.09983341664682827,
+      -2.2204460492503136e-16
+     ],
+     "m": [
+      -21.7210232398413,
+      0.9356364427492445,
+      2.6536848978582963
+     ],
+     "q": [
+      -22.13,
+      1.8334248904592099,
+      3.7019192306376456
+     ],
+     "solid": "wall",
+     "hit": "wall",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-edge-1",
+  "length": 95,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   1.0783811191034761e-14
+  ],
+  "attempts": [
+   {
+    "t": 16526,
+    "id": 70,
+    "frame": 1031,
+    "tick": 19,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5707963267948968,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 1.067062177888775,
+     "actor": "",
+     "range": 1.067062177888775,
+     "L": 1.067062177888775
+    },
+    "direction": 0.30901509336794664,
+    "shot": {
+     "t": 16526,
+     "frame": 1031,
+     "tick": 19,
+     "a": [
+      -25.750189372592736,
+      2.125805480037803,
+      2.0717280450877578
+     ],
+     "dir": [
+      0.9950041652780259,
+      -0.09983341664682804,
+      -2.2204460492503136e-16
+     ],
+     "m": [
+      -22.439015093367946,
+      1.0364697972378802,
+      1.3534644118772015
+     ],
+     "q": [
+      -22.13,
+      1.7625749664514783,
+      2.071728045087757
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-guard-1",
+  "length": 96,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   0
+  ],
+  "attempts": [
+   {
+    "t": 18366,
+    "id": 74,
+    "frame": 1147,
+    "tick": 20,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 3.141592653589793,
+    "after": 3,
+    "fired": true,
+    "yaw": 3.1415926535897936,
+    "tip": "对方负伤了",
+    "proof": {
+     "solid": "",
+     "object": 4.86576373696843,
+     "actor": "guard",
+     "range": 4.341921097225447,
+     "L": 4.86576373696843
+    },
+    "direction": 4.7371850200499726,
+    "shot": {
+     "t": 18366,
+     "frame": 1147,
+     "tick": 20,
+     "a": [
+      9.285941222215644,
+      2.126325938492324,
+      10.839745340185118
+     ],
+     "dir": [
+      0,
+      -0.10977830083717456,
+      -0.9939560979566969
+     ],
+     "m": [
+      8.199545933958275,
+      1.027049058304799,
+      7.737185020049973
+     ],
+     "q": [
+      9.285941222215644,
+      1.260458799882371,
+      3.000000000000001
+     ],
+     "solid": "",
+     "hit": "",
+     "actor": "guard",
+     "ammo": 3,
+     "damage": 27
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-turn-1",
+  "length": 76,
+  "failures": [],
+  "checks": {
+   "G5-arm": {
+    "key": "G5-arm",
+    "i": 1239,
+    "tick": 9,
+    "input": 77,
+    "t": 19808,
+    "value": 0.8489777833499954
+   },
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 1242,
+    "tick": 10,
+    "input": 77,
+    "t": 19856,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-arm",
+    "i": 1239,
+    "tick": 9,
+    "input": 77,
+    "t": 19808,
+    "value": 0.8489777833499954,
+    "prev": 2.701567552958069,
+    "now": 1.88817566471855,
+    "source": "leaf",
+    "alternative": {
+     "dist": 2.7015675529580663,
+     "pos": [
+      -25.64693009165131,
+      1.6195945775336877,
+      2.678693643573977
+     ],
+     "radius": 0.105,
+     "path": "trunk",
+     "radial": "",
+     "axis": "",
+     "ground": 1.6189459264109636
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1242,
+    "tick": 10,
+    "input": 77,
+    "t": 19856,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 2.1495675529580662,
+    "now": 1.9655675529580652,
+    "source": "leaf",
+    "alternative": {
+     "dist": 2.1495675529580662,
+     "pos": [
+      -25.097920902905496,
+      1.564509444964765,
+      2.662614500483414
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.5644959214141088
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1243,
+    "tick": 11,
+    "input": 79,
+    "t": 19872,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.9655675529580652,
+    "now": 1.7815675529580643,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.9655675529580652,
+     "pos": [
+      -24.914917839990224,
+      1.546147734108457,
+      2.6572547861198927
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.546147734108457
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1244,
+    "tick": 11,
+    "input": 79,
+    "t": 19888,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.7815675529580643,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.7815675529580641,
+     "pos": [
+      -24.73191477707495,
+      1.5277860232521494,
+      2.6518950717563716
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.5277860232521494
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1245,
+    "tick": 12,
+    "input": 79,
+    "t": 19904,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1246,
+    "tick": 12,
+    "input": 79,
+    "t": 19920,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1247,
+    "tick": 12,
+    "input": 79,
+    "t": 19936,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1248,
+    "tick": 13,
+    "input": 79,
+    "t": 19952,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1249,
+    "tick": 13,
+    "input": 79,
+    "t": 19968,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1250,
+    "tick": 14,
+    "input": 79,
+    "t": 19984,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1251,
+    "tick": 14,
+    "input": 79,
+    "t": 20000,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1252,
+    "tick": 15,
+    "input": 79,
+    "t": 20016,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1253,
+    "tick": 15,
+    "input": 79,
+    "t": 20032,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1254,
+    "tick": 16,
+    "input": 79,
+    "t": 20048,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1255,
+    "tick": 16,
+    "input": 79,
+    "t": 20064,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1256,
+    "tick": 17,
+    "input": 79,
+    "t": 20080,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1257,
+    "tick": 17,
+    "input": 79,
+    "t": 20096,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1258,
+    "tick": 18,
+    "input": 79,
+    "t": 20112,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   }
+  ],
+  "errorsPx": [],
+  "attempts": [
+   {
+    "t": 19870,
+    "id": 78,
+    "frame": 1242,
+    "tick": 10,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 1.5710926535897933,
+    "after": 4,
+    "fired": false,
+    "yaw": 3.141592653589793,
+    "tip": "转身受阻 · 移出掩体再开火"
+   }
+  ]
+ },
+ {
+  "label": "C07-0-2",
+  "length": 167,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 49,
+    "tick": 14,
+    "input": 4,
+    "t": 880,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 49,
+    "tick": 14,
+    "input": 4,
+    "t": 880,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.094943962367021,
+    "now": 4.979632876802918,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 50,
+    "tick": 15,
+    "input": 4,
+    "t": 896,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.979632876802918,
+    "now": 4.894083210919734,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 51,
+    "tick": 15,
+    "input": 4,
+    "t": 912,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.894083210919734,
+    "now": 4.830183011882574,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 52,
+    "tick": 16,
+    "input": 4,
+    "t": 928,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.830183011882574,
+    "now": 4.78209278728502,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 53,
+    "tick": 16,
+    "input": 4,
+    "t": 944,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.78209278728502,
+    "now": 4.745618095764032,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 54,
+    "tick": 17,
+    "input": 4,
+    "t": 960,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.745618095764032,
+    "now": 4.717741313219714,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 55,
+    "tick": 17,
+    "input": 4,
+    "t": 976,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.717741313219714,
+    "now": 4.696281642781131,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 56,
+    "tick": 18,
+    "input": 4,
+    "t": 992,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.696281642781131,
+    "now": 4.67965255055482,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 57,
+    "tick": 18,
+    "input": 4,
+    "t": 1008,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.67965255055482,
+    "now": 4.666690474017842,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 58,
+    "tick": 19,
+    "input": 4,
+    "t": 1024,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.666690474017842,
+    "now": 4.656534427216069,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 59,
+    "tick": 19,
+    "input": 4,
+    "t": 1040,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.656534427216069,
+    "now": 4.648541416070247,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 60,
+    "tick": 20,
+    "input": 4,
+    "t": 1056,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.648541416070247,
+    "now": 4.642226841867341,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 61,
+    "tick": 20,
+    "input": 4,
+    "t": 1072,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.642226841867341,
+    "now": 4.637222282619837,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 137,
+    "tick": 57,
+    "input": 14,
+    "t": 2288,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.710536247410627,
+    "now": 4.7823519185506695,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 138,
+    "tick": 57,
+    "input": 14,
+    "t": 2304,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7823519185506695,
+    "now": 4.847188653150161,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 139,
+    "tick": 58,
+    "input": 14,
+    "t": 2320,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.847188653150161,
+    "now": 4.904165784413639,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 140,
+    "tick": 58,
+    "input": 14,
+    "t": 2336,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.904165784413639,
+    "now": 4.953338705194753,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 141,
+    "tick": 59,
+    "input": 14,
+    "t": 2352,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.953338705194753,
+    "now": 4.995243325414724,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 142,
+    "tick": 59,
+    "input": 14,
+    "t": 2368,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.995243325414724,
+    "now": 5.0306298189077285,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 143,
+    "tick": 60,
+    "input": 14,
+    "t": 2384,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.0306298189077285,
+    "now": 5.060311281671346,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 144,
+    "tick": 60,
+    "input": 14,
+    "t": 2400,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.060311281671346,
+    "now": 5.08508129706273,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 145,
+    "tick": 60,
+    "input": 14,
+    "t": 2416,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.08508129706273,
+    "now": 5.1056723258225665,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 146,
+    "tick": 61,
+    "input": 14,
+    "t": 2432,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.1056723258225665,
+    "now": 5.122737887734059,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 147,
+    "tick": 61,
+    "input": 14,
+    "t": 2448,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.122737887734059,
+    "now": 5.136848248949243,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 148,
+    "tick": 62,
+    "input": 14,
+    "t": 2464,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.136848248949243,
+    "now": 5.1484934383918635,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   1.1324045315148154e-14
+  ],
+  "attempts": [
+   {
+    "t": 2227,
+    "id": 12,
+    "frame": 133,
+    "tick": 55,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 3.141592653589793,
+    "after": 3,
+    "fired": true,
+    "yaw": 3.1415926535897936,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 22.00334946099843,
+     "actor": "",
+     "range": 22.00334946099843,
+     "L": 22.00334946099843
+    },
+    "direction": 21.946322977122897,
+    "shot": {
+     "t": 2227,
+     "frame": 133,
+     "tick": 55,
+     "a": [
+      -30.605445861405897,
+      3.244934093839986,
+      39.09507944598675
+     ],
+     "dir": [
+      0,
+      -0.099833416646828,
+      -0.9950041652780258
+     ],
+     "m": [
+      -31.347575905690327,
+      1.8771550027206687,
+      33.4718229771229
+     ],
+     "q": [
+      -30.605445861405897,
+      0.47874938059313266,
+      11.525500000000001
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C07-90-2",
+  "length": 174,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 239,
+    "tick": 16,
+    "input": 19,
+    "t": 3904,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 239,
+    "tick": 16,
+    "input": 19,
+    "t": 3904,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.030880190483354,
+    "now": 4.932169617179769,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 240,
+    "tick": 17,
+    "input": 19,
+    "t": 3920,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.932169617179769,
+    "now": 4.858688625264536,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 241,
+    "tick": 17,
+    "input": 19,
+    "t": 3936,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.858688625264536,
+    "now": 4.803591741800415,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 242,
+    "tick": 18,
+    "input": 19,
+    "t": 3952,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.803591741800415,
+    "now": 4.7619593473114135,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 243,
+    "tick": 18,
+    "input": 19,
+    "t": 3968,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7619593473114135,
+    "now": 4.7302562876140115,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 244,
+    "tick": 19,
+    "input": 19,
+    "t": 3984,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7302562876140115,
+    "now": 4.705934097795971,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 245,
+    "tick": 19,
+    "input": 19,
+    "t": 4000,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.705934097795971,
+    "now": 4.6871450946107105,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 246,
+    "tick": 20,
+    "input": 19,
+    "t": 4016,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.6871450946107105,
+    "now": 4.672539637720807,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 247,
+    "tick": 20,
+    "input": 19,
+    "t": 4032,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.672539637720807,
+    "now": 4.661123395242988,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 248,
+    "tick": 21,
+    "input": 19,
+    "t": 4048,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.661123395242988,
+    "now": 4.652157089813241,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 249,
+    "tick": 21,
+    "input": 19,
+    "t": 4064,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.652157089813241,
+    "now": 4.645085984844569,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 250,
+    "tick": 22,
+    "input": 19,
+    "t": 4080,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.645085984844569,
+    "now": 4.639490076208781,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 251,
+    "tick": 22,
+    "input": 19,
+    "t": 4096,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.639490076208781,
+    "now": 4.635048680104639,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 330,
+    "tick": 60,
+    "input": 29,
+    "t": 5360,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.663299167193695,
+    "now": 4.738311930125631,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 331,
+    "tick": 60,
+    "input": 29,
+    "t": 5376,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.738311930125631,
+    "now": 4.807686910389059,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 332,
+    "tick": 61,
+    "input": 29,
+    "t": 5392,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.807686910389059,
+    "now": 4.869601071640945,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 333,
+    "tick": 61,
+    "input": 29,
+    "t": 5408,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.869601071640945,
+    "now": 4.923596392424457,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 334,
+    "tick": 62,
+    "input": 29,
+    "t": 5424,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.923596392424457,
+    "now": 4.969950647458235,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 335,
+    "tick": 62,
+    "input": 29,
+    "t": 5440,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.969950647458235,
+    "now": 5.009304312409848,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 336,
+    "tick": 63,
+    "input": 29,
+    "t": 5456,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.009304312409848,
+    "now": 5.042444556948239,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 337,
+    "tick": 63,
+    "input": 29,
+    "t": 5472,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.042444556948239,
+    "now": 5.070184126884127,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 338,
+    "tick": 64,
+    "input": 29,
+    "t": 5488,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.070184126884127,
+    "now": 5.093296881805325,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   3.726868409155539e-14
+  ],
+  "attempts": [
+   {
+    "t": 5299,
+    "id": 27,
+    "frame": 326,
+    "tick": 58,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5710926535897933,
+    "view": 1.5710926535897933,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5710926535897962,
+    "tip": "枪口受阻 · 离近处掩体太近了",
+    "proof": {
+     "solid": "bank",
+     "object": 47.05864978931587,
+     "actor": "",
+     "range": 47.49845025463658,
+     "L": 47.49845025463658
+    },
+    "direction": 47.32328966986753,
+    "shot": {
+     "t": 5299,
+     "frame": 326,
+     "tick": 58,
+     "a": [
+      -36.9356980680731,
+      3.3065754988425584,
+      35.64553518440015
+     ],
+     "dir": [
+      0.9950041215925824,
+      -0.0998334166468283,
+      -0.0002948463908934995
+     ],
+     "m": [
+      -31.463134756270815,
+      1.968644652463906,
+      34.67822237182745
+     ],
+     "q": [
+      15.860438996023113,
+      -1.9907078334381265,
+      35.62989027386295
+     ],
+     "solid": "bank",
+     "hit": "bank",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C07-180-2",
+  "length": 181,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 435,
+    "tick": 18,
+    "input": 34,
+    "t": 7024,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 435,
+    "tick": 18,
+    "input": 34,
+    "t": 7024,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.0094324809933095,
+    "now": 4.916244471659874,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 31,
+      "frame": 419,
+      "t": 6755,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 436,
+    "tick": 18,
+    "input": 34,
+    "t": 7040,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.916244471659874,
+    "now": 4.846781889590195,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 31,
+      "frame": 419,
+      "t": 6755,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 437,
+    "tick": 19,
+    "input": 34,
+    "t": 7056,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.846781889590195,
+    "now": 4.794621446756157,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 438,
+    "tick": 19,
+    "input": 34,
+    "t": 7072,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.794621446756157,
+    "now": 4.755148426859972,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 439,
+    "tick": 20,
+    "input": 34,
+    "t": 7088,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.755148426859972,
+    "now": 4.725045488385902,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 440,
+    "tick": 20,
+    "input": 34,
+    "t": 7104,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.725045488385902,
+    "now": 4.701918954677419,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 441,
+    "tick": 21,
+    "input": 34,
+    "t": 7120,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.701918954677419,
+    "now": 4.684031062044837,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 442,
+    "tick": 21,
+    "input": 34,
+    "t": 7136,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.684031062044837,
+    "now": 4.670110442298959,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 443,
+    "tick": 22,
+    "input": 34,
+    "t": 7152,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.670110442298959,
+    "now": 4.659218802070648,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 444,
+    "tick": 22,
+    "input": 34,
+    "t": 7168,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.659218802070648,
+    "now": 4.650657280439829,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 445,
+    "tick": 23,
+    "input": 34,
+    "t": 7184,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.650657280439829,
+    "now": 4.643900544401645,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 446,
+    "tick": 23,
+    "input": 34,
+    "t": 7200,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.643900544401645,
+    "now": 4.638550185033883,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 447,
+    "tick": 24,
+    "input": 34,
+    "t": 7216,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.638550185033883,
+    "now": 4.634301535123329,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 530,
+    "tick": 63,
+    "input": 44,
+    "t": 8544,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.6358999901215405,
+    "now": 4.712068527624287,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 531,
+    "tick": 64,
+    "input": 44,
+    "t": 8560,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.712068527624287,
+    "now": 4.783759261336671,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 532,
+    "tick": 64,
+    "input": 44,
+    "t": 8576,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.783759261336671,
+    "now": 4.848439166814754,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 533,
+    "tick": 65,
+    "input": 44,
+    "t": 8592,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.848439166814754,
+    "now": 4.90525316996739,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 534,
+    "tick": 65,
+    "input": 44,
+    "t": 8608,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.90525316996739,
+    "now": 4.954270306106607,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   0
+  ],
+  "attempts": [
+   {
+    "t": 8481,
+    "id": 42,
+    "frame": 526,
+    "tick": 61,
+    "before": 4,
+    "cool": 0,
+    "body": 0.0005926535897935459,
+    "view": 0.0005926535897935459,
+    "after": 3,
+    "fired": true,
+    "yaw": 0.0005926535897903608,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.986981696587595,
+     "actor": "",
+     "range": 17.986981696587595,
+     "L": 17.986981696587595
+    },
+    "direction": 17.926733759197308,
+    "shot": {
+     "t": 8481,
+     "frame": 526,
+     "tick": 61,
+     "a": [
+      -33.739990982417936,
+      3.305993487210189,
+      29.100715955044517
+     ],
+     "dir": [
+      0.0005896927558879375,
+      -0.09983341664682784,
+      0.9950039905362564
+     ],
+     "m": [
+      -32.67941555486413,
+      1.9889421453234943,
+      34.491649482561236
+     ],
+     "q": [
+      -33.72617131205036,
+      0.9663600154528971,
+      52.41900675366631
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-free-2",
+  "length": 240,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   1.3140656394777689e-14,
+   6.69429665394335e-15,
+   6.69429665394335e-15,
+   6.69429665394335e-15
+  ],
+  "attempts": [
+   {
+    "t": 9905,
+    "id": 47,
+    "frame": 616,
+    "tick": 9,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 0.07259265358979354,
+    "after": 3,
+    "fired": true,
+    "yaw": 0.0005926535897904373,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 18.061570337731464,
+     "actor": "",
+     "range": 18.061570337731464,
+     "L": 18.061570337731464
+    },
+    "direction": 18.035725038815077,
+    "shot": {
+     "t": 9905,
+     "frame": 616,
+     "tick": 9,
+     "a": [
+      -32.15306637598776,
+      3.3366864687274567,
+      28.826068147244733
+     ],
+     "dir": [
+      0.0005896927558879375,
+      -0.09983341664682784,
+      0.9950039905362564
+     ],
+     "m": [
+      -32.59330580838462,
+      1.8108931948585005,
+      34.54886774487217
+     ],
+     "q": [
+      -32.138985957122685,
+      0.9529089692011592,
+      52.58432669678392
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   },
+   {
+    "t": 9937,
+    "id": 49,
+    "frame": 618,
+    "tick": 10,
+    "before": 3,
+    "cool": 0.4266666666666667,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 3,
+    "fired": false,
+    "yaw": 0.07259265358979354,
+    "tip": "击中掩体"
+   },
+   {
+    "t": 10481,
+    "id": 51,
+    "frame": 652,
+    "tick": 26,
+    "before": 3,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 2,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.251264884049995,
+     "actor": "",
+     "range": 17.251264884049995,
+     "L": 17.251264884049995
+    },
+    "direction": 17.217342830101707,
+    "shot": {
+     "t": 10481,
+     "frame": 652,
+     "tick": 26,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05715904995293,
+      1.9148217894965764,
+      34.91637040915295
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 2
+    }
+   },
+   {
+    "t": 11025,
+    "id": 53,
+    "frame": 686,
+    "tick": 42,
+    "before": 2,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 1,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.24991019145917,
+     "actor": "",
+     "range": 17.24991019145917,
+     "L": 17.24991019145917
+    },
+    "direction": 17.216164298261404,
+    "shot": {
+     "t": 11025,
+     "frame": 686,
+     "tick": 42,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05742292310167,
+      1.911978508348798,
+      34.9175712420474
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 1
+    }
+   },
+   {
+    "t": 11569,
+    "id": 55,
+    "frame": 720,
+    "tick": 59,
+    "before": 1,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 0,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.250157407477495,
+     "actor": "",
+     "range": 17.250157407477495,
+     "L": 17.250157407477495
+    },
+    "direction": 17.216249161533206,
+    "shot": {
+     "t": 11569,
+     "frame": 720,
+     "tick": 59,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05666204256156,
+      1.9145567343607675,
+      34.91743082311678
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 0
+    }
+   },
+   {
+    "t": 12113,
+    "id": 57,
+    "frame": 754,
+    "tick": 75,
+    "before": 0,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 0,
+    "fired": false,
+    "yaw": 0.07259265358979354,
+    "tip": "空膛 · 没有备用弹"
+   }
+  ]
+ },
+ {
+  "label": "C08-wall-2",
+  "length": 116,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   2.9431950471807956e-16
+  ],
+  "attempts": [
+   {
+    "t": 14717,
+    "id": 66,
+    "frame": 917,
+    "tick": 29,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5707963267948968,
+    "tip": "枪口受阻 · 离墙角太近了",
+    "proof": {
+     "solid": "wall",
+     "object": 0.5243524374481446,
+     "actor": "",
+     "range": 1.439472578276065,
+     "L": 1.439472578276065
+    },
+    "direction": -0.40897676015869794,
+    "shot": {
+     "t": 14717,
+     "frame": 917,
+     "tick": 29,
+     "a": [
+      -23.46883201973097,
+      1.9677561621364186,
+      3.701919230637646
+     ],
+     "dir": [
+      0.9950041652780259,
+      -0.09983341664682827,
+      -2.2204460492503136e-16
+     ],
+     "m": [
+      -21.7210232398413,
+      0.9356364427492445,
+      2.6536848978582963
+     ],
+     "q": [
+      -22.13,
+      1.8334248904592099,
+      3.7019192306376456
+     ],
+     "solid": "wall",
+     "hit": "wall",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-edge-2",
+  "length": 95,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   1.0783811191034761e-14
+  ],
+  "attempts": [
+   {
+    "t": 16525,
+    "id": 70,
+    "frame": 1031,
+    "tick": 19,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5707963267948968,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 1.067062177888775,
+     "actor": "",
+     "range": 1.067062177888775,
+     "L": 1.067062177888775
+    },
+    "direction": 0.30901509336794664,
+    "shot": {
+     "t": 16525,
+     "frame": 1031,
+     "tick": 19,
+     "a": [
+      -25.750189372592736,
+      2.125805480037803,
+      2.0717280450877578
+     ],
+     "dir": [
+      0.9950041652780259,
+      -0.09983341664682804,
+      -2.2204460492503136e-16
+     ],
+     "m": [
+      -22.439015093367946,
+      1.0364697972378802,
+      1.3534644118772015
+     ],
+     "q": [
+      -22.13,
+      1.7625749664514783,
+      2.071728045087757
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-guard-2",
+  "length": 96,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   0
+  ],
+  "attempts": [
+   {
+    "t": 18365,
+    "id": 74,
+    "frame": 1147,
+    "tick": 20,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 3.141592653589793,
+    "after": 3,
+    "fired": true,
+    "yaw": 3.1415926535897936,
+    "tip": "对方负伤了",
+    "proof": {
+     "solid": "",
+     "object": 4.86576373696843,
+     "actor": "guard",
+     "range": 4.341921097225447,
+     "L": 4.86576373696843
+    },
+    "direction": 4.7371850200499726,
+    "shot": {
+     "t": 18365,
+     "frame": 1147,
+     "tick": 20,
+     "a": [
+      9.285941222215644,
+      2.126325938492324,
+      10.839745340185118
+     ],
+     "dir": [
+      0,
+      -0.10977830083717456,
+      -0.9939560979566969
+     ],
+     "m": [
+      8.199545933958275,
+      1.027049058304799,
+      7.737185020049973
+     ],
+     "q": [
+      9.285941222215644,
+      1.260458799882371,
+      3.000000000000001
+     ],
+     "solid": "",
+     "hit": "",
+     "actor": "guard",
+     "ammo": 3,
+     "damage": 27
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-turn-2",
+  "length": 76,
+  "failures": [],
+  "checks": {
+   "G5-arm": {
+    "key": "G5-arm",
+    "i": 1239,
+    "tick": 9,
+    "input": 77,
+    "t": 19808,
+    "value": 0.8489777833499954
+   },
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 1242,
+    "tick": 10,
+    "input": 77,
+    "t": 19856,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-arm",
+    "i": 1239,
+    "tick": 9,
+    "input": 77,
+    "t": 19808,
+    "value": 0.8489777833499954,
+    "prev": 2.701567552958069,
+    "now": 1.88817566471855,
+    "source": "leaf",
+    "alternative": {
+     "dist": 2.7015675529580663,
+     "pos": [
+      -25.64693009165131,
+      1.6195945775336877,
+      2.678693643573977
+     ],
+     "radius": 0.105,
+     "path": "trunk",
+     "radial": "",
+     "axis": "",
+     "ground": 1.6189459264109636
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1242,
+    "tick": 10,
+    "input": 77,
+    "t": 19856,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 2.1495675529580662,
+    "now": 1.9655675529580652,
+    "source": "leaf",
+    "alternative": {
+     "dist": 2.1495675529580662,
+     "pos": [
+      -25.097920902905496,
+      1.564509444964765,
+      2.662614500483414
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.5644959214141088
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1243,
+    "tick": 11,
+    "input": 79,
+    "t": 19872,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.9655675529580652,
+    "now": 1.7815675529580643,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.9655675529580652,
+     "pos": [
+      -24.914917839990224,
+      1.546147734108457,
+      2.6572547861198927
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.546147734108457
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1244,
+    "tick": 11,
+    "input": 79,
+    "t": 19888,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.7815675529580643,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.7815675529580641,
+     "pos": [
+      -24.73191477707495,
+      1.5277860232521494,
+      2.6518950717563716
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.5277860232521494
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1245,
+    "tick": 12,
+    "input": 79,
+    "t": 19904,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1246,
+    "tick": 12,
+    "input": 79,
+    "t": 19920,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1247,
+    "tick": 12,
+    "input": 79,
+    "t": 19936,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1248,
+    "tick": 13,
+    "input": 79,
+    "t": 19952,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1249,
+    "tick": 13,
+    "input": 79,
+    "t": 19968,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1250,
+    "tick": 14,
+    "input": 79,
+    "t": 19984,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1251,
+    "tick": 14,
+    "input": 79,
+    "t": 20000,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1252,
+    "tick": 15,
+    "input": 79,
+    "t": 20016,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1253,
+    "tick": 15,
+    "input": 79,
+    "t": 20032,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1254,
+    "tick": 16,
+    "input": 79,
+    "t": 20048,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1255,
+    "tick": 16,
+    "input": 79,
+    "t": 20064,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1256,
+    "tick": 17,
+    "input": 79,
+    "t": 20080,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1257,
+    "tick": 17,
+    "input": 79,
+    "t": 20096,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1258,
+    "tick": 18,
+    "input": 79,
+    "t": 20112,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   }
+  ],
+  "errorsPx": [],
+  "attempts": [
+   {
+    "t": 19869,
+    "id": 78,
+    "frame": 1242,
+    "tick": 10,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 1.5710926535897933,
+    "after": 4,
+    "fired": false,
+    "yaw": 3.141592653589793,
+    "tip": "转身受阻 · 移出掩体再开火"
+   }
+  ]
+ },
+ {
+  "label": "C07-0-3",
+  "length": 167,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 49,
+    "tick": 14,
+    "input": 4,
+    "t": 880,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 49,
+    "tick": 14,
+    "input": 4,
+    "t": 880,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.094943962367021,
+    "now": 4.979632876802918,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 50,
+    "tick": 15,
+    "input": 4,
+    "t": 896,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.979632876802918,
+    "now": 4.894083210919734,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 51,
+    "tick": 15,
+    "input": 4,
+    "t": 912,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.894083210919734,
+    "now": 4.830183011882574,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 52,
+    "tick": 16,
+    "input": 4,
+    "t": 928,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.830183011882574,
+    "now": 4.78209278728502,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 53,
+    "tick": 16,
+    "input": 4,
+    "t": 944,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.78209278728502,
+    "now": 4.745618095764032,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 54,
+    "tick": 17,
+    "input": 4,
+    "t": 960,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.745618095764032,
+    "now": 4.717741313219714,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 55,
+    "tick": 17,
+    "input": 4,
+    "t": 976,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.717741313219714,
+    "now": 4.696281642781131,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 56,
+    "tick": 18,
+    "input": 4,
+    "t": 992,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.696281642781131,
+    "now": 4.67965255055482,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 57,
+    "tick": 18,
+    "input": 4,
+    "t": 1008,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.67965255055482,
+    "now": 4.666690474017842,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 1,
+      "frame": 40,
+      "t": 721,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 58,
+    "tick": 19,
+    "input": 4,
+    "t": 1024,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.666690474017842,
+    "now": 4.656534427216069,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 59,
+    "tick": 19,
+    "input": 4,
+    "t": 1040,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.656534427216069,
+    "now": 4.648541416070247,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 60,
+    "tick": 20,
+    "input": 4,
+    "t": 1056,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.648541416070247,
+    "now": 4.642226841867341,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 61,
+    "tick": 20,
+    "input": 4,
+    "t": 1072,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.642226841867341,
+    "now": 4.637222282619837,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 2,
+      "frame": 43,
+      "t": 776,
+      "tick": 11,
+      "aim": 0.2,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 3,
+      "frame": 49,
+      "t": 876,
+      "tick": 14,
+      "aim": 0,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 137,
+    "tick": 57,
+    "input": 14,
+    "t": 2288,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.710536247410627,
+    "now": 4.7823519185506695,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 138,
+    "tick": 57,
+    "input": 14,
+    "t": 2304,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7823519185506695,
+    "now": 4.847188653150161,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 139,
+    "tick": 58,
+    "input": 14,
+    "t": 2320,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.847188653150161,
+    "now": 4.904165784413639,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 140,
+    "tick": 58,
+    "input": 14,
+    "t": 2336,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.904165784413639,
+    "now": 4.953338705194753,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 141,
+    "tick": 59,
+    "input": 14,
+    "t": 2352,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.953338705194753,
+    "now": 4.995243325414724,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 142,
+    "tick": 59,
+    "input": 14,
+    "t": 2368,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.995243325414724,
+    "now": 5.0306298189077285,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 143,
+    "tick": 60,
+    "input": 14,
+    "t": 2384,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.0306298189077285,
+    "now": 5.060311281671346,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 144,
+    "tick": 60,
+    "input": 14,
+    "t": 2400,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.060311281671346,
+    "now": 5.08508129706273,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 145,
+    "tick": 60,
+    "input": 14,
+    "t": 2416,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.08508129706273,
+    "now": 5.1056723258225665,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 146,
+    "tick": 61,
+    "input": 14,
+    "t": 2432,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.1056723258225665,
+    "now": 5.122737887734059,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 147,
+    "tick": 61,
+    "input": 14,
+    "t": 2448,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.122737887734059,
+    "now": 5.136848248949243,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 148,
+    "tick": 62,
+    "input": 14,
+    "t": 2464,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.136848248949243,
+    "now": 5.1484934383918635,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 11,
+      "frame": 130,
+      "t": 2172,
+      "tick": 53,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 14,
+      "frame": 137,
+      "t": 2275,
+      "tick": 56,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   1.1324045315148154e-14
+  ],
+  "attempts": [
+   {
+    "t": 2227,
+    "id": 12,
+    "frame": 133,
+    "tick": 55,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 3.141592653589793,
+    "after": 3,
+    "fired": true,
+    "yaw": 3.1415926535897936,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 22.00334946099843,
+     "actor": "",
+     "range": 22.00334946099843,
+     "L": 22.00334946099843
+    },
+    "direction": 21.946322977122897,
+    "shot": {
+     "t": 2227,
+     "frame": 133,
+     "tick": 55,
+     "a": [
+      -30.605445861405897,
+      3.244934093839986,
+      39.09507944598675
+     ],
+     "dir": [
+      0,
+      -0.099833416646828,
+      -0.9950041652780258
+     ],
+     "m": [
+      -31.347575905690327,
+      1.8771550027206687,
+      33.4718229771229
+     ],
+     "q": [
+      -30.605445861405897,
+      0.47874938059313266,
+      11.525500000000001
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C07-90-3",
+  "length": 174,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 239,
+    "tick": 16,
+    "input": 19,
+    "t": 3904,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 239,
+    "tick": 16,
+    "input": 19,
+    "t": 3904,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.030880190483354,
+    "now": 4.932169617179769,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 240,
+    "tick": 17,
+    "input": 19,
+    "t": 3920,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.932169617179769,
+    "now": 4.858688625264536,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 241,
+    "tick": 17,
+    "input": 19,
+    "t": 3936,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.858688625264536,
+    "now": 4.803591741800415,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 242,
+    "tick": 18,
+    "input": 19,
+    "t": 3952,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.803591741800415,
+    "now": 4.7619593473114135,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 243,
+    "tick": 18,
+    "input": 19,
+    "t": 3968,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7619593473114135,
+    "now": 4.7302562876140115,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 16,
+      "frame": 226,
+      "t": 3683,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 244,
+    "tick": 19,
+    "input": 19,
+    "t": 3984,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.7302562876140115,
+    "now": 4.705934097795971,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 245,
+    "tick": 19,
+    "input": 19,
+    "t": 4000,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.705934097795971,
+    "now": 4.6871450946107105,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 246,
+    "tick": 20,
+    "input": 19,
+    "t": 4016,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.6871450946107105,
+    "now": 4.672539637720807,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 247,
+    "tick": 20,
+    "input": 19,
+    "t": 4032,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.672539637720807,
+    "now": 4.661123395242988,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 248,
+    "tick": 21,
+    "input": 19,
+    "t": 4048,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.661123395242988,
+    "now": 4.652157089813241,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 249,
+    "tick": 21,
+    "input": 19,
+    "t": 4064,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.652157089813241,
+    "now": 4.645085984844569,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 250,
+    "tick": 22,
+    "input": 19,
+    "t": 4080,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.645085984844569,
+    "now": 4.639490076208781,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 17,
+      "frame": 233,
+      "t": 3793,
+      "tick": 13,
+      "aim": 0.6000000000000001,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 251,
+    "tick": 22,
+    "input": 19,
+    "t": 4096,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.639490076208781,
+    "now": 4.635048680104639,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 18,
+      "frame": 239,
+      "t": 3893,
+      "tick": 16,
+      "aim": 5.551115123125783e-17,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 330,
+    "tick": 60,
+    "input": 29,
+    "t": 5360,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.663299167193695,
+    "now": 4.738311930125631,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 331,
+    "tick": 60,
+    "input": 29,
+    "t": 5376,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.738311930125631,
+    "now": 4.807686910389059,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 332,
+    "tick": 61,
+    "input": 29,
+    "t": 5392,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.807686910389059,
+    "now": 4.869601071640945,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 333,
+    "tick": 61,
+    "input": 29,
+    "t": 5408,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.869601071640945,
+    "now": 4.923596392424457,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 334,
+    "tick": 62,
+    "input": 29,
+    "t": 5424,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.923596392424457,
+    "now": 4.969950647458235,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 335,
+    "tick": 62,
+    "input": 29,
+    "t": 5440,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.969950647458235,
+    "now": 5.009304312409848,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 336,
+    "tick": 63,
+    "input": 29,
+    "t": 5456,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.009304312409848,
+    "now": 5.042444556948239,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 337,
+    "tick": 63,
+    "input": 29,
+    "t": 5472,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.042444556948239,
+    "now": 5.070184126884127,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 338,
+    "tick": 64,
+    "input": 29,
+    "t": 5488,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.070184126884127,
+    "now": 5.093296881805325,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 26,
+      "frame": 320,
+      "t": 5189,
+      "tick": 55,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 29,
+      "frame": 330,
+      "t": 5347,
+      "tick": 60,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   3.726868409155539e-14
+  ],
+  "attempts": [
+   {
+    "t": 5299,
+    "id": 27,
+    "frame": 326,
+    "tick": 58,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5710926535897933,
+    "view": 1.5710926535897933,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5710926535897962,
+    "tip": "枪口受阻 · 离近处掩体太近了",
+    "proof": {
+     "solid": "bank",
+     "object": 47.05864978931587,
+     "actor": "",
+     "range": 47.49845025463658,
+     "L": 47.49845025463658
+    },
+    "direction": 47.32328966986753,
+    "shot": {
+     "t": 5299,
+     "frame": 326,
+     "tick": 58,
+     "a": [
+      -36.9356980680731,
+      3.3065754988425584,
+      35.64553518440015
+     ],
+     "dir": [
+      0.9950041215925824,
+      -0.0998334166468283,
+      -0.0002948463908934995
+     ],
+     "m": [
+      -31.463134756270815,
+      1.968644652463906,
+      34.67822237182745
+     ],
+     "q": [
+      15.860438996023113,
+      -1.9907078334381265,
+      35.62989027386295
+     ],
+     "solid": "bank",
+     "hit": "bank",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C07-180-3",
+  "length": 181,
+  "failures": [],
+  "checks": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 435,
+    "tick": 18,
+    "input": 34,
+    "t": 7024,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-cycle",
+    "i": 435,
+    "tick": 18,
+    "input": 34,
+    "t": 7024,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 5.0094324809933095,
+    "now": 4.916244471659874,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 31,
+      "frame": 419,
+      "t": 6755,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 436,
+    "tick": 18,
+    "input": 34,
+    "t": 7040,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.916244471659874,
+    "now": 4.846781889590195,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 31,
+      "frame": 419,
+      "t": 6755,
+      "tick": 10,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 437,
+    "tick": 19,
+    "input": 34,
+    "t": 7056,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.846781889590195,
+    "now": 4.794621446756157,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 438,
+    "tick": 19,
+    "input": 34,
+    "t": 7072,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.794621446756157,
+    "now": 4.755148426859972,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 439,
+    "tick": 20,
+    "input": 34,
+    "t": 7088,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.755148426859972,
+    "now": 4.725045488385902,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 440,
+    "tick": 20,
+    "input": 34,
+    "t": 7104,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.725045488385902,
+    "now": 4.701918954677419,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 441,
+    "tick": 21,
+    "input": 34,
+    "t": 7120,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.701918954677419,
+    "now": 4.684031062044837,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 442,
+    "tick": 21,
+    "input": 34,
+    "t": 7136,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.684031062044837,
+    "now": 4.670110442298959,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 443,
+    "tick": 22,
+    "input": 34,
+    "t": 7152,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.670110442298959,
+    "now": 4.659218802070648,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 444,
+    "tick": 22,
+    "input": 34,
+    "t": 7168,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.659218802070648,
+    "now": 4.650657280439829,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 445,
+    "tick": 23,
+    "input": 34,
+    "t": 7184,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.650657280439829,
+    "now": 4.643900544401645,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 446,
+    "tick": 23,
+    "input": 34,
+    "t": 7200,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.643900544401645,
+    "now": 4.638550185033883,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 447,
+    "tick": 24,
+    "input": 34,
+    "t": 7216,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.638550185033883,
+    "now": 4.634301535123329,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 32,
+      "frame": 429,
+      "t": 6920,
+      "tick": 14,
+      "aim": 0.8,
+      "focus": false,
+      "type": "right",
+      "down": false
+     },
+     {
+      "id": 33,
+      "frame": 435,
+      "t": 7020,
+      "tick": 17,
+      "aim": 0.20000000000000007,
+      "focus": false,
+      "type": "key",
+      "code": "KeyX",
+      "down": true
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 530,
+    "tick": 63,
+    "input": 44,
+    "t": 8544,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.6358999901215405,
+    "now": 4.712068527624287,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 531,
+    "tick": 64,
+    "input": 44,
+    "t": 8560,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.712068527624287,
+    "now": 4.783759261336671,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 532,
+    "tick": 64,
+    "input": 44,
+    "t": 8576,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.783759261336671,
+    "now": 4.848439166814754,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 533,
+    "tick": 65,
+    "input": 44,
+    "t": 8592,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.848439166814754,
+    "now": 4.90525316996739,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 534,
+    "tick": 65,
+    "input": 44,
+    "t": 8608,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 4.90525316996739,
+    "now": 4.954270306106607,
+    "source": "",
+    "adsChanges": [
+     {
+      "id": 41,
+      "frame": 516,
+      "t": 8316,
+      "tick": 56,
+      "aim": 0,
+      "focus": false,
+      "type": "right",
+      "down": true
+     },
+     {
+      "id": 44,
+      "frame": 530,
+      "t": 8529,
+      "tick": 63,
+      "aim": 1,
+      "focus": false,
+      "type": "right",
+      "down": false
+     }
+    ]
+   }
+  ],
+  "errorsPx": [
+   0
+  ],
+  "attempts": [
+   {
+    "t": 8481,
+    "id": 42,
+    "frame": 526,
+    "tick": 61,
+    "before": 4,
+    "cool": 0,
+    "body": 0.0005926535897935459,
+    "view": 0.0005926535897935459,
+    "after": 3,
+    "fired": true,
+    "yaw": 0.0005926535897903608,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.986981696587595,
+     "actor": "",
+     "range": 17.986981696587595,
+     "L": 17.986981696587595
+    },
+    "direction": 17.926733759197308,
+    "shot": {
+     "t": 8481,
+     "frame": 526,
+     "tick": 61,
+     "a": [
+      -33.739990982417936,
+      3.305993487210189,
+      29.100715955044517
+     ],
+     "dir": [
+      0.0005896927558879375,
+      -0.09983341664682784,
+      0.9950039905362564
+     ],
+     "m": [
+      -32.67941555486413,
+      1.9889421453234943,
+      34.491649482561236
+     ],
+     "q": [
+      -33.72617131205036,
+      0.9663600154528971,
+      52.41900675366631
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-free-3",
+  "length": 240,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   1.3140656394777689e-14,
+   6.69429665394335e-15,
+   6.69429665394335e-15,
+   6.69429665394335e-15
+  ],
+  "attempts": [
+   {
+    "t": 9905,
+    "id": 47,
+    "frame": 616,
+    "tick": 9,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 0.07259265358979354,
+    "after": 3,
+    "fired": true,
+    "yaw": 0.0005926535897904373,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 18.061570337731464,
+     "actor": "",
+     "range": 18.061570337731464,
+     "L": 18.061570337731464
+    },
+    "direction": 18.035725038815077,
+    "shot": {
+     "t": 9905,
+     "frame": 616,
+     "tick": 9,
+     "a": [
+      -32.15306637598776,
+      3.3366864687274567,
+      28.826068147244733
+     ],
+     "dir": [
+      0.0005896927558879375,
+      -0.09983341664682784,
+      0.9950039905362564
+     ],
+     "m": [
+      -32.59330580838462,
+      1.8108931948585005,
+      34.54886774487217
+     ],
+     "q": [
+      -32.138985957122685,
+      0.9529089692011592,
+      52.58432669678392
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   },
+   {
+    "t": 9937,
+    "id": 49,
+    "frame": 618,
+    "tick": 10,
+    "before": 3,
+    "cool": 0.4266666666666667,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 3,
+    "fired": false,
+    "yaw": 0.07259265358979354,
+    "tip": "击中掩体"
+   },
+   {
+    "t": 10481,
+    "id": 51,
+    "frame": 652,
+    "tick": 26,
+    "before": 3,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 2,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.251264884049995,
+     "actor": "",
+     "range": 17.251264884049995,
+     "L": 17.251264884049995
+    },
+    "direction": 17.217342830101707,
+    "shot": {
+     "t": 10481,
+     "frame": 652,
+     "tick": 26,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05715904995293,
+      1.9148217894965764,
+      34.91637040915295
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 2
+    }
+   },
+   {
+    "t": 11025,
+    "id": 53,
+    "frame": 686,
+    "tick": 42,
+    "before": 2,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 1,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.24991019145917,
+     "actor": "",
+     "range": 17.24991019145917,
+     "L": 17.24991019145917
+    },
+    "direction": 17.216164298261404,
+    "shot": {
+     "t": 11025,
+     "frame": 686,
+     "tick": 42,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05742292310167,
+      1.911978508348798,
+      34.9175712420474
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 1
+    }
+   },
+   {
+    "t": 11569,
+    "id": 55,
+    "frame": 720,
+    "tick": 59,
+    "before": 1,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 0,
+    "fired": true,
+    "yaw": 0.07259265358979171,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 17.250157407477495,
+     "actor": "",
+     "range": 17.250157407477495,
+     "L": 17.250157407477495
+    },
+    "direction": 17.216249161533206,
+    "shot": {
+     "t": 11569,
+     "frame": 720,
+     "tick": 59,
+     "a": [
+      -32.52451705269299,
+      3.3832310102457543,
+      28.855353276151998
+     ],
+     "dir": [
+      0.07209848195474687,
+      -0.10878429001573159,
+      0.991447319400075
+     ],
+     "m": [
+      -32.05666204256156,
+      1.9145567343607675,
+      34.91743082311678
+     ],
+     "q": [
+      -30.834862152461,
+      0.8338304721219765,
+      52.09029215597009
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 0
+    }
+   },
+   {
+    "t": 12113,
+    "id": 57,
+    "frame": 754,
+    "tick": 75,
+    "before": 0,
+    "cool": 0,
+    "body": 0.07259265358979354,
+    "view": 0.07259265358979354,
+    "after": 0,
+    "fired": false,
+    "yaw": 0.07259265358979354,
+    "tip": "空膛 · 没有备用弹"
+   }
+  ]
+ },
+ {
+  "label": "C08-wall-3",
+  "length": 116,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   2.9431950471807956e-16
+  ],
+  "attempts": [
+   {
+    "t": 14717,
+    "id": 66,
+    "frame": 917,
+    "tick": 29,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5707963267948968,
+    "tip": "枪口受阻 · 离墙角太近了",
+    "proof": {
+     "solid": "wall",
+     "object": 0.5243524374481446,
+     "actor": "",
+     "range": 1.439472578276065,
+     "L": 1.439472578276065
+    },
+    "direction": -0.40897676015869794,
+    "shot": {
+     "t": 14717,
+     "frame": 917,
+     "tick": 29,
+     "a": [
+      -23.46883201973097,
+      1.9677561621364186,
+      3.701919230637646
+     ],
+     "dir": [
+      0.9950041652780259,
+      -0.09983341664682827,
+      -2.2204460492503136e-16
+     ],
+     "m": [
+      -21.7210232398413,
+      0.9356364427492445,
+      2.6536848978582963
+     ],
+     "q": [
+      -22.13,
+      1.8334248904592099,
+      3.7019192306376456
+     ],
+     "solid": "wall",
+     "hit": "wall",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-edge-3",
+  "length": 95,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   1.0783811191034761e-14
+  ],
+  "attempts": [
+   {
+    "t": 16525,
+    "id": 70,
+    "frame": 1031,
+    "tick": 19,
+    "before": 4,
+    "cool": 0,
+    "body": 1.5707963267948966,
+    "view": 1.5707963267948966,
+    "after": 3,
+    "fired": true,
+    "yaw": 1.5707963267948968,
+    "tip": "击中掩体",
+    "proof": {
+     "solid": "",
+     "object": 1.067062177888775,
+     "actor": "",
+     "range": 1.067062177888775,
+     "L": 1.067062177888775
+    },
+    "direction": 0.30901509336794664,
+    "shot": {
+     "t": 16525,
+     "frame": 1031,
+     "tick": 19,
+     "a": [
+      -25.750189372592736,
+      2.125805480037803,
+      2.0717280450877578
+     ],
+     "dir": [
+      0.9950041652780259,
+      -0.09983341664682804,
+      -2.2204460492503136e-16
+     ],
+     "m": [
+      -22.439015093367946,
+      1.0364697972378802,
+      1.3534644118772015
+     ],
+     "q": [
+      -22.13,
+      1.7625749664514783,
+      2.071728045087757
+     ],
+     "solid": "",
+     "hit": "",
+     "ammo": 3
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-guard-3",
+  "length": 96,
+  "failures": [],
+  "checks": {},
+  "alarms": [],
+  "errorsPx": [
+   0
+  ],
+  "attempts": [
+   {
+    "t": 18365,
+    "id": 74,
+    "frame": 1147,
+    "tick": 20,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 3.141592653589793,
+    "after": 3,
+    "fired": true,
+    "yaw": 3.1415926535897936,
+    "tip": "对方负伤了",
+    "proof": {
+     "solid": "",
+     "object": 4.86576373696843,
+     "actor": "guard",
+     "range": 4.341921097225447,
+     "L": 4.86576373696843
+    },
+    "direction": 4.7371850200499726,
+    "shot": {
+     "t": 18365,
+     "frame": 1147,
+     "tick": 20,
+     "a": [
+      9.285941222215644,
+      2.126325938492324,
+      10.839745340185118
+     ],
+     "dir": [
+      0,
+      -0.10977830083717456,
+      -0.9939560979566969
+     ],
+     "m": [
+      8.199545933958275,
+      1.027049058304799,
+      7.737185020049973
+     ],
+     "q": [
+      9.285941222215644,
+      1.260458799882371,
+      3.000000000000001
+     ],
+     "solid": "",
+     "hit": "",
+     "actor": "guard",
+     "ammo": 3,
+     "damage": 27
+    }
+   }
+  ]
+ },
+ {
+  "label": "C08-turn-3",
+  "length": 76,
+  "failures": [],
+  "checks": {
+   "G5-arm": {
+    "key": "G5-arm",
+    "i": 1239,
+    "tick": 9,
+    "input": 77,
+    "t": 19808,
+    "value": 0.8489777833499954
+   },
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 1242,
+    "tick": 10,
+    "input": 77,
+    "t": 19856,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "alarms": [
+   {
+    "key": "G5-arm",
+    "i": 1239,
+    "tick": 9,
+    "input": 77,
+    "t": 19808,
+    "value": 0.8489777833499954,
+    "prev": 2.701567552958069,
+    "now": 1.88817566471855,
+    "source": "leaf",
+    "alternative": {
+     "dist": 2.7015675529580663,
+     "pos": [
+      -25.64693009165131,
+      1.6195945775336877,
+      2.678693643573977
+     ],
+     "radius": 0.105,
+     "path": "trunk",
+     "radial": "",
+     "axis": "",
+     "ground": 1.6189459264109636
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1242,
+    "tick": 10,
+    "input": 77,
+    "t": 19856,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 2.1495675529580662,
+    "now": 1.9655675529580652,
+    "source": "leaf",
+    "alternative": {
+     "dist": 2.1495675529580662,
+     "pos": [
+      -25.097920902905496,
+      1.564509444964765,
+      2.662614500483414
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.5644959214141088
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1243,
+    "tick": 11,
+    "input": 79,
+    "t": 19872,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.9655675529580652,
+    "now": 1.7815675529580643,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.9655675529580652,
+     "pos": [
+      -24.914917839990224,
+      1.546147734108457,
+      2.6572547861198927
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.546147734108457
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1244,
+    "tick": 11,
+    "input": 79,
+    "t": 19888,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.7815675529580643,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.7815675529580641,
+     "pos": [
+      -24.73191477707495,
+      1.5277860232521494,
+      2.6518950717563716
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.5277860232521494
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1245,
+    "tick": 12,
+    "input": 79,
+    "t": 19904,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1246,
+    "tick": 12,
+    "input": 79,
+    "t": 19920,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1247,
+    "tick": 12,
+    "input": 79,
+    "t": 19936,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1248,
+    "tick": 13,
+    "input": 79,
+    "t": 19952,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1249,
+    "tick": 13,
+    "input": 79,
+    "t": 19968,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1250,
+    "tick": 14,
+    "input": 79,
+    "t": 19984,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1251,
+    "tick": 14,
+    "input": 79,
+    "t": 20000,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1252,
+    "tick": 15,
+    "input": 79,
+    "t": 20016,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1253,
+    "tick": 15,
+    "input": 79,
+    "t": 20032,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1254,
+    "tick": 16,
+    "input": 79,
+    "t": 20048,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1255,
+    "tick": 16,
+    "input": 79,
+    "t": 20064,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1256,
+    "tick": 17,
+    "input": 79,
+    "t": 20080,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1257,
+    "tick": 17,
+    "input": 79,
+    "t": 20096,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   },
+   {
+    "key": "G5-cycle",
+    "i": 1258,
+    "tick": 18,
+    "input": 79,
+    "t": 20112,
+    "value": [
+     0,
+     2
+    ],
+    "prev": 1.6737091254954937,
+    "now": 1.6737091254954937,
+    "source": "leaf",
+    "alternative": {
+     "dist": 1.6737091254954937,
+     "pos": [
+      -24.624640741276718,
+      1.517022625108216,
+      2.6487532763058397
+     ],
+     "radius": 0.105,
+     "path": "",
+     "radial": "",
+     "axis": "",
+     "ground": 1.517022625108216
+    },
+    "adsChanges": []
+   }
+  ],
+  "errorsPx": [],
+  "attempts": [
+   {
+    "t": 19869,
+    "id": 78,
+    "frame": 1242,
+    "tick": 10,
+    "before": 4,
+    "cool": 0,
+    "body": 3.141592653589793,
+    "view": 1.5710926535897933,
+    "after": 4,
+    "fired": false,
+    "yaw": 3.141592653589793,
+    "tip": "转身受阻 · 移出掩体再开火"
+   }
+  ]
+ }
+]

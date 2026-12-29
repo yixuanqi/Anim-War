@@ -1,0 +1,567 @@
+{
+  "id": "R6-20261229111526-42dc4336-suiteB68final",
+  "target": "D24R6",
+  "hash": "42dc4336d870fcc49d2602be4d6067b29aadac6f744bdf4f89d06501a2afbeaf",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "driver": "c8a309cc8ff13a6c20f76cc8df974e05c90124bdf384533f85a3bc2ad519774d",
+  "started": "2026-12-29T11:15:26.621Z",
+  "inputPolicy": {
+    "headless": true,
+    "input": "playwright",
+    "pointerLock": "virtual-v1"
+  },
+  "base": "E:\\0qyx\\dev\\0Idea\\0Game\\AnimWar\\.m9-work\\s64ca1e487",
+  "privateRoot": "E:\\0qyx\\dev\\0Idea\\0Game\\AnimWar\\.m9-work\\r68-leaf2",
+  "bindings": [
+    {
+      "name": "Quality/qa/r5-portable.cjs",
+      "before": "79caff522248c159f1c823d58be7ef20abe9b2d506dbd8f8dfb323b5bbb58d65",
+      "after": "d95bfe1bf9ec980010ef777ed332f5afbc4beef925d7a7e9c8dd1caf9363f09c"
+    },
+    {
+      "name": "GameChecker/tests/pointer-lock.cjs",
+      "before": "791f49e1de88f91d5667716d6dcaf78c2e8f336534876dc42fcc639fe4fe9203",
+      "after": "91b768c2c4f0c2235f7ab2e7c531c05d48992f9f3372a351e3aa0d6697cd7088"
+    },
+    {
+      "name": "Quality/qa/run.cjs",
+      "before": "b877e375984e1044a6cf1361433a608696160500008ec5dc006da3d72fb44ab6",
+      "after": "7614d0e05f066d592d87f1a6dca036a97cfad8a4da94c3fd8f2557d4d7a83e96"
+    },
+    {
+      "name": "Quality/qa/r5-title.cjs",
+      "before": "80af91add31f280bb145f46f1021a12594b27ef3944d215cf04ada04d4ededdf",
+      "after": "f3dc7a104a2c9e254fa76f799f4c0f5aea7b87820877eda219c33dbae5164b1d"
+    },
+    {
+      "name": "Quality/qa/r5-dusk.cjs",
+      "before": "293d3af584b8ebc267b06f09bb0e5ca29b7f4bbb27cff6d2cd2b90745c485b3a",
+      "after": "68b0a8d0386a46cf31edeeb0246bf4d036aa2d96b88d99496a640804c5fddd36"
+    },
+    {
+      "name": "Quality/qa/r5-portable.cjs",
+      "before": "d95bfe1bf9ec980010ef777ed332f5afbc4beef925d7a7e9c8dd1caf9363f09c",
+      "after": "6c3c27f4fe4c29a9bd22c96db9a132b1e50d9552f5d7e1bb58af99dd9e21cc00"
+    },
+    {
+      "name": "Quality/qa/r5-extra.cjs",
+      "before": "4e4b033fdeff921aa3f0d7f846ada018365fcc12b65880b39fafcc3c02b07f5d",
+      "after": "de51c5da926297f739adf48a1cf18ddf9c7b43faa2f7c4cf4dbdbb095a2ae897"
+    },
+    {
+      "name": "Quality/qa/wheel-candidate.cjs",
+      "before": "9979a8051b99ba9ad9df82bb2ca0177a69947be0ef7f7d4fb33bde7f3ae0d753",
+      "after": "7f3620e1a50610f9684edb5829fd9246adb8d73a77c552f3fa740ce85d02cc3f"
+    },
+    {
+      "name": "D24TPS/qa/protect.py",
+      "before": "0b0aea00aebedf1bcce1847316e983331d667b1d067a61cffffa45a0e4d20e3f",
+      "after": "00ba304f0e3fb60774336da4816cc60ab52d34b566764c28f2010236788326bc"
+    },
+    {
+      "name": "D24TPS/qa/protect_check.py",
+      "before": "dc0bf3050ea4ab611d15ec0da25c92b0de742760774f3dc310ce5a20e1179d7d",
+      "after": "1f265d9f1cc5b697be49579d768b3ad1a2f2a351c4a277af4e847212285cb9ee"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m2/protect.cjs",
+      "before": "ffe1affa56fc151b702744a42220c15bdd85525fd1bc990d3ff67613571a45a9",
+      "after": "63ee49604b9c63fc49f6e0057ec0b9b116666005be12b9b66d36e0905cb781ab"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m4/saves.cjs",
+      "before": "ca67699c0cfd315cd1f568b3f0ca2ceee08273012c134f406193876635355a14",
+      "after": "0996226e8e50c1fc0901a9364a11f3600c578a0289ccb77a7ce75b4c7703c344"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m3/probe.cjs",
+      "before": "2fb32487c8cc895958e0ad9d780397179e481f42e2af686bb74423918a7791c5",
+      "after": "210dc9d475dc2d3be3b63c26f3dcc91502d54f9d5ddcdbaf17a27f736eeaa111"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m3/index.cjs",
+      "before": "fb84080000b7373eac25ba9f0ef3ac595e72f313f28e1c4eebdfafd9885fa9a0",
+      "after": "5400a3c8adfb205cbafe35a8e2992421df294fd1e1374421ab9f2bee0b79d509"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m4-restore/reload.cjs",
+      "before": "826dc609dc8db1eddd537d6b5f5d83c27cb09a5a556accaa2269c33e979e18c6",
+      "after": "83655237a811319f8286d623f5153b6142e4d6bf4ffd57f1b6a84900ebecbe78"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m4-restore/pages.cjs",
+      "before": "2168711c27c55c58ab6c97cd6da00ad19b070ad49e4a0b34fe6db6e3408c83a0",
+      "after": "8dbda2f9b4bc953402c8f065c95ae1df07c46e5fd7d19b30a6192e225028005e"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m5/visual.cjs",
+      "before": "f97c26c91126fc00306a9e09ed7223940ec960791178a6a5698f7cb512423cb1",
+      "after": "bc5125124c261708b4ab1a9afdaf6ca2dd6a6d6dd0955ddbfb39e6efe63dba0f"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m5/audio.cjs",
+      "before": "5d617986934665c6f9b33e5a1a0b131f5f545529569bf7b42fef8326bdc51c46",
+      "after": "97d42dec1765ce5baa62a241910ce4b36f1143c666d063112db3a731644d1ddd"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m6/engine.cjs",
+      "before": "bd03f81df5ffc0de7250d9057721870bacc4536ffcaf17dfda6d7447672e7a77",
+      "after": "a55c27edbef05ec538806b41b7c47f0530a6a9822815b192b8c2ac79c8be6587"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m6/confirm.cjs",
+      "before": "447c45310889fd5b9f1912d6ac9ab5d35535fe420ed0b782180e384ae8adc884",
+      "after": "98ddbd4d60fe700b93382173c6acc475785c1cceac3bb75c920e1b9109524373"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m6/faults.cjs",
+      "before": "f8720225bc0a6b0443a3daa7eaeac17944439146b117dc291a7c18e5c108fd4d",
+      "after": "3282f2402951b7e087f3cb4f10d347c3dfc79c661866b9905c6bb4f633877d48"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m6/focus.cjs",
+      "before": "3dfb9f2b0cf4d303ddb5f211f9b58ea3b624ac94c1480617790150f53a9fc0aa",
+      "after": "d21dc21959f2429ff4f72c856679a159c31141ae12d26ed1b019df1ef35d9181"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m6/hazards.cjs",
+      "before": "97fcfd1c0482a0c5666e88b26634f5c1a64be5ce3c9e6a1b18b459d9d8449c08",
+      "after": "90ff38b7c67ee9fef64d1a8e9f293374f939101240e19f4af0fe9b3b0198e864"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m7/proof.cjs",
+      "before": "e5c32a00c410b359c5000c3fe86f4a5b8fe51406ec7620c49bc6e07e712641e4",
+      "after": "42436c770282b4f5092426e752779a5afa014db1db365f29b3ca91490fab4d31"
+    },
+    {
+      "name": "Quality/qa/run.cjs",
+      "before": "7614d0e05f066d592d87f1a6dca036a97cfad8a4da94c3fd8f2557d4d7a83e96",
+      "after": "507b1017fabe7f5c2c934ff23b4d2768a2e22118445d9a63999ad3e98fe289ce"
+    },
+    {
+      "name": "Quality/qa/r5-portable.cjs",
+      "before": "6c3c27f4fe4c29a9bd22c96db9a132b1e50d9552f5d7e1bb58af99dd9e21cc00",
+      "after": "2daa8d5bb998fdb179f8e50da7a960baf409dc4f36a73d9807e06f4bda55ac2b"
+    },
+    {
+      "name": "Quality/qa/paired.cjs",
+      "before": "1bfa8578f196e35851729c9a1d6a4acb45804242fccc28ae7b204b1f8d433c3b",
+      "after": "2e6d31d8c22a5e7c21b26006d00a82b6bbf0edfc76a1e969d11f34bbd3ec98ff"
+    },
+    {
+      "name": "D24TPS/qa/launch.cjs",
+      "before": "24cfe384519d4be35d3ae0b368e821cee6932ccf60d9e7ce9a23d07f47496251",
+      "after": "2b09136c44061ef1430aa1f3032f5fb1dd42f97fc55ab7bce73b06f0cb4b22de"
+    },
+    {
+      "name": "D24TPS/qa/d-preview.cjs",
+      "before": "8d3aad03a486eb3c8b43dfad4cee9b299c9dff57951499ce2499fb5deb5a9122",
+      "after": "6bd279771a174530ceeddb137529b206c56851f92f2a4ea3e755b68b2e9238e5"
+    },
+    {
+      "name": "Quality/qa/access3.cjs",
+      "before": "fa2ce86a48523c26e6d4058f7859dcb98bf472844f85218ac41fa1c594484787",
+      "after": "fd5c21326f09b67620d02edeb7efce5a78c1c64d2e3775fa5871f78b5a68b108"
+    },
+    {
+      "name": "Quality/qa/near.cjs",
+      "before": "4b87c9c3b8dee37f9af366c50d35f0b7297a2d11097bd6fc7fe8a0fa4265773b",
+      "after": "f627c343f1e5552182a83aed710da3b7bd08e4845667e201d5d5e8c8d330762f"
+    },
+    {
+      "name": "Quality/qa/camera-probe.cjs",
+      "before": "9b57c113d0b3e1511cbe892033021b2647db57f61d0f57ec34487afc38556da0",
+      "after": "5565f8b5188bc76419f37ee82d9283ad0657d724bf2fcba582169c9d531e3446"
+    },
+    {
+      "name": "Quality/qa/church-probe.cjs",
+      "before": "1100438b116ddab0998c2bfc1bd53a43c9773457011a2f751a4be7df1d77f74a",
+      "after": "d52c5911ddbee5e165ad904b084e153a22bda80b318580ee729817e74f9fb581"
+    },
+    {
+      "name": "Quality/qa/r5-extra.cjs",
+      "before": "de51c5da926297f739adf48a1cf18ddf9c7b43faa2f7c4cf4dbdbb095a2ae897",
+      "after": "650245f5d0eab7debcd913e6809d1ff0419b8865aee84478587f6a3093129dbf"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m2/protect.cjs",
+      "before": "63ee49604b9c63fc49f6e0057ec0b9b116666005be12b9b66d36e0905cb781ab",
+      "after": "22c5403006ce5ab597f439746ddade357efad2aa9de6f95268347d1162633552"
+    },
+    {
+      "name": "GameChecker/adapters/animwar-m2/index.cjs",
+      "before": "5ed1100ce04d2aa31862d43254e1f4ae74791772bf9373c242c85fa68a3fe2cd",
+      "after": "f6ce73691ef1ba05def038c54e020b7ac9c48a636e7076348d7953930e28cc0e"
+    },
+    {
+      "name": "Quality/qa/run.cjs",
+      "before": "507b1017fabe7f5c2c934ff23b4d2768a2e22118445d9a63999ad3e98fe289ce",
+      "after": "888a9f8f0814bceee4bd5b158a0e66496e975881285a048762b06e249bd16fbd"
+    },
+    {
+      "name": "Quality/qa/target.cjs",
+      "before": "f54335c36e8d803d50e30fddd16d617a6b29a3d228767335840d3987bdbbcaee",
+      "after": "13a6a0ba7852db4fba07b06615ded4fb9089c9dbcbb962406dbece062889b229"
+    },
+    {
+      "name": "Quality/qa/run.cjs",
+      "before": "888a9f8f0814bceee4bd5b158a0e66496e975881285a048762b06e249bd16fbd",
+      "after": "2888968a82fa7635d7c0ecb3fe6d62c48319651eabddca4c05589a0e5921dd0b"
+    }
+  ],
+  "subset": "all",
+  "jobs": [
+    {
+      "name": "pointer",
+      "started": "2026-12-29T11:15:29.605Z",
+      "args": [
+        "GameChecker/tests/pointer-lock.cjs",
+        "D24R6"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:15:40.025Z",
+      "log": "751fecbbaa685c3a055167b9d819875dcc659b396e03dba80312d26918eaf723"
+    },
+    {
+      "name": "motion",
+      "started": "2026-12-29T11:15:40.069Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-motion",
+        "m2"
+      ],
+      "code": 2,
+      "ended": "2026-12-29T11:24:03.854Z",
+      "log": "55eb962b1bf64d1c880c3ebd97c93c742947c5a139aef43f0db1e3b7002b44b4"
+    },
+    {
+      "name": "m4-restore",
+      "started": "2026-12-29T11:15:40.113Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-m4-restore",
+        "m4-restore"
+      ],
+      "code": 1,
+      "ended": "2026-12-29T11:18:00.637Z",
+      "log": "442eabdd0531e34f15ed0fae1c3127cae3536f54ef12465cb92a03ff599bdfce"
+    },
+    {
+      "name": "proof",
+      "started": "2026-12-29T11:18:00.662Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-proof",
+        "study",
+        "proof"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:19:25.563Z",
+      "log": "a9a94464b36abc7fb7299b5a5d0860825a41bf00b09d78e8466b30525aa7f671"
+    },
+    {
+      "name": "extra-box",
+      "started": "2026-12-29T11:19:25.609Z",
+      "args": [
+        "Quality/qa/r5-extra.cjs",
+        "box"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:29:01.512Z",
+      "log": "db7bb1e97a504ccd6f3d32e1100ed1eb12db465bee7180e82c9e6c3c0f2a84e6"
+    },
+    {
+      "name": "extra-camera",
+      "started": "2026-12-29T11:24:03.871Z",
+      "args": [
+        "Quality/qa/r5-extra.cjs",
+        "camera"
+      ],
+      "code": 2,
+      "ended": "2026-12-29T11:25:52.571Z",
+      "log": "85e718c130e2a975fa70c4cf266297ceda840ea9fc10bbd70f83b7aceab8626d"
+    },
+    {
+      "name": "m1",
+      "started": "2026-12-29T11:25:52.588Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-m1",
+        "m1"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:27:17.368Z",
+      "log": "5299dedc03751287f408a87d8d11b581bc41be178bbda281efd56688e6d5f78e"
+    },
+    {
+      "name": "m4",
+      "started": "2026-12-29T11:27:17.386Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-m4",
+        "m4"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:29:20.683Z",
+      "log": "2677cbbc8d145ce07b7b0c6948dc29af1216dfb905f8d509b70ee88d7799f965"
+    },
+    {
+      "name": "meter",
+      "started": "2026-12-29T11:29:01.524Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-meter",
+        "study",
+        "meter"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:29:28.534Z",
+      "log": "5ae38ecc6ab33505e147daa87773368d6d704526de84b91b200039f693024c7b"
+    },
+    {
+      "name": "night",
+      "started": "2026-12-29T11:29:20.697Z",
+      "args": [
+        "Quality/qa/r5-night.cjs"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:32:16.855Z",
+      "log": "7c76cf7c56ee33c021291e6ad75ec75adbad8c038d0292408f2108d3e6608168"
+    },
+    {
+      "name": "extra-vehicle",
+      "started": "2026-12-29T11:29:28.548Z",
+      "args": [
+        "Quality/qa/r5-extra.cjs",
+        "vehicle"
+      ],
+      "code": 2,
+      "ended": "2026-12-29T11:29:43.684Z",
+      "log": "620dbd1d10b18e64a9a106848c49202e35045eafc586a043c88bfd5363ea5d66"
+    },
+    {
+      "name": "m8",
+      "started": "2026-12-29T11:29:43.697Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-m8",
+        "m8"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:29:57.534Z",
+      "log": "b5d9371dd097e4237bc545476f4ddbe2e0077fd7be73df3c5a52a6f04851adf0"
+    },
+    {
+      "name": "m3-w",
+      "started": "2026-12-29T11:29:57.550Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-m3-w",
+        "m3-w"
+      ],
+      "code": 2,
+      "ended": "2026-12-29T11:30:21.963Z",
+      "log": "1e349f800874ffd6d651a9bce93a5d4d3cb7747c3a053e0f1082db5d2c12dca3"
+    },
+    {
+      "name": "cards",
+      "started": "2026-12-29T11:30:21.979Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-cards",
+        "study",
+        "cards"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:30:34.054Z",
+      "log": "0e2475a000addbfb8514346092b09572f6d27cd30a32b7768f13569d7df6dded"
+    },
+    {
+      "name": "extra-media",
+      "started": "2026-12-29T11:30:34.066Z",
+      "args": [
+        "Quality/qa/r5-extra.cjs",
+        "media"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:32:48.802Z",
+      "log": "700cd79cc259a06c997e774635db48d447ceac475b9537070e9d835351231263"
+    },
+    {
+      "name": "wolf",
+      "started": "2026-12-29T11:32:16.867Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-wolf",
+        "wolf"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:33:16.015Z",
+      "log": "9b3d850dc37dc48af6e4889ca4ef0a8dc9a63c7bd4aa8483c6fe35ad5a52091f"
+    },
+    {
+      "name": "m6",
+      "started": "2026-12-29T11:32:48.814Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-m6",
+        "m6"
+      ],
+      "code": 1,
+      "ended": "2026-12-29T11:35:49.706Z",
+      "log": "190c26168f21915606b0e5705aaff0446747bafb5e26d1ce874913e394866ec7"
+    },
+    {
+      "name": "title",
+      "started": "2026-12-29T11:33:16.029Z",
+      "args": [
+        "Quality/qa/r5-title.cjs"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:33:22.795Z",
+      "log": "bda5fc7a431778274fa02a40ba6138425e051917fed8a6261a905b9f8d37f235"
+    },
+    {
+      "name": "extra-watch",
+      "started": "2026-12-29T11:33:22.807Z",
+      "args": [
+        "Quality/qa/r5-extra.cjs",
+        "watch"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:33:44.947Z",
+      "log": "b03476a1996ceab104fb3f2ed786650d5bb2334da4bf0a222587ed07e5205e76"
+    },
+    {
+      "name": "sweep",
+      "started": "2026-12-29T11:33:44.960Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-sweep",
+        "sweep"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:34:09.558Z",
+      "log": "754d87b72df6b94c86be3860b0500e7e53791e52df9677f8bdb9681af204caa7"
+    },
+    {
+      "name": "dusk",
+      "started": "2026-12-29T11:34:09.571Z",
+      "args": [
+        "Quality/qa/r5-dusk.cjs"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:34:48.972Z",
+      "log": "b7d5e1c60fd145d38a460d06740d2d2ffcbc6f748f62e02acb4119351ecbeab8"
+    },
+    {
+      "name": "axle",
+      "started": "2026-12-29T11:34:48.983Z",
+      "args": [
+        "Quality/qa/r5-axle.cjs"
+      ],
+      "code": 1,
+      "ended": "2026-12-29T11:35:20.812Z",
+      "log": "4d3f9a69ef234acb6f9163e97fa362b0dac05b5e6a13b454ae089f0a667450ec"
+    },
+    {
+      "name": "portable",
+      "started": "2026-12-29T11:35:20.824Z",
+      "args": [
+        "Quality/qa/r5-portable.cjs",
+        "R5-portable",
+        "E:\\0qyx\\dev\\0Idea\\taptap-publisher\\workspace\\astra-trae\\offline\\ASTRA.html"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:36:20.877Z",
+      "log": "54200863f9ca5371c712d2c5fb7566e4b66520f4e85965a08cb24ca492c5398c"
+    },
+    {
+      "name": "av",
+      "started": "2026-12-29T11:35:49.720Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-av",
+        "av"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:36:28.274Z",
+      "log": "e8264190578f7d91b11d5260b124897de1ef4cc80e9a8590112aa24b3ee39aca"
+    },
+    {
+      "name": "perf",
+      "started": "2026-12-29T11:36:20.889Z",
+      "args": [
+        "Quality/qa/run.cjs",
+        "R",
+        "R5-perf",
+        "perf"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:37:18.504Z",
+      "log": "1195ed73c82e96d2637b9be03e7c879627f9fcb959683d2e7c337aa86dd737e9"
+    },
+    {
+      "name": "extra-control",
+      "started": "2026-12-29T11:36:28.286Z",
+      "args": [
+        "Quality/qa/r5-extra.cjs",
+        "control"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:37:35.561Z",
+      "log": "08a16e1ce91c03187b5129af3152f74f297b8494e24fb78e618b66f1216f14af"
+    },
+    {
+      "name": "sky",
+      "started": "2026-12-29T11:37:35.574Z",
+      "args": [
+        "Quality/qa/r5-sky.cjs"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T11:37:36.130Z",
+      "log": "023ff6293aac9ec5e4894368c7071a125449a51d0dc55a9a8eac58c93d778824"
+    },
+    {
+      "name": "extra-finish",
+      "started": "2026-12-29T11:37:36.141Z",
+      "args": [
+        "Quality/qa/r5-extra.cjs",
+        "finish"
+      ],
+      "code": 1,
+      "ended": "2026-12-29T11:37:36.412Z",
+      "log": "456a6f605b92893a508a65cb85a40d2f18218a349387c1eda14d514812e5595e"
+    }
+  ],
+  "status": "complete",
+  "overlay": {
+    "source": "e94665ddbc0090ff9cb1fd168a9897ff0604247b2b6d58d6592634e363cf4d1c",
+    "cmd": [
+      "-3",
+      "-I",
+      "-B",
+      "-X",
+      "utf8",
+      "-c",
+      "from pathlib import Path; import sys,runpy; overlay=runpy.run_path(sys.argv[1])[\"overlay\"]; overlay.__globals__[\"HERE\"]=Path(sys.argv[2]); overlay(Path(\"D24R\"),candidate=True)",
+      "E:\\0qyx\\dev\\0Idea\\0Game\\AnimWar\\D24R68\\make.py",
+      "E:\\0qyx\\dev\\0Idea\\0Game\\AnimWar\\.m9-work\\r68-leaf2"
+    ],
+    "key": "animwar.shuangxi.d24.r68.banks.chapter.D"
+  },
+  "finished": "2026-12-29T11:37:36.669Z"
+}

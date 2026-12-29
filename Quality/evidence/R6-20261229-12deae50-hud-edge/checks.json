@@ -1,0 +1,2111 @@
+{
+ "id": "R6-20261229-12deae50-hud-edge",
+ "target": "D24R68",
+ "hash": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+ "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+ "driver": "b2bfc4f74f641009ae1b187d46607d1d8ada764846f95592a140f17890eeef2f",
+ "diagnostic": "db0e4f03d2dd9e54dd2bcf303737b7eab6a83c498d35a4bbc1e548b5167a4ed4",
+ "mode": "full",
+ "headless": true,
+ "input": "playwright",
+ "pointerLock": "virtual-v1",
+ "started": "2026-12-29T12:30:15.211Z",
+ "checks": [
+  {
+   "id": "AW24-1024x576/denied-prone",
+   "ok": true,
+   "actual": {
+    "n": 3459,
+    "t": 55539,
+    "tick": 1659,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "伏得太低 · 按 C 蹲起再操作",
+    "cmd": "掀开急救箱",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.6479999999999997
+   }
+  },
+  {
+   "id": "AW24-1024x576/transition",
+   "ok": true,
+   "actual": {
+    "n": 3479,
+    "t": 55859,
+    "tick": 1669,
+    "stance": 1,
+    "low": 0.5499999999999996,
+    "job": "",
+    "state": "起身中　左臂负伤",
+    "tip": "伏得太低 · 正在起身",
+    "cmd": "掀开急救箱",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.3279999999999994
+   }
+  },
+  {
+   "id": "AW24-1024x576/denied-midpoint",
+   "ok": true,
+   "actual": {
+    "samples": 3,
+    "first": {
+     "n": 3480,
+     "t": 55872,
+     "tick": 1669,
+     "stance": 1,
+     "low": 0.5499999999999996,
+     "job": "",
+     "state": "起身中　左臂负伤",
+     "tip": "伏得太低 · 正在起身",
+     "cmd": "掀开急救箱",
+     "listen": "移门在身后 · 出门贴墙走",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": false,
+     "fov": 54,
+     "status": "false",
+     "ret": false,
+     "remaining": 2.984
+    }
+   }
+  },
+  {
+   "id": "AW24-1024x576/retry-ready",
+   "ok": true,
+   "actual": {
+    "n": 3507,
+    "t": 56309,
+    "tick": 1682,
+    "stance": 1,
+    "low": 0,
+    "job": "",
+    "state": "蹲行　左臂负伤",
+    "tip": "刚才伏得太低 · 现在可重试",
+    "cmd": "F　掀开急救箱",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.5519999999999996
+   }
+  },
+  {
+   "id": "AW24-1024x576/opening",
+   "ok": true,
+   "actual": {
+    "n": 3538,
+    "t": 56809,
+    "tick": 1697,
+    "stance": 1,
+    "low": 0,
+    "job": "meds",
+    "state": "蹲行　左臂负伤",
+    "tip": "",
+    "cmd": "F　掀开箱盖　72%",
+    "listen": "移门在身后 · 移动可停手",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": -0.49600000000000033
+   }
+  },
+  {
+   "id": "AW24-1024x576/opened",
+   "ok": true,
+   "actual": {
+    "n": 3587,
+    "t": 57589,
+    "tick": 1721,
+    "stance": 1,
+    "low": 0,
+    "job": "",
+    "state": "蹲行　左臂负伤",
+    "tip": "箱盖已打开 · 再按 F 翻找",
+    "cmd": "F　搜索急救箱 · 移动会中断",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.1759999999999995
+   }
+  },
+  {
+   "id": "AW26-1024x576/holding",
+   "ok": true,
+   "actual": {
+    "n": 2567,
+    "t": 41269,
+    "tick": 1228,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂出血",
+    "tip": "按压 66%",
+    "cmd": "",
+    "listen": "",
+    "hp": 22.134333333333487,
+    "roll": 0,
+    "wrap": 0,
+    "press": 0.659536585365854,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 0.1999999999999975
+   }
+  },
+  {
+   "id": "AW26-1024x576/release",
+   "ok": true,
+   "actual": {
+    "n": 2676,
+    "t": 43019,
+    "tick": 1281,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂出血",
+    "tip": "已停止按压",
+    "cmd": "",
+    "listen": "",
+    "hp": 21.19800000000014,
+    "roll": 0,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.2559999999999985
+   }
+  },
+  {
+   "id": "AW28-1024x576/read-indication",
+   "ok": true,
+   "actual": {
+    "before": {
+     "n": 356,
+     "t": 5891,
+     "tick": 170,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "匍匐　左臂负伤",
+     "tip": "",
+     "cmd": "",
+     "listen": "断栏下能望见棚里 · E 细看",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": false,
+     "fov": 54,
+     "status": "false",
+     "ret": false,
+     "remaining": -0.880000000000005,
+     "marker": false,
+     "corners": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "box": null,
+     "conflicts": [],
+     "inView": false,
+     "front": false,
+     "eyes": [
+      [
+       508.4471688180884,
+       339.66714350456357,
+       524.8508175738413,
+       357.99457897768974
+      ],
+      [
+       459.20352812360903,
+       338.75889057866584,
+       476.084633037215,
+       356.1564925202939
+      ]
+     ],
+     "masked": false
+    },
+    "on": {
+     "n": 364,
+     "t": 6031,
+     "tick": 174,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "静伏　左臂负伤",
+     "tip": "",
+     "cmd": "",
+     "listen": "细看 · E 收回",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": true,
+     "fov": 54,
+     "status": "true",
+     "ret": false,
+     "remaining": -1.0080000000000051,
+     "marker": true,
+     "corners": [
+      [
+       396.8046875,
+       216,
+       411.8046875,
+       231
+      ],
+      [
+       612.1953125,
+       216,
+       627.1953125,
+       231
+      ],
+      [
+       612.1953125,
+       345,
+       627.1953125,
+       360
+      ],
+      [
+       396.8046875,
+       345,
+       411.8046875,
+       360
+      ]
+     ],
+     "box": null,
+     "conflicts": [],
+     "inView": false,
+     "front": false,
+     "eyes": [
+      [
+       509.9223294574093,
+       339.9980914344102,
+       526.4928119800398,
+       358.121732740925
+      ],
+      [
+       460.7928679082055,
+       340.0860539077029,
+       477.2353829682889,
+       357.8967360530274
+      ]
+     ],
+     "masked": false
+    },
+    "stable": {
+     "n": 414,
+     "t": 6831,
+     "tick": 198,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "静伏　左臂负伤",
+     "tip": "",
+     "cmd": "",
+     "listen": "细看 · E 收回　T 等候快进",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": true,
+     "fov": 54,
+     "status": "true",
+     "ret": false,
+     "remaining": -1.8080000000000058,
+     "marker": true,
+     "corners": [
+      [
+       396.8046875,
+       216,
+       411.8046875,
+       231
+      ],
+      [
+       612.1953125,
+       216,
+       627.1953125,
+       231
+      ],
+      [
+       612.1953125,
+       345,
+       627.1953125,
+       360
+      ],
+      [
+       396.8046875,
+       345,
+       411.8046875,
+       360
+      ]
+     ],
+     "box": null,
+     "conflicts": [],
+     "inView": false,
+     "front": false,
+     "eyes": [
+      [
+       511.0373113889573,
+       340.3143390968026,
+       527.6674757722648,
+       358.5148671637929
+      ],
+      [
+       462.00017189832477,
+       340.35649409304455,
+       478.36779555074855,
+       358.168873460368
+      ]
+     ],
+     "masked": false
+    }
+   }
+  },
+  {
+   "id": "AW28-1024x576/steady-fov",
+   "ok": true,
+   "actual": {
+    "count": 58,
+    "first": {
+     "n": 357,
+     "t": 5904,
+     "tick": 170,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "匍匐　左臂负伤",
+     "tip": "",
+     "cmd": "",
+     "listen": "细看 · E 收回",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": true,
+     "fov": 54,
+     "status": "true",
+     "ret": false,
+     "remaining": -0.896000000000005,
+     "marker": true,
+     "corners": [
+      [
+       396.8046875,
+       216,
+       411.8046875,
+       231
+      ],
+      [
+       612.1953125,
+       216,
+       627.1953125,
+       231
+      ],
+      [
+       612.1953125,
+       345,
+       627.1953125,
+       360
+      ],
+      [
+       396.8046875,
+       345,
+       411.8046875,
+       360
+      ]
+     ],
+     "box": null,
+     "conflicts": [],
+     "inView": false,
+     "front": false,
+     "eyes": [
+      [
+       508.1351102978841,
+       339.4849217769296,
+       524.6269633525696,
+       357.88156381927905
+      ],
+      [
+       458.8206403027303,
+       338.4333411416896,
+       475.7883610989388,
+       355.8055582231741
+      ]
+     ],
+     "masked": false
+    },
+    "last": {
+     "n": 414,
+     "t": 6816,
+     "tick": 198,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "静伏　左臂负伤",
+     "tip": "",
+     "cmd": "",
+     "listen": "细看 · E 收回　T 等候快进",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": true,
+     "fov": 54,
+     "status": "true",
+     "ret": false,
+     "remaining": -1.8080000000000058,
+     "marker": true,
+     "corners": [
+      [
+       396.8046875,
+       216,
+       411.8046875,
+       231
+      ],
+      [
+       612.1953125,
+       216,
+       627.1953125,
+       231
+      ],
+      [
+       612.1953125,
+       345,
+       627.1953125,
+       360
+      ],
+      [
+       396.8046875,
+       345,
+       411.8046875,
+       360
+      ]
+     ],
+     "box": null,
+     "conflicts": [],
+     "inView": false,
+     "front": false,
+     "eyes": [
+      [
+       511.0373113889573,
+       340.3143390968026,
+       527.6674757722648,
+       358.5148671637929
+      ],
+      [
+       462.00017189832477,
+       340.35649409304455,
+       478.36779555074855,
+       358.168873460368
+      ]
+     ],
+     "masked": false
+    }
+   }
+  },
+  {
+   "id": "AW28-1024x576/aim-restored",
+   "ok": true,
+   "actual": {
+    "n": 439,
+    "t": 7231,
+    "tick": 210,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "枪口受阻 · 离近处掩体太近了",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": true,
+    "remaining": -2.208000000000006,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": false,
+    "eyes": [
+     [
+      371.17553238033634,
+      307.04977906583963,
+      390.50755175685913,
+      322.197201442943
+     ],
+     [
+      313.9544981735088,
+      307.16209195279004,
+      332.9948640563716,
+      322.08255334665046
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "id": "AW27-1024x576/text-and-time",
+   "ok": true,
+   "actual": {
+    "count": 300,
+    "span": 4784,
+    "first": 208,
+    "last": 4992
+   }
+  },
+  {
+   "id": "AW27-1024x576/face-clear",
+   "ok": true,
+   "actual": {
+    "n": 175,
+    "masked": 0,
+    "first": {
+     "n": 192,
+     "t": 3279,
+     "tick": 91,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "静伏　左臂负伤",
+     "tip": "「过河，到白石教堂。」……这是最后的口令。",
+     "cmd": "",
+     "listen": "",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": false,
+     "fov": 54,
+     "status": "false",
+     "ret": false,
+     "remaining": 1.743999999999997,
+     "marker": false,
+     "corners": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "box": [
+      341.6953125,
+      80.625,
+      682.3046875,
+      114.3125
+     ],
+     "conflicts": [],
+     "inView": true,
+     "front": true,
+     "eyes": [
+      [
+       455.814117227217,
+       431.28244950865263,
+       481.84450099258964,
+       444.3984052345174
+      ],
+      [
+       532.9343577808145,
+       430.45915196883595,
+       557.9558127359286,
+       443.5286676183016
+      ]
+     ],
+     "masked": false
+    }
+   }
+  },
+  {
+   "id": "AW27-1024x576/safe-area",
+   "ok": true
+  },
+  {
+   "id": "AW27-1024x576/wrap-control",
+   "ok": true,
+   "actual": {
+    "n": 346,
+    "t": 5739,
+    "tick": 165,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "停手了 · 绷带还在",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.904,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": [
+     436.546875,
+     403.375,
+     587.453125,
+     437.765625
+    ],
+    "conflicts": [],
+    "inView": true,
+    "front": true,
+    "eyes": [
+     [
+      484.4207262799135,
+      407.66438098736796,
+      506.77153390346695,
+      433.11622699781253
+     ],
+     [
+      548.82781935603,
+      401.0122464668567,
+      569.4214820515285,
+      427.8825487464047
+     ]
+    ],
+    "masked": true
+   }
+  },
+  {
+   "id": "AW27-1280x720/text-and-time",
+   "ok": true,
+   "actual": {
+    "count": 300,
+    "span": 4784,
+    "first": 208,
+    "last": 4992
+   }
+  },
+  {
+   "id": "AW27-1280x720/face-clear",
+   "ok": true,
+   "actual": {
+    "n": 175,
+    "masked": 0,
+    "first": {
+     "n": 191,
+     "t": 3263,
+     "tick": 91,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "静伏　左臂负伤",
+     "tip": "「过河，到白石教堂。」……这是最后的口令。",
+     "cmd": "",
+     "listen": "",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": false,
+     "fov": 54,
+     "status": "false",
+     "ret": false,
+     "remaining": 1.7599999999999971,
+     "marker": false,
+     "corners": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "box": [
+      469.6953125,
+      100.796875,
+      810.3046875,
+      134.484375
+     ],
+     "conflicts": [],
+     "inView": true,
+     "front": true,
+     "eyes": [
+      [
+       555.0514872772065,
+       545.4836771568416,
+       589.3644873944767,
+       566.9500468790028
+      ],
+      [
+       656.8263087932874,
+       547.2295875840177,
+       690.22048696651,
+       567.6051630334774
+      ]
+     ],
+     "masked": false
+    }
+   }
+  },
+  {
+   "id": "AW27-1280x720/safe-area",
+   "ok": true
+  },
+  {
+   "id": "AW27-320x640/text-and-time",
+   "ok": true,
+   "actual": {
+    "count": 300,
+    "span": 4784,
+    "first": 208,
+    "last": 4992
+   }
+  },
+  {
+   "id": "AW27-320x640/face-clear",
+   "ok": true,
+   "actual": {
+    "n": 179,
+    "masked": 0,
+    "first": {
+     "n": 193,
+     "t": 3286,
+     "tick": 92,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "静伏　左臂负伤",
+     "tip": "「过河，到白石教堂。」……这是最后的口令。",
+     "cmd": "",
+     "listen": "",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": false,
+     "fov": 69,
+     "status": "false",
+     "ret": false,
+     "remaining": 1.727999999999997,
+     "marker": false,
+     "corners": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "box": [
+      19.8828125,
+      144.390625,
+      300.1171875,
+      170.984375
+     ],
+     "conflicts": [],
+     "inView": true,
+     "front": true,
+     "eyes": [
+      [
+       113.80407731529164,
+       438.98378533452245,
+       135.11897561717814,
+       447.87566782828833
+      ],
+      [
+       177.26917736920046,
+       438.2299088655244,
+       197.87058578082275,
+       447.1979927587432
+      ]
+     ],
+     "masked": false
+    }
+   }
+  },
+  {
+   "id": "AW27-320x640/safe-area",
+   "ok": true
+  },
+  {
+   "id": "AW27-320x640/touch-on",
+   "ok": true,
+   "actual": {
+    "n": 333,
+    "t": 5526,
+    "tick": 159,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "细看 · 再点收回　等 · 快进",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": true,
+    "fov": 69,
+    "status": "true",
+    "ret": false,
+    "remaining": -0.5120000000000047,
+    "marker": true,
+    "corners": [
+     [
+      95,
+      277.5,
+      110,
+      292.5
+     ],
+     [
+      210,
+      277.5,
+      225,
+      292.5
+     ],
+     [
+      210,
+      347.5,
+      225,
+      362.5
+     ],
+     [
+      95,
+      347.5,
+      110,
+      362.5
+     ]
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": true,
+    "eyes": [
+     [
+      138.2612749829229,
+      418.56606248546257,
+      156.60451700133223,
+      439.47928755035525
+     ],
+     [
+      191.0090815895282,
+      412.7910827028297,
+      207.85445746261675,
+      434.95082128616724
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "id": "AW27-320x640/touch-off",
+   "ok": true,
+   "actual": {
+    "n": 339,
+    "t": 5626,
+    "tick": 162,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 69,
+    "status": "false",
+    "ret": false,
+    "remaining": -0.6080000000000048,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": true,
+    "eyes": [
+     [
+      137.81563435536071,
+      418.5517823422061,
+      156.1905599150079,
+      439.48788510442654
+     ],
+     [
+      190.70505779647507,
+      412.91130419016724,
+      207.60483774880765,
+      435.0583164146829
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "id": "AW27-640x320/text-and-time",
+   "ok": true,
+   "actual": {
+    "count": 300,
+    "span": 4784,
+    "first": 208,
+    "last": 4992
+   }
+  },
+  {
+   "id": "AW27-640x320/face-clear",
+   "ok": true,
+   "actual": {
+    "n": 175,
+    "masked": 0,
+    "first": {
+     "n": 193,
+     "t": 3283,
+     "tick": 92,
+     "stance": 2,
+     "low": 1,
+     "job": "",
+     "state": "静伏　左臂负伤",
+     "tip": "「过河，到白石教堂。」……这是最后的口令。",
+     "cmd": "",
+     "listen": "",
+     "hp": 52,
+     "roll": 1,
+     "wrap": 0,
+     "press": 0,
+     "read": false,
+     "fov": 54,
+     "status": "false",
+     "ret": false,
+     "remaining": 1.727999999999997,
+     "marker": false,
+     "corners": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "box": [
+      179.8828125,
+      75,
+      460.1171875,
+      101.59375
+     ],
+     "conflicts": [],
+     "inView": true,
+     "front": true,
+     "eyes": [
+      [
+       288.84397231018045,
+       240.24652166432492,
+       303.21943064298017,
+       246.2434954466474
+      ],
+      [
+       331.64689299459144,
+       239.73808293688322,
+       345.5411506177701,
+       245.78644941304933
+      ]
+     ],
+     "masked": false
+    }
+   }
+  },
+  {
+   "id": "AW27-640x320/safe-area",
+   "ok": true
+  },
+  {
+   "id": "AW27-640x320/touch-on",
+   "ok": true,
+   "actual": {
+    "n": 333,
+    "t": 5523,
+    "tick": 159,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "细看 · 再点收回　等 · 快进",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": true,
+    "fov": 54,
+    "status": "true",
+    "ret": false,
+    "remaining": -0.5120000000000047,
+    "marker": true,
+    "corners": [
+     [
+      255,
+      117.5,
+      270,
+      132.5
+     ],
+     [
+      370,
+      117.5,
+      385,
+      132.5
+     ],
+     [
+      370,
+      187.5,
+      385,
+      202.5
+     ],
+     [
+      255,
+      187.5,
+      270,
+      202.5
+     ]
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": true,
+    "eyes": [
+     [
+      300.1813243266558,
+      228.96642467811532,
+      313.2421331492456,
+      243.89729071538426
+     ],
+     [
+      338.06453081535255,
+      225.6983464441926,
+      350.204224269017,
+      241.28702108253322
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "id": "AW27-640x320/touch-off",
+   "ok": true,
+   "actual": {
+    "n": 339,
+    "t": 5623,
+    "tick": 162,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": -0.6080000000000048,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": true,
+    "eyes": [
+     [
+      299.879092174121,
+      228.94992804351645,
+      312.95311289781546,
+      243.89555735322605
+     ],
+     [
+      337.8377179625828,
+      225.78172620939225,
+      350.00924822135545,
+      241.35910617283898
+     ]
+    ],
+    "masked": false
+   }
+  }
+ ],
+ "errors": [],
+ "shots": [
+  {
+   "image": "AW24-1024x576-prone.jpg",
+   "digest": "07bd58c0617063e19793d0440bd42c7ad088b3cc7f70bba358f62cff613d551f",
+   "state": {
+    "n": 3459,
+    "t": 55539,
+    "tick": 1659,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "伏得太低 · 按 C 蹲起再操作",
+    "cmd": "掀开急救箱",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.6479999999999997
+   }
+  },
+  {
+   "image": "AW24-1024x576-rising.jpg",
+   "digest": "b3d8127e01f0a0ad392cebeeab2d6c417f4f8eb410d23030589dadb2515759ab",
+   "state": {
+    "n": 3479,
+    "t": 55859,
+    "tick": 1669,
+    "stance": 1,
+    "low": 0.5499999999999996,
+    "job": "",
+    "state": "起身中　左臂负伤",
+    "tip": "伏得太低 · 正在起身",
+    "cmd": "掀开急救箱",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.3279999999999994
+   }
+  },
+  {
+   "image": "AW24-1024x576-eligible.jpg",
+   "digest": "0b1233612aa5286bb43b06732c606b95338278018e101368840d8cdacb86eacb",
+   "state": {
+    "n": 3507,
+    "t": 56309,
+    "tick": 1682,
+    "stance": 1,
+    "low": 0,
+    "job": "",
+    "state": "蹲行　左臂负伤",
+    "tip": "刚才伏得太低 · 现在可重试",
+    "cmd": "F　掀开急救箱",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.5519999999999996
+   }
+  },
+  {
+   "image": "AW24-1024x576-opening.jpg",
+   "digest": "e268295a57e6dfa4a848b9a95a16ab9372004d7641255a37a95ccb32f68912ea",
+   "state": {
+    "n": 3538,
+    "t": 56809,
+    "tick": 1697,
+    "stance": 1,
+    "low": 0,
+    "job": "meds",
+    "state": "蹲行　左臂负伤",
+    "tip": "",
+    "cmd": "F　掀开箱盖　72%",
+    "listen": "移门在身后 · 移动可停手",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": -0.49600000000000033
+   }
+  },
+  {
+   "image": "AW24-1024x576-open.jpg",
+   "digest": "757ebc8ab96212e9f2571c4a87c90cc1c711208b36f2186e88059761d44f7d77",
+   "state": {
+    "n": 3587,
+    "t": 57589,
+    "tick": 1721,
+    "stance": 1,
+    "low": 0,
+    "job": "",
+    "state": "蹲行　左臂负伤",
+    "tip": "箱盖已打开 · 再按 F 翻找",
+    "cmd": "F　搜索急救箱 · 移动会中断",
+    "listen": "移门在身后 · 出门贴墙走",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.1759999999999995
+   }
+  },
+  {
+   "image": "AW26-1024x576-press.jpg",
+   "digest": "4d08b5a1430a5c0e4db5b06730984deb784b6ad017af6e7429921adb457cef66",
+   "state": {
+    "n": 2567,
+    "t": 41269,
+    "tick": 1228,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂出血",
+    "tip": "按压 66%",
+    "cmd": "",
+    "listen": "",
+    "hp": 22.134333333333487,
+    "roll": 0,
+    "wrap": 0,
+    "press": 0.659536585365854,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 0.1999999999999975
+   }
+  },
+  {
+   "image": "AW26-1024x576-release.jpg",
+   "digest": "7b01dcefb76aa1f7a36345c07e52c557651ac419b1709dd611adbe6ca82ebce0",
+   "state": {
+    "n": 2676,
+    "t": 43019,
+    "tick": 1281,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂出血",
+    "tip": "已停止按压",
+    "cmd": "",
+    "listen": "",
+    "hp": 21.19800000000014,
+    "roll": 0,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.2559999999999985
+   }
+  },
+  {
+   "image": "AW28-1024x576-before.jpg",
+   "digest": "6775db53426291d392d56926ef54e3ab89e9205718dc7cf3206cd7b7732aaab3",
+   "state": {
+    "n": 356,
+    "t": 5891,
+    "tick": 170,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "匍匐　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "断栏下能望见棚里 · E 细看",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": -0.880000000000005,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": false,
+    "eyes": [
+     [
+      508.4471688180884,
+      339.66714350456357,
+      524.8508175738413,
+      357.99457897768974
+     ],
+     [
+      459.20352812360903,
+      338.75889057866584,
+      476.084633037215,
+      356.1564925202939
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW28-1024x576-on.jpg",
+   "digest": "4fa46b37fe51b7b1bd739d2976dc4973f717976aed5206fa8e8f8a874e583d90",
+   "state": {
+    "n": 364,
+    "t": 6031,
+    "tick": 174,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "细看 · E 收回",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": true,
+    "fov": 54,
+    "status": "true",
+    "ret": false,
+    "remaining": -1.0080000000000051,
+    "marker": true,
+    "corners": [
+     [
+      396.8046875,
+      216,
+      411.8046875,
+      231
+     ],
+     [
+      612.1953125,
+      216,
+      627.1953125,
+      231
+     ],
+     [
+      612.1953125,
+      345,
+      627.1953125,
+      360
+     ],
+     [
+      396.8046875,
+      345,
+      411.8046875,
+      360
+     ]
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": false,
+    "eyes": [
+     [
+      509.9223294574093,
+      339.9980914344102,
+      526.4928119800398,
+      358.121732740925
+     ],
+     [
+      460.7928679082055,
+      340.0860539077029,
+      477.2353829682889,
+      357.8967360530274
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW28-1024x576-hold.jpg",
+   "digest": "a6afcf7c809b0764121f72f966f21044f9750b589f2296bb2b6fe49d7f5eaca3",
+   "state": {
+    "n": 414,
+    "t": 6831,
+    "tick": 198,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "细看 · E 收回　T 等候快进",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": true,
+    "fov": 54,
+    "status": "true",
+    "ret": false,
+    "remaining": -1.8080000000000058,
+    "marker": true,
+    "corners": [
+     [
+      396.8046875,
+      216,
+      411.8046875,
+      231
+     ],
+     [
+      612.1953125,
+      216,
+      627.1953125,
+      231
+     ],
+     [
+      612.1953125,
+      345,
+      627.1953125,
+      360
+     ],
+     [
+      396.8046875,
+      345,
+      411.8046875,
+      360
+     ]
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": false,
+    "eyes": [
+     [
+      511.0373113889573,
+      340.3143390968026,
+      527.6674757722648,
+      358.5148671637929
+     ],
+     [
+      462.00017189832477,
+      340.35649409304455,
+      478.36779555074855,
+      358.168873460368
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW28-1024x576-aim.jpg",
+   "digest": "92271937fbeb7672d6d650d07e3a49ca323684243e2ed8b2f3c28440f879af54",
+   "state": {
+    "n": 439,
+    "t": 7231,
+    "tick": 210,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "枪口受阻 · 离近处掩体太近了",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": true,
+    "remaining": -2.208000000000006,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": false,
+    "eyes": [
+     [
+      371.17553238033634,
+      307.04977906583963,
+      390.50755175685913,
+      322.197201442943
+     ],
+     [
+      313.9544981735088,
+      307.16209195279004,
+      332.9948640563716,
+      322.08255334665046
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW27-1024x576-face.jpg",
+   "digest": "ba0e34be53a9bf23e337b1385662e332a1224091bdb67064c23e4d108725d744",
+   "state": {
+    "n": 192,
+    "t": 3279,
+    "tick": 91,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "「过河，到白石教堂。」……这是最后的口令。",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.743999999999997,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": [
+     341.6953125,
+     80.625,
+     682.3046875,
+     114.3125
+    ],
+    "conflicts": [],
+    "inView": true,
+    "front": true,
+    "eyes": [
+     [
+      455.814117227217,
+      431.28244950865263,
+      481.84450099258964,
+      444.3984052345174
+     ],
+     [
+      532.9343577808145,
+      430.45915196883595,
+      557.9558127359286,
+      443.5286676183016
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW27-1024x576-wrap.jpg",
+   "digest": "c9d6cb90624b199240fa8e052ab3d8bc24c66d6d63f181556b22c050cd0cce1c",
+   "state": {
+    "n": 346,
+    "t": 5739,
+    "tick": 165,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "停手了 · 绷带还在",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 2.904,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": [
+     436.546875,
+     403.375,
+     587.453125,
+     437.765625
+    ],
+    "conflicts": [],
+    "inView": true,
+    "front": true,
+    "eyes": [
+     [
+      484.4207262799135,
+      407.66438098736796,
+      506.77153390346695,
+      433.11622699781253
+     ],
+     [
+      548.82781935603,
+      401.0122464668567,
+      569.4214820515285,
+      427.8825487464047
+     ]
+    ],
+    "masked": true
+   }
+  },
+  {
+   "image": "AW27-1280x720-face.jpg",
+   "digest": "c5b2ab9fdd62de035ebf9074c90dd79b016544cc174cfb2dd9849e05598beed1",
+   "state": {
+    "n": 191,
+    "t": 3263,
+    "tick": 91,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "「过河，到白石教堂。」……这是最后的口令。",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.7599999999999971,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": [
+     469.6953125,
+     100.796875,
+     810.3046875,
+     134.484375
+    ],
+    "conflicts": [],
+    "inView": true,
+    "front": true,
+    "eyes": [
+     [
+      555.0514872772065,
+      545.4836771568416,
+      589.3644873944767,
+      566.9500468790028
+     ],
+     [
+      656.8263087932874,
+      547.2295875840177,
+      690.22048696651,
+      567.6051630334774
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW27-320x640-face.jpg",
+   "digest": "af3aa31a0375961ed5b5f2915c8f1b20f81963285508e5ba77f3044a2b4d41d1",
+   "state": {
+    "n": 193,
+    "t": 3286,
+    "tick": 92,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "「过河，到白石教堂。」……这是最后的口令。",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 69,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.727999999999997,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": [
+     19.8828125,
+     144.390625,
+     300.1171875,
+     170.984375
+    ],
+    "conflicts": [],
+    "inView": true,
+    "front": true,
+    "eyes": [
+     [
+      113.80407731529164,
+      438.98378533452245,
+      135.11897561717814,
+      447.87566782828833
+     ],
+     [
+      177.26917736920046,
+      438.2299088655244,
+      197.87058578082275,
+      447.1979927587432
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW27-320x640-focus.jpg",
+   "digest": "c844322119b0c50a8574d351178a1ff742ae613a6c33ba701155400bdd0e4061",
+   "state": {
+    "n": 333,
+    "t": 5526,
+    "tick": 159,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "细看 · 再点收回　等 · 快进",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": true,
+    "fov": 69,
+    "status": "true",
+    "ret": false,
+    "remaining": -0.5120000000000047,
+    "marker": true,
+    "corners": [
+     [
+      95,
+      277.5,
+      110,
+      292.5
+     ],
+     [
+      210,
+      277.5,
+      225,
+      292.5
+     ],
+     [
+      210,
+      347.5,
+      225,
+      362.5
+     ],
+     [
+      95,
+      347.5,
+      110,
+      362.5
+     ]
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": true,
+    "eyes": [
+     [
+      138.2612749829229,
+      418.56606248546257,
+      156.60451700133223,
+      439.47928755035525
+     ],
+     [
+      191.0090815895282,
+      412.7910827028297,
+      207.85445746261675,
+      434.95082128616724
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW27-640x320-face.jpg",
+   "digest": "8ad840b2129914eb14e066e756c7b82e02bab4c52973569aeabd46ec2bc9341c",
+   "state": {
+    "n": 193,
+    "t": 3283,
+    "tick": 92,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "「过河，到白石教堂。」……这是最后的口令。",
+    "cmd": "",
+    "listen": "",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": false,
+    "fov": 54,
+    "status": "false",
+    "ret": false,
+    "remaining": 1.727999999999997,
+    "marker": false,
+    "corners": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "box": [
+     179.8828125,
+     75,
+     460.1171875,
+     101.59375
+    ],
+    "conflicts": [],
+    "inView": true,
+    "front": true,
+    "eyes": [
+     [
+      288.84397231018045,
+      240.24652166432492,
+      303.21943064298017,
+      246.2434954466474
+     ],
+     [
+      331.64689299459144,
+      239.73808293688322,
+      345.5411506177701,
+      245.78644941304933
+     ]
+    ],
+    "masked": false
+   }
+  },
+  {
+   "image": "AW27-640x320-focus.jpg",
+   "digest": "c25cbaa30d3b955bd59765a3d6b947d92806f64ad9810b7e334ebb1ac85de2cf",
+   "state": {
+    "n": 333,
+    "t": 5523,
+    "tick": 159,
+    "stance": 2,
+    "low": 1,
+    "job": "",
+    "state": "静伏　左臂负伤",
+    "tip": "",
+    "cmd": "",
+    "listen": "细看 · 再点收回　等 · 快进",
+    "hp": 52,
+    "roll": 1,
+    "wrap": 0,
+    "press": 0,
+    "read": true,
+    "fov": 54,
+    "status": "true",
+    "ret": false,
+    "remaining": -0.5120000000000047,
+    "marker": true,
+    "corners": [
+     [
+      255,
+      117.5,
+      270,
+      132.5
+     ],
+     [
+      370,
+      117.5,
+      385,
+      132.5
+     ],
+     [
+      370,
+      187.5,
+      385,
+      202.5
+     ],
+     [
+      255,
+      187.5,
+      270,
+      202.5
+     ]
+    ],
+    "box": null,
+    "conflicts": [],
+    "inView": false,
+    "front": true,
+    "eyes": [
+     [
+      300.1813243266558,
+      228.96642467811532,
+      313.2421331492456,
+      243.89729071538426
+     ],
+     [
+      338.06453081535255,
+      225.6983464441926,
+      350.204224269017,
+      241.28702108253322
+     ]
+    ],
+    "masked": false
+   }
+  }
+ ],
+ "trials": [
+  {
+   "tag": "AW24-1024x576",
+   "touch": false,
+   "view": {
+    "width": 1024,
+    "height": 576
+   },
+   "frames": 150,
+   "inputs": 18
+  },
+  {
+   "tag": "AW26-1024x576",
+   "touch": false,
+   "view": {
+    "width": 1024,
+    "height": 576
+   },
+   "frames": 278,
+   "inputs": 20
+  },
+  {
+   "tag": "AW28-1024x576",
+   "touch": false,
+   "view": {
+    "width": 1024,
+    "height": 576
+   },
+   "frames": 321,
+   "inputs": 6
+  },
+  {
+   "tag": "AW27-1024x576",
+   "touch": false,
+   "view": {
+    "width": 1024,
+    "height": 576
+   },
+   "frames": 346,
+   "inputs": 7
+  },
+  {
+   "tag": "AW27-1280x720",
+   "touch": false,
+   "view": {
+    "width": 1280,
+    "height": 720
+   },
+   "frames": 325,
+   "inputs": 6
+  },
+  {
+   "tag": "AW27-320x640",
+   "touch": true,
+   "view": {
+    "width": 320,
+    "height": 640
+   },
+   "frames": 339,
+   "inputs": 8
+  },
+  {
+   "tag": "AW27-640x320",
+   "touch": true,
+   "view": {
+    "width": 640,
+    "height": 320
+   },
+   "frames": 339,
+   "inputs": 8
+  }
+ ],
+ "browser": "159.0.8154.113",
+ "finished": "2026-12-29T12:32:06.611Z"
+}

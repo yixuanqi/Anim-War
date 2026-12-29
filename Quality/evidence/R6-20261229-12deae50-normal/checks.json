@@ -1,0 +1,135 @@
+{
+  "id": "R6-20261229-12deae50-normal",
+  "mode": "1200",
+  "target": "D24R68",
+  "tree": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "sha256": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "probe": "59fc1a582e252e58cf65af7ba010f77d4cc024a4830a9213d23fc26ac2cd7f7a",
+  "driver": "719a37fbff180632ac9582317de9e904ef2556d22312909b3daeb619cab56e13",
+  "headless": true,
+  "input": "playwright",
+  "pointerLock": "virtual-v1",
+  "columns": "time dt cpu tick run page hidden hp view yawError pitchError sight fov x y z hit visible geometries textures bound locked playerX playerZ heap",
+  "errors": [],
+  "started": "2026-12-29T12:44:22.774Z",
+  "duration": 1200471.6,
+  "wall": 1200412,
+  "frameTime": {
+    "n": 72019,
+    "durationMs": 1200471.6,
+    "fps": 59.99,
+    "p50": 16.699999999953434,
+    "p95": 16.80000000000291,
+    "p99": 16.800000000046566,
+    "max": 83.40000000002328,
+    "firstFrame": 66.59999999999991,
+    "threshold": 80,
+    "count": 1,
+    "first": {
+      "index": 37435,
+      "atMs": 624002.6,
+      "ms": 83.40000000002328
+    },
+    "peak": 37435,
+    "aboveMs": 83.4,
+    "buckets": [
+      72016,
+      0,
+      2,
+      1
+    ]
+  },
+  "slow": [
+    [
+      625469.4,
+      83.40000000002328,
+      8.399999998509884,
+      18722
+    ]
+  ],
+  "geometry": {
+    "first": 421,
+    "last": 523,
+    "max": 523,
+    "middle": 519
+  },
+  "textures": {
+    "first": 24,
+    "last": 28,
+    "max": 28,
+    "middle": 28
+  },
+  "heap": {
+    "first": 99164784,
+    "last": 68441136,
+    "max": 99164784,
+    "middle": 52969105
+  },
+  "cpu": {
+    "first": 3.399999998509884,
+    "last": 1.3999999985098839,
+    "max": 82.79999999701977,
+    "middle": 2.5
+  },
+  "finished": "2026-12-29T13:04:23.222Z",
+  "yawResidual": 3.9968028886505635e-15,
+  "pitchResidual": 3.885780586188048e-16,
+  "frames": 72020,
+  "last": [
+    1201855,
+    16.600000000093132,
+    1.3999999985098839,
+    36014,
+    "my8p7541-1-xlfkr9ff3ih",
+    "",
+    false,
+    65,
+    4.261592653589793,
+    3.797643038629971e-15,
+    -8.326672684688674e-17,
+    5.010566650281138e-55,
+    54,
+    11.128365067430082,
+    -0.08241912860943579,
+    36.112876096283074,
+    "bank",
+    true,
+    523,
+    28,
+    true,
+    true,
+    6.42,
+    34,
+    68441136
+  ],
+  "checks": [
+    {
+      "tag": "elapsed",
+      "ok": true
+    },
+    {
+      "tag": "continuous",
+      "ok": true
+    },
+    {
+      "tag": "active",
+      "ok": true
+    },
+    {
+      "tag": "storage",
+      "ok": true
+    },
+    {
+      "tag": "orientation",
+      "ok": true
+    },
+    {
+      "tag": "foreground",
+      "ok": true
+    },
+    {
+      "tag": "errors",
+      "ok": true
+    }
+  ]
+}

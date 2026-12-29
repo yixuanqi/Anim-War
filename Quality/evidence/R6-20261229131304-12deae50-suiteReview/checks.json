@@ -1,0 +1,135 @@
+{
+  "id": "R6-20261229131252-12deae50-suiteB68dom",
+  "hash": "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+  "driver": "391b637420ad7fef834373c50bf4ff81baa8e3845b9e8c1e3fc76d704869442a",
+  "jobs": [
+    {
+      "name": "capture",
+      "started": "2026-12-29T13:13:04.336Z",
+      "file": "r6suite-capture.cjs",
+      "sha256": "90a512a14d1271ec419d90cfc241de8f138f37b9e215a6cf98faa9d52dca4d6e",
+      "args": [
+        "R6-20261229131252-12deae50-suiteB68dom"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T13:18:29.766Z",
+      "log": "c01025f0ee837bc81f014a9a5aead76816d2e17d595b6146e9867492f3688971",
+      "results": [
+        "R6-20261229131304-12deae50-suiteGuardRaw"
+      ]
+    },
+    {
+      "name": "pose",
+      "started": "2026-12-29T13:18:29.770Z",
+      "file": "r6suite-pose.cjs",
+      "sha256": "e987881b3ccc31bd7ca0704b4126cf09e936a7f00fb2df57fc3e238c6dbb7cba",
+      "args": [
+        "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+        "R6-20261229131304-12deae50-suiteGuardRaw",
+        "full",
+        "E:\\0qyx\\dev\\0Idea\\0Game\\AnimWar\\.m9-work\\s60d480eec\\D24R\\dist\\river.html"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T13:19:08.602Z",
+      "log": "7190b7f0cc09e450dda221220d8fd873c142a25da049cfaa43513d9701b05dfc",
+      "results": [
+        "R6-20261229131829-12deae50-suitePose"
+      ]
+    },
+    {
+      "name": "paths",
+      "started": "2026-12-29T13:19:08.604Z",
+      "file": "r6suite-paths.cjs",
+      "sha256": "2a04691960c2f274cd357f32072701449dc39fba3dad64fa65fe0a1a7432a353",
+      "args": [
+        "12deae50d0765e0296acc9402266e8295b2f4d05f306afdf73d2b09edabb099e",
+        "E:\\0qyx\\dev\\0Idea\\0Game\\AnimWar\\.m9-work\\s60d480eec\\D24R\\dist\\river.html"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T13:19:19.992Z",
+      "log": "f9623c6286c6cce55049dbaf737058fb3a97bf8b5dfe5b81fb8788291021789d",
+      "results": [
+        "R6-20261229131908-12deae50-suitePaths"
+      ]
+    },
+    {
+      "name": "guard",
+      "started": "2026-12-29T13:20:02.004Z",
+      "file": "r6suite-guard.cjs",
+      "sha256": "99bc13d03ff895c07baa22c7243ce513f615fff7b9dabd9bcbd0dee1f708969b",
+      "args": [
+        "R6-20261229131252-12deae50-suiteB68dom",
+        "R6-20261229131304-12deae50-suiteGuardRaw"
+      ],
+      "code": 1,
+      "ended": "2026-12-29T13:20:04.047Z",
+      "log": "64aaabe09e9c79e3e5f1cbb78fb6080b9b9cf972965813b6800d997eb8f5a349",
+      "results": [
+        "R6-20261229132002-12deae50-suiteGuardReview",
+        "R6-20261229131304-12deae50-suiteGuardRaw"
+      ]
+    },
+    {
+      "name": "tapes",
+      "started": "2026-12-29T13:20:04.048Z",
+      "file": "r6suite-tapes.cjs",
+      "sha256": "dc2ee84fa964c152ff063d5bf6910e2f32c67a6a2f185acfd56d220c10d5079f",
+      "args": [
+        "R6-20261229131252-12deae50-suiteB68dom"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T13:20:48.083Z",
+      "log": "98b34c96a5e7b3b1764e54f262d6b6dc214b6b608803ce016097f25579941653",
+      "results": [
+        "R6-20261229132004-12deae50-suiteTapes"
+      ]
+    },
+    {
+      "name": "verify",
+      "started": "2026-12-29T13:27:48.158Z",
+      "file": "r6suite.cjs",
+      "sha256": "c8a309cc8ff13a6c20f76cc8df974e05c90124bdf384533f85a3bc2ad519774d",
+      "args": [
+        "verify",
+        "R6-20261229131252-12deae50-suiteB68dom"
+      ],
+      "code": 2,
+      "ended": "2026-12-29T13:27:48.878Z",
+      "log": "b8f58e6bdaf77e1779e28913da442832d960e443c768f09086d9ccc7f8cad619",
+      "results": []
+    },
+    {
+      "name": "ledger",
+      "started": "2026-12-29T13:27:48.880Z",
+      "file": "r6suite-ledger.cjs",
+      "sha256": "0e6ac98602d651a1c725d2a248733516c7a59ce884b6427a2fcd0c48225d1561",
+      "args": [
+        "R6-20261229131252-12deae50-suiteB68dom",
+        "save"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T13:27:49.287Z",
+      "log": "4d2422366069345788e2a04e54890d1817ab8be3a7900cbf049d9f9a4aced6a9",
+      "results": [
+        "R6-20261229132749-12deae50-suiteLedger"
+      ]
+    },
+    {
+      "name": "audit",
+      "started": "2026-12-29T13:27:49.288Z",
+      "file": "r6suite-audit.cjs",
+      "sha256": "fda07dfeb347cedc5190a56b8c4744041421e17bab9440d01fb5664f07d57ab5",
+      "args": [
+        "R6-20261229131252-12deae50-suiteB68dom",
+        "save",
+        "R6-20261229131252-12deae50-suiteB68dom"
+      ],
+      "code": 0,
+      "ended": "2026-12-29T13:27:49.807Z",
+      "log": "1518f9e53c43bd02996f24314bac42192498a00d9fe1a2477d48edd89c0a1f3a",
+      "results": [
+        "R6-20261229132749-12deae50-suiteAudit"
+      ]
+    }
+  ]
+}

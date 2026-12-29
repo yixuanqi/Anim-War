@@ -1,0 +1,2922 @@
+[
+ {
+  "id": "C12-pose",
+  "opt": {},
+  "length": 562,
+  "scene": "C12-pose",
+  "placement": null,
+  "actions": {
+   "crouch": true,
+   "rise": true,
+   "dive": true,
+   "prone": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "before",
+    "file": "C12-pose-before.jpg",
+    "frame": 16
+   },
+   {
+    "k": "dive",
+    "file": "C12-pose-dive.jpg",
+    "frame": 279
+   },
+   {
+    "k": "down",
+    "file": "C12-pose-down.jpg",
+    "frame": 466
+   },
+   {
+    "k": "hold",
+    "file": "C12-pose-hold.jpg",
+    "frame": 562
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": -5.672282171795149,
+  "cumulative": -5.672282171795111,
+  "stats": {
+   "body": {
+    "n": 562,
+    "p95": 5.672282171795187,
+    "p99": 5.672282171795187,
+    "max": 5.672282171795187
+   },
+   "model": {
+    "n": 562,
+    "p95": 5.672282171795187,
+    "p99": 5.672282171795187,
+    "max": 5.672282171795187
+   },
+   "error": {
+    "n": 562,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 3.685545630634652e-14
+   },
+   "roll": {
+    "n": 562,
+    "p95": 4.9945687296677046e-17,
+    "p99": 4.9945687296677046e-17,
+    "max": 9.980529251543215e-17
+   },
+   "residual": {
+    "n": 562,
+    "p95": 0.0030224201450262194,
+    "p99": 0.03590379260720433,
+    "max": 0.120733088789992
+   },
+   "rawDelta": {
+    "n": 562,
+    "p95": 0.0474403213726246,
+    "p99": 0.1647370251293545,
+    "max": 0.24643569733700713
+   },
+   "zoom": {
+    "n": 562,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 562,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   },
+   "response": {
+    "n": 10,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C12-slope",
+  "opt": {},
+  "length": 371,
+  "scene": "C12-slope",
+  "placement": [
+   -49,
+   -32.9,
+   3.141592653589793,
+   2,
+   "ford"
+  ],
+  "actions": {
+   "prone": true,
+   "slope": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "slope",
+    "file": "C12-slope-slope.jpg",
+    "frame": 154
+   },
+   {
+    "k": "hold",
+    "file": "C12-slope-hold.jpg",
+    "frame": 371
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": -3.867465117133056,
+  "cumulative": -3.867465117132963,
+  "stats": {
+   "body": {
+    "n": 371,
+    "p95": 3.86746511713305,
+    "p99": 3.86746511713305,
+    "max": 3.86746511713305
+   },
+   "model": {
+    "n": 371,
+    "p95": 3.86746511713305,
+    "p99": 3.86746511713305,
+    "max": 3.86746511713305
+   },
+   "error": {
+    "n": 371,
+    "p95": 1.0177774980683254e-13,
+    "p99": 1.2722218725854067e-13,
+    "max": 2.0355549961366507e-13
+   },
+   "roll": {
+    "n": 371,
+    "p95": 0,
+    "p99": 3.1092994899450044e-18,
+    "max": 2.4903127086599864e-17
+   },
+   "residual": {
+    "n": 371,
+    "p95": 0.02407107980801595,
+    "p99": 0.19204999999999675,
+    "max": 0.20708000000000465
+   },
+   "rawDelta": {
+    "n": 371,
+    "p95": 0.04422260999363704,
+    "p99": 0.1979131073219183,
+    "max": 0.20874256671758523
+   },
+   "zoom": {
+    "n": 371,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 371,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   },
+   "response": {
+    "n": 9,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C12-table",
+  "opt": {},
+  "length": 311,
+  "scene": "C12-table",
+  "placement": [
+   19.05,
+   2.2,
+   1.5707963267948966,
+   2
+  ],
+  "actions": {
+   "blocked": true,
+   "retreat": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "edge",
+    "file": "C12-table-edge.jpg",
+    "frame": 113
+   },
+   {
+    "k": "hold",
+    "file": "C12-table-hold.jpg",
+    "frame": 311
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 311,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "model": {
+    "n": 311,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "error": {
+    "n": 311,
+    "p95": 1.2722218725854067e-14,
+    "p99": 1.2722218725854067e-14,
+    "max": 1.2722218725854067e-14
+   },
+   "roll": {
+    "n": 311,
+    "p95": 3.9956549837341646e-16,
+    "p99": 3.9956549837341646e-16,
+    "max": 3.9956549837341646e-16
+   },
+   "residual": {
+    "n": 311,
+    "p95": 0.039302504288312716,
+    "p99": 0.04995336602813267,
+    "max": 0.055815087632698074
+   },
+   "rawDelta": {
+    "n": 311,
+    "p95": 0.018928566538503715,
+    "p99": 0.04608000002459981,
+    "max": 0.0460800010058471
+   },
+   "zoom": {
+    "n": 311,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 311,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C12-overhead",
+  "opt": {},
+  "length": 553,
+  "scene": "C12-overhead",
+  "placement": [
+   17,
+   -31.4,
+   0,
+   2
+  ],
+  "actions": {
+   "blocked": true,
+   "clear": true,
+   "aim": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "low",
+    "file": "C12-overhead-low.jpg",
+    "frame": 16
+   },
+   {
+    "k": "blocked",
+    "file": "C12-overhead-blocked.jpg",
+    "frame": 257
+   },
+   {
+    "k": "aim",
+    "file": "C12-overhead-aim.jpg",
+    "frame": 457
+   },
+   {
+    "k": "hold",
+    "file": "C12-overhead-hold.jpg",
+    "frame": 553
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": -363.1024533675742,
+  "cumulative": -363.1024533675735,
+  "stats": {
+   "body": {
+    "n": 553,
+    "p95": 3.1024533675736694,
+    "p99": 3.102453367573675,
+    "max": 3.102453367573676
+   },
+   "model": {
+    "n": 553,
+    "p95": 3.1024533675736694,
+    "p99": 3.102453367573675,
+    "max": 3.102453367573678
+   },
+   "error": {
+    "n": 553,
+    "p95": 1.0177774980683254e-13,
+    "p99": 1.2086107789561363e-13,
+    "max": 1.526666247102488e-13
+   },
+   "roll": {
+    "n": 553,
+    "p95": 7.991309967468329e-16,
+    "p99": 1.1986964951202494e-15,
+    "max": 1.1986964951202494e-15
+   },
+   "residual": {
+    "n": 553,
+    "p95": 0.1920499999999997,
+    "p99": 0.1920500000000025,
+    "max": 0.19205000000000366
+   },
+   "rawDelta": {
+    "n": 553,
+    "p95": 0.2859038265786872,
+    "p99": 0.3343498474203371,
+    "max": 0.3658934489435899
+   },
+   "zoom": {
+    "n": 553,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 553,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C13-front",
+  "opt": {},
+  "length": 444,
+  "scene": "C13-front",
+  "placement": [
+   -23.35,
+   0,
+   1.5707963267948966,
+   0,
+   "land",
+   1.5707963267948966
+  ],
+  "actions": {
+   "two": true,
+   "landing": true,
+   "noShot": true,
+   "aim": true,
+   "visible": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "start",
+    "file": "C13-front-start.jpg",
+    "frame": 16
+   },
+   {
+    "k": "in-start",
+    "file": "C13-front-in-start.jpg",
+    "frame": 33
+   },
+   {
+    "k": "in-mid",
+    "file": "C13-front-in-mid.jpg",
+    "frame": 50
+   },
+   {
+    "k": "in-end",
+    "file": "C13-front-in-end.jpg",
+    "frame": 81
+   },
+   {
+    "k": "out-start",
+    "file": "C13-front-out-start.jpg",
+    "frame": 198
+   },
+   {
+    "k": "out-mid",
+    "file": "C13-front-out-mid.jpg",
+    "frame": 215
+   },
+   {
+    "k": "out-pause",
+    "file": "C13-front-out-pause.jpg",
+    "frame": 215
+   },
+   {
+    "k": "out-end",
+    "file": "C13-front-out-end.jpg",
+    "frame": 248
+   },
+   {
+    "k": "hold",
+    "file": "C13-front-hold.jpg",
+    "frame": 444
+   }
+  ],
+  "fail": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 51,
+    "tick": 23,
+    "input": 19,
+    "t": 928,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "counts": {
+   "G5-cycle": 19
+  },
+  "warn": [
+   {
+    "key": "G5-cycle",
+    "i": 51,
+    "tick": 23,
+    "input": 19,
+    "t": 928,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 52,
+    "tick": 24,
+    "input": 20,
+    "t": 944,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 53,
+    "tick": 24,
+    "input": 21,
+    "t": 960,
+    "value": [
+     0,
+     3
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 54,
+    "tick": 24,
+    "input": 22,
+    "t": 976,
+    "value": [
+     0,
+     3
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 55,
+    "tick": 25,
+    "input": 23,
+    "t": 992,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 56,
+    "tick": 25,
+    "input": 24,
+    "t": 1008,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 57,
+    "tick": 26,
+    "input": 25,
+    "t": 1024,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 58,
+    "tick": 26,
+    "input": 26,
+    "t": 1040,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 59,
+    "tick": 27,
+    "input": 27,
+    "t": 1056,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 60,
+    "tick": 27,
+    "input": 28,
+    "t": 1072,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 61,
+    "tick": 28,
+    "input": 28,
+    "t": 1088,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 62,
+    "tick": 28,
+    "input": 28,
+    "t": 1104,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 63,
+    "tick": 29,
+    "input": 28,
+    "t": 1120,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 64,
+    "tick": 29,
+    "input": 28,
+    "t": 1136,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 65,
+    "tick": 30,
+    "input": 28,
+    "t": 1152,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 66,
+    "tick": 30,
+    "input": 28,
+    "t": 1168,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 67,
+    "tick": 31,
+    "input": 28,
+    "t": 1184,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 68,
+    "tick": 31,
+    "input": 28,
+    "t": 1200,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 69,
+    "tick": 32,
+    "input": 28,
+    "t": 1216,
+    "value": [
+     0,
+     2
+    ]
+   }
+  ],
+  "travel": 7.21926821864837,
+  "cumulative": 7.219268218648329,
+  "stats": {
+   "body": {
+    "n": 444,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "model": {
+    "n": 444,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "error": {
+    "n": 444,
+    "p95": 2.5444437451708134e-14,
+    "p99": 2.5444437451708134e-14,
+    "max": 2.5444437451708134e-14
+   },
+   "roll": {
+    "n": 444,
+    "p95": 7.991309967468329e-16,
+    "p99": 1.2017133411472642e-15,
+    "max": 1.2017133411472642e-15
+   },
+   "residual": {
+    "n": 444,
+    "p95": 0.05564250162332936,
+    "p99": 0.11472204642237083,
+    "max": 0.19205000000000028
+   },
+   "rawDelta": {
+    "n": 444,
+    "p95": 0.1467857064820834,
+    "p99": 0.24450057369924072,
+    "max": 0.2893444071478314
+   },
+   "zoom": {
+    "n": 444,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 444,
+    "p95": 16,
+    "p99": 16,
+    "max": 240
+   },
+   "response": {
+    "n": 64,
+    "p95": 14,
+    "p99": 14,
+    "max": 14
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C13-side",
+  "opt": {},
+  "length": 446,
+  "scene": "C13-side",
+  "placement": [
+   -23.35,
+   0,
+   3.141592653589793,
+   0,
+   "land",
+   1.5707963267948966
+  ],
+  "actions": {
+   "two": true,
+   "landing": true,
+   "noShot": true,
+   "aim": true,
+   "visible": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "start",
+    "file": "C13-side-start.jpg",
+    "frame": 16
+   },
+   {
+    "k": "in-start",
+    "file": "C13-side-in-start.jpg",
+    "frame": 33
+   },
+   {
+    "k": "in-mid",
+    "file": "C13-side-in-mid.jpg",
+    "frame": 50
+   },
+   {
+    "k": "in-pause",
+    "file": "C13-side-in-pause.jpg",
+    "frame": 50
+   },
+   {
+    "k": "in-end",
+    "file": "C13-side-in-end.jpg",
+    "frame": 83
+   },
+   {
+    "k": "out-start",
+    "file": "C13-side-out-start.jpg",
+    "frame": 200
+   },
+   {
+    "k": "out-mid",
+    "file": "C13-side-out-mid.jpg",
+    "frame": 217
+   },
+   {
+    "k": "out-pause",
+    "file": "C13-side-out-pause.jpg",
+    "frame": 217
+   },
+   {
+    "k": "out-end",
+    "file": "C13-side-out-end.jpg",
+    "frame": 250
+   },
+   {
+    "k": "hold",
+    "file": "C13-side-hold.jpg",
+    "frame": 446
+   }
+  ],
+  "fail": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 36,
+    "tick": 16,
+    "input": 13,
+    "t": 688,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "counts": {
+   "G5-cycle": 31
+  },
+  "warn": [
+   {
+    "key": "G5-cycle",
+    "i": 36,
+    "tick": 16,
+    "input": 13,
+    "t": 688,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 37,
+    "tick": 16,
+    "input": 14,
+    "t": 704,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 38,
+    "tick": 17,
+    "input": 15,
+    "t": 720,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 39,
+    "tick": 17,
+    "input": 16,
+    "t": 736,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 40,
+    "tick": 18,
+    "input": 17,
+    "t": 752,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 41,
+    "tick": 18,
+    "input": 18,
+    "t": 768,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 42,
+    "tick": 19,
+    "input": 18,
+    "t": 784,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 43,
+    "tick": 19,
+    "input": 18,
+    "t": 800,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 44,
+    "tick": 20,
+    "input": 18,
+    "t": 816,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 45,
+    "tick": 20,
+    "input": 18,
+    "t": 832,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 46,
+    "tick": 21,
+    "input": 18,
+    "t": 848,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 47,
+    "tick": 21,
+    "input": 18,
+    "t": 864,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 48,
+    "tick": 22,
+    "input": 18,
+    "t": 880,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 49,
+    "tick": 22,
+    "input": 18,
+    "t": 896,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 94,
+    "tick": 44,
+    "input": 39,
+    "t": 1840,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 95,
+    "tick": 44,
+    "input": 39,
+    "t": 1856,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 96,
+    "tick": 45,
+    "input": 39,
+    "t": 1872,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 97,
+    "tick": 45,
+    "input": 39,
+    "t": 1888,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 98,
+    "tick": 46,
+    "input": 39,
+    "t": 1904,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 99,
+    "tick": 46,
+    "input": 39,
+    "t": 1920,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 100,
+    "tick": 47,
+    "input": 39,
+    "t": 1936,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 101,
+    "tick": 47,
+    "input": 39,
+    "t": 1952,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 102,
+    "tick": 48,
+    "input": 39,
+    "t": 1968,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 103,
+    "tick": 48,
+    "input": 39,
+    "t": 1984,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 104,
+    "tick": 48,
+    "input": 39,
+    "t": 2000,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 105,
+    "tick": 49,
+    "input": 39,
+    "t": 2016,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 106,
+    "tick": 49,
+    "input": 39,
+    "t": 2032,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 107,
+    "tick": 50,
+    "input": 39,
+    "t": 2048,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 108,
+    "tick": 50,
+    "input": 39,
+    "t": 2064,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 109,
+    "tick": 51,
+    "input": 39,
+    "t": 2080,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 110,
+    "tick": 51,
+    "input": 39,
+    "t": 2096,
+    "value": [
+     0,
+     2
+    ]
+   }
+  ],
+  "travel": 7.21926821864837,
+  "cumulative": 7.219268218648063,
+  "stats": {
+   "body": {
+    "n": 446,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "model": {
+    "n": 446,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "error": {
+    "n": 446,
+    "p95": 8.774433120976278e-14,
+    "p99": 1.158111684039023e-13,
+    "max": 1.158111684039023e-13
+   },
+   "roll": {
+    "n": 446,
+    "p95": 4.994568729667706e-17,
+    "p99": 7.510708382170401e-17,
+    "max": 9.993750869387148e-17
+   },
+   "residual": {
+    "n": 446,
+    "p95": 0.1138860227767077,
+    "p99": 0.19205000000139505,
+    "max": 0.20708000000000046
+   },
+   "rawDelta": {
+    "n": 446,
+    "p95": 0.15075151301429235,
+    "p99": 0.20412155516067157,
+    "max": 0.26370310980295053
+   },
+   "zoom": {
+    "n": 446,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 446,
+    "p95": 16,
+    "p99": 16,
+    "max": 240
+   },
+   "response": {
+    "n": 64,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C13-back",
+  "opt": {},
+  "length": 444,
+  "scene": "C13-back",
+  "placement": [
+   -23.35,
+   0,
+   4.71238898038469,
+   0,
+   "land",
+   1.5707963267948966
+  ],
+  "actions": {
+   "two": true,
+   "landing": true,
+   "noShot": true,
+   "aim": true,
+   "visible": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "start",
+    "file": "C13-back-start.jpg",
+    "frame": 16
+   },
+   {
+    "k": "in-start",
+    "file": "C13-back-in-start.jpg",
+    "frame": 33
+   },
+   {
+    "k": "in-mid",
+    "file": "C13-back-in-mid.jpg",
+    "frame": 50
+   },
+   {
+    "k": "in-end",
+    "file": "C13-back-in-end.jpg",
+    "frame": 81
+   },
+   {
+    "k": "out-start",
+    "file": "C13-back-out-start.jpg",
+    "frame": 198
+   },
+   {
+    "k": "out-mid",
+    "file": "C13-back-out-mid.jpg",
+    "frame": 215
+   },
+   {
+    "k": "out-pause",
+    "file": "C13-back-out-pause.jpg",
+    "frame": 215
+   },
+   {
+    "k": "out-end",
+    "file": "C13-back-out-end.jpg",
+    "frame": 248
+   },
+   {
+    "k": "hold",
+    "file": "C13-back-hold.jpg",
+    "frame": 444
+   }
+  ],
+  "fail": {
+   "G5-cycle": {
+    "key": "G5-cycle",
+    "i": 257,
+    "tick": 122,
+    "input": 75,
+    "t": 4448,
+    "value": [
+     0,
+     2
+    ]
+   }
+  },
+  "counts": {
+   "G5-cycle": 16
+  },
+  "warn": [
+   {
+    "key": "G5-cycle",
+    "i": 257,
+    "tick": 122,
+    "input": 75,
+    "t": 4448,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 258,
+    "tick": 122,
+    "input": 75,
+    "t": 4464,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 259,
+    "tick": 123,
+    "input": 75,
+    "t": 4480,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 260,
+    "tick": 123,
+    "input": 75,
+    "t": 4496,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 261,
+    "tick": 124,
+    "input": 75,
+    "t": 4512,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 262,
+    "tick": 124,
+    "input": 75,
+    "t": 4528,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 263,
+    "tick": 125,
+    "input": 75,
+    "t": 4544,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 264,
+    "tick": 125,
+    "input": 75,
+    "t": 4560,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 265,
+    "tick": 126,
+    "input": 75,
+    "t": 4576,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 266,
+    "tick": 126,
+    "input": 75,
+    "t": 4592,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 267,
+    "tick": 127,
+    "input": 75,
+    "t": 4608,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 268,
+    "tick": 127,
+    "input": 75,
+    "t": 4624,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 269,
+    "tick": 128,
+    "input": 75,
+    "t": 4640,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 270,
+    "tick": 128,
+    "input": 75,
+    "t": 4656,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 271,
+    "tick": 129,
+    "input": 75,
+    "t": 4672,
+    "value": [
+     0,
+     2
+    ]
+   },
+   {
+    "key": "G5-cycle",
+    "i": 272,
+    "tick": 129,
+    "input": 75,
+    "t": 4688,
+    "value": [
+     0,
+     2
+    ]
+   }
+  ],
+  "travel": 7.21926821864837,
+  "cumulative": 7.2192682186484545,
+  "stats": {
+   "body": {
+    "n": 444,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "model": {
+    "n": 444,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "error": {
+    "n": 444,
+    "p95": 1.4033418597069752e-14,
+    "p99": 3.685545630634652e-14,
+    "max": 3.685545630634652e-14
+   },
+   "roll": {
+    "n": 444,
+    "p95": 7.991309967468329e-16,
+    "p99": 1.2010600879306585e-15,
+    "max": 1.5997713771237275e-15
+   },
+   "residual": {
+    "n": 444,
+    "p95": 0.060120000000003386,
+    "p99": 0.09434869283553536,
+    "max": 0.1230722830406748
+   },
+   "rawDelta": {
+    "n": 444,
+    "p95": 0.15043596628390032,
+    "p99": 0.23251465833493196,
+    "max": 0.28891435311433045
+   },
+   "zoom": {
+    "n": 444,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 444,
+    "p95": 16,
+    "p99": 16,
+    "max": 240
+   },
+   "response": {
+    "n": 64,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C14-pick",
+  "opt": {},
+  "length": 159,
+  "scene": "C14-pick",
+  "placement": [
+   14,
+   18.75,
+   3.141592653589793
+  ],
+  "actions": {
+   "take": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "prompt",
+    "file": "C14-pick-prompt.jpg",
+    "frame": 16
+   },
+   {
+    "k": "take",
+    "file": "C14-pick-take.jpg",
+    "frame": 33
+   },
+   {
+    "k": "hold",
+    "file": "C14-pick-hold.jpg",
+    "frame": 159
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 159,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "model": {
+    "n": 159,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "error": {
+    "n": 159,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 1.4033418597069752e-14
+   },
+   "roll": {
+    "n": 159,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "residual": {
+    "n": 159,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "rawDelta": {
+    "n": 159,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "zoom": {
+    "n": 159,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 159,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C14-chest",
+  "opt": {},
+  "length": 333,
+  "scene": "C14-chest",
+  "placement": [
+   18,
+   -0.24,
+   3.141592653589793,
+   1
+  ],
+  "actions": {
+   "lid": true,
+   "search": true,
+   "cancel": true,
+   "take": false
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": false,
+   "locked": true,
+   "valid": false
+  },
+  "screens": [
+   {
+    "k": "open",
+    "file": "C14-chest-open.jpg",
+    "frame": 39
+   },
+   {
+    "k": "search",
+    "file": "C14-chest-search.jpg",
+    "frame": 114
+   },
+   {
+    "k": "cancel",
+    "file": "C14-chest-cancel.jpg",
+    "frame": 124
+   },
+   {
+    "k": "take",
+    "file": "C14-chest-take.jpg",
+    "frame": 261
+   },
+   {
+    "k": "hold",
+    "file": "C14-chest-hold.jpg",
+    "frame": 333
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 333,
+    "p95": 82.50592249883853,
+    "p99": 82.50592249883853,
+    "max": 82.50592249883853
+   },
+   "model": {
+    "n": 333,
+    "p95": 128.7092390981882,
+    "p99": 148.51066049790944,
+    "max": 148.51066049790944
+   },
+   "error": {
+    "n": 333,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 1.4033418597069752e-14
+   },
+   "roll": {
+    "n": 333,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "residual": {
+    "n": 333,
+    "p95": 0.005969454397415863,
+    "p99": 0.03215493791059216,
+    "max": 0.1214333986460853
+   },
+   "rawDelta": {
+    "n": 333,
+    "p95": 0.0283199999999999,
+    "p99": 0.0350509827004899,
+    "max": 0.22038774544165735
+   },
+   "zoom": {
+    "n": 333,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 333,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C14-cancel",
+  "opt": {},
+  "length": 197,
+  "scene": "C14-cancel",
+  "placement": [
+   18,
+   -0.24,
+   3.141592653589793,
+   1
+  ],
+  "actions": {
+   "lid": true,
+   "interrupted": true,
+   "noReward": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "cancel",
+    "file": "C14-cancel-cancel.jpg",
+    "frame": 101
+   },
+   {
+    "k": "hold",
+    "file": "C14-cancel-hold.jpg",
+    "frame": 197
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 197,
+    "p95": 82.50592249883853,
+    "p99": 82.50592249883853,
+    "max": 82.50592249883853
+   },
+   "model": {
+    "n": 197,
+    "p95": 148.51066049790944,
+    "p99": 148.51066049790944,
+    "max": 148.51066049790944
+   },
+   "error": {
+    "n": 197,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 1.4033418597069752e-14
+   },
+   "roll": {
+    "n": 197,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "residual": {
+    "n": 197,
+    "p95": 0.0065117155616658505,
+    "p99": 0.032154937910593116,
+    "max": 0.08027293855320877
+   },
+   "rawDelta": {
+    "n": 197,
+    "p95": 0.02832000000000079,
+    "p99": 0.03898745435314854,
+    "max": 0.22844755978258546
+   },
+   "zoom": {
+    "n": 197,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 197,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C14-parts",
+  "opt": {},
+  "length": 274,
+  "scene": "C14-parts",
+  "placement": [
+   2.62,
+   13.18,
+   0,
+   1
+  ],
+  "actions": {
+   "lid": true,
+   "search": true,
+   "take": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "open",
+    "file": "C14-parts-open.jpg",
+    "frame": 62
+   },
+   {
+    "k": "search",
+    "file": "C14-parts-search.jpg",
+    "frame": 113
+   },
+   {
+    "k": "take",
+    "file": "C14-parts-take.jpg",
+    "frame": 178
+   },
+   {
+    "k": "hold",
+    "file": "C14-parts-hold.jpg",
+    "frame": 274
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 274,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "model": {
+    "n": 274,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "error": {
+    "n": 274,
+    "p95": 3.1805546814635168e-15,
+    "p99": 3.1805546814635168e-15,
+    "max": 3.1805546814635168e-15
+   },
+   "roll": {
+    "n": 274,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "residual": {
+    "n": 274,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "rawDelta": {
+    "n": 274,
+    "p95": 0.028398766547891086,
+    "p99": 0.04788871568361941,
+    "max": 0.052481631050028454
+   },
+   "zoom": {
+    "n": 274,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 274,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C14-aid",
+  "opt": {},
+  "length": 734,
+  "scene": "C14-aid",
+  "placement": null,
+  "actions": {
+   "wrap": true,
+   "press": true,
+   "cancel": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "cancel",
+    "file": "C14-aid-cancel.jpg",
+    "frame": 80
+   },
+   {
+    "k": "wrap",
+    "file": "C14-aid-wrap.jpg",
+    "frame": 309
+   },
+   {
+    "k": "press",
+    "file": "C14-aid-press.jpg",
+    "frame": 638
+   },
+   {
+    "k": "hold",
+    "file": "C14-aid-hold.jpg",
+    "frame": 734
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 734,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "model": {
+    "n": 734,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "error": {
+    "n": 734,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 1.4033418597069752e-14
+   },
+   "roll": {
+    "n": 734,
+    "p95": 4.9945687296677046e-17,
+    "p99": 4.9945687296677046e-17,
+    "max": 4.9945687296677046e-17
+   },
+   "residual": {
+    "n": 734,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "rawDelta": {
+    "n": 734,
+    "p95": 0,
+    "p99": 0.01792000000000034,
+    "max": 0.01792000000000034
+   },
+   "zoom": {
+    "n": 734,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 734,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C14-focus",
+  "opt": {},
+  "length": 262,
+  "scene": "C14-focus",
+  "placement": null,
+  "actions": {
+   "read": true,
+   "aim": true,
+   "released": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "inspect",
+    "file": "C14-focus-inspect.jpg",
+    "frame": 65
+   },
+   {
+    "k": "released",
+    "file": "C14-focus-released.jpg",
+    "frame": 93
+   },
+   {
+    "k": "hold",
+    "file": "C14-focus-hold.jpg",
+    "frame": 262
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": -9.124352887458361,
+  "cumulative": -9.124352887458251,
+  "stats": {
+   "body": {
+    "n": 262,
+    "p95": 9.12435288745824,
+    "p99": 9.12435288745824,
+    "max": 9.12435288745824
+   },
+   "model": {
+    "n": 262,
+    "p95": 9.12435288745824,
+    "p99": 9.12435288745824,
+    "max": 9.12435288745824
+   },
+   "error": {
+    "n": 262,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.5902773407317584e-14,
+    "max": 1.987846675914698e-14
+   },
+   "roll": {
+    "n": 262,
+    "p95": 4.9945687296677046e-17,
+    "p99": 4.9945687296677046e-17,
+    "max": 9.984348636746316e-17
+   },
+   "residual": {
+    "n": 262,
+    "p95": 0.0691777050253789,
+    "p99": 0.1366725969222103,
+    "max": 0.1618750624046144
+   },
+   "rawDelta": {
+    "n": 262,
+    "p95": 0.1927907576225608,
+    "p99": 0.3265833861234781,
+    "max": 0.40272187555432876
+   },
+   "zoom": {
+    "n": 262,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 262,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   },
+   "response": {
+    "n": 14,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C15-retreat",
+  "opt": {},
+  "length": 295,
+  "scene": "C15-retreat",
+  "placement": [
+   18,
+   2,
+   3.141592653589793
+  ],
+  "actions": {
+   "shot": true,
+   "retreat": true,
+   "alarm": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "inside",
+    "file": "C15-retreat-inside.jpg",
+    "frame": 16
+   },
+   {
+    "k": "alarm",
+    "file": "C15-retreat-alarm.jpg",
+    "frame": 80
+   },
+   {
+    "k": "hold",
+    "file": "C15-retreat-hold.jpg",
+    "frame": 295
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 295,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "model": {
+    "n": 295,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "error": {
+    "n": 295,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 1.4033418597069752e-14
+   },
+   "roll": {
+    "n": 295,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "residual": {
+    "n": 295,
+    "p95": 0.03226909985546343,
+    "p99": 0.04500712264169103,
+    "max": 0.049398767565313584
+   },
+   "rawDelta": {
+    "n": 295,
+    "p95": 0.09112122698972511,
+    "p99": 0.24919456206241727,
+    "max": 0.28245887451791896
+   },
+   "zoom": {
+    "n": 295,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 295,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": [
+   0
+  ]
+ },
+ {
+  "id": "C15-ford",
+  "opt": {},
+  "length": 649,
+  "scene": "C15-ford",
+  "placement": [
+   -49,
+   -31.4,
+   3.141592653589793
+  ],
+  "actions": {
+   "wet": true,
+   "shore": true,
+   "event": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "wet",
+    "file": "C15-ford-wet.jpg",
+    "frame": 262
+   },
+   {
+    "k": "shore",
+    "file": "C15-ford-shore.jpg",
+    "frame": 553
+   },
+   {
+    "k": "hold",
+    "file": "C15-ford-hold.jpg",
+    "frame": 649
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 649,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "model": {
+    "n": 649,
+    "p95": 180,
+    "p99": 180,
+    "max": 180
+   },
+   "error": {
+    "n": 649,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.828818941841522e-14,
+    "max": 2.3059021440610497e-14
+   },
+   "roll": {
+    "n": 649,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "residual": {
+    "n": 649,
+    "p95": 0.05231989897316896,
+    "p99": 0.10278196587194294,
+    "max": 0.11730223918733923
+   },
+   "rawDelta": {
+    "n": 649,
+    "p95": 0.07544237773905402,
+    "p99": 0.10674960621220565,
+    "max": 0.1267232248344964
+   },
+   "zoom": {
+    "n": 649,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 649,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C15-under",
+  "opt": {},
+  "length": 386,
+  "scene": "C15-under",
+  "placement": [
+   -44,
+   -46,
+   3.141592653589793,
+   1,
+   "ford"
+  ],
+  "actions": {
+   "under": true,
+   "outBack": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "under",
+    "file": "C15-under-under.jpg",
+    "frame": 16
+   },
+   {
+    "k": "back",
+    "file": "C15-under-back.jpg",
+    "frame": 290
+   },
+   {
+    "k": "hold",
+    "file": "C15-under-hold.jpg",
+    "frame": 386
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": -19.079494577856416,
+  "cumulative": -19.079494577856387,
+  "stats": {
+   "body": {
+    "n": 386,
+    "p95": 160.9205054221432,
+    "p99": 160.9205054221432,
+    "max": 160.9205054221432
+   },
+   "model": {
+    "n": 386,
+    "p95": 160.92050542216006,
+    "p99": 160.92050542216006,
+    "max": 160.92050542216006
+   },
+   "error": {
+    "n": 386,
+    "p95": 5.088887490341627e-14,
+    "p99": 1.0177774980683254e-13,
+    "max": 2.2899993706537323e-13
+   },
+   "roll": {
+    "n": 386,
+    "p95": 0,
+    "p99": 3.7291818181391115e-17,
+    "max": 1.9957456103839933e-16
+   },
+   "residual": {
+    "n": 386,
+    "p95": 0.019930033935878725,
+    "p99": 0.06183505637188974,
+    "max": 0.06210428373847725
+   },
+   "rawDelta": {
+    "n": 386,
+    "p95": 0.018124800000002494,
+    "p99": 0.1673408353559357,
+    "max": 0.1749142727815189
+   },
+   "zoom": {
+    "n": 386,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 386,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   },
+   "response": {
+    "n": 14,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C15-load-before",
+  "opt": {},
+  "length": 166,
+  "scene": "C15-load",
+  "placement": null,
+  "actions": {
+   "saved": true,
+   "load": true,
+   "recovered": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "saved",
+    "file": "C15-load-saved.jpg",
+    "frame": 166
+   },
+   {
+    "k": "hold",
+    "file": "C15-load-hold.jpg",
+    "frame": 112
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": -13.40721240606126,
+  "cumulative": -13.40721240606115,
+  "stats": {
+   "body": {
+    "n": 166,
+    "p95": 13.407212406061161,
+    "p99": 13.407212406061161,
+    "max": 13.407212406061161
+   },
+   "model": {
+    "n": 166,
+    "p95": 13.407212406061161,
+    "p99": 13.407212406061161,
+    "max": 13.407212406061161
+   },
+   "error": {
+    "n": 166,
+    "p95": 3.975693351829396e-14,
+    "p99": 3.975693351829396e-14,
+    "max": 3.975693351829396e-14
+   },
+   "roll": {
+    "n": 166,
+    "p95": 1.0242626150776212e-16,
+    "p99": 1.0242626150776212e-16,
+    "max": 1.0242626150776212e-16
+   },
+   "residual": {
+    "n": 166,
+    "p95": 0.0007844681254126748,
+    "p99": 0.0015260336065395352,
+    "max": 0.0017050177208443019
+   },
+   "rawDelta": {
+    "n": 166,
+    "p95": 0.10231173890130889,
+    "p99": 0.10354265163991637,
+    "max": 0.10378654362653351
+   },
+   "zoom": {
+    "n": 166,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 166,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   },
+   "response": {
+    "n": 14,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C15-load",
+  "opt": {},
+  "length": 112,
+  "scene": "C15-load",
+  "placement": null,
+  "actions": {
+   "saved": true,
+   "load": true,
+   "recovered": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "saved",
+    "file": "C15-load-saved.jpg",
+    "frame": 166
+   },
+   {
+    "k": "hold",
+    "file": "C15-load-hold.jpg",
+    "frame": 112
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "model": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "error": {
+    "n": 112,
+    "p95": 3.975693351829396e-14,
+    "p99": 3.975693351829396e-14,
+    "max": 3.975693351829396e-14
+   },
+   "roll": {
+    "n": 112,
+    "p95": 1.0242626150776212e-16,
+    "p99": 1.0242626150776212e-16,
+    "max": 1.0242626150776212e-16
+   },
+   "residual": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "rawDelta": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "zoom": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 112,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C15-restart-before",
+  "opt": {},
+  "length": 193,
+  "scene": "C15-restart",
+  "placement": null,
+  "actions": {
+   "newRun": true,
+   "newPose": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "paused",
+    "file": "C15-restart-paused.jpg",
+    "frame": 193
+   },
+   {
+    "k": "hold",
+    "file": "C15-restart-hold.jpg",
+    "frame": 305
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 32.74453799172655,
+  "cumulative": 32.74453799172649,
+  "stats": {
+   "body": {
+    "n": 193,
+    "p95": 32.74453799172654,
+    "p99": 32.74453799172654,
+    "max": 32.74453799172654
+   },
+   "model": {
+    "n": 193,
+    "p95": 32.74453799172654,
+    "p99": 32.74453799172654,
+    "max": 32.74453799172654
+   },
+   "error": {
+    "n": 193,
+    "p95": 3.685545630634652e-14,
+    "p99": 8.774433120976278e-14,
+    "max": 1.158111684039023e-13
+   },
+   "roll": {
+    "n": 193,
+    "p95": 8.070471094593668e-16,
+    "p99": 8.070471094593668e-16,
+    "max": 8.070471094593668e-16
+   },
+   "residual": {
+    "n": 193,
+    "p95": 0.0007021186395831669,
+    "p99": 0.0015260336065396687,
+    "max": 0.0017050177208484364
+   },
+   "rawDelta": {
+    "n": 193,
+    "p95": 0.23171268780089976,
+    "p99": 0.23329095618904264,
+    "max": 0.23339681905142698
+   },
+   "zoom": {
+    "n": 193,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 193,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   },
+   "response": {
+    "n": 13,
+    "p95": 15,
+    "p99": 15,
+    "max": 15
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C15-restart",
+  "opt": {},
+  "length": 112,
+  "scene": "C15-restart",
+  "placement": null,
+  "actions": {
+   "newRun": true,
+   "newPose": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "paused",
+    "file": "C15-restart-paused.jpg",
+    "frame": 193
+   },
+   {
+    "k": "hold",
+    "file": "C15-restart-hold.jpg",
+    "frame": 305
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "model": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "error": {
+    "n": 112,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 1.4033418597069752e-14
+   },
+   "roll": {
+    "n": 112,
+    "p95": 4.9945687296677046e-17,
+    "p99": 4.9945687296677046e-17,
+    "max": 4.9945687296677046e-17
+   },
+   "residual": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "rawDelta": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "zoom": {
+    "n": 112,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 112,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ },
+ {
+  "id": "C15-night",
+  "opt": {},
+  "length": 4675,
+  "scene": "C15-night",
+  "placement": null,
+  "actions": {
+   "warning": true,
+   "broken": true,
+   "midnight": true,
+   "story": true
+  },
+  "validity": {
+   "initialFree": true,
+   "continued": true,
+   "locked": true,
+   "valid": true
+  },
+  "screens": [
+   {
+    "k": "T1",
+    "file": "C15-night-T1.jpg",
+    "frame": 499
+   },
+   {
+    "k": "T6",
+    "file": "C15-night-T6.jpg",
+    "frame": 1699
+   },
+   {
+    "k": "T7",
+    "file": "C15-night-T7.jpg",
+    "frame": 1939
+   },
+   {
+    "k": "T8",
+    "file": "C15-night-T8.jpg",
+    "frame": 2179
+   },
+   {
+    "k": "T17",
+    "file": "C15-night-T17.jpg",
+    "frame": 4339
+   },
+   {
+    "k": "T18",
+    "file": "C15-night-T18.jpg",
+    "frame": 4579
+   },
+   {
+    "k": "hold",
+    "file": "C15-night-hold.jpg",
+    "frame": 4675
+   }
+  ],
+  "fail": {},
+  "counts": {},
+  "warn": [],
+  "travel": 0,
+  "cumulative": 0,
+  "stats": {
+   "body": {
+    "n": 4675,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "model": {
+    "n": 4675,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "error": {
+    "n": 4675,
+    "p95": 1.4033418597069752e-14,
+    "p99": 1.4033418597069752e-14,
+    "max": 1.4033418597069752e-14
+   },
+   "roll": {
+    "n": 4675,
+    "p95": 4.9945687296677046e-17,
+    "p99": 4.9945687296677046e-17,
+    "max": 4.9945687296677046e-17
+   },
+   "residual": {
+    "n": 4675,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "rawDelta": {
+    "n": 4675,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "zoom": {
+    "n": 4675,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+   },
+   "dt": {
+    "n": 4675,
+    "p95": 16,
+    "p99": 16,
+    "max": 16
+   }
+  },
+  "shotsPx": []
+ }
+]
