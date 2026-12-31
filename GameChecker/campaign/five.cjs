@@ -65,7 +65,7 @@ exports.walk=async function({p,go,active,history,shot,phase,checkpoint,load,row,
     else await settle();
     await during(id,final);
     if(!final)await settle();
-    if(commit)history.push(id);
+    if(commit)history.push(id==='return'&&plan.depth?'manifest':id);
     const {s,local}=await load();
     checks.checkField(s,origin,history);
     row.inputs.push({id,chapter:s.chapter,entry:s.entry,tick:s.world.tick});
@@ -88,7 +88,15 @@ exports.walk=async function({p,go,active,history,shot,phase,checkpoint,load,row,
   await enter('c3');await go(0,12);await use('handover');
   const side=signal?-6:6;
   await go(0,9.1);
-  if(plan.by==='stone'){
+  if(plan.depth&&(secret||exit==='post'&&action==='trace')){
+    await crouch(true);await go(0,2.35);await use('blackout');
+    const f=await active();assert(f.area.off>0);
+    row.blackout=f.area.off;
+    await checkpoint('breaker');
+    await crouch(false);
+    await go(-2.66,2.35);await go(-2.66,-2.64);
+    await go(-1.8,-2.64);await go(-1.8,-8.5);await go(side,-8.5);
+  }else if(plan.by==='stone'){
     // Check the narrow inside aisle as well as both signed routes.
     await go(-2.68,9.1);await crouch(true);
     await go(-2.68,-2.64);await photo('aisle');
@@ -110,12 +118,23 @@ exports.walk=async function({p,go,active,history,shot,phase,checkpoint,load,row,
   if(mountain){
     await go(9,10);await go(9,-2);await use('wire');
     await go(9,-5);await use('lookout');await go(9,-13);await photo('summit');
-    await use('splice');await checkpoint('cable');await go(9,-18);await use('ridge',leave);
+    await use('splice');await checkpoint('cable');
+    if(plan.depth&&secret){
+      await go(9,-14.4);await go(5,-14.4);await go(5,-13.8);await go(3.55,-13.8);
+      await use('passEast');await crouch(true);await go(0,-13.8);await checkpoint('catwalk');
+      await go(-3.55,-13.8);await use('relayGrate');await crouch(false);
+      await go(-5,-13.8);await go(-5,-12);await use('gate');await go(-5,-18);await use('culvert',leave);
+    }else{await go(9,-18);await use('ridge',leave)}
   }else{
     await go(-9,10);await go(-9,-3);await use('grate');
     await crouch(true);await go(-9,-8);await photo('tunnel');await checkpoint('inside');
-    await go(-9,-12);await crouch(false);await go(-5,-12);await use('gate');await go(-5,-18);
-    await use('culvert',leave);
+    await go(-9,-12);await crouch(false);await go(-5,-12);await use('gate');
+    if(plan.depth&&signal){
+      await go(-5,-13.8);await go(-3.55,-13.8);await use('passWest');
+      await crouch(true);await go(0,-13.8);await checkpoint('catwalk');await go(3.55,-13.8);
+      await use('relayWire');await crouch(false);await go(5,-13.8);await go(5,-14.4);
+      await go(9,-14.4);await go(9,-13);await use('splice');await go(9,-18);await use('ridge',leave);
+    }else{await go(-5,-18);await use('culvert',leave)}
   }
   await enter('c5');await go(0,4);await use('register');await use('verify');await checkpoint('station');
   await go(3,4);await go(3,0);await go(5,0);await use('letter');
@@ -127,13 +146,20 @@ exports.walk=async function({p,go,active,history,shot,phase,checkpoint,load,row,
   }else{
     assert(!(await active()).points.some(pt=>pt.id==='turn'));
     await go(3,0);await go(3,-3);const x=ending==='home'?-4:4;
-    await go(x,-3);await go(x,-6);await use(ending==='home'?'home':'stay',{...leave,final:true});
+    await go(x,-3);await go(x,-6);
+    if(plan.depth&&ending==='home'){
+      await advance(p,41000);await checkpoint('missed departure');
+      await use('coolant',{confirm:true,commit:true});await checkpoint('reservation');
+    }
+    await use(ending==='home'?'home':'stay',{...leave,final:true});
   }
   row.playSeconds=times.slice(1).map((t,i)=>(t-times[i])/30);
   row.prologueSeconds=row.riverTicks/30;
   row.seconds=row.playSeconds.reduce((a,b)=>a+b,0);
   row.sampledFilmSeconds=row.films.reduce((acc,f)=>acc+f.ms,0)/1000;
-  row.outcome=(await load()).s.people;
+  const completed=(await load()).s;
+  row.outcome=completed.people;
+  if(Object.hasOwn(completed.hero,'hits'))row.arrival={hp:completed.hero.hp,hits:completed.hero.hits,energy:completed.hero.energy,water:completed.bag.water,contact:completed.world.contact,escort:completed.world.escort};
   row.worldTick=times.at(-1);
   assert.equal(times.length,6);
 };

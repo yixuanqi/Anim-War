@@ -13,6 +13,7 @@ const usage = `node tools/qa-run.cjs [--keep-work] [--label ID] <仓内脚本> [
   GameChecker/v2/cli.cjs scan fresh D24R69 spatial
   GameChecker/v21/scan.cjs fresh D24R71 route support tempo
   --keep-work tools/clean-check.cjs
+  tools/clean-check.cjs --p55
 根目录依次取 ANIMWAR_WORK_ROOT、.m9-work/storage.json 中的 root、.m9-work。
 每次新建 runs/<ID>/work。脚本参数如需文件路径，使用副本内相对路径。
 成功时只回收未变的副本输入，新增及修改文件保留。失败或 --keep-work 保留完整副本。`;
@@ -45,7 +46,8 @@ function parse(argv) {
   };
   const quality = /^Quality\/(?:qa|r68qa)\/[A-Za-z0-9][A-Za-z0-9_-]*\.cjs$/.test(script);
   if (unsafeName(path.basename(script)) || !(quality || script === 'GameChecker/v21/scan.cjs' ||
-        (script === 'tools/clean-check.cjs' && tokens.length === 0) ||
+        (script === 'tools/clean-check.cjs' &&
+         (tokens.length === 0 || (tokens.length === 1 && tokens[0] === '--p55'))) ||
         (Object.hasOwn(actions,script) && actions[script].includes(tokens[0])))) {
     throw Error('不支持的复测入口或操作\n' + usage);
   }

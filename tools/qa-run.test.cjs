@@ -28,6 +28,8 @@ test('accepts relative QA entries and keeps the inner label separate', () => {
   assert.throws(()=>parse(['--keep-work','--keep-work',...example]));
   assert.throws(()=>parse(['--label','test',...example]));
   assert.equal(parse(['--keep-work','tools/clean-check.cjs']).keepWork,true);
+  assert.deepEqual(parse(['tools/clean-check.cjs','--p55']).args,['--p55']);
+  assert.throws(()=>parse(['tools/clean-check.cjs','--p55','extra']));
   assert.throws(()=>parse(['tools/clean-check.cjs','--unsafe']));
   assert.deepEqual(parse(['.\\Quality\\qa\\paired.cjs','fresh','.\\D24R\\dist\\river.html']).args,
     ['fresh','D24R/dist/river.html']);

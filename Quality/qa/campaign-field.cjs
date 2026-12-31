@@ -31,9 +31,10 @@ async function play(p,plan,row,file,practice) {
   const {exit,action}=plan, mode=practice?'fixture':'play';
   const {openStore,prefix:namespace,checkOther}=await campaignSlot(p);
   row.namespace=namespace;
-  if(namespace==='animwar.p5.')row.startInputMs=await p.evaluate(()=>Date.now());
+  if(['animwar.p5.','animwar.p55.'].includes(namespace))row.startInputMs=await p.evaluate(()=>Date.now());
   const prefix=namespace+mode+'.field.';
-  const five=namespace==='animwar.p5.';
+  const depth=namespace==='animwar.p55.',five=depth||namespace==='animwar.p5.';
+  if(plan.depth)assert(depth,'--depth requires P5.5');
   if(five && plan.echo)plan={...plan,study:true};
   const resumeId=practice?'#resume-hike':'#resume-play';
   const route=plan.by==='stone'?east(plan.late):routes.find(r=>r.by===plan.by);
@@ -230,6 +231,15 @@ async function play(p,plan,row,file,practice) {
     row.resumed=true;
   }
 
+  if(plan.depth){
+    const wire=action==='carry';
+    await go(0,16);await go(wire?-4.95:4.95,16);
+    await interact(wire?'pickWire':'pickCoat',{confirm:true,commit:true,cancel:true});
+    const equipped=await active();
+    assert(!equipped.points.some(a=>a.id===(wire?'pickCoat':'pickWire')));
+    await checkpoint('tool');
+    await go(0,16);await go(0,22);
+  }
   if(plan.study) {
     await go(-10,22);await go(-10,9);
     await interact('fold',{commit:true});
@@ -272,8 +282,27 @@ async function play(p,plan,row,file,practice) {
   if(out)await shot('arrival');
   await checkpoint('arrival');
 
+  if(plan.depth){
+    await go(0,16);
+    if(action==='trace'){
+      await go(0,10.55);await go(-1,10.55);
+      await interact('catchRain',{commit:true});
+      await go(0,10.55);
+    }
+    if(action==='carry'||exit==='post'){
+      const wire=action==='carry';
+      const water=(await active()).inventory.water;
+      await go(0,wire?6.73:5.22);
+      await interact(wire?'cutHatch':'helpHatch',{confirm:wire,commit:true,cancel:wire});
+      assert.equal((await active()).inventory.water,water,'double refill');
+      await checkpoint('side-door');
+      await go(0,6);await go(-3,6);
+      if(wire){await go(-6,6);await go(-6,6.5)}
+      else{await go(6,6)}
+    }else{await go(.35,10.55);await go(.35,16)}
+  }
   if(action==='carry'){
-    await go(-6,16);await go(-6,10.25);
+    if(!plan.depth){await go(-6,16);await go(-6,10.25)}
     await interact('rack');
     if(plan.late){
       assert.equal((await active()).points.some(a=>a.id==='lift'),false,'late arrival spawned patient');
@@ -308,13 +337,16 @@ async function play(p,plan,row,file,practice) {
     if(out)await shot('rest');
     await checkpoint('rest');
     await go(-2,-10);await go(-2,-18.5);await interact('latch');
-    await go(-2,-10);await go(-6,-10);
+    // Approach the handles from behind the bed, even when wounds shorten the last step.
+    if(depth){await go(-2,-9.45);await go(-6,-9.45);await go(-6,-10)}
+    else{await go(-2,-10);await go(-6,-10)}
     assert.ok((await interact('relay')).carrying,'litter not recovered');
     await go(-6,-23);
     await checkpoint('in transit');
     await go(-6,-36);
   }else{
-    await go(6,16);await go(6,-6);await interact('ruts');
+    if(!plan.depth||exit!=='post')await go(6,16);
+    await go(6,-6);await interact('ruts');
     await go(6,-26);await interact('ticket');
     await go(6,-36);
   }
@@ -359,7 +391,7 @@ async function play(p,plan,row,file,practice) {
 
 async function main(){
   const {values,positionals}=parseArgs({allowPositionals:true,options:{
-    full:{type:'boolean'},skip:{type:'boolean'},route:{type:'string'},report:{type:'boolean'},hike:{type:'boolean'},east:{type:'boolean'},late:{type:'boolean'},state:{type:'boolean'}
+    depth:{type:'boolean'},full:{type:'boolean'},skip:{type:'boolean'},route:{type:'string'},report:{type:'boolean'},hike:{type:'boolean'},east:{type:'boolean'},late:{type:'boolean'},state:{type:'boolean'}
   }});
   const file=candidate(positionals[0]);
   report.candidate=fileSha(file);
@@ -369,6 +401,10 @@ async function main(){
   assert.ok(!values.state||!(values.route||values.east||values.late),'state uses a dedicated route');
   if(values.east||values.late){
     assert.ok(!values.route&&!values.hike&&!(values.east&&values.late),'use one crossing at a time');
+  }
+  if(values.depth){
+    assert(!(values.east||values.late||values.state),'use --depth separately');
+    for(const entry of plans)entry.depth=true;
   }
   if(values.route)assert.ok(plans.some(x=>x.exit+'-'+x.action===values.route),'unknown route');
   if(values.report)out=report.output=batch('field');

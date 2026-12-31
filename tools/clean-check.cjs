@@ -210,7 +210,25 @@ function run(){
   assert(aisle.ok&&!aisle.practice&&aisle.routes[0].ending==='reply');
   proof.p5={sha:hash(p5+'Homeward.html'),control:hash(updated),station:true,aisle:aisle.routes[0].ending,
     fields:five.routes.map(r=>[r.exit,r.action,r.ending,r.worldTick])};
+  depth(hash(p5+'Homeward.html'));
   proof.ok=true;
 }
-try {run();console.log('GIT5 PASS',JSON.stringify(proof.scan));}
+function depth(control){
+  python('Campaign/p55/build.py','--label','clean-depth','--work-root',path.resolve('.m9-work'));
+  const depthPath='.m9-work/runs/campaign-clean-depth/';
+  assert.equal(hash(depthPath+'P5.html'),control);
+  const file=depthPath+'Homeward.html';
+  node('--test',...['scout','patrol','pass','expedition'].map(name=>'Campaign/p55/'+name+'.test.mjs'));
+  node('Quality/qa/p55-crossing.cjs',file);
+  node('Quality/qa/p55-station.cjs',file);
+  proof.p55={sha:hash(file),control,station:true,crossing:true};
+}
+try {
+  if(process.argv[2]==='--p55'){
+    proof.scope='P5.5';
+    depth('f00cfc532fb4343cc63e39eec825c31001afa054dd1c29b5985cc693d813e26c');
+    proof.ok=true;
+    console.log('P5.5 PASS',JSON.stringify(proof.p55));
+  }else{run();console.log('GIT5 PASS',JSON.stringify(proof.scan))}
+}
 finally {fs.writeFileSync(scratch+'/proof.json',JSON.stringify(proof,null,2)+'\n',{flag:'wx'});}

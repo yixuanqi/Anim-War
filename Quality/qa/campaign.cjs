@@ -30,10 +30,10 @@ const read = (dom, prefix) => dom.locator('body').evaluate((_, key) => Object.fr
 // bytes with the matching independent reader; never relabel recorded saves.
 async function campaignSlot(p) {
   const version=await p.locator('html').getAttribute('data-build');
-  assert.ok([null,'r8','r82','r83','p5'].includes(version),'unknown campaign build '+version);
+  assert.ok([null,'r8','r82','r83','p5','p55'].includes(version),'unknown campaign build '+version);
   const prefix='animwar.'+(version??'campaign')+'.';
   const checkOther=async()=>{
-    for(const other of ['animwar.campaign.','animwar.r8.','animwar.r82.','animwar.r83.','animwar.p5.'])
+    for(const other of ['animwar.campaign.','animwar.r8.','animwar.r82.','animwar.r83.','animwar.p5.','animwar.p55.'])
       if(other!==prefix)assert.deepEqual(await read(p,other),{},'wrote into '+other);
   };
   await checkOther();

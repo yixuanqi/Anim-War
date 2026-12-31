@@ -20,7 +20,7 @@ async function main(){
       const {openStore}=await import('aw/core/store.mjs');
       let s=newCampaign({runId:'fixture-c5-p5-camera'});
       for(const id of ['readRoster','fold','post','echo','carry','dark','culvert'])s=act(s,id,{walk:[['walk',1180]]});
-      const loc={x,z,low:false,d:{signed:true,checked:true},yaw,pitch:.215,step:112,walk:[['walk',112]],heading:Math.PI/2};
+      const loc={x,z,low:false,...(document.documentElement.dataset.build==='p55'?{area:{start:112}}:{}),d:{signed:true,checked:true},yaw,pitch:.215,step:112,walk:[['walk',112]],heading:Math.PI/2};
       const slot=openStore(localStorage,{mode:'fixture',slot:'field',validate:validateField});
       slot.save(s);slot.save(wrapField(s,loc));
     },[+x,+z,+yaw]);

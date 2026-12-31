@@ -36,6 +36,7 @@ export function checkField(s,origin,history) {
   assert.equal(s.known.length,new Set(s.known).size,'duplicated knowledge');
   assert.equal(s.people.xiaohuai,done('carry')?'kiln':'unknown','xiaohuai');
   assert.equal(s.people.laobai,done('trace')?'message':'unknown','laobai');
+  if(Object.hasOwn(s.hero,'hits'))return checkExpedition(s,origin,history);
   // No medicine, shots or pickups on these field routes.
   assert.equal(s.hero.hp,origin.hero.hp,'hp');
   assert.equal(s.hero.ammo,origin.hero.ammo,'ammunition');
@@ -58,7 +59,55 @@ export function checkField(s,origin,history) {
   return tick;
 }
 
+// Reconstruct resource balances from the recorded inputs, without the game reducer.
+function checkExpedition(s,origin,history){
+  const bag={...origin.bag},start=origin.hero,clip=n=>Math.min(100,Math.max(0,n));
+  let {hp,bound,energy,cold}=start,hits=0,t=origin.tick,filled=false;
+  for(const [i,{walk}] of s.costs.entries()){
+    assert(Array.isArray(walk));
+    for(const [k,n] of walk){
+      assert(Number.isSafeInteger(n)&&n>=0);
+      if(!n){
+        switch(k){
+          case 'hit':hp=Math.max(1,hp-12);energy=clip(energy-24);bound=false;hits++;break;
+          case 'dress':assert(!bound&&hp<start.max&&bag.roll>0);bag.roll--;bag.clean=false;bound=true;hp=Math.min(hp+13,start.max);break;
+          case 'drink':assert(bag.water>0&&energy<99);bag.water--;energy=clip(energy+38);break;
+          case 'pad':assert(!bag.padding);bag.padding=true;break;
+          case 'meal':assert(bag.food&&!bag.ate);bag.ate=true;cold=Math.max(0,cold-.2);energy=clip(energy+48);break;
+          case 'soup':assert(!bag.hadSoup);bag.hadSoup=true;cold=0;energy=clip(energy+45);break;
+          default:assert.fail('unexpected event '+k);
+        }
+        continue;
+      }
+      const base={walk:-.38,low:-.65,rest:2.45,carry:bag.padding?-.85:-1.46,run:-10}[k];
+      assert(Number.isFinite(base));
+      for(let j=0;j<n;j++,t++){
+        const wet=origin.wet&&t<origin.dryAt&&!bag.coat;
+        energy=clip(energy+(base-(k==='run'?0:(wet?.48:0)+(hits&&!bound?.26:0)))/30);
+        cold=Math.min(1,Math.max(0,cold+(wet?.014:bag.coat?-.032:-.004)/30));
+      }
+    }
+    const id=history[i];
+    if(id==='pickCoat')bag.coat=true;
+    if(!filled&&['catchRain','helpHatch'].includes(id)){bag.water=Math.min(3,bag.water+1);filled=true}
+    if(id==='coolant'){assert(bag.water>0);bag.water--}
+  }
+  for(const [k,v] of Object.entries({hits,hp,bound,ammo:start.ammo}))assert.equal(s.hero[k],v,k);
+  assert.deepEqual(s.bag,bag,'supplies');
+  assert(Math.abs(s.hero.energy-energy)<1e-5,'expedition energy');
+  assert(Math.abs(s.hero.cold-cold)<1e-5,'exposure');
+  assert.equal(s.world.tick,t,'tick');
+  assert.equal(s.world.wet,origin.wet&&t<origin.dryAt);
+  assert.equal(s.world.aid,t>=74700?'relay':'laundry');
+  return t;
+}
+
 export function checkCheckpoint(before,after) {
+  if(before.inventory){
+    assert.deepEqual(after.inventory,before.inventory,'field inventory');
+    for(const key of ['hits','hp','bound'])assert.equal(after.vitals[key],before.vitals[key],key);
+    for(const key of ['start','cut','from'])assert.equal(after.area[key],before.area[key],key);
+  }
   assert.deepEqual(after.s,before.s,'campaign');
   assert.equal(after.carrying,before.carrying,'carrying');
   assert.deepEqual(after.d,before.d,'chapter data');
