@@ -74,7 +74,7 @@ function showField(store,record,preferences){""")
         swap("button(content,'replay','重看分镜',()=>film(),'primary');","button(content,'replay','重看终幕',epilogue,'primary');")
     return src
 
-def build(label,work_root=None):
+def build(label,work_root=None,variant=None):
     run=b.destination(label,work_root)
     print(run,flush=True)
     with tempfile.TemporaryDirectory(dir=run,prefix='work-') as folder:
@@ -111,6 +111,8 @@ def build(label,work_root=None):
         html=once(html,'<button id="notesButton">','<button id="lowPose">蹲下</button><button id="notesButton">')
         html=once(html,'</style>', '#lowPose{right:18px;bottom:112px}@media(max-width:860px),(pointer:coarse){#lowPose{bottom:58px}}#notice:empty{display:none}@media(min-width:751px) and (max-height:740px){#book:has(#ending) article{padding:14px 4vw;gap:10px}#ending p{margin:7px 0;line-height:1.55}#book:has(#ending) h2{margin:4px 0 7px}#ending .actions{margin:8px 0}}</style>')
         if 'animwar.r83.' in html: raise ValueError('old storage space')
+        if variant is not None:
+            html=variant(run,g,render,html)
         out=run/'Homeward.html'
         out.write_bytes(html.encode())
         print(json.dumps(dict(file=str(out),sha=b.sha(out),control=R83)))

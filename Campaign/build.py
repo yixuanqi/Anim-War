@@ -196,7 +196,7 @@ def pack_modules(r8=False, features=(), revision=()):
     def bundle(key):
         if key in urls:
             return
-        if not re.fullmatch(r'(core|adapters|chapters|web|r8|r82)/[A-Za-z0-9_-]+\.mjs', key):
+        if not re.fullmatch(r'(core|adapters|chapters|web|r8|r82|p55)/[A-Za-z0-9_-]+\.mjs', key):
             raise ValueError('Invalid module path '+key)
         urls[key] = ''
         def rewrite(match):
