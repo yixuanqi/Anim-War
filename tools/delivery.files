@@ -274,3 +274,16 @@ GameChecker/v24/pressure/build.mjs.in
 GameChecker/v24/pressure/score.mjs.in
 GameChecker/v24/pressure/precision.mjs.in
 Campaign/docs/R83-Review.md
+Campaign/chapters/c3-map.mjs
+Campaign/chapters/c4-map.mjs
+Campaign/chapters/c5-map.mjs
+Campaign/chapters/home-props.mjs
+Campaign/core/locations.mjs
+Campaign/p5/build.py
+Campaign/p5/camera.js
+Campaign/p5/test_platform.py
+Campaign/web/p5-ending.mjs
+GameChecker/campaign/five.cjs
+GameChecker/campaign/comfort.cjs
+Quality/qa/p5-camera.cjs
+Campaign/docs/P5-Review.md

@@ -1,5 +1,11 @@
 # 《归途》本地接续记录
 
+## 2026-12-31 · P5 五章与 R8.4
+
+- 正式候选为 Campaign/p5/build.py 的 campaign-p5-08，单页 SHA-256 为 f00cfc532fb4343cc63e39eec825c31001afa054dd1c29b5985cc693d813e26c。详见 [P5 盲玩、时长及回归](Campaign/docs/P5-Review.md)。[新版本](https://yixuanqi.github.io/Anim-War/p5/) 和首页与本地成品 Git blob 734725a 相同，保留 [R8.3](https://yixuanqi.github.io/Anim-War/r83/) 原文件 47a02e9。gh-pages 由 dce1086 快进至 fca52ba，Pages 52974271920 的构建、状态回报和部署均成功。受控浏览器直连仍报 ERR_NETWORK_ACCESS_DENIED，未证实公网端到端加载。回退首页可从 dce1086 取回 index.html 作一次正向提交。
+- R8.3 可重建源码另存 work/r83-source 的 f13bb30，P5 在 work/p5 接续。分支以远端 f214741 为起点，未重写 main、本地暂存、历史提交或标签。完整历史证据归档留本机。AGENTS 的历史候选名不代表最新发布，旧构建入口仍输出原版本。
+- 本地 .m9-work/runs 下 p5-live 保留进度。早期全仓干净副本 a3aa4c01 的 49 步及证据核验通过。修订后正式包四路线全过场 field-2ca23053、沿途快进 field-43c618b4、石桥内道 field-6df6d083 和近景 camera-ac32a086 均通过。旧窑内道首败 field-61dfd557，松湾近景首败 camera-24b048a0。最终陡坡 scene-66a3b7d3 对照 scene-d5213983，保留轮廓 review。A/B/C 记录 play-ac46556a、play-689e20d5、play-92b9e5c7。首次批量管道在 000 帧关闭输入，已结束该测试进程，改为逐帧发送后 play-970c8fd3 收到 101 帧及退出码 0。
+
 ## 2026-12-31 · R8.3 试玩发布与源码接续
 
 - 当前[直接试玩](https://yixuanqi.github.io/Anim-War/r83/)和[首页](https://yixuanqi.github.io/Anim-War/)均使用 R8.3 独立游戏。保留[旧版入口](https://yixuanqi.github.io/Anim-War/d24r68/)。gh-pages 从 6d30e3a 快进到 dce1086，[部署记录](https://github.com/yixuanqi/Anim-War/actions/runs/52965566799) 中构建、状态回报、部署均成功。发布仅修改 index.html 并新增 r83/index.html。若需回退首页，用新提交从 6d30e3a 还原 index.html，保留版本路径。

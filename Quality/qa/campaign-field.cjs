@@ -31,7 +31,10 @@ async function play(p,plan,row,file,practice) {
   const {exit,action}=plan, mode=practice?'fixture':'play';
   const {openStore,prefix:namespace,checkOther}=await campaignSlot(p);
   row.namespace=namespace;
+  if(namespace==='animwar.p5.')row.startInputMs=await p.evaluate(()=>Date.now());
   const prefix=namespace+mode+'.field.';
+  const five=namespace==='animwar.p5.';
+  if(five && plan.echo)plan={...plan,study:true};
   const resumeId=practice?'#resume-hike':'#resume-play';
   const route=plan.by==='stone'?east(plan.late):routes.find(r=>r.by===plan.by);
   const phase=(...label)=>{report.phase=[exit,action,...label]};
@@ -46,7 +49,7 @@ async function play(p,plan,row,file,practice) {
     await checkOther();
     const raw=await read(p,prefix);
     const store=openStore({getItem:k=>raw[k]??null,setItem(){assert.fail('write from driver')}},
-      {mode,slot:'field',validate:validateField});
+      {mode,slot:'field',validate:five?require('../../GameChecker/campaign/five.cjs').record:validateField});
     const state=store.load();
     assert.ok(state&&!store.recovered,'expected current committed field record');
     return unpackField(state);
@@ -74,7 +77,9 @@ async function play(p,plan,row,file,practice) {
   let before;
   if(practice) await click(p,'#hike');
   else{
-    const river=await cross(p,route,true,report);
+    const intro=five&&plan.watch?{id:'intro',skipped:false}:null;
+    const river=await cross(p,route,true,report,intro);
+    if(intro)row.films.push(intro);
     before=river.state;
     phase('physical handoff');
     await click(p,'#handoff',river.dom);
@@ -316,6 +321,19 @@ async function play(p,plan,row,file,practice) {
   if(out)await shot('kiln');
   await interact(action,{confirm:true,commit:true,cancel:true});
   phase('read c3');
+  if(five) {
+    row.chapter2Entry=(await active()).entry;
+    row.chapter2End=(await load()).s.world.tick;
+    await require('../../GameChecker/campaign/five.cjs').walk({
+      p,go,hold,active,history,shot,phase,checkpoint,load,row,origin,plan,checks,batch:out,settle,read,prefix,resumeId,report
+    });
+    assert.deepEqual(await read(p,namespace+mode+'.main.'),{});
+    assert.deepEqual(await read(p,namespace+(practice?'play':'fixture')+'.'),{});
+    assert.deepEqual(await read(p,'animwar.shuangxi.'),{});
+    row.history=history;row.wallMs=Date.now()-started;
+    assert.equal(fileSha(file),report.candidate);
+    return;
+  }
   await p.locator('#content h2').waitFor({state:'visible'});
   const {s:final}=await load();
   const endTick=checks.checkField(final,origin,history);
@@ -341,10 +359,12 @@ async function play(p,plan,row,file,practice) {
 
 async function main(){
   const {values,positionals}=parseArgs({allowPositionals:true,options:{
-    route:{type:'string'},report:{type:'boolean'},hike:{type:'boolean'},east:{type:'boolean'},late:{type:'boolean'},state:{type:'boolean'}
+    full:{type:'boolean'},skip:{type:'boolean'},route:{type:'string'},report:{type:'boolean'},hike:{type:'boolean'},east:{type:'boolean'},late:{type:'boolean'},state:{type:'boolean'}
   }});
   const file=candidate(positionals[0]);
   report.candidate=fileSha(file);
+  report.inputs.push(fileSha(require.resolve('../../GameChecker/campaign/five.cjs')));
+  assert(!(values.full&&values.skip),'use either --full or --skip');
   report.practice=!!values.hike;
   assert.ok(!values.state||!(values.route||values.east||values.late),'state uses a dedicated route');
   if(values.east||values.late){
@@ -368,7 +388,7 @@ async function main(){
         const row={by:plan.by,exit:plan.exit,action:plan.action,inputs:[],checkpoints:[],
           films:[],screens:[],resumed:false};
         report.routes.push(row);
-        try{await play(p,plan,row,file,!!values.hike)}
+        try{await play(p,values.full||values.skip?{...plan,watch:!!values.full}:plan,row,file,!!values.hike)}
         catch(e){
           report.firstFailure={phase:report.phase,message:e.message,
             field:brief(await inspect(p).catch(()=>null)),visible:(await p.locator('body').innerText()).slice(0,480)};

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 
 // Independent production expectations. No imports from chapters, saves or game physics.
-const entryByExit={alley:'laundry',post:'postal',carry:'stretcher',trace:'tracks'};
+const entryByExit={alley:'laundry',post:'postal',carry:'stretcher',trace:'tracks',radio:'signal',dark:'unlit',culvert:'shelter',ridge:'line'};
 const spawnByExit={alley:[-6,16],post:[6,16]};
 export function checkLanding(f,exit) {
   const entry=entryByExit[exit], [x,z]=spawnByExit[exit];
@@ -18,15 +18,20 @@ export function checkField(s,origin,history) {
   assert.deepEqual(s.origin,origin,'origin');
   assert.deepEqual(s.history,history,'committed order');
   assert.equal(s.costs.length,history.length,'ledger');
-  assert.equal(s.chapter,kiln?'c3':fork?'c2':'c1','chapter');
+  const contact=done('radio')||done('ridge'),escorted=done('culvert');
+  assert.equal(s.world.contact,contact,'signal');
+  assert.equal(s.world.escort,escorted,'escort');
+  assert.equal(s.chapter,escorted||done('ridge')?'c5':done('radio')||done('dark')?'c4':kiln?'c3':fork?'c2':'c1','chapter');
   const last=history.findLast(id=>id in entryByExit);
   assert.equal(s.entry,entryByExit[last]??'fork','entry');
-  assert.equal(s.ending,null);
+  if(done('align'))assert.ok(done('fold')&&done('echo')&&done('watch'));
+  if(done('turn'))assert.ok(done('align'));
+  assert.equal(s.ending,done('turn')?'truth':done('home')?'home':done('stay')?contact?'reply':'vigil':null);
   assert.deepEqual(s.proof,done('readRoster')?['roster']:[],'roster copy');
   for(const [flag,value] of Object.entries({
     roster:done('readRoster'),receipt:done('readRoster')&&done('post'),
     fold:done('fold'),echo:done('echo'),kiln:done('carry'),message:done('trace'),
-    watch:false,aligned:false,escort:false,answer:false
+    watch:done('watch'),aligned:done('align'),escort:escorted,answer:contact
   }))assert.equal(s.known.includes(flag),value,flag);
   assert.equal(s.known.length,new Set(s.known).size,'duplicated knowledge');
   assert.equal(s.people.xiaohuai,done('carry')?'kiln':'unknown','xiaohuai');

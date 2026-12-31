@@ -197,6 +197,19 @@ function run(){
     field.routes.map(r=>[r.exit,r.action,r.entry,r.endingEntry,r.resumed]).sort());
   proof.r83={tests24,unseen,cloth,hill,comparison:dual.sha,sweep,
     fields:field83.routes.map(r=>[r.exit,r.action,r.resumed])};
+  python('Campaign/p5/test_platform.py');
+  python('Campaign/p5/build.py','--label','clean-five','--work-root',path.resolve('.m9-work'));
+  const p5='.m9-work/runs/campaign-clean-five/';
+  assert.equal(hash(p5+'R83.html'),hash(updated));
+  const five=JSON.parse(node('Quality/qa/campaign-field.cjs',p5+'Homeward.html'));
+  assert(five.ok&&!five.practice&&five.routes.length===4);
+  assert.deepEqual(five.routes.map(r=>r.ending).sort(),['home','reply','truth','vigil']);
+  assert(five.routes.every(r=>r.endingReadOnly&&r.playSeconds.length===5));
+  node('Quality/qa/p5-camera.cjs',p5+'Homeward.html');
+  const aisle=JSON.parse(node('Quality/qa/campaign-field.cjs',p5+'Homeward.html','--east','--skip'));
+  assert(aisle.ok&&!aisle.practice&&aisle.routes[0].ending==='reply');
+  proof.p5={sha:hash(p5+'Homeward.html'),control:hash(updated),station:true,aisle:aisle.routes[0].ending,
+    fields:five.routes.map(r=>[r.exit,r.action,r.ending,r.worldTick])};
   proof.ok=true;
 }
 try {run();console.log('GIT5 PASS',JSON.stringify(proof.scan));}

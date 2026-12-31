@@ -30,10 +30,10 @@ const read = (dom, prefix) => dom.locator('body').evaluate((_, key) => Object.fr
 // bytes with the matching independent reader; never relabel recorded saves.
 async function campaignSlot(p) {
   const version=await p.locator('html').getAttribute('data-build');
-  assert.ok([null,'r8','r82','r83'].includes(version),'unknown campaign build '+version);
+  assert.ok([null,'r8','r82','r83','p5'].includes(version),'unknown campaign build '+version);
   const prefix='animwar.'+(version??'campaign')+'.';
   const checkOther=async()=>{
-    for(const other of ['animwar.campaign.','animwar.r8.','animwar.r82.','animwar.r83.'])
+    for(const other of ['animwar.campaign.','animwar.r8.','animwar.r82.','animwar.r83.','animwar.p5.'])
       if(other!==prefix)assert.deepEqual(await read(p,other),{},'wrote into '+other);
   };
   await checkOther();
@@ -47,7 +47,7 @@ async function campaignSlot(p) {
   return {prefix,openStore,checkOther};
 }
 
-async function cross(p, route, embedded, sink=report) {
+async function cross(p, route, embedded, sink=report, intro=null) {
   const name = embedded ? 'campaign' : 'R7.1';
   const slot=embedded?await campaignSlot(p):null;
   sink.phase = [route.by, name, 'start'];
@@ -55,7 +55,13 @@ async function cross(p, route, embedded, sink=report) {
   if (embedded) {
     await click(p, '#journey');
     await p.locator('#cutSkip:visible, #river:visible').last().waitFor({state:'visible'});
-    if(await p.locator('#cutSkip').isVisible())await click(p,'#cutSkip');
+    if(intro){
+      intro.ms=0;
+      while(await p.locator('#cutSkip').isVisible()&&intro.ms<60000){
+        await advance(p,200);intro.ms+=200;
+      }
+      assert(intro.ms>0&&intro.ms<60000,'intro did not play');
+    }else if(await p.locator('#cutSkip').isVisible())await click(p,'#cutSkip');
     dom = p.frameLocator('#river');
   }
   await dom.locator('[data-page=new]').waitFor({state:'visible'});
