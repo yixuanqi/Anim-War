@@ -1,0 +1,14 @@
+'use strict';
+const assert=require('node:assert/strict'),path=require('node:path');
+const {home,get,score}=require('./core/archive.cjs');
+const {tree,walk}=require('../v2/core/integrity.cjs');
+score(true);
+require('./core/transfer.cjs').score(true);
+assert.deepEqual(require('./evidence.cjs').summary(),get('summary'));
+assert.ok(get('repeat').checks.length===3&&get('repeat').checks.every(x=>x.observed&&x.votes));
+const receipt=get('delivery');
+const manifest=path.join(home,'results/delivery.json');
+const stamp=tree(walk(home).filter(f=>f!==manifest));
+assert.equal(stamp.tree,receipt.tree,'Content changed. Keep any new experiment separate from this frozen delivery.');
+assert.deepEqual(stamp.files,receipt.files);
+console.log('Verified frozen games, rules, original and transfer scores, panels, field evidence and delivery:',stamp.tree);

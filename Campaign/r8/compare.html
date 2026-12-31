@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>归途 · 北村洗衣房 | P4 与 R8</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e7;color:#29392e;font:15px/1.55 "Microsoft YaHei",sans-serif}
+main{max-width:1540px;margin:auto;padding:clamp(16px,3vw,46px) 3.5vw}
+header,.name,.mast,.controls,.film,.track,.back,nav,footer{display:flex;align-items:center;gap:14px}
+header,.name,.mast,footer{justify-content:space-between}header{border-bottom:1px solid #b8b9a7;padding-bottom:18px}
+h1,h2,p{margin:0}h1,h2,.quote{font-family:"STSong","SimSun",serif}h1{font-size:38px;letter-spacing:.11em}
+h2{font-size:clamp(20px,2vw,32px);letter-spacing:.065em}.stamp{background:#a44e35;padding:4px 5px;color:#fff6dc;letter-spacing:.14em;
+font:600 13px serif;writing-mode:vertical-rl;transform:rotate(-3deg);outline:1px solid #a44e35;outline-offset:2px}
+small,footer,p{color:#697568;font-size:13px}header small{letter-spacing:.18em} .num,output{font:600 14px/1.4 Consolas,monospace;letter-spacing:.04em}
+.mast{margin:22px 0 16px;flex-wrap:wrap}button{font:inherit;cursor:pointer;border:1px solid #b7bdac;border-radius:6px;color:inherit;background:none;padding:7px 14px;white-space:nowrap}
+button:hover{background:#e5e6d7}button:focus-visible{outline:3px solid #d98152}button[aria-pressed=true],.primary{background:#29483c;color:#fff8e8;border-color:#29483c}
+.primary:hover{background:#395d4e}nav{gap:5px;flex-wrap:wrap}nav button{font-size:14px;padding:6px 12px;border-color:transparent}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{background:#fffdf6;border:1px solid #d3d0c0;border-radius:11px;overflow:hidden}
+.name{padding:12px 16px;gap:8px}.name b{font-size:18px}.name b span{font-size:14px;font-weight:400;color:#697568;margin-left:12px}
+.name button{font-weight:600;font-size:14px}.scene{display:block;width:100%;aspect-ratio:1.6;border:none;background:#dad7c4;pointer-events:none}
+.film{background:#e7e6d9;flex-wrap:wrap;border-radius:10px;padding:16px 22px;margin-top:16px;gap:24px}
+.controls{gap:7px}.controls button{padding:7px 12px;font-size:14px}.track{flex:1;min-width:220px;gap:12px}
+input[type=range]{width:100%;min-width:90px;accent-color:#a35036;cursor:ew-resize}output{white-space:nowrap}.quote{font-size:17px;min-height:27px;text-align:center;padding:15px 0}
+footer{border-top:1px dashed #c8c8b9;padding-top:12px;flex-wrap:wrap;gap:6px}#error{color:#a44e35}
+[hidden]{display:none!important}#play{position:fixed;inset:0;background:#17241e;color:#fffae7}
+.back{height:46px;padding:0 12px;justify-content:space-between}.back button{font-size:14px;border:none;padding:4px 10px}.back button:hover{background:#41564a}
+#game{display:block;width:100%;height:calc(100% - 46px);border:0}
+@media(max-width:860px){main{padding:14px}.pair{gap:9px}header{padding-bottom:9px}.mast{margin:12px 0}.film{gap:10px;padding:10px}.name{padding:7px 10px}
+nav{gap:1px}nav button{font-size:13px;padding:5px 9px}.controls button{font-size:13px;padding:5px 9px}.name b span{margin-left:6px}.quote{font-size:15px;padding:7px}}
+@media(max-width:680px){.pair{grid-template-columns:1fr}h1{font-size:26px}h2{font-size:17px}header small{letter-spacing:0;font-size:12px}.mast{gap:6px}.stamp{font-size:10px}
+.name b{font-size:15px}.name button{font-size:13px;padding:4px 9px}.name{padding:4px 9px}.film{margin-top:10px}.controls{width:100%;justify-content:space-between}footer{font-size:12px}}
+@media(max-width:680px){header .controls{width:auto}header small{white-space:nowrap}nav{width:100%;justify-content:space-between}nav button{font-size:12px;padding:6px 3px}.film{padding:8px;gap:8px}.track{min-width:170px;gap:6px}.track output{font-size:12px}#key{font-size:12px;padding:5px 7px}}
+</style>
+<body>
+<main>
+<header><div class="controls"><h1>归途</h1><span class="stamp">双溪</span></div><small>第二章　 /　北村洗衣房</small></header>
+<div class="mast"><h2>接过担架</h2><nav aria-label="同步视角"></nav></div>
+<div class="pair">
+<article><div class="name"><b>P4<span>原版</span></b><button id="p4" data-play="0">试玩 P4　↗</button></div><iframe class="scene" title="P4 实时画面"></iframe></article>
+<article><div class="name"><b>R8<span>重制版</span></b><button id="r8" class="primary" data-play="1">试玩 R8　↗</button></div><iframe class="scene" title="R8 实时画面"></iframe></article>
+</div>
+<div class="film">
+<div class="controls"><button id="toggle" class="primary">▶　播放</button><button id="slow" aria-pressed="false">0.5×</button>
+<button id="prev" aria-label="上一帧">−1 帧</button><button id="next" aria-label="下一帧">+1 帧</button></div>
+<div class="track"><input id="time" type="range" min="0" max="270" value="222" aria-label="同步时间轴"><output id="clock">7.40 / 9.00 s</output></div>
+<button id="key">回到 7.40 秒</button>
+</div>
+<div class="quote" id="caption">正在布置场景…</div>
+<p id="error" hidden>当前浏览器未能加载双视角。可直接点击上方试玩按钮进入游戏。</p>
+<footer><span>拖动时间轴逐帧查看，空格键播放或暂停。</span><span>两个版本独立存档，切换前请先保存。</span></footer>
+</main>
+<section id="play" hidden><div class="back"><button id="return">←　返回对照</button><span id="label"></span></div><iframe id="game" title="归途游戏" allow="fullscreen"></iframe></section>
+<script>
+const $=s=>document.querySelector(s), panels=[...document.querySelectorAll('.scene')];
+const decode=b=>new TextDecoder().decode(Uint8Array.from(atob(b),x=>x.charCodeAt(0)));
+const pages=['__P4__','__R8__'].map(decode);
+const views={film:'过场',side:'侧面',front:'正面',reverse:'背侧',high:'俯视',low:'低位',hands:'握杆',sleeve:'衣袖',boots:'军靴'};
+let view='film',playing=false,last=0,t=7.4,rate=1,frame=0;
+function draw(){
+  $('#time').value=Math.round(t*30);
+  $('#clock').textContent=t.toFixed(2)+' / 9.00 s';
+  if(panels.some(p=>!p.contentWindow?.show))return;
+  for(const p of panels)$('#caption').textContent=p.contentWindow.show(t,view);
+  document.body.dataset.ready='true';
+}
+function render(now){
+  if(!playing)return;
+  if(now-last>=32){
+    t+=Math.min((now-last)*.001,.1)*rate;
+    if(t>9)t=0;
+    last=now;draw();
+  }
+  frame=requestAnimationFrame(render);
+}
+function toggle(on){
+  cancelAnimationFrame(frame);playing=on;last=performance.now();
+  $('#toggle').textContent=playing?'Ⅱ　暂停':'▶　播放';
+  if(on)frame=requestAnimationFrame(render);
+}
+function seek(k){toggle(false);t=Math.min(270,Math.max(0,k))/30;draw()}
+for(const [id,name] of Object.entries(views)){
+  const b=document.createElement('button');
+  b.textContent=name;b.id=id;b.setAttribute('aria-pressed',view===id);
+  b.onclick=()=>{$('#'+view).setAttribute('aria-pressed',false);view=id;b.setAttribute('aria-pressed',true);draw()};
+  $('nav').append(b);
+}
+$('#time').oninput=e=>seek(+e.target.value);
+$('#prev').onclick=()=>seek(Math.round(t*30)-1);
+$('#next').onclick=()=>seek(Math.round(t*30)+1);
+$('#key').onclick=()=>seek(222);
+$('#toggle').onclick=()=>toggle(!playing);
+$('#slow').onclick=()=>{rate=rate===1?.5:1;$('#slow').setAttribute('aria-pressed',rate===.5)};
+addEventListener('keydown',e=>{
+  if(!$('#play').hidden||e.target.matches('input,button'))return;
+  if(e.code==='Space'){e.preventDefault();toggle(!playing)}
+  if(e.code==='ArrowLeft'||e.code==='ArrowRight'){e.preventDefault();seek(Math.round(t*30)+(e.code==='ArrowLeft'?-1:1))}
+});
+function previews(){
+  panels.forEach((p,i)=>{
+    const html=pages[i],imports=html.slice(html.indexOf('<script type="importmap">'),html.indexOf('<body>'));
+    const actors=html.slice(html.lastIndexOf('<script>'),html.lastIndexOf('<script type="module">'));
+    p.srcdoc='<!doctype html><meta charset="utf-8"><style>*{margin:0}canvas{display:block;width:100vw;height:100vh}</style>'+
+      imports+'<canvas></canvas>'+actors+'<script type="module">import {tableau} from "data:text/javascript;base64,__STAGE__";'+
+      'try{const s=await tableau(document.querySelector("canvas"));window.show=(t,v)=>{const c=s.pose(t);s.draw(v);return c};'+
+      'addEventListener("resize",()=>{s.resize();parent.draw()});parent.draw()}catch(e){parent.fail();throw e}<\/script>';
+  });
+}
+function fail(){$('#error').hidden=false;$('#caption').textContent=''}
+for(const b of document.querySelectorAll('[data-play]'))b.onclick=()=>{
+  toggle(false);
+  $('main').hidden=true;$('#play').hidden=false;
+  $('#label').textContent='归途　/　'+(+b.dataset.play?'R8':'P4');
+  $('#game').srcdoc=pages[+b.dataset.play];$('#game').focus();
+};
+$('#return').onclick=()=>{
+  document.exitPointerLock?.();$('#game').removeAttribute('srcdoc');
+  $('#play').hidden=true;$('main').hidden=false;requestAnimationFrame(draw);
+};
+previews();
+</script>
+</body></html>

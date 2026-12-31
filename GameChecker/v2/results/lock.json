@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-29T23:11:42.297Z",
+  "engine": "2.0.0",
+  "gameTree": "062a4a707d74253fb51b93366cce2a355908d274ac10ae23ad6ab70e9af274d9",
+  "plans": {
+    "public": "aa4df475d8833b52f4f1b1462033e8ba2b8bba2d329a5d4d936d48483837503d",
+    "key": "7778913d735676249e319a8924a989dde9e5ffcde9d47e31bcc7732de804fb56",
+    "commitment": "3dba08b3929c8a25cb25547bae28dfadc52441c6940af39bd15d1dcc388be35a"
+  },
+  "known": "D24R69",
+  "regression": "D24R71",
+  "holdouts": [
+    "D24C",
+    "D24D"
+  ],
+  "tree": "5b440d63b594ecce266049a64659c131cb56b49b7ffb4a0c39c4cf1caeb172ec",
+  "files": {
+    "GameChecker/v2/cli.cjs": "2e2af757625dcb1b1faf5fdb4b9eb51c8a837b5b0ae87e66261b8e4fde436a30",
+    "GameChecker/v2/core/blind.cjs": "22e03b9c6422ef6f2b1521f536921ac9093322d3d1f4b43dd08d41068cde88f4",
+    "GameChecker/v2/core/harness.cjs": "03a2c3a3978f6c762e93a372fe7e09e9c4c66c58a4642130287ea6bc6329e3d2",
+    "GameChecker/v2/core/integrity.cjs": "3b7f00cc1723c6178e8960e65086b7367c985a6f932902a28a30f26bc51255e4",
+    "GameChecker/v2/core/run.cjs": "bb51eba2ccd13092498cfb363a422ce737e364137e3251a20a9da4f74364b18a",
+    "GameChecker/v2/core/score.cjs": "40f0411244e0de6b427c9582ea2aa9f2fb94eb00e17249885cfd40aa2997c200",
+    "GameChecker/v2/experiments/explore.cjs": "9b96ed5f47f3e38361dd1a56d6261e37937a2d21e854e78d4f1f711aa3a05dda",
+    "GameChecker/v2/experiments/protocol.md": "8d898b586d70358cffc6ddf9424eaf4ae5de292d29b8c8c29192cc99e4bf6e15",
+    "GameChecker/v2/experiments/transfer.cjs": "a748795094173b7972a085a4519f87bbbf357e5bb467c12f91135881667e4bb1",
+    "GameChecker/v2/experiments/video.cjs": "321f74f72b19e3f8e1a106e055d5127a9f4fd6fe70e386752c3247419207c283",
+    "GameChecker/v2/kinetics/adapter.cjs": "4ebd7cbfbab1b341cbbd940f2b3314b6408a6575d8a30119cf43c2733659a004",
+    "GameChecker/v2/kinetics/index.cjs": "cdef87bc2c8b6bced7fd243ee072a2881b21733cca1baae2143448579993e1ee",
+    "GameChecker/v2/kinetics/score.cjs": "d6d4828f177da47109418624ba1945b45920ec7c0393a6c3b0fe3457faeff614",
+    "GameChecker/v2/spatial/README.md": "17b90e6d258299b5ac547ef2e4bc7ee19784f580cfffc7811903a588db7e2dc4",
+    "GameChecker/v2/spatial/geometry.cjs": "3316429dfdbb78383c1308f67cb9e25a83f7ae19338e86171fad6983483bb06e",
+    "GameChecker/v2/spatial/index.cjs": "00a2f73baa40c606db5b4614bfde9e9bd62a8b5ada191c8bfe9df2657e93d8a3",
+    "GameChecker/v2/spatial/rules.cjs": "a7a77d030458c96426220b1bdf9348e891d7c286df15bcfadcf05764eebbbe46",
+    "GameChecker/v2/spatial/spatial.test.cjs": "50e298c54a529e6c09b8033f1c42589bc3390cac43f61974933e6a914b812e2f"
+  }
+}

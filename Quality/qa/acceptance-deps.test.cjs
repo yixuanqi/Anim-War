@@ -9,6 +9,8 @@ const deps = require('./acceptance-deps.cjs');
 
 const ROOT = deps.REPO_ROOT;
 const BASELINE = '54aa8fd';
+const MANIFEST_REV = '328b3c84cda5f0d52e77c6a792deb507880adeb6';
+const MANIFEST_PATH = 'Quality/docs/R6.8-resource-manifest.json';
 const { sha256 } = deps;
 
 function git(cwd, args) {
@@ -254,19 +256,36 @@ test('修复后同一工具验证新 HEAD 无必需遗漏', () => {
   assert.ok(ev.required.committed >= 2693);
 });
 
-test('完整清单可重复生成且不含绝对路径或自引用', () => {
+test('按 R6.8 归档提交重建完整清单，HEAD 与工作区保留归档原件', () => {
+  const archived = deps.makeTreeReader(ROOT, MANIFEST_REV).read(MANIFEST_PATH);
+  const generated = deps.generateManifest({ root: ROOT, rev: MANIFEST_REV });
+  const bytes = Buffer.from(JSON.stringify(generated, null, 2) + '\n');
+  assert.ok(bytes.equals(archived), '归档提交无法逐字节重建原清单');
+  assert.ok(archived.equals(deps.makeTreeReader(ROOT, 'HEAD').read(MANIFEST_PATH)), 'HEAD 归档清单已变化');
+  assert.ok(archived.equals(fs.readFileSync(path.join(ROOT, MANIFEST_PATH))), '工作区归档清单已变化');
+});
+
+test('HEAD 完整清单可重复生成且不含绝对路径或自引用', () => {
   const head = deps.revParse(ROOT, 'HEAD');
   const base = deps.revParse(ROOT, BASELINE);
   if (head === base) return;
-  const a = JSON.stringify(deps.generateManifest({ root: ROOT, rev: 'HEAD' }), null, 2) + '\n';
-  const b = JSON.stringify(deps.generateManifest({ root: ROOT, rev: 'HEAD' }), null, 2) + '\n';
-  assert.equal(a, b);
-  const committed = fs.readFileSync(path.join(ROOT, 'Quality/docs/R6.8-resource-manifest.json'), 'utf8');
-  assert.equal(a, committed);
+  const a = JSON.stringify(deps.generateManifest({ root: ROOT, rev: head }), null, 2) + '\n';
+  const b = JSON.stringify(deps.generateManifest({ root: ROOT, rev: head }), null, 2) + '\n';
+  assert.ok(a === b, '同一 HEAD 两次生成的清单不同');
   const m = JSON.parse(a);
+  // 允许补交可选证据和更新协作文档，逐项比对归档中的固定资源。
+  const archived = JSON.parse(deps.makeTreeReader(ROOT, MANIFEST_REV).read(MANIFEST_PATH));
+  const living = new Set(['AGENTS.md', 'PROGRESS.md', 'ROADMAP.md', 'Quality/DEFECTS.csv']);
+  const current = new Map(m.entries.map(e => [e.path, e]));
+  for (const entry of archived.entries) {
+    if (!entry.required) continue;
+    const now = current.get(entry.path);
+    assert.ok(now?.required, entry.path);
+    if (!living.has(entry.path)) assert.equal(now.sha256, entry.sha256, entry.path);
+  }
   assert.equal(m.priorEntries, 1768);
   assert.ok(m.entries.some(e => e.path === 'Quality/evidence/R6-20261229-12deae50-startup-z1/checks.json' && e.required));
   assert.ok(!a.includes(ROOT));
-  assert.ok(!m.entries.some(e => e.path === 'Quality/docs/R6.8-resource-manifest.json'));
+  assert.ok(!m.entries.some(e => e.path === MANIFEST_PATH));
   assert.equal(m.stats.required, m.entries.filter(e => e.required).length);
 });

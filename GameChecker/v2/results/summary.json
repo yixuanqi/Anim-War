@@ -1,0 +1,611 @@
+{
+  "engine": "2.0.0",
+  "gameTree": "062a4a707d74253fb51b93366cce2a355908d274ac10ae23ad6ab70e9af274d9",
+  "gameFiles": 1331,
+  "legacy": "c7da5c495d3b846b13f34436bbf93208b47dda32f8f2654678b1aaddb0ba86e8",
+  "rules": "5b440d63b594ecce266049a64659c131cb56b49b7ffb4a0c39c4cf1caeb172ec",
+  "lockAt": "2026-12-29T23:11:42.297Z",
+  "predictions": "90b79f52f791f037be53135712359f2cfb0893d782ae71d7c5f3d0717222b2e8",
+  "predictedAt": "2026-12-29T23:11:42.883Z",
+  "fieldTree": "d4e92001212f3beeedad5b20c41b34d350801f30dfe7ea562b12fe8a41284647",
+  "fieldAt": "2026-12-29T23:13:47.913Z",
+  "blind": {
+    "all": {
+      "n": 144,
+      "tp": 49,
+      "fn": 23,
+      "fp": 0,
+      "tn": 72,
+      "unscored": 0,
+      "coverage": 1,
+      "recall": 0.6805555555555556,
+      "miss": 0.3194444444444444,
+      "falsePositiveRate": 0,
+      "falseDiscoveryRate": 0,
+      "precision": 1,
+      "recallFloor": 0.6805555555555556
+    },
+    "kinds": {
+      "encounter": {
+        "n": 36,
+        "tp": 9,
+        "fn": 9,
+        "fp": 0,
+        "tn": 18,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.5,
+        "miss": 0.5,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.5
+      },
+      "motion": {
+        "n": 36,
+        "tp": 15,
+        "fn": 3,
+        "fp": 0,
+        "tn": 18,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.8333333333333334,
+        "miss": 0.16666666666666666,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.8333333333333334
+      },
+      "route": {
+        "n": 36,
+        "tp": 15,
+        "fn": 3,
+        "fp": 0,
+        "tn": 18,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.8333333333333334,
+        "miss": 0.16666666666666666,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.8333333333333334
+      },
+      "support": {
+        "n": 36,
+        "tp": 10,
+        "fn": 8,
+        "fp": 0,
+        "tn": 18,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.5555555555555556,
+        "miss": 0.4444444444444444,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.5555555555555556
+      }
+    },
+    "families": {
+      "晶矿露台": {
+        "n": 48,
+        "tp": 16,
+        "fn": 8,
+        "fp": 0,
+        "tn": 24,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.6666666666666666,
+        "miss": 0.3333333333333333,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.6666666666666666
+      },
+      "潮汐泵站": {
+        "n": 48,
+        "tp": 16,
+        "fn": 8,
+        "fp": 0,
+        "tn": 24,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.6666666666666666,
+        "miss": 0.3333333333333333,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.6666666666666666
+      },
+      "环轨检修段": {
+        "n": 48,
+        "tp": 17,
+        "fn": 7,
+        "fp": 0,
+        "tn": 24,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.7083333333333334,
+        "miss": 0.2916666666666667,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.7083333333333334
+      }
+    }
+  },
+  "field": {
+    "calibration": {
+      "target": "D24R69",
+      "hash": "6fe08a5c1f584a311ffad22e5fb79589dea84e3874bab92451f4e27ed3bbca0e",
+      "explore": {
+        "observations": "1880556749e985968350a35d78dd43b4851ceba6c7627c3343d9069895da0b26",
+        "coverage": {
+          "states": 364,
+          "cells": 473,
+          "steps": 20621,
+          "feedback": 59,
+          "nonSaveableTransitions": 8
+        },
+        "entries": 0,
+        "flags": {
+          "agents-coincide": 2
+        },
+        "alerts": {},
+        "replays": 2
+      },
+      "video": {
+        "observations": "92453eca875aaa9510381ade23580243bbd1999bb75a0c73ca3373c9d064f97a",
+        "coverage": {
+          "coverage": 106,
+          "medianArea": 13080,
+          "widthProxy": 114.36782764396638,
+          "p90Pixels": 16.999066702630046,
+          "relative": 0.14863504057757498,
+          "changes": 10,
+          "first": 18,
+          "last": 123
+        },
+        "entries": 0,
+        "flags": {
+          "visual-sway": 1
+        },
+        "alerts": {},
+        "replays": 0
+      },
+      "spatial": {
+        "observations": "ce81ae8969bdf328a200de0eaf37e79629de5281464225c746de9108c37e8f01",
+        "coverage": {
+          "triangles": 148445,
+          "parts": 4264,
+          "groundedParts": 597,
+          "gridSites": 17281,
+          "gridEdges": 69124,
+          "blockedEdges": 2772,
+          "testedMoves": 4153,
+          "visualSweeps": 69385,
+          "terrainChecks": 17004,
+          "changesOfLevel": 3,
+          "skippedWater": 276,
+          "missingGround": 0,
+          "levels": {
+            "land": 16889,
+            "timber": 81,
+            "ford": 115,
+            "stone": 196
+          },
+          "unsupported": [],
+          "canReplay": true
+        },
+        "entries": 4750,
+        "flags": {
+          "route.invisible": 22,
+          "route.penetration": 7,
+          "support.buried": 1
+        },
+        "alerts": {
+          "route": 1208,
+          "support": 88
+        },
+        "replays": 3
+      },
+      "kinetics": {
+        "observations": "39e8d7b5c4167001b29f6973c9884791f9219a5413b57a5a816d729c8ee33593",
+        "coverage": {
+          "roster": 12,
+          "active": 9,
+          "seconds": 120,
+          "skeletonSeconds": 45,
+          "supports": 209,
+          "drift": 13,
+          "transitions": 94,
+          "staged": 9,
+          "confirmed": 9,
+          "reporters": 6,
+          "longSearch": true,
+          "missing": 0
+        },
+        "entries": 43,
+        "flags": {
+          "body-sway": 7,
+          "unarmed-pursuit": 1,
+          "support-drift": 5
+        },
+        "alerts": {
+          "motion": 7,
+          "encounter": 1
+        },
+        "replays": 0
+      }
+    },
+    "north": {
+      "target": "D24C",
+      "hash": "410576fd34a5d905e500fb0d0745c167547b35ee81c178ac0b61580141d8bcc4",
+      "explore": {
+        "observations": "45711c5b6463c40e9c5880c7c4a9d3134f797892601aa229e8511e603a4c4739",
+        "coverage": {
+          "states": 356,
+          "cells": 471,
+          "steps": 21521,
+          "feedback": 56,
+          "nonSaveableTransitions": 0
+        },
+        "entries": 0,
+        "flags": {
+          "agents-coincide": 3
+        },
+        "alerts": {},
+        "replays": 3
+      },
+      "video": {
+        "observations": "715301dbc304009f5ba928618016c9876dddb27926b8a6ea502813e2f0f57f05",
+        "coverage": {
+          "coverage": 106,
+          "medianArea": 12374,
+          "widthProxy": 111.23848254988019,
+          "p90Pixels": 15.277910624840729,
+          "relative": 0.13734375258121664,
+          "changes": 10,
+          "first": 18,
+          "last": 123
+        },
+        "entries": 0,
+        "flags": {
+          "visual-sway": 1
+        },
+        "alerts": {},
+        "replays": 0
+      },
+      "spatial": {
+        "observations": "ebd8c3cf7a674bf7a95f86a18ca3d6cb7e1fcc487e35b51486a5673c0585c526",
+        "coverage": {
+          "triangles": 147497,
+          "parts": 4185,
+          "groundedParts": 581,
+          "gridSites": 17308,
+          "gridEdges": 69232,
+          "blockedEdges": 2768,
+          "testedMoves": 4385,
+          "visualSweeps": 69652,
+          "terrainChecks": 17031,
+          "changesOfLevel": 3,
+          "skippedWater": 276,
+          "missingGround": 0,
+          "levels": {
+            "land": 16916,
+            "timber": 81,
+            "ford": 115,
+            "stone": 196
+          },
+          "unsupported": [],
+          "canReplay": true
+        },
+        "entries": 4966,
+        "flags": {
+          "route.invisible": 15,
+          "route.penetration": 8,
+          "support.buried": 1
+        },
+        "alerts": {
+          "route": 1488,
+          "support": 79
+        },
+        "replays": 3
+      },
+      "kinetics": {
+        "observations": "c7adaec9b47891d65e9d287265efa97c4b69b0350349f48efc0ec6452a572022",
+        "coverage": {
+          "roster": 12,
+          "active": 9,
+          "seconds": 120,
+          "skeletonSeconds": 45,
+          "supports": 238,
+          "drift": 0,
+          "transitions": 94,
+          "staged": 9,
+          "confirmed": 9,
+          "reporters": 6,
+          "longSearch": true,
+          "missing": 0
+        },
+        "entries": 43,
+        "flags": {
+          "unarmed-pursuit": 1,
+          "abrupt-transition": 6
+        },
+        "alerts": {
+          "encounter": 1
+        },
+        "replays": 0
+      }
+    },
+    "south": {
+      "target": "D24D",
+      "hash": "195f25ad2640696049e23cf2e940d991ab3c2b4a5c1d7e5e3c2395e1cd7bd73a",
+      "explore": {
+        "observations": "e519a2584b025b8efc70ba8abf3e5a968d614947a836b00aee26cf8650e271d8",
+        "coverage": {
+          "states": 373,
+          "cells": 483,
+          "steps": 21223,
+          "feedback": 55,
+          "nonSaveableTransitions": 16
+        },
+        "entries": 0,
+        "flags": {
+          "agents-coincide": 3
+        },
+        "alerts": {},
+        "replays": 3
+      },
+      "video": {
+        "observations": "eece1146ffe0328fa109040017b8973913a4c77c11150aa7e463b9c72c32eaff",
+        "coverage": {
+          "coverage": 106,
+          "medianArea": 12374,
+          "widthProxy": 111.23848254988019,
+          "p90Pixels": 15.277910624840729,
+          "relative": 0.13734375258121664,
+          "changes": 10,
+          "first": 18,
+          "last": 123
+        },
+        "entries": 0,
+        "flags": {
+          "visual-sway": 1
+        },
+        "alerts": {},
+        "replays": 0
+      },
+      "spatial": {
+        "observations": "6bb62612792429fccbc99c09e09e65eb49747f9c7fbf65dc4f1fd4f803e7dd33",
+        "coverage": {
+          "triangles": 147497,
+          "parts": 4185,
+          "groundedParts": 581,
+          "gridSites": 17281,
+          "gridEdges": 69124,
+          "blockedEdges": 2772,
+          "testedMoves": 4349,
+          "visualSweeps": 69537,
+          "terrainChecks": 17004,
+          "changesOfLevel": 3,
+          "skippedWater": 276,
+          "missingGround": 0,
+          "levels": {
+            "land": 16889,
+            "timber": 81,
+            "ford": 115,
+            "stone": 196
+          },
+          "unsupported": [],
+          "canReplay": true
+        },
+        "entries": 4930,
+        "flags": {
+          "route.invisible": 22,
+          "route.penetration": 7,
+          "support.buried": 1
+        },
+        "alerts": {
+          "route": 1444,
+          "support": 79
+        },
+        "replays": 3
+      },
+      "kinetics": {
+        "observations": "c7adaec9b47891d65e9d287265efa97c4b69b0350349f48efc0ec6452a572022",
+        "coverage": {
+          "roster": 12,
+          "active": 9,
+          "seconds": 120,
+          "skeletonSeconds": 45,
+          "supports": 238,
+          "drift": 0,
+          "transitions": 94,
+          "staged": 9,
+          "confirmed": 9,
+          "reporters": 6,
+          "longSearch": true,
+          "missing": 0
+        },
+        "entries": 43,
+        "flags": {
+          "unarmed-pursuit": 1,
+          "abrupt-transition": 6
+        },
+        "alerts": {
+          "encounter": 1
+        },
+        "replays": 0
+      }
+    },
+    "regression": {
+      "target": "D24R71",
+      "hash": "4b3b61a22e4340bcdbcceb2f6d662d672ee2bd4c5f3ca5fa9ef009e7d4d5aa9f",
+      "explore": {
+        "observations": "7f2b6dc495bd0630a260cb538e0dd71ddbd531220540091fc0878dc32ace42ac",
+        "coverage": {
+          "states": 443,
+          "cells": 476,
+          "steps": 20683,
+          "feedback": 59,
+          "nonSaveableTransitions": 0
+        },
+        "entries": 0,
+        "flags": {
+          "agents-coincide": 7
+        },
+        "alerts": {},
+        "replays": 4
+      },
+      "video": {
+        "observations": "55bbd5ba00f2109e1bfe118c12d78cd3865c0fc828402d3e404b3268583eb53c",
+        "coverage": {
+          "coverage": 106,
+          "medianArea": 12753,
+          "widthProxy": 112.92918134831227,
+          "p90Pixels": 3.3617239757838604,
+          "relative": 0.029768425978535632,
+          "changes": 0,
+          "first": 18,
+          "last": 123
+        },
+        "entries": 0,
+        "flags": {},
+        "alerts": {},
+        "replays": 0
+      },
+      "spatial": {
+        "observations": "2cf2fbf1494acc27d55a2a75795782fe109cc4d0366e84e03581f9a0f81d3728",
+        "coverage": {
+          "triangles": 218911,
+          "parts": 6212,
+          "groundedParts": 649,
+          "gridSites": 26209,
+          "gridEdges": 104836,
+          "blockedEdges": 4204,
+          "testedMoves": 6739,
+          "visualSweeps": 105680,
+          "terrainChecks": 25932,
+          "changesOfLevel": 3,
+          "skippedWater": 276,
+          "missingGround": 0,
+          "levels": {
+            "land": 25817,
+            "timber": 81,
+            "ford": 115,
+            "stone": 196
+          },
+          "unsupported": [],
+          "canReplay": true
+        },
+        "entries": 7388,
+        "flags": {
+          "route.invisible": 70,
+          "route.penetration": 1,
+          "support.buried": 1,
+          "support.floating": 1
+        },
+        "alerts": {
+          "route": 1612,
+          "support": 99
+        },
+        "replays": 2
+      },
+      "kinetics": {
+        "observations": "802ede931b150d934ae0c1c9651ea260405f21d23f7e3dcd5cae5930b3e3035b",
+        "coverage": {
+          "roster": 18,
+          "active": 15,
+          "seconds": 120,
+          "skeletonSeconds": 45,
+          "supports": 368,
+          "drift": 7,
+          "transitions": 126,
+          "staged": 15,
+          "confirmed": 15,
+          "reporters": 8,
+          "longSearch": true,
+          "missing": 0
+        },
+        "entries": 81,
+        "flags": {
+          "support-drift": 2
+        },
+        "alerts": {},
+        "replays": 0
+      }
+    }
+  },
+  "steps": 84048,
+  "feedback": 229,
+  "flight": [
+    {
+      "mode": "normal",
+      "flags": []
+    },
+    {
+      "mode": "held-pause",
+      "flags": []
+    },
+    {
+      "mode": "pause-tap",
+      "flags": []
+    },
+    {
+      "mode": "lost-key",
+      "flags": [
+        "forward-responds"
+      ]
+    }
+  ],
+  "historical": {
+    "tp": 9,
+    "tn": 9,
+    "fp": 0,
+    "fn": 0,
+    "unresolved": 2,
+    "unresolvedAlerts": 1,
+    "alerts": 10,
+    "agree": 20,
+    "n": 20,
+    "recall": 1,
+    "miss": 0,
+    "fpr": 0,
+    "falseDiscovery": 0,
+    "minFalseShare": 0,
+    "maxFalseShare": 0.1
+  },
+  "additional": {
+    "tp": 0,
+    "tn": 8,
+    "fp": 12,
+    "fn": 0,
+    "unresolved": 4,
+    "unresolvedAlerts": 4,
+    "alerts": 16,
+    "agree": 23,
+    "n": 24,
+    "recall": null,
+    "miss": null,
+    "fpr": 0.6,
+    "falseDiscovery": 1,
+    "minFalseShare": 0.75,
+    "maxFalseShare": 1
+  },
+  "replay": {
+    "total": 71,
+    "matched": 71,
+    "causes": {
+      "wheel": 1,
+      "freightDoor": 2,
+      "trunk": 27,
+      "bluff": 31,
+      "wall": 7,
+      "board": 1,
+      "relay-truck": 1
+    }
+  }
+}

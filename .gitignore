@@ -12,3 +12,30 @@ __pycache__/
 *.py[cod]
 .DS_Store
 Thumbs.db
+
+# GIT0 reversible local archives. Not disposable build output.
+/.artifacts-local/
+
+# Legacy emitters must run through tools/qa-run.cjs. The delivery check also
+# inspects ignored output for new, uncatalogued files. Tracked assets stay tracked.
+/Quality/evidence/
+/Quality/logs/
+/GameChecker/reports/
+
+# Byte-for-byte restores of Quality/baselines. Leave source, tests, frozen
+# contracts, delivery inventories and summaries visible to Git.
+/GameChecker/v2/results/*
+!/GameChecker/v2/results/delivery.json
+!/GameChecker/v2/results/lock.json
+!/GameChecker/v2/results/summary.json
+/GameChecker/v2/wander/first/
+/GameChecker/v2/wander/confirm-*/
+/GameChecker/v2/GameChecker-2.0.html
+/GameChecker/v21/results/*
+!/GameChecker/v21/results/delivery.json
+!/GameChecker/v21/results/lock.json
+!/GameChecker/v21/results/summary.json
+/GameChecker/v21/island/run*/
+/GameChecker/v21/verification/film/
+/GameChecker/v21/verification/physics/
+/GameChecker/v21/GameChecker-2.1.html

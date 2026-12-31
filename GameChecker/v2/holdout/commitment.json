@@ -1,0 +1,12 @@
+{
+  "count": 144,
+  "sha256": {
+    "public.json": "aa4df475d8833b52f4f1b1462033e8ba2b8bba2d329a5d4d936d48483837503d",
+    "key.json": "7778913d735676249e319a8924a989dde9e5ffcde9d47e31bcc7732de804fb56",
+    "generate.cjs": "9447b096ab267ff4a7dbd6e77430f5963bd8d4d91a414b0e69c66cd5c6965988",
+    "world.cjs": "cd8c4ad930920b20c632db10ee88415c3b75c0832317aa50584a2026f19f8a04",
+    "motion.cjs": "e4799ae0de349f4a0b7a9ad0c3dbf1dfd59d7bde24cb82949cda9fd284e9fa49",
+    "encounter.cjs": "a664fbbaa421c75e26a86ad0147e2d9bfcf03d26b05a2211f941cc3975dcc6da",
+    "README.md": "267321ebc2ef49cde5df8be66a69293d8d59334d198f341dcc29385a740e4488"
+  }
+}

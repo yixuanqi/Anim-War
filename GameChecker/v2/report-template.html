@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:">
+<title>Game Checker 2.0 · 盲测与实走复核</title>
+<style>
+:root{--bg:#f4f3ed;--ink:#172f30;--light:#5b6d6a;--accent:#006c5c;--warn:#ae411e;--line:#ccd4cc;--white:#fffefa;--mint:#b7f1d5}
+*{box-sizing:border-box}
+html{scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1180px,92vw);margin:auto}
+nav{position:sticky;top:0;z-index:4;background:var(--ink);color:white}
+nav .wrap,.flex,.actions,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav .wrap{height:60px;flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;gap:24px;font-size:14px}
+nav b{letter-spacing:1.4px;color:var(--mint);margin-right:auto}
+a{text-decoration:none;color:inherit}
+nav a{color:#e0ebe2}nav a:hover{color:#ffce98}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(31px,4.2vw,57px);letter-spacing:-.045em;line-height:1.28;margin:14px 0}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.36;letter-spacing:-.03em;margin:6px 0 12px}
+h3{font-size:21px;margin:4px 0 8px;line-height:1.45}
+.eyebrow,small,.mono,.small,code{font:13px/1.65 Consolas,"Microsoft YaHei",monospace;letter-spacing:.02em}
+.eyebrow{font-weight:700;letter-spacing:1.4px;color:var(--accent)}
+p{max-width:86ch;color:var(--light)}small,.small{color:var(--light)}
+strong{color:var(--ink)}
+header{padding:38px 0 26px}
+.lead{font-size:17px;max-width:940px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);border-radius:13px;color:#fff;padding:22px 0;margin:24px 0 0}
+.stats>div{padding:0 26px;border-right:1px solid #45605e}
+.stats>div:last-child{border:none}
+.stats b{display:block;font:600 clamp(31px,3.7vw,49px)/1.3 "Segoe UI",sans-serif;color:var(--mint);letter-spacing:-.03em}
+.stats .warn b{color:#ffc293}.stats small{color:#d1e1db}
+section{border-top:1px solid var(--line);padding:32px 0 42px}
+.block{border:1px solid var(--line);background:var(--white);border-radius:12px;padding:20px}
+.mt{margin-top:18px}.gap{display:grid;gap:20px}.split{grid-template-columns:1.6fr 1fr}.two{grid-template-columns:1fr 1fr}
+.gap>*{min-width:0}
+button,select{font:inherit;font-size:14px;line-height:1.3;padding:9px 14px;border:1px solid #bac7be;border-radius:7px;background:var(--white);color:var(--ink);cursor:pointer}
+button:hover,select:hover{border-color:var(--accent)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d68623;outline-offset:2px}
+button[aria-pressed=true],button.primary{color:#fff;background:var(--accent);border-color:var(--accent)}
+.actions{gap:7px}
+.tabs{margin:20px 0 14px}
+#casePhoto,video,.film{display:block;width:100%;border-radius:9px;background:#132e2f;object-fit:contain}
+#casePhoto{height:auto;max-height:430px}h1{text-wrap:balance}#casePhoto,.film{cursor:zoom-in}dialog{max-width:98vw;max-height:96vh;padding:10px;border:0;background:var(--ink);border-radius:10px}dialog::backdrop{background:#102a2ae3}dialog img{display:block;max-width:94vw;max-height:80vh;object-fit:contain;cursor:zoom-out}dialog button{margin:0 0 8px}
+.caption{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:20px 4px}
+.tag{font-weight:600;color:var(--accent)}
+.rule{padding:14px 16px;border-left:3px solid var(--accent);background:#e6efe9;color:var(--ink);border-radius:0 7px 7px 0;font-size:15px}
+.alert{border-color:#c66332;background:#ffecdb}
+.warnText{color:var(--warn);font-weight:600}
+.line{justify-content:space-between}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}
+td,th{border-bottom:1px solid #d9ded8;padding:10px 11px;vertical-align:middle}
+th{font-size:13px;font-weight:600;color:var(--light);white-space:nowrap;background:#e8ede6}
+tr:last-child td{border-bottom:none}
+#ledger{max-height:470px}#ledger th{position:sticky;top:0}#ledger table{min-width:760px}
+.track{height:10px;background:#f3bd94;min-width:95px;border-radius:3px;overflow:hidden}
+.track div{background:var(--accent);height:100%}
+#reviews button{font-family:Consolas,monospace;padding:8px 12px}
+.reviewText{margin-top:14px}
+.details{margin-top:18px}summary{cursor:pointer;font-weight:600;color:var(--accent)}
+code{overflow-wrap:anywhere}footer{padding:20px 0 44px;border-top:1px solid var(--line);color:var(--light)}
+@media(max-width:820px){
+.stats{grid-template-columns:1fr 1fr;gap:16px 0}.stats>div{padding:0 14px}.stats>div:nth-child(even){border:none}
+.split,.two{grid-template-columns:1fr}.caption{padding:0}.block{padding:14px}header{padding-top:26px}.eyebrow{letter-spacing:1px}section{padding:24px 0}
+#casePhoto{height:auto;max-height:340px;min-height:160px}td,th{white-space:nowrap}#ledger td{white-space:normal}nav .wrap{gap:18px}
+}
+@media(max-width:650px){nav b{display:none}nav .wrap{gap:5px;justify-content:space-between;font-size:13px;height:48px}.stats small{display:block;line-height:1.4}#casePhoto{min-height:0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>GAME CHECKER　2.0</b><a href="#finds">实走发现</a><a href="#score">盲测成绩</a><a href="#panel">画面复核</a><a href="#video">动作对照</a><a href="#record">复现实验</a></div></nav>
+<dialog id="zoom"><button id="closeZoom">关闭放大图</button><img id="fullPhoto" alt="放大查看现场"></dialog>
+<main class="wrap">
+<header>
+<div class="eyebrow">C2.0 — C2.7　 /　 2026.12.30　 /　 检测记录</div>
+<h1>能找出新问题，空气墙仍需复核</h1>
+<p class="lead">自动探索发现了敌兵重叠和穿过树干的路线。换到 R7.1，草地、岩壁和树干之间的可走距离更难判断。抽查的 16 条空气墙告警中，12 条被两名评审判为正常碰撞，另 4 条无法定性。</p>
+<div id="stats" class="stats"></div>
+</header>
+<section id="finds">
+<div class="eyebrow">01　/　主动探索</div><h2>沿着输入回看现场</h2>
+<p>四版实跑 720 组输入，累计 <span id="steps"></span> 个模拟步。自动探索可从合法位置起步，独立试玩从新档进入。示例按来源区分，重复帧和相同现象不重复计数。</p>
+<div class="tabs actions" id="topics"></div>
+<div class="gap split block">
+<figure><img id="casePhoto" alt="实走证据"><div class="actions mt" id="frames"></div></figure>
+<div class="caption" aria-live="polite"><div id="caseTag" class="eyebrow"></div><h3 id="caseTitle"></h3><p id="caseDetail"></p><div class="rule" id="caseKeys"></div></div>
+</div>
+</section>
+<section id="score">
+<div class="eyebrow">02　/　独立生成的匿名场景</div><h2>每类 18 道缺陷题，另配 18 道正常题</h2>
+<p>独立出题程序提供观测值，检测器逐题判断。三套仿真环境共享生成逻辑。这个实验测量从观测值识别缺陷的能力，无法测出游戏中还有多少路径从未被走到。</p>
+<div class="block mt"><div class="scroll"><table><thead><tr><th>检测对象</th><th>检出 / 缺陷</th><th>绿为检出 · 橙为漏检</th><th>检出率</th><th>漏检率</th><th>误报 / 正常</th><th>漏检集中在</th></tr></thead><tbody id="rates"></tbody></table></div>
+<div id="families" class="small mt"></div></div>
+<details class="block details" open><summary>逐题对照表 · 默认显示漏检</summary>
+<div class="actions tabs"><select id="vfilter" aria-label="判定结果"><option value="FN">漏检</option><option value="FP">误报</option><option value="TP">检出</option><option value="TN">正常</option><option value="">全部判定</option></select><select id="kfilter" aria-label="检测类别"><option value="">全部类别</option></select><select id="ffilter" aria-label="环境"><option value="">全部环境</option></select><span id="tally" class="small"></span></div>
+<div class="scroll" id="ledger"><table><thead><tr><th>编号前缀</th><th>环境</th><th>类别</th><th>出题记录</th><th>检测依据</th><th>判定</th></tr></thead><tbody id="rows"></tbody></table></div>
+</details>
+<p class="small mt">检出率 = 检出数 / 缺陷数　·　漏检率 = 漏检数 / 缺陷数　·　误报率 = 误报数 / 正常数　·　误警占比 = 误报数 / 告警数。144 题全部给出了判定，误警占比为 0 / 49。</p>
+</section>
+<section id="panel">
+<div class="eyebrow">03　/　匿名双人复核</div><h2>同一套规则，在不同地图上的表现</h2>
+<p>每组由两名独立 Agent 看位移和双机位画面。抽样时已知告警分组，评审时隐藏分组、版本和坐标。双方无法一致确认时记为未定。抽样比例由实验指定，只能说明这批路线。</p>
+<div class="gap two mt">
+<div class="block"><h3>历史版本 · 20 段</h3><p>留出的 D24C、D24D 各 10 段。两人一致认为 9 段异常、9 段正常，都与预测一致。另 2 段受坡度或遮挡影响，不能判定。</p></div>
+<div class="block"><h3>R7.1 加抽 · 24 段</h3><p>16 条告警和 8 条未报警的提前停步。20 段一致判为正常，误报 12 段，<strong>组内误报率 60%</strong>。4 段未定。没有确认的阳性，检出率和漏检率均无分母。</p></div>
+</div>
+<div class="rule alert mt">R7.1 的 16 条告警中，至少 75% 经画面复核属于误警。即便前方看得见树，检测器仍可能把角色停下的位置与可见表面之间超过 0.30 米的余量解释为空气墙。曲面、斜面和碰撞外形差异都需要单独复核。</div>
+<div class="actions tabs" id="groups"></div>
+<div class="block"><div class="actions" id="reviews"></div><div class="line reviewText"><h3 id="reviewTitle"></h3><div class="actions"><button id="prev">上一段</button><button id="next">下一段</button></div></div>
+<img class="film" id="panelPhoto" alt="按住前进键的起点、中途与终点，玩家和辅助视角">
+<div class="mt" id="reviewNote"></div><div class="small" id="reviewInfo"></div></div>
+<details class="block details" id="extra"><summary>R7.1 全部 71 条通行复放记录</summary>
+<p class="mt">71 次位移与预扫误差均小于 0.16 米。70 条提前停步的前方探针分别命中 31 处山岩、27 处树干、7 处墙、2 处货门及 3 处其他物体。另 1 条为穿梯。探针命中物体只用于定位。</p>
+<div class="actions tabs"><select id="archive" aria-label="复放记录"></select><button id="prevRoute">上一条</button><button id="nextRoute">下一条</button></div>
+<img class="film" id="archivePhoto" alt="R7.1 复放"><div class="small mt" id="archiveInfo"></div></details>
+</section><section id="video">
+<div class="eyebrow">04　/　连续动作与版本回归</div><h2>狼兵头部横摆，从 17.00 降至 3.36 像素</h2>
+<p>同一观察方法下，取搜索动作连续 106 帧的头部投影，比较中心横坐标第 95 与第 5 百分位之差。每段共 123 帧，原始采样 30 Hz，视频半速播放。正面和侧面画面与骨骼数据相互补充。</p>
+<div class="gap two mt" id="videos"></div>
+<div class="actions mt"><button class="primary" id="play">同步重播</button><button id="pause">全部暂停</button><button id="advance">下一帧</button><span class="small" id="playInfo" role="status"></span></div>
+<div class="block mt scroll"><table><thead><tr><th>版本</th><th>用途</th><th>横摆跨度</th><th>无武装接敌</th><th>支撑脚滑移窗口</th><th>提前停步</th><th>穿越</th><th>角色重叠候选</th></tr></thead><tbody id="versions"></tbody></table></div>
+<p class="small mt">表中是筛选结果，不能直接当作缺陷总数。R6.9 的无武装接敌指搬运人员趋近威胁，并不能证明截图中的士兵一定漏画了枪。跑步中短暂双脚离地、枪托贴合程度没有触发本轮规则，仍需单独检查。R7.1 的两名搬运员有脚部滑移候选。</p>
+</section>
+<section id="record">
+<div class="eyebrow">05　/　可信边界</div><h2>哪些结论可以复查</h2>
+<div class="gap two">
+<div><h3>先冻结，再揭晓</h3><p>先锁定规则、四类输入字段和留出对象，再写入全部预测。四个游戏版本的实跑证据封存后再核对答案。分类器看不到编号、坐标、角色名或版本。散列可查本地记录的一致性，无法替代外部独立托管。</p></div>
+<div><h3>跨项目验证到哪一步</h3><p>《ASTRA 星海漫游》三组正常输入和暂停路径都未报警，拦截推进键的故障组触发告警。这里只验证控制和暂停。走路、地面支撑与敌军行为仍需其他带相应系统的独立游戏验证。</p></div>
+<div><h3>保留反例</h3><p>开发期在开医疗箱的 8 帧中，将禁止存档错判为世界状态损坏。已区分交互中的临时禁存，并保留旧轨迹。R7.1 实走误报是在封存后复核出来的，未据此重调本轮检测阈值。</p></div>
+<div><h3>下一轮优先级</h3><p>先把真实脚下净空、身体碰撞包络与画面遮挡分开。再加入重心和支点、短时枪托脱离、敌情来源与救援目标有效期。换新题、留出新版本后再比较漏检和误报。</p></div>
+</div>
+<details class="block details"><summary>核验记录与 SHA-256</summary><div id="hashes" class="mt"></div></details>
+</section>
+<footer class="small">GAME CHECKER　/　2.0.0　　　　无头 Chromium　·　临时上下文　·　虚拟键鼠　·　静音录像　·　离线报告</footer>
+</main>
+<script type="application/json" id="payload"><!--PAYLOAD--></script>
+<script>
+'use strict';
+const {s,cases,panels,videos,routes,rows}=JSON.parse(document.querySelector('#payload').textContent);
+const el=id=>document.getElementById(id), put=(id,value)=>el(id).textContent=value, pct=x=>(100*x).toFixed(2)+'%';
+const labels={route:'通行',support:'地形支撑',motion:'连续动作',encounter:'NPC 行为'};
+const notes={route:'身体宽于开口',support:'重心失稳、支脚入地',motion:'短暂丢失瞄准姿态',encounter:'隔墙获知位置、追踪失效目标'};
+const versions={calibration:'R6.9',north:'D24C',south:'D24D',regression:'R7.1'};
+const names={TP:'检出',FN:'漏检',FP:'误报',TN:'正常',UNRESOLVED:'未定'};
+const node=(tag,value,css='')=>{const n=document.createElement(tag);n.className=css;if(value!=null)n.textContent=value;return n};
+function action(parent,title,on,fn){const a=node('button',title);a.setAttribute('aria-pressed',on);a.onclick=fn;el(parent).append(a)}
+function row(parent,fields){const tr=node('tr');for(const x of fields){const col=node('td');col.append(x);tr.append(col)}el(parent).append(tr)}
+function option(id,label,value){el(id).add(new Option(label,value))}
+for(const img of document.querySelectorAll('#casePhoto,.film')){
+ img.tabIndex=0;img.title='点击放大';
+ img.onclick=()=>{el('fullPhoto').src=img.src;el('zoom').showModal()};
+ img.onkeydown=e=>{if(e.key==='Enter')img.click()}
+}
+el('zoom').onclick=()=>el('zoom').close();
+const {all,kinds,families}=s.blind;
+for(const [title,v,caption,css] of [['盲测检出率',pct(all.recall),'49 / 72 个缺陷场景',''],['盲测漏检率',pct(all.miss),'23 / 72 个缺陷场景','warn'],['盲测误报率',pct(all.falsePositiveRate),'0 / 72 个正常场景',''],['R7.1 画面复核','12 / 16','空气墙告警抽查误警数','warn']]){
+ const box=node('div',title,css);box.append(node('b',v),node('small',caption));el('stats').append(box)
+}
+put('steps',s.steps.toLocaleString('en-US'));
+function showCase(i){
+ el('topics').replaceChildren();
+ cases.forEach((c,j)=>action('topics',['搜查重叠','追击重叠','倒地穿门','穿梯','穿树','草地边界','岩壁误警'][j],j===i,()=>showCase(j)));
+ const [kind,v,title,detail,keys,images,buttons,initial]=cases[i];
+ put('caseTag',v+'　 /　'+kind);put('caseTitle',title);put('caseDetail',detail);put('caseKeys',keys);
+ function frame(k){
+  el('casePhoto').src=images[k];el('casePhoto').alt=title;el('frames').replaceChildren();
+  (buttons||['起点','中途','终点']).forEach((name,j)=>action('frames',name,k===j,()=>frame(j)))
+ }
+ frame(initial||0)
+}
+showCase(0);
+for(const [kind,label] of Object.entries(labels)){
+ const v=kinds[kind];const bar=node('div',null,'track');const green=node('div');green.style.width=pct(v.recall);bar.append(green);
+ row('rates',[label,v.tp+' / '+(v.tp+v.fn),bar,pct(v.recall),pct(v.miss),v.fp+' / '+(v.fp+v.tn),notes[kind]]);option('kfilter',label,kind)
+}
+put('families','按仿真环境分组　'+Object.entries(families).map(([k,x])=>k+' '+x.tp+' / '+(x.tp+x.fn)).join('　　 '));
+for(const family of Object.keys(families))option('ffilter',family,family);
+function filter(){
+ const data=rows.filter(x=>['verdict','kind','family'].every((k,i)=>!el(['vfilter','kfilter','ffilter'][i]).value||x[k]===el(['vfilter','kfilter','ffilter'][i]).value));
+ put('tally',data.length+' / '+rows.length+' 题');el('rows').replaceChildren();el('ledger').scrollTop=0;
+ for(const x of data)row('rows',[node('code',x.id.slice(0,8)),x.family,labels[x.kind],x.why,x.reason,node('span',names[x.verdict],['FN','FP'].includes(x.verdict)?'warnText':'tag')]);
+ if(!data.length)row('rows',['无符合条件的记录','','','','',''])
+}
+for(const id of ['vfilter','kfilter','ffilter'])el(id).onchange=filter;filter();
+let group=0,current=0;
+const judgeName={P:'异常',N:'正常',U:'不确定'};
+function choose(g,i){
+ group=g;current=(i+panels[g].length)%panels[g].length;
+ el('groups').replaceChildren();el('reviews').replaceChildren();
+ ['历史留出 · 20 段','R7.1 加抽 · 24 段'].forEach((label,j)=>action('groups',label,j===g,()=>choose(j,0)));
+ panels[g].forEach((x,j)=>action('reviews',x.id,j===current,()=>choose(g,j)));
+ const c=panels[g][current];el('panelPhoto').src=c.image;
+ put('reviewTitle',c.id+'　'+versions[c.which]+'　/　'+names[c.verdict.toUpperCase()]);
+ put('reviewNote',c.note+'。');
+ put('reviewInfo','评审 A '+judgeName[c.a]+'　·　评审 B '+judgeName[c.b]+'　·　Checker '+(c.rule?c.rule==='route.invisible'?'提前停步':'穿越障碍':'未报警')+'　·　'+c.sample+(c.visible!=null?'　·　几何净空 '+c.visible.toFixed(2)+' m　预扫位移 '+c.progress.toFixed(2)+' m':''))
+}
+el('prev').onclick=()=>choose(group,current-1);el('next').onclick=()=>choose(group,current+1);choose(1,2);
+const boxes={bluff:'山岩',trunk:'树干',freightDoor:'货门',wheel:'车轮',board:'木板',wall:'墙','relay-truck':'卡车'};
+routes.forEach((r,i)=>option('archive',r.id+' · '+(boxes[r.box]||'穿越梯架'),i));
+function pick(i){const index=(i+routes.length)%routes.length,r=routes[index];el('archive').selectedIndex=index;el('archivePhoto').src=r.image;put('archiveInfo','起点 ('+r.coord.join(', ')+')　·　预扫 '+r.progress.toFixed(2)+' m　·　实走 '+r.actual.toFixed(2)+' m　·　前缘至可见障碍 '+(r.visible==null?'没有命中':r.visible.toFixed(2)+' m'))}
+el('prevRoute').onclick=()=>pick(el('archive').selectedIndex-1);el('nextRoute').onclick=()=>pick(el('archive').selectedIndex+1);el('archive').onchange=()=>pick(el('archive').selectedIndex);pick(0);
+const players=videos.map(v=>{
+ const fig=node('figure');const movie=node('video');movie.muted=true;movie.playsInline=true;movie.controls=true;movie.preload='metadata';movie.poster=v.poster;movie.src=v.src;
+ fig.append(node('h3',v.name+'　'+v.swing.toFixed(2)+' px'),movie);el('videos').append(fig);return movie
+});
+el('play').onclick=async()=>{try{players.forEach(v=>{v.currentTime=0});await Promise.all(players.map(v=>v.play()));put('playInfo','半速播放 · 每秒 15 帧')}catch(e){put('playInfo','当前浏览器无法同步播放，请使用视频控件。')}};
+el('pause').onclick=()=>{players.forEach(v=>v.pause());put('playInfo','已暂停')};
+el('advance').onclick=()=>{players.forEach(v=>v.pause());let n=Math.floor(players[0].currentTime*15+.01)+1;if(n>=123)n=0;players.forEach(v=>{v.currentTime=(n+.1)/15});put('playInfo','第 '+(n+1)+' / 123 帧')};
+for(const [k,d] of Object.entries(s.field)){
+ const {kinetics:a,spatial:b,explore:e,video:v}=d;
+ row('versions',[versions[k],k==='calibration'?'开发':k==='regression'?'已见回归':'历史留出',v.coverage.p90Pixels.toFixed(2)+' px',String(a.flags['unarmed-pursuit']||0),a.coverage.drift+' / '+a.coverage.supports,String(b.flags['route.invisible']||0),String(b.flags['route.penetration']||0),String(e.flags['agents-coincide']||0)])
+}
+for(const [label,value] of [['游戏基线 · '+s.gameFiles+' 个文件',s.gameTree],['旧版 Checker 1.1.0',s.legacy],['检测规则 · '+s.lockAt,s.rules],['预测 · '+s.predictedAt,s.predictions],['实跑证据 · '+s.fieldAt,s.fieldTree]])el('hashes').append(node('div',label,'small mt'),node('code',value));
+</script>
+</body></html>

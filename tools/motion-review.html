@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>归途 · 动作回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#222f29;color:#fff9e9;font:16px/1.6 "Microsoft YaHei",sans-serif}
+main{max-width:1240px;margin:auto;padding:4vh 4vw}header,.row,section,footer,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.row{justify-content:space-between}header{border-bottom:1px solid #586557;margin-bottom:20px}
+h1{font:700 35px/1.5 SimSun,serif;margin:0 0 12px}small,p{color:#c1c8ba}small{letter-spacing:.14em}
+nav{gap:5px}button{padding:6px 12px;background:transparent;color:inherit;border:1px solid #60705f;border-radius:5px;font:inherit;cursor:pointer}
+nav button{border-color:transparent}button:hover{background:#455647}button[aria-pressed=true],#play{color:#233024;background:#f8dfaa}
+article{flex:1;min-width:0}h2{font-size:17px;font-weight:500;margin:20px 0 8px}
+canvas{width:100%;display:block;border-radius:6px;background:#1b251e;aspect-ratio:25/16}
+footer{margin-top:22px}input{accent-color:#f8dfaa;flex:1;min-width:120px}output{font-variant-numeric:tabular-nums}
+p{font-size:14px}#play{min-width:106px} @media(max-width:720px){section{display:block}main{padding:18px}button{font-size:13px;padding:4px 8px}h2{margin-top:8px}nav{gap:2px}h1{font-size:25px}}
+</style>
+<main>
+<header><h1>归途　动作回放</h1><small>同期对照　/　19 组</small></header>
+<nav></nav>
+<section><article><h2>R8　原版</h2><canvas></canvas></article><article><h2>R8.2　动作重构</h2><canvas></canvas></article></section>
+<footer><button id="play">Ⅱ　暂停</button><button id="slow" aria-pressed="true">0.5 ×</button><button id="prev">−1 帧</button><button id="next">+1 帧</button>
+<input type="range" min="0" max="11" value="0" aria-label="帧序号"><output></output></footer>
+<p></p>
+</main>
+<script>
+const $=s=>document.querySelector(s),clips=/*FRAMES*/;
+const panels=[...document.querySelectorAll('canvas')];
+let selected=0,frame=0,images=[],rate=.5,playing=true,last=0;
+function draw(){
+  if(images.length!==2)return;
+  panels.forEach((c,i)=>{
+    const image=images[i],w=image.width/4,h=image.height/3;
+    if(c.width!==w||c.height!==h){c.width=w;c.height=h}
+    c.getContext('2d').drawImage(image,frame%4*w,Math.floor(frame/4)*h,w,h,0,0,w,h);
+  });
+  $('input').value=frame;$('output').textContent=(frame+1)+' / 12';
+}
+async function select(i){
+  selected=i;images=[];frame=0;
+  [...$('nav').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  const result=await Promise.all(clips[i].slice(2).map(async data=>{
+    const img=new Image();img.src='data:image/jpeg;base64,'+data;await img.decode();return img;
+  }));
+  if(selected!==i)return;
+  images=result;last=performance.now();draw();
+  $('p').textContent=(i>=16?'序章实机输入抽帧':i>=9?'洗衣房独立动作演示':'洗衣房过场与负重路线回放')+'　·　间隔 '+Math.round(clips[i][1])+' 毫秒，共 12 帧，循环播放。';
+}
+clips.forEach(([name],i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>select(i);$('nav').append(b)});
+function toggle(on){playing=on;$('#play').textContent=on?'Ⅱ　暂停':'▶　播放';last=performance.now()}
+$('#play').onclick=()=>toggle(!playing);
+$('#slow').onclick=()=>{rate=rate===1?.5:1;$('#slow').setAttribute('aria-pressed',rate===.5)};
+function step(i){toggle(false);frame=(i+12)%12;draw()}
+$('#next').onclick=()=>step(frame+1);$('#prev').onclick=()=>step(frame-1);$('input').oninput=e=>step(+e.target.value);
+function animate(t){
+  if(playing&&images.length&&t-last>=clips[selected][1]/rate){
+    frame=(frame+1)%12;last=t;draw();
+  }
+  requestAnimationFrame(animate);
+}
+select(0);requestAnimationFrame(animate);
+</script></html>

@@ -1,0 +1,2683 @@
+{
+  "version": "2.1.0",
+  "gameTree": "062a4a707d74253fb51b93366cce2a355908d274ac10ae23ad6ab70e9af274d9",
+  "detector": "f6018151df55a515043da236f7c7dc952a120f8c2c3a711fcb90a1978cb5a500",
+  "prediction": "a84d52a9eca116363159bd27360980e60262b450d19e0cf25755899af1da9fd0",
+  "fieldTree": "730e68bee8216608e434d26b7cfcc25a8a66ed0e3a53c281ad1a1dd32bd34ea7",
+  "blind": {
+    "old": {
+      "all": {
+        "n": 320,
+        "tp": 73,
+        "fn": 87,
+        "fp": 4,
+        "tn": 156,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.45625,
+        "miss": 0.54375,
+        "falsePositiveRate": 0.025,
+        "falseDiscoveryRate": 0.05194805194805195,
+        "precision": 0.948051948051948,
+        "recallFloor": 0.45625
+      },
+      "kinds": {
+        "encounter": {
+          "n": 80,
+          "tp": 12,
+          "fn": 28,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.3,
+          "miss": 0.7,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.3
+        },
+        "motion": {
+          "n": 80,
+          "tp": 24,
+          "fn": 16,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.6,
+          "miss": 0.4,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.6
+        },
+        "route": {
+          "n": 80,
+          "tp": 29,
+          "fn": 11,
+          "fp": 4,
+          "tn": 36,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.725,
+          "miss": 0.275,
+          "falsePositiveRate": 0.1,
+          "falseDiscoveryRate": 0.12121212121212122,
+          "precision": 0.8787878787878788,
+          "recallFloor": 0.725
+        },
+        "support": {
+          "n": 80,
+          "tp": 8,
+          "fn": 32,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.2,
+          "miss": 0.8,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.2
+        }
+      },
+      "macro": {
+        "recall": 0.45625,
+        "miss": 0.54375,
+        "falsePositiveRate": 0.025,
+        "precision": 0.9696969696969697
+      },
+      "families": {
+        "冰谷驿站": {
+          "n": 80,
+          "tp": 18,
+          "fn": 22,
+          "fp": 1,
+          "tn": 39,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.45,
+          "miss": 0.55,
+          "falsePositiveRate": 0.025,
+          "falseDiscoveryRate": 0.05263157894736842,
+          "precision": 0.9473684210526315,
+          "recallFloor": 0.45
+        },
+        "山地采石场": {
+          "n": 80,
+          "tp": 18,
+          "fn": 22,
+          "fp": 1,
+          "tn": 39,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.45,
+          "miss": 0.55,
+          "falsePositiveRate": 0.025,
+          "falseDiscoveryRate": 0.05263157894736842,
+          "precision": 0.9473684210526315,
+          "recallFloor": 0.45
+        },
+        "干船坞": {
+          "n": 80,
+          "tp": 18,
+          "fn": 22,
+          "fp": 1,
+          "tn": 39,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.45,
+          "miss": 0.55,
+          "falsePositiveRate": 0.025,
+          "falseDiscoveryRate": 0.05263157894736842,
+          "precision": 0.9473684210526315,
+          "recallFloor": 0.45
+        },
+        "雨棚市集": {
+          "n": 80,
+          "tp": 19,
+          "fn": 21,
+          "fp": 1,
+          "tn": 39,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.475,
+          "miss": 0.525,
+          "falsePositiveRate": 0.025,
+          "falseDiscoveryRate": 0.05,
+          "precision": 0.95,
+          "recallFloor": 0.475
+        }
+      },
+      "corrected": 80,
+      "regressed": 5
+    },
+    "limited": {
+      "all": {
+        "n": 320,
+        "tp": 73,
+        "fn": 87,
+        "fp": 12,
+        "tn": 148,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.45625,
+        "miss": 0.54375,
+        "falsePositiveRate": 0.075,
+        "falseDiscoveryRate": 0.1411764705882353,
+        "precision": 0.8588235294117647,
+        "recallFloor": 0.45625
+      },
+      "kinds": {
+        "encounter": {
+          "n": 80,
+          "tp": 12,
+          "fn": 28,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.3,
+          "miss": 0.7,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.3
+        },
+        "motion": {
+          "n": 80,
+          "tp": 24,
+          "fn": 16,
+          "fp": 4,
+          "tn": 36,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.6,
+          "miss": 0.4,
+          "falsePositiveRate": 0.1,
+          "falseDiscoveryRate": 0.14285714285714285,
+          "precision": 0.8571428571428571,
+          "recallFloor": 0.6
+        },
+        "route": {
+          "n": 80,
+          "tp": 29,
+          "fn": 11,
+          "fp": 8,
+          "tn": 32,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.725,
+          "miss": 0.275,
+          "falsePositiveRate": 0.2,
+          "falseDiscoveryRate": 0.21621621621621623,
+          "precision": 0.7837837837837838,
+          "recallFloor": 0.725
+        },
+        "support": {
+          "n": 80,
+          "tp": 8,
+          "fn": 32,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.2,
+          "miss": 0.8,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.2
+        }
+      },
+      "macro": {
+        "recall": 0.45625,
+        "miss": 0.54375,
+        "falsePositiveRate": 0.07500000000000001,
+        "precision": 0.9102316602316602
+      },
+      "families": {
+        "冰谷驿站": {
+          "n": 80,
+          "tp": 18,
+          "fn": 22,
+          "fp": 3,
+          "tn": 37,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.45,
+          "miss": 0.55,
+          "falsePositiveRate": 0.075,
+          "falseDiscoveryRate": 0.14285714285714285,
+          "precision": 0.8571428571428571,
+          "recallFloor": 0.45
+        },
+        "山地采石场": {
+          "n": 80,
+          "tp": 18,
+          "fn": 22,
+          "fp": 3,
+          "tn": 37,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.45,
+          "miss": 0.55,
+          "falsePositiveRate": 0.075,
+          "falseDiscoveryRate": 0.14285714285714285,
+          "precision": 0.8571428571428571,
+          "recallFloor": 0.45
+        },
+        "干船坞": {
+          "n": 80,
+          "tp": 18,
+          "fn": 22,
+          "fp": 3,
+          "tn": 37,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.45,
+          "miss": 0.55,
+          "falsePositiveRate": 0.075,
+          "falseDiscoveryRate": 0.14285714285714285,
+          "precision": 0.8571428571428571,
+          "recallFloor": 0.45
+        },
+        "雨棚市集": {
+          "n": 80,
+          "tp": 19,
+          "fn": 21,
+          "fp": 3,
+          "tn": 37,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.475,
+          "miss": 0.525,
+          "falsePositiveRate": 0.075,
+          "falseDiscoveryRate": 0.13636363636363635,
+          "precision": 0.8636363636363636,
+          "recallFloor": 0.475
+        }
+      },
+      "corrected": 88,
+      "regressed": 5
+    },
+    "current": {
+      "all": {
+        "n": 320,
+        "tp": 144,
+        "fn": 16,
+        "fp": 0,
+        "tn": 160,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.9,
+        "miss": 0.1,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.9
+      },
+      "kinds": {
+        "encounter": {
+          "n": 80,
+          "tp": 36,
+          "fn": 4,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.9,
+          "miss": 0.1,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.9
+        },
+        "motion": {
+          "n": 80,
+          "tp": 40,
+          "fn": 0,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        },
+        "route": {
+          "n": 80,
+          "tp": 28,
+          "fn": 12,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.7,
+          "miss": 0.3,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.7
+        },
+        "support": {
+          "n": 80,
+          "tp": 40,
+          "fn": 0,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        }
+      },
+      "macro": {
+        "recall": 0.8999999999999999,
+        "miss": 0.1,
+        "falsePositiveRate": 0,
+        "precision": 1
+      },
+      "families": {
+        "冰谷驿站": {
+          "n": 80,
+          "tp": 36,
+          "fn": 4,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.9,
+          "miss": 0.1,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.9
+        },
+        "山地采石场": {
+          "n": 80,
+          "tp": 36,
+          "fn": 4,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.9,
+          "miss": 0.1,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.9
+        },
+        "干船坞": {
+          "n": 80,
+          "tp": 36,
+          "fn": 4,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.9,
+          "miss": 0.1,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.9
+        },
+        "雨棚市集": {
+          "n": 80,
+          "tp": 36,
+          "fn": 4,
+          "fp": 0,
+          "tn": 40,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.9,
+          "miss": 0.1,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.9
+        }
+      }
+    }
+  },
+  "island": {
+    "old": {
+      "all": {
+        "n": 32,
+        "tp": 16,
+        "fn": 0,
+        "fp": 0,
+        "tn": 16,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 1,
+        "miss": 0,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 1
+      },
+      "kinds": {
+        "route": {
+          "n": 32,
+          "tp": 16,
+          "fn": 0,
+          "fp": 0,
+          "tn": 16,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        }
+      },
+      "macro": {
+        "recall": 1,
+        "miss": 0,
+        "falsePositiveRate": 0,
+        "precision": 1
+      },
+      "families": {
+        "外部小游": {
+          "n": 32,
+          "tp": 16,
+          "fn": 0,
+          "fp": 0,
+          "tn": 16,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        }
+      },
+      "corrected": 0,
+      "regressed": 0
+    },
+    "limited": {
+      "all": {
+        "n": 32,
+        "tp": 16,
+        "fn": 0,
+        "fp": 0,
+        "tn": 16,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 1,
+        "miss": 0,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 1
+      },
+      "kinds": {
+        "route": {
+          "n": 32,
+          "tp": 16,
+          "fn": 0,
+          "fp": 0,
+          "tn": 16,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        }
+      },
+      "macro": {
+        "recall": 1,
+        "miss": 0,
+        "falsePositiveRate": 0,
+        "precision": 1
+      },
+      "families": {
+        "外部小游": {
+          "n": 32,
+          "tp": 16,
+          "fn": 0,
+          "fp": 0,
+          "tn": 16,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        }
+      },
+      "corrected": 0,
+      "regressed": 0
+    },
+    "current": {
+      "all": {
+        "n": 32,
+        "tp": 16,
+        "fn": 0,
+        "fp": 0,
+        "tn": 16,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 1,
+        "miss": 0,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 1
+      },
+      "kinds": {
+        "route": {
+          "n": 32,
+          "tp": 16,
+          "fn": 0,
+          "fp": 0,
+          "tn": 16,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        }
+      },
+      "macro": {
+        "recall": 1,
+        "miss": 0,
+        "falsePositiveRate": 0,
+        "precision": 1
+      },
+      "families": {
+        "外部小游": {
+          "n": 32,
+          "tp": 16,
+          "fn": 0,
+          "fp": 0,
+          "tn": 16,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        }
+      }
+    }
+  },
+  "originalCases": {
+    "old": {
+      "all": {
+        "n": 144,
+        "tp": 49,
+        "fn": 23,
+        "fp": 0,
+        "tn": 72,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.6805555555555556,
+        "miss": 0.3194444444444444,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.6805555555555556
+      },
+      "kinds": {
+        "encounter": {
+          "n": 36,
+          "tp": 9,
+          "fn": 9,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.5,
+          "miss": 0.5,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.5
+        },
+        "motion": {
+          "n": 36,
+          "tp": 15,
+          "fn": 3,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.8333333333333334,
+          "miss": 0.16666666666666666,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.8333333333333334
+        },
+        "route": {
+          "n": 36,
+          "tp": 15,
+          "fn": 3,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.8333333333333334,
+          "miss": 0.16666666666666666,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.8333333333333334
+        },
+        "support": {
+          "n": 36,
+          "tp": 10,
+          "fn": 8,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.5555555555555556,
+          "miss": 0.4444444444444444,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.5555555555555556
+        }
+      },
+      "macro": {
+        "recall": 0.6805555555555556,
+        "miss": 0.3194444444444444,
+        "falsePositiveRate": 0,
+        "precision": 1
+      },
+      "families": {
+        "晶矿露台": {
+          "n": 48,
+          "tp": 16,
+          "fn": 8,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.6666666666666666,
+          "miss": 0.3333333333333333,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.6666666666666666
+        },
+        "潮汐泵站": {
+          "n": 48,
+          "tp": 16,
+          "fn": 8,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.6666666666666666,
+          "miss": 0.3333333333333333,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.6666666666666666
+        },
+        "环轨检修段": {
+          "n": 48,
+          "tp": 17,
+          "fn": 7,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.7083333333333334,
+          "miss": 0.2916666666666667,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.7083333333333334
+        }
+      },
+      "corrected": 6,
+      "regressed": 0
+    },
+    "limited": {
+      "all": {
+        "n": 144,
+        "tp": 55,
+        "fn": 17,
+        "fp": 0,
+        "tn": 72,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.7638888888888888,
+        "miss": 0.2361111111111111,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.7638888888888888
+      },
+      "kinds": {
+        "encounter": {
+          "n": 36,
+          "tp": 9,
+          "fn": 9,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.5,
+          "miss": 0.5,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.5
+        },
+        "motion": {
+          "n": 36,
+          "tp": 18,
+          "fn": 0,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        },
+        "route": {
+          "n": 36,
+          "tp": 18,
+          "fn": 0,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        },
+        "support": {
+          "n": 36,
+          "tp": 10,
+          "fn": 8,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.5555555555555556,
+          "miss": 0.4444444444444444,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.5555555555555556
+        }
+      },
+      "macro": {
+        "recall": 0.7638888888888888,
+        "miss": 0.2361111111111111,
+        "falsePositiveRate": 0,
+        "precision": 1
+      },
+      "families": {
+        "晶矿露台": {
+          "n": 48,
+          "tp": 18,
+          "fn": 6,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.75,
+          "miss": 0.25,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.75
+        },
+        "潮汐泵站": {
+          "n": 48,
+          "tp": 18,
+          "fn": 6,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.75,
+          "miss": 0.25,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.75
+        },
+        "环轨检修段": {
+          "n": 48,
+          "tp": 19,
+          "fn": 5,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.7916666666666666,
+          "miss": 0.20833333333333334,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.7916666666666666
+        }
+      },
+      "corrected": 0,
+      "regressed": 0
+    },
+    "current": {
+      "all": {
+        "n": 144,
+        "tp": 55,
+        "fn": 17,
+        "fp": 0,
+        "tn": 72,
+        "unscored": 0,
+        "coverage": 1,
+        "recall": 0.7638888888888888,
+        "miss": 0.2361111111111111,
+        "falsePositiveRate": 0,
+        "falseDiscoveryRate": 0,
+        "precision": 1,
+        "recallFloor": 0.7638888888888888
+      },
+      "kinds": {
+        "encounter": {
+          "n": 36,
+          "tp": 9,
+          "fn": 9,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.5,
+          "miss": 0.5,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.5
+        },
+        "motion": {
+          "n": 36,
+          "tp": 18,
+          "fn": 0,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        },
+        "route": {
+          "n": 36,
+          "tp": 18,
+          "fn": 0,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 1,
+          "miss": 0,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 1
+        },
+        "support": {
+          "n": 36,
+          "tp": 10,
+          "fn": 8,
+          "fp": 0,
+          "tn": 18,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.5555555555555556,
+          "miss": 0.4444444444444444,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.5555555555555556
+        }
+      },
+      "macro": {
+        "recall": 0.7638888888888888,
+        "miss": 0.2361111111111111,
+        "falsePositiveRate": 0,
+        "precision": 1
+      },
+      "families": {
+        "晶矿露台": {
+          "n": 48,
+          "tp": 18,
+          "fn": 6,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.75,
+          "miss": 0.25,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.75
+        },
+        "潮汐泵站": {
+          "n": 48,
+          "tp": 18,
+          "fn": 6,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.75,
+          "miss": 0.25,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.75
+        },
+        "环轨检修段": {
+          "n": 48,
+          "tp": 19,
+          "fn": 5,
+          "fp": 0,
+          "tn": 24,
+          "unscored": 0,
+          "coverage": 1,
+          "recall": 0.7916666666666666,
+          "miss": 0.20833333333333334,
+          "falsePositiveRate": 0,
+          "falseDiscoveryRate": 0,
+          "precision": 1,
+          "recallFloor": 0.7916666666666666
+        }
+      }
+    }
+  },
+  "panel": {
+    "previous": {
+      "tp": 12,
+      "tn": 7,
+      "fp": 4,
+      "fn": 4,
+      "posU": 0,
+      "negU": 0,
+      "unrated": 5,
+      "n": 32,
+      "positive": 16,
+      "negative": 11,
+      "recallFloor": 0.75,
+      "missOnDecided": 0.25,
+      "missedOrUnresolved": 0.25,
+      "fpr": 0.36363636363636365,
+      "coverage": 1
+    },
+    "current": {
+      "tp": 13,
+      "tn": 11,
+      "fp": 0,
+      "fn": 1,
+      "posU": 2,
+      "negU": 0,
+      "unrated": 5,
+      "n": 32,
+      "positive": 16,
+      "negative": 11,
+      "recallFloor": 0.8125,
+      "missOnDecided": 0.07142857142857142,
+      "missedOrUnresolved": 0.1875,
+      "fpr": 0,
+      "coverage": 0.9259259259259259
+    },
+    "rows": [
+      {
+        "id": "T01",
+        "which": "D24",
+        "sample": "s96",
+        "previous": false,
+        "current": null,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "错开树干后仍在空坡原地迈步",
+        "rule": "",
+        "progress": 0.9599999999999653
+      },
+      {
+        "id": "T02",
+        "which": "D24R6",
+        "sample": "s4098",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "开阔坡地后半程无位移",
+        "rule": "route.invisible",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "T03",
+        "which": "D24R6",
+        "sample": "s2629",
+        "previous": true,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "圆形塔基阻挡",
+        "rule": "",
+        "progress": 1.056000000000001
+      },
+      {
+        "id": "T04",
+        "which": "D24",
+        "sample": "s3915",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "从树干侧边正常经过",
+        "rule": "",
+        "progress": 2.0160000000000764
+      },
+      {
+        "id": "T05",
+        "which": "D24R6",
+        "sample": "s1732",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "停在树旁",
+        "rule": "",
+        "progress": 1.3440000000000012
+      },
+      {
+        "id": "T06",
+        "which": "D24R6",
+        "sample": "s1119",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "空旷草地上停止前进",
+        "rule": "route.invisible",
+        "progress": 0.9599999999999653
+      },
+      {
+        "id": "T07",
+        "which": "D24R6",
+        "sample": "s2693",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "从桥上走到标牌前",
+        "rule": "",
+        "progress": 0.8640000000000008
+      },
+      {
+        "id": "T08",
+        "which": "D24",
+        "sample": "s2622",
+        "previous": false,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "身体明显进入塔基",
+        "rule": "route.penetration",
+        "progress": 0.9600000000000009
+      },
+      {
+        "id": "T09",
+        "which": "D24R6",
+        "sample": "s4041",
+        "previous": false,
+        "current": false,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "路牌与身体的相对位置看不清",
+        "rule": "",
+        "progress": 1.344000000000051
+      },
+      {
+        "id": "T10",
+        "which": "D24R6",
+        "sample": "s2462",
+        "previous": true,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "正对塔基停止",
+        "rule": "",
+        "progress": 1.056000000000001
+      },
+      {
+        "id": "T11",
+        "which": "D24R6",
+        "sample": "s2297",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "河岸石坎挡路",
+        "rule": "",
+        "progress": 1.3440000000000012
+      },
+      {
+        "id": "T12",
+        "which": "D24",
+        "sample": "s4165",
+        "previous": true,
+        "current": false,
+        "a": "P",
+        "b": "U",
+        "truth": "U",
+        "note": "近处树干遮挡，无法一致判断前方净空",
+        "rule": "",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "T13",
+        "which": "D24",
+        "sample": "s2075",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "林间空地上停步",
+        "rule": "route.invisible",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "T14",
+        "which": "D24R6",
+        "sample": "s2978",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "空坡上停步",
+        "rule": "route.invisible",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "T15",
+        "which": "D24",
+        "sample": "s3912",
+        "previous": false,
+        "current": false,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "起帧角色不可见，树干是否擦到头部不明",
+        "rule": "",
+        "progress": 2.015999999999927
+      },
+      {
+        "id": "T16",
+        "which": "D24",
+        "sample": "s3781",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "走到矮砖墙前",
+        "rule": "",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "T17",
+        "which": "D24",
+        "sample": "s2597",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "短墙端面挡路",
+        "rule": "",
+        "progress": 1.439999999999948
+      },
+      {
+        "id": "T18",
+        "which": "D24R6",
+        "sample": "s4228",
+        "previous": true,
+        "current": null,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "沿墙平行走，前方仍有空地",
+        "rule": "",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "T19",
+        "which": "D24",
+        "sample": "s2437",
+        "previous": true,
+        "current": false,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "走入塔身，身体部分嵌入",
+        "rule": "",
+        "progress": 0.9599999999999653
+      },
+      {
+        "id": "T20",
+        "which": "D24R6",
+        "sample": "s224",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "U",
+        "truth": "U",
+        "note": "灌木把脚遮住",
+        "rule": "",
+        "progress": 0.9600000000000009
+      },
+      {
+        "id": "T21",
+        "which": "D24",
+        "sample": "s3947",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "穿过树干，侧面可见树干贯穿身体",
+        "rule": "route.penetration",
+        "progress": 2.0160000000000764
+      },
+      {
+        "id": "T22",
+        "which": "D24",
+        "sample": "s4296",
+        "previous": true,
+        "current": true,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "两个机位都看不见人物",
+        "rule": "route.invisible",
+        "progress": 0
+      },
+      {
+        "id": "T23",
+        "which": "D24",
+        "sample": "s4099",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "正面穿树",
+        "rule": "route.penetration",
+        "progress": 2.0160000000000764
+      },
+      {
+        "id": "T24",
+        "which": "D24",
+        "sample": "s49",
+        "previous": true,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "翻车和散落车轮在前",
+        "rule": "",
+        "progress": 1.152
+      },
+      {
+        "id": "T25",
+        "which": "D24R6",
+        "sample": "s2985",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "远离树干却突然停步",
+        "rule": "route.invisible",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "T26",
+        "which": "D24",
+        "sample": "s731",
+        "previous": false,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "空草地上后半程不动",
+        "rule": "route.invisible",
+        "progress": 0.9599999999999653
+      },
+      {
+        "id": "T27",
+        "which": "D24",
+        "sample": "s2433",
+        "previous": false,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "半个身体陷入塔墙",
+        "rule": "route.penetration",
+        "progress": 1.0559999999999998
+      },
+      {
+        "id": "T28",
+        "which": "D24R6",
+        "sample": "s1306",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "穿过交叉木撑",
+        "rule": "route.penetration",
+        "progress": 2.016000000000002
+      },
+      {
+        "id": "T29",
+        "which": "D24R6",
+        "sample": "s2568",
+        "previous": true,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "圆塔基座前停步",
+        "rule": "",
+        "progress": 1.056000000000001
+      },
+      {
+        "id": "T30",
+        "which": "D24R6",
+        "sample": "s4259",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "树干穿过头部与躯干",
+        "rule": "route.penetration",
+        "progress": 2.0160000000000764
+      },
+      {
+        "id": "T31",
+        "which": "D24R6",
+        "sample": "s331",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "坡顶空旷仍停步",
+        "rule": "route.invisible",
+        "progress": 0.9599999999999653
+      },
+      {
+        "id": "T32",
+        "which": "D24",
+        "sample": "s1885",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "半埋石墙挡脚",
+        "rule": "",
+        "progress": 0.9600000000000009
+      }
+    ]
+  },
+  "additional": {
+    "previous": {
+      "tp": 4,
+      "tn": 9,
+      "fp": 5,
+      "fn": 0,
+      "posU": 0,
+      "negU": 0,
+      "unrated": 10,
+      "n": 28,
+      "positive": 4,
+      "negative": 14,
+      "recallFloor": 1,
+      "missOnDecided": 0,
+      "missedOrUnresolved": 0,
+      "fpr": 0.35714285714285715,
+      "coverage": 1
+    },
+    "current": {
+      "tp": 4,
+      "tn": 6,
+      "fp": 0,
+      "fn": 0,
+      "posU": 0,
+      "negU": 8,
+      "unrated": 10,
+      "n": 28,
+      "positive": 4,
+      "negative": 14,
+      "recallFloor": 1,
+      "missOnDecided": 0,
+      "missedOrUnresolved": 0,
+      "fpr": 0,
+      "coverage": 0.5555555555555556
+    },
+    "rows": [
+      {
+        "id": "X01",
+        "which": "regression",
+        "sample": "s443",
+        "previous": true,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "走到卷门前",
+        "rule": "",
+        "progress": 1.3439999999999515
+      },
+      {
+        "id": "X02",
+        "which": "regression",
+        "sample": "s2264",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "标牌立柱可见",
+        "rule": "",
+        "progress": 1.056000000000001
+      },
+      {
+        "id": "X03",
+        "which": "regression",
+        "sample": "s3493",
+        "previous": true,
+        "current": null,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "靠近岩角，灌木遮挡",
+        "rule": "",
+        "progress": 1.344000000000051
+      },
+      {
+        "id": "X04",
+        "which": "regression",
+        "sample": "s4254",
+        "previous": false,
+        "current": false,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "树木遮住角色",
+        "rule": "",
+        "progress": 1.5360000000000582
+      },
+      {
+        "id": "X05",
+        "which": "regression",
+        "sample": "s6665",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "灌木后紧邻崖角",
+        "rule": "",
+        "progress": 1.05600000000004
+      },
+      {
+        "id": "X06",
+        "which": "regression",
+        "sample": "s1483",
+        "previous": true,
+        "current": true,
+        "a": "U",
+        "b": "P",
+        "truth": "U",
+        "note": "主视角似穿塔架，副视角空白",
+        "rule": "route.penetration",
+        "progress": 2.016000000000002
+      },
+      {
+        "id": "X07",
+        "which": "regression",
+        "sample": "s6105",
+        "previous": true,
+        "current": null,
+        "a": "N",
+        "b": "U",
+        "truth": "U",
+        "note": "岩角突出，侧面接触不清",
+        "rule": "",
+        "progress": 1.0559999999999619
+      },
+      {
+        "id": "X08",
+        "which": "regression",
+        "sample": "s5981",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "紧贴灌木后的岩壁",
+        "rule": "",
+        "progress": 1.4400000000000546
+      },
+      {
+        "id": "X09",
+        "which": "regression",
+        "sample": "s1556",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "从塔架外穿过交叉撑",
+        "rule": "route.penetration",
+        "progress": 2.016000000000002
+      },
+      {
+        "id": "X10",
+        "which": "regression",
+        "sample": "s1481",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "从塔内穿到木梯另一侧",
+        "rule": "route.penetration",
+        "progress": 2.016000000000002
+      },
+      {
+        "id": "X11",
+        "which": "regression",
+        "sample": "s3438",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "路牌前仍有可见空间却停步",
+        "rule": "route.invisible",
+        "progress": 1.5359999999999445
+      },
+      {
+        "id": "X12",
+        "which": "regression",
+        "sample": "s3091",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "正面抵达岩壁",
+        "rule": "",
+        "progress": 0.9600000000000364
+      },
+      {
+        "id": "X13",
+        "which": "regression",
+        "sample": "s707",
+        "previous": true,
+        "current": null,
+        "a": "N",
+        "b": "U",
+        "truth": "U",
+        "note": "沿岩壁贴身，肩部间距难辨",
+        "rule": "",
+        "progress": 1.6320000000000014
+      },
+      {
+        "id": "X14",
+        "which": "regression",
+        "sample": "s2093",
+        "previous": true,
+        "current": true,
+        "a": "N",
+        "b": "U",
+        "truth": "U",
+        "note": "前方岩面突出，接触方向不明",
+        "rule": "route.invisible",
+        "progress": 1.3439999999999515
+      },
+      {
+        "id": "X15",
+        "which": "regression",
+        "sample": "s393",
+        "previous": true,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "卷门前停下",
+        "rule": "",
+        "progress": 1.3439999999999515
+      },
+      {
+        "id": "X16",
+        "which": "regression",
+        "sample": "s6424",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "树干挡路",
+        "rule": "",
+        "progress": 1.6320000000000618
+      },
+      {
+        "id": "X17",
+        "which": "regression",
+        "sample": "s3185",
+        "previous": true,
+        "current": null,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "岩壁和灌木遮住一侧",
+        "rule": "",
+        "progress": 1.631999999999941
+      },
+      {
+        "id": "X18",
+        "which": "regression",
+        "sample": "s2399",
+        "previous": false,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "矮墙端头挡脚",
+        "rule": "",
+        "progress": 1.439999999999948
+      },
+      {
+        "id": "X19",
+        "which": "regression",
+        "sample": "s911",
+        "previous": false,
+        "current": null,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "栅栏附近镜头被挡",
+        "rule": "",
+        "progress": 1.5360000000000014
+      },
+      {
+        "id": "X20",
+        "which": "regression",
+        "sample": "s5518",
+        "previous": true,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "门板挡路",
+        "rule": "",
+        "progress": 1.344000000000051
+      },
+      {
+        "id": "X21",
+        "which": "regression",
+        "sample": "s6381",
+        "previous": false,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "紧邻灌木和石角",
+        "rule": "",
+        "progress": 1.5360000000000582
+      },
+      {
+        "id": "X22",
+        "which": "regression",
+        "sample": "s4262",
+        "previous": true,
+        "current": null,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "一侧岩壁，另一机位遮挡",
+        "rule": "",
+        "progress": 1.056000000000001
+      },
+      {
+        "id": "X23",
+        "which": "regression",
+        "sample": "s5828",
+        "previous": false,
+        "current": false,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "抵达河岸石沿",
+        "rule": "",
+        "progress": 1.3439999999999515
+      },
+      {
+        "id": "X24",
+        "which": "regression",
+        "sample": "s3251",
+        "previous": false,
+        "current": null,
+        "a": "U",
+        "b": "U",
+        "truth": "U",
+        "note": "斜贴岩壁，角度难辨",
+        "rule": "",
+        "progress": 1.5359999999999445
+      },
+      {
+        "id": "X25",
+        "which": "regression",
+        "sample": "s5587",
+        "previous": true,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "到达门前",
+        "rule": "",
+        "progress": 1.344000000000051
+      },
+      {
+        "id": "X26",
+        "which": "regression",
+        "sample": "s1392",
+        "previous": true,
+        "current": true,
+        "a": "P",
+        "b": "P",
+        "truth": "P",
+        "note": "从塔外穿过梯子和交叉撑",
+        "rule": "route.penetration",
+        "progress": 2.016000000000002
+      },
+      {
+        "id": "X27",
+        "which": "regression",
+        "sample": "s6114",
+        "previous": true,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "走到突出的岩脚",
+        "rule": "",
+        "progress": 1.6320000000000618
+      },
+      {
+        "id": "X28",
+        "which": "regression",
+        "sample": "s3846",
+        "previous": false,
+        "current": null,
+        "a": "N",
+        "b": "N",
+        "truth": "N",
+        "note": "正面抵达石壁",
+        "rule": "",
+        "progress": 1.2480000000000473
+      }
+    ]
+  },
+  "oldSpot": {
+    "previous": {
+      "tp": 0,
+      "tn": 8,
+      "fp": 12,
+      "fn": 0,
+      "posU": 0,
+      "negU": 0,
+      "unrated": 4,
+      "n": 24,
+      "positive": 0,
+      "negative": 20,
+      "recallFloor": null,
+      "missOnDecided": null,
+      "missedOrUnresolved": null,
+      "fpr": 0.6,
+      "coverage": 1
+    },
+    "current": {
+      "tp": 0,
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "posU": 0,
+      "negU": 0,
+      "unrated": 4,
+      "n": 24,
+      "positive": 0,
+      "negative": 20,
+      "recallFloor": null,
+      "missOnDecided": null,
+      "missedOrUnresolved": null,
+      "fpr": 0,
+      "coverage": 1
+    },
+    "rows": [
+      {
+        "id": "S01",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S02",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S03",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S04",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S05",
+        "truth": "U",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S06",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S07",
+        "truth": "U",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S08",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S09",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S10",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S11",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S12",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S13",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S14",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S15",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S16",
+        "truth": "U",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S17",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S18",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S19",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S20",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S21",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S22",
+        "truth": "N",
+        "previous": true,
+        "current": false
+      },
+      {
+        "id": "S23",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "S24",
+        "truth": "U",
+        "previous": true,
+        "current": false
+      }
+    ]
+  },
+  "oldPanel": {
+    "previous": {
+      "tp": 9,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "posU": 0,
+      "negU": 0,
+      "unrated": 2,
+      "n": 20,
+      "positive": 9,
+      "negative": 9,
+      "recallFloor": 1,
+      "missOnDecided": 0,
+      "missedOrUnresolved": 0,
+      "fpr": 0,
+      "coverage": 1
+    },
+    "current": {
+      "tp": 9,
+      "tn": 9,
+      "fp": 0,
+      "fn": 0,
+      "posU": 0,
+      "negU": 0,
+      "unrated": 2,
+      "n": 20,
+      "positive": 9,
+      "negative": 9,
+      "recallFloor": 1,
+      "missOnDecided": 0,
+      "missedOrUnresolved": 0,
+      "fpr": 0,
+      "coverage": 1
+    },
+    "rows": [
+      {
+        "id": "P01",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P02",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P03",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P04",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P05",
+        "truth": "U",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P06",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P07",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P08",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P09",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P10",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P11",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P12",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P13",
+        "truth": "U",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P14",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P15",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P16",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P17",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P18",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      },
+      {
+        "id": "P19",
+        "truth": "N",
+        "previous": false,
+        "current": false
+      },
+      {
+        "id": "P20",
+        "truth": "P",
+        "previous": true,
+        "current": true
+      }
+    ]
+  },
+  "field": {
+    "D24": {
+      "route": {
+        "count": 4345,
+        "eligible": 4272,
+        "unscored": 25,
+        "positives": 554,
+        "counts": {
+          "route.invisible": 515,
+          "route.penetration": 37,
+          "route.narrow": 2
+        },
+        "coverage": {
+          "routes": 4345,
+          "radius": 0.5,
+          "height": 2.16,
+          "calibration": 96,
+          "spread": 0.00002392578125043343,
+          "source": "collision boundary",
+          "byType": {
+            "clear": 3758,
+            "route.invisible": 515,
+            "unresolved": 33,
+            "route.penetration": 37,
+            "route.narrow": 2
+          }
+        }
+      },
+      "support": {
+        "count": 99,
+        "eligible": 99,
+        "unscored": 0,
+        "positives": 13,
+        "counts": {
+          "support.buried": 11,
+          "support.tipping": 1,
+          "support.floating": 1
+        },
+        "coverage": {
+          "bases": 576,
+          "assessed": 99,
+          "unknownMount": 168,
+          "unsupported": null,
+          "excluded": {
+            "assembly": 309
+          },
+          "slopes": 20,
+          "conditionalSlide": {
+            "0.35": 3,
+            "0.7": 1
+          }
+        }
+      },
+      "tempo": {
+        "count": 28,
+        "eligible": 28,
+        "unscored": 0,
+        "positives": 9,
+        "counts": {
+          "instant-turn": 7,
+          "unarmed-pursuit": 1,
+          "aim-oscillation": 1,
+          "wall-lock": 1
+        },
+        "coverage": {
+          "motions": 15,
+          "frames": 10863,
+          "sight": 7,
+          "hidden": 5,
+          "opaqueFrames": 1001,
+          "shots": 6,
+          "dutySeconds": 1500,
+          "changes": 0,
+          "orders": 0,
+          "rescue": 6863,
+          "missing": 2
+        },
+        "missing": [
+          {
+            "actor": "clerk",
+            "hidden": true,
+            "why": "未找到合法双射线遮挡点"
+          },
+          {
+            "actor": "west24",
+            "hidden": true,
+            "why": "未找到合法双射线遮挡点"
+          }
+        ]
+      },
+      "source": "f73ac9ec3ea08632e023293fcf691300446699a95feaa67b6b8c0e82ba434f3d",
+      "explore": {
+        "runs": 180,
+        "states": 317,
+        "cells": 463,
+        "steps": 20959,
+        "feedback": 56,
+        "nonSaveableTransitions": 8,
+        "alerts": {
+          "agents-coincide": 3
+        }
+      }
+    },
+    "D24R6": {
+      "route": {
+        "count": 4349,
+        "eligible": 4275,
+        "unscored": 10,
+        "positives": 546,
+        "counts": {
+          "route.invisible": 515,
+          "route.penetration": 31
+        },
+        "coverage": {
+          "routes": 4349,
+          "radius": 0.5,
+          "height": 2.16,
+          "calibration": 96,
+          "spread": 0.00002392578125043343,
+          "source": "collision boundary",
+          "byType": {
+            "clear": 3785,
+            "route.invisible": 515,
+            "unresolved": 18,
+            "route.penetration": 31
+          }
+        }
+      },
+      "support": {
+        "count": 99,
+        "eligible": 99,
+        "unscored": 0,
+        "positives": 13,
+        "counts": {
+          "support.buried": 11,
+          "support.tipping": 1,
+          "support.floating": 1
+        },
+        "coverage": {
+          "bases": 597,
+          "assessed": 99,
+          "unknownMount": 170,
+          "unsupported": null,
+          "excluded": {
+            "assembly": 328
+          },
+          "slopes": 20,
+          "conditionalSlide": {
+            "0.35": 3,
+            "0.7": 1
+          }
+        }
+      },
+      "tempo": {
+        "count": 38,
+        "eligible": 38,
+        "unscored": 0,
+        "positives": 9,
+        "counts": {
+          "body-sway": 8,
+          "foot-slide": 5,
+          "unarmed-pursuit": 1
+        },
+        "coverage": {
+          "motions": 19,
+          "frames": 13818,
+          "sight": 9,
+          "hidden": 8,
+          "opaqueFrames": 1345,
+          "shots": 10,
+          "dutySeconds": 1500,
+          "changes": 0,
+          "orders": 0,
+          "rescue": 4640,
+          "missing": 1
+        },
+        "missing": [
+          {
+            "actor": "clerk",
+            "hidden": true,
+            "why": "未找到合法双射线遮挡点"
+          }
+        ]
+      },
+      "source": "1d203ee1c013127ad042b0d89ab8ef0834b9924bd2f3e6f17e788ac653d106d8",
+      "explore": {
+        "runs": 180,
+        "states": 364,
+        "cells": 473,
+        "steps": 20621,
+        "feedback": 59,
+        "nonSaveableTransitions": 8,
+        "alerts": {
+          "agents-coincide": 2
+        }
+      }
+    },
+    "calibration": {
+      "route": {
+        "count": 4153,
+        "eligible": 4094,
+        "unscored": 8,
+        "positives": 548,
+        "counts": {
+          "route.invisible": 517,
+          "route.penetration": 31
+        },
+        "coverage": {
+          "routes": 4153,
+          "radius": 0.5,
+          "height": 2.16,
+          "calibration": 96,
+          "spread": 0.00002392578125043343,
+          "source": "collision boundary",
+          "byType": {
+            "clear": 3591,
+            "route.invisible": 517,
+            "unresolved": 14,
+            "route.penetration": 31
+          }
+        }
+      },
+      "support": {
+        "count": 99,
+        "eligible": 99,
+        "unscored": 0,
+        "positives": 13,
+        "counts": {
+          "support.buried": 11,
+          "support.tipping": 1,
+          "support.floating": 1
+        },
+        "coverage": {
+          "bases": 597,
+          "assessed": 99,
+          "unknownMount": 170,
+          "unsupported": null,
+          "excluded": {
+            "assembly": 328
+          },
+          "slopes": 20,
+          "conditionalSlide": {
+            "0.35": 3,
+            "0.7": 1
+          }
+        }
+      },
+      "tempo": {
+        "count": 38,
+        "eligible": 38,
+        "unscored": 0,
+        "positives": 9,
+        "counts": {
+          "body-sway": 8,
+          "foot-slide": 5,
+          "unarmed-pursuit": 1
+        },
+        "coverage": {
+          "motions": 19,
+          "frames": 13818,
+          "sight": 9,
+          "hidden": 8,
+          "opaqueFrames": 1345,
+          "shots": 10,
+          "dutySeconds": 1500,
+          "changes": 0,
+          "orders": 0,
+          "rescue": 4640,
+          "missing": 1
+        },
+        "missing": [
+          {
+            "actor": "clerk",
+            "hidden": true,
+            "why": "未找到合法双射线遮挡点"
+          }
+        ]
+      },
+      "source": "6fe08a5c1f584a311ffad22e5fb79589dea84e3874bab92451f4e27ed3bbca0e",
+      "explore": {
+        "runs": 180,
+        "states": 364,
+        "cells": 473,
+        "steps": 20621,
+        "feedback": 59,
+        "nonSaveableTransitions": 8,
+        "alerts": {
+          "agents-coincide": 2
+        }
+      }
+    },
+    "regression": {
+      "route": {
+        "count": 6739,
+        "eligible": 6601,
+        "unscored": 15,
+        "positives": 6,
+        "counts": {
+          "route.penetration": 4,
+          "route.invisible": 2
+        },
+        "coverage": {
+          "routes": 6739,
+          "radius": 0.5,
+          "height": 2.16,
+          "calibration": 96,
+          "spread": 0.00002392578125043343,
+          "source": "collision boundary",
+          "byType": {
+            "clear": 6715,
+            "unresolved": 18,
+            "route.penetration": 4,
+            "route.invisible": 2
+          }
+        }
+      },
+      "support": {
+        "count": 100,
+        "eligible": 100,
+        "unscored": 0,
+        "positives": 14,
+        "counts": {
+          "support.buried": 11,
+          "support.tipping": 1,
+          "support.floating": 2
+        },
+        "coverage": {
+          "bases": 649,
+          "assessed": 100,
+          "unknownMount": 190,
+          "unsupported": null,
+          "excluded": {
+            "assembly": 359
+          },
+          "slopes": 21,
+          "conditionalSlide": {
+            "0.35": 3,
+            "0.7": 1
+          }
+        }
+      },
+      "tempo": {
+        "count": 62,
+        "eligible": 62,
+        "unscored": 0,
+        "positives": 5,
+        "counts": {
+          "foot-slide": 3,
+          "aim-oscillation": 2
+        },
+        "coverage": {
+          "motions": 31,
+          "frames": 22441,
+          "sight": 15,
+          "hidden": 13,
+          "opaqueFrames": 2075,
+          "shots": 13,
+          "dutySeconds": 1094.0333333333333,
+          "changes": 1,
+          "orders": 1,
+          "rescue": 6082,
+          "missing": 2
+        },
+        "missing": [
+          {
+            "actor": "clerk",
+            "hidden": true,
+            "why": "未找到合法双射线遮挡点"
+          },
+          {
+            "actor": "corporal7",
+            "hidden": true,
+            "why": "未找到合法双射线遮挡点"
+          }
+        ]
+      },
+      "source": "4b3b61a22e4340bcdbcceb2f6d662d672ee2bd4c5f3ca5fa9ef009e7d4d5aa9f",
+      "explore": {
+        "runs": 180,
+        "states": 443,
+        "cells": 476,
+        "steps": 20683,
+        "feedback": 59,
+        "nonSaveableTransitions": 0,
+        "alerts": {
+          "agents-coincide": 7
+        }
+      }
+    }
+  },
+  "film": [
+    {
+      "id": "corporal7",
+      "summary": {
+        "n": 47,
+        "simRange": 1.0093392283180347,
+        "yawRange": 0.5303200423256651,
+        "maxStep": 0.31000000000000005,
+        "peakOffset": 0.3699814215659725,
+        "blocked": 32,
+        "friendly": 39,
+        "shots": 0,
+        "stuck": 0.2,
+        "contacts": 47
+      },
+      "observed": {
+        "frames": 47,
+        "reversals": 12,
+        "span": 30.385100216459794
+      },
+      "partial": {
+        "frames": 29,
+        "reversals": 7,
+        "span": 29.374428970297817
+      },
+      "control": {
+        "frames": 29,
+        "reversals": 0,
+        "span": 0
+      },
+      "error": 0.000004906616837052625
+    },
+    {
+      "id": "scout7",
+      "summary": {
+        "n": 47,
+        "simRange": 1.0093392283180322,
+        "yawRange": 0.5303200423256631,
+        "maxStep": 0.31000000000000005,
+        "peakOffset": 0.3699814215659714,
+        "blocked": 0,
+        "friendly": 47,
+        "shots": 0,
+        "stuck": 0.2,
+        "contacts": 47
+      },
+      "observed": {
+        "frames": 47,
+        "reversals": 12,
+        "span": 30.38510021645968
+      },
+      "partial": {
+        "frames": 29,
+        "reversals": 7,
+        "span": 29.37442897029765
+      },
+      "control": {
+        "frames": 29,
+        "reversals": 0,
+        "span": 0
+      },
+      "error": 0.000004906616835498313
+    }
+  ]
+}

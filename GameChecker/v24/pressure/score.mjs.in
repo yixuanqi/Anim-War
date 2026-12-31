@@ -1,0 +1,71 @@
+// Run node score.mjs locked result01. Only load frozen checker after all locks match.
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const [set,name]=process.argv.slice(2);
+assert([set,name].every(x=>/^[a-z0-9][a-z0-9_-]{0,29}$/.test(x||'')));
+const folder=path.join(here,set),out=path.join(here,name);
+const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
+const digests={
+  lock:'c0e3977d865c69cc9eaf112a2d9626abce7eb9253accd0016f6adcf27af3a4ad',
+  visibility:'1d121da232d4f83a3f3b27d26b8a300724d7333dcfec17976f266313f9db57d1',
+  fabric:'18cc2d27087234b0de017b57535360c9ce9de44e0c0ccca200ed0d5037725b21',
+  scorer:hash(fs.readFileSync(fileURLToPath(import.meta.url)))
+};
+function verify(file,expected) {
+  const bytes=fs.readFileSync(file);
+  assert.equal(hash(bytes),expected);
+  return bytes;
+}
+const lock=JSON.parse(verify(path.join(folder,'lock.json'),digests.lock));
+verify(path.join(here,'build.mjs'),lock.sourceSha256);
+verify(path.join(folder,'truth.json'),lock.truthSha256);
+const {vision,cloth}=JSON.parse(verify(path.join(folder,'inputs.json'),lock.inputsSha256));
+for(const key of ['fabric','visibility'])
+  verify(new URL('../../../GameChecker/v24/'+key+'.mjs',import.meta.url),digests[key]);
+fs.mkdirSync(out);
+const {visibility}=await import('../../../GameChecker/v24/visibility.mjs');
+const {fabric}=await import('../../../GameChecker/v24/fabric.mjs');
+const verdict=(e,a)=>a===e?'ok':a==='unknown'?'abstention':e==='unknown'?'low-pixel-call':a==='risk'?'fp':'fn';
+const rows=vision.map(({input,...r})=>{
+  const {status:actual,reason,metrics}=visibility(input);
+  const expected=r.area<16?'unknown':r.truth>=.15?'risk':'pass';
+  const delta=Number.isFinite(metrics?.occlusion)?metrics.occlusion-r.truth:null;
+  const outcome=verdict(expected,actual);
+  return {...r,expected,actual,outcome,reason,reported:metrics?.occlusion??null,
+    targetPixels:metrics?.targetPixels??null,delta,metrics};
+});
+const fabricRows=cloth.map(({input,...r})=>{
+  const {status:actual,reason,metrics}=fabric(input);
+  return {...r,actual,outcome:verdict(r.expected,actual),reason,metrics};
+});
+const withoutMetrics=({metrics,...row})=>row;
+const mean=xs=>xs.length?xs.reduce((a,b)=>a+b,0)/xs.length:null;
+const magnitude=r=>Math.abs(r.delta);
+function tally(rows){
+  const calls=rows.filter(r=>r.expected!=='unknown' && r.actual!=='unknown');
+  const measured=calls.filter(r=>r.delta!=null).sort((a,b)=>magnitude(b)-magnitude(a));
+  const counts=key=>rows.filter(r=>r.outcome===key).length;
+  return {n:rows.length,correct:counts('ok'),called:calls.length,fp:counts('fp'),fn:counts('fn'),
+    unknown:rows.filter(r=>r.actual==='unknown').length,unexpectedUnknown:counts('abstention'),
+    calledUnder16:counts('low-pixel-call'),ratioSamples:measured.length,
+    mae:mean(measured.map(magnitude)),bias:mean(measured.map(r=>r.delta)),
+    maxAbs:measured.length?magnitude(measured[0]):null,worst:measured[0]?.id??null,
+    above1pp:measured.filter(r=>magnitude(r)>.01).length,
+    above5pp:measured.filter(r=>magnitude(r)>.05).length};
+}
+const by=(list,field)=>Object.fromEntries(Object.entries(Object.groupBy(list,x=>x[field])).map(([k,g])=>[k,tally(g)]));
+const misses=rs=>rs.filter(r=>r.outcome!=='ok').map(withoutMetrics);
+const errors=misses(rows),fabricErrors=misses(fabricRows);
+const partial=rows.filter(r=>r.truth>0&&r.truth<1);
+const summary={digests,threshold:{riskAt:.15,unknownBelowPx:16},vision:tally(rows),partial:tally(partial),
+  byWidth:by(rows,'pw'),bySource:by(rows,'key'),byBand:by(rows,'band'),
+  firstFailure:errors[0]??null,errors,
+  fabric:tally(fabricRows),bySupport:by(fabricRows,'key'),byDrape:by(fabricRows,'kind'),
+  firstFabricFailure:fabricErrors[0]??null,fabricErrors};
+const report=JSON.stringify({...summary,rows,fabricRows},null,2)+'\n';
+fs.writeFileSync(path.join(out,'report.json'),report,{flag:'wx'});
+console.log(JSON.stringify({sha256:hash(report),...summary},null,2));

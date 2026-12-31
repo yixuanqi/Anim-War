@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾潮 · 贝灯港</title>
+<style>
+  * {box-sizing:border-box}
+  body {margin:0;min-height:100vh;background:#092c39;color:#fff4c5;display:grid;place-items:center;font:14px system-ui,sans-serif}
+  main {width:min(94vw,62vh,640px)}
+  header,footer {display:flex;justify-content:space-between;align-items:center;margin:12px 0}
+  b {font-size:19px;letter-spacing:.14em}
+  output {color:#ffcf79;letter-spacing:3px}
+  canvas {display:block;width:100%;image-rendering:pixelated;box-shadow:0 0 0 3px #70cabc,0 12px 24px #052531}
+  footer {color:#99d4d1;font-size:12px}
+  p {margin:8px 0 16px}
+  @media (width:320px) {main {width:320px}}
+</style>
+<main>
+  <header><b>拾潮 · 贝灯港</b><output></output></header>
+  <canvas width="320" height="320" aria-label="驾驶红色采珠艇，绕开石礁"></canvas>
+  <p aria-live="polite"></p>
+  <footer><span>方向键 / WASD 航行</span><span>Q 转向地图　R 重来</span></footer>
+</main>
+<script>
+(() => {
+  const params = new URLSearchParams(location.search)
+  const g = document.querySelector('canvas').getContext('2d',{alpha:false})
+  const label = document.querySelector('output'), prompt = document.querySelector('p')
+  const size = 320, r = 8, stride = 8
+  let seed = Number(params.get('seed')) || 817396
+  const rnd = n => (seed = (Math.imul(1664525,seed)+1013904223)>>>0) % n
+  const line = 136 + 8*rnd(7), start = 32+8*rnd(3)
+  const head = 112+4*rnd(13), length = 32+4*rnd(7)
+  const bearing = rnd(4)
+  let turn = bearing, x, y, treasure, won
+  const rock = [], solid = []
+  // The navigation chart and collision grid normally describe the same reefs.
+  const passage = params.get('inlet') === '1'
+  const half = passage ? 12+4*rnd(6) : 0
+  function reef(a,b,w,h,main=false) {
+    const pieces = [[a,b+4,w,h-8],[a+4,b,w-8,4],[a+4,b+h-4,w-8,4]]
+    for(const box of pieces){
+      rock.push(box)
+      if(main && params.get('survey')==='omit') continue
+      const shift = main && params.get('survey')==='offset' ? 20 : 0
+      solid.push([box[0]+shift,...box.slice(1)])
+    }
+  }
+  if(half) {
+    reef(head,line-half-48,length,48,true)
+    reef(head,line+half,length,48,true)
+  } else {
+    const height = 32 + 4*rnd(7)
+    reef(head,line-height,length,height+36+rnd(20),true)
+  }
+  for(let i=0;i<4;i++){
+    const edge = i<2 ? 56 : 236
+    reef(44+128*(i%2)+4*rnd(11),edge,24+4*rnd(11),24+4*rnd(4))
+  }
+  if(params.get('survey')==='shoal') solid.push([head-32-rnd(9),line-20,14,40])
+  const ripples = Array.from({length:280},()=>[rnd(316),rnd(316),rnd(5)+2])
+  function fill(color,a,b,w,h) {
+    g.fillStyle = color
+    g.fillRect(a,b,w,h)
+  }
+  function draw() {
+    g.save()
+    g.translate(160,160)
+    g.rotate(turn*Math.PI/2)
+    g.translate(-160,-160)
+    fill('#218791',0,0,size,size)
+    for(const [a,b,w] of ripples) {
+      fill('#319aa1',a,b,w,2)
+      fill('#54b9b5',a+2,b+2,2,1)
+    }
+    for(const [a,b,w,h] of rock) fill('#61c5ba',a-3,b-3,w+6,h+6)
+    for(const [a,b,w,h] of rock) {
+      fill('#17374b',a,b,w,h)
+      fill('#385363',a+2,b+1,w-4,h-2)
+      fill('#51707b',a+3,b+1,w-6,2)
+      for(let k=6;k<h-4;k+=10) {
+        fill('#51707b',a+5,b+k,6,3)
+        fill('#17374b',a+w-10,b+k+1,5,2)
+      }
+    }
+    // Pier and entrance light.
+    fill('#f3b45f',286,line-18,34,36)
+    for(let k=290;k<320;k+=8) fill('#b16f44',k,line-18,2,36)
+    fill('#163944',284,line-15,7,30)
+    fill(treasure.length ? '#f4c776' : '#92ffb7',285,line-3,5,6)
+    for(const [a,b] of treasure) {
+      fill('#256c7a',a-6,b-6,12,12)
+      fill('#ffc769',a-3,b-8,6,16)
+      fill('#ffc769',a-7,b-4,14,8)
+      fill('#fffadb',a-3,b-4,6,6)
+    }
+    fill('#e44c46',x-r,y-r,2*r,2*r)
+    fill('#ff9a6e',x-6,y-6,12,3)
+    fill('#fff4cf',x-5,y-4,10,9)
+    fill('#23465b',x-3,y-3,6,4)
+    fill('#e44c46',x-2,y+3,4,4)
+    g.restore()
+    label.textContent = '✦ '.repeat(3-treasure.length)+'✧ '.repeat(treasure.length)
+    prompt.textContent = won ? '灯火亮了！已靠岸。按 R 再航行。' :
+      treasure.length ? '绕过石礁，收集 ' + treasure.length + ' 颗金珠，点亮码头。' : '金珠已集齐，驶向亮灯的码头。'
+  }
+  function reset() {
+    x=start; y=line; turn=bearing; won=false
+    treasure=[[28,28],[288,32],[276,288]]
+    draw()
+  }
+  function sail(dx,dy) {
+    for(let k=0;k<turn;k++) [dx,dy]=[dy,-dx]
+    for(let i=0;i<stride;i++) {
+      const a=x+dx,b=y+dy
+      if(a<r || b<r || a>size-r || b>size-r) break
+      if(solid.some(([u,v,w,h])=>a+r>u && b+r>v && a-r<u+w && b-r<v+h)) break
+      x=a; y=b
+      treasure=treasure.filter(([u,v])=>Math.hypot(x-u,y-v)>13)
+      won=!treasure.length && x>=284 && Math.abs(y-line)<18
+      if(won) break
+    }
+    draw()
+  }
+  const keys={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowRight:[1,0],ArrowLeft:[-1,0]}
+  const alt={KeyW:'ArrowUp',KeyS:'ArrowDown',KeyD:'ArrowRight',KeyA:'ArrowLeft'}
+  addEventListener('keydown',event=>{
+    const d=keys[alt[event.code] || event.code]
+    if(event.code==='KeyR') reset()
+    if(event.code==='KeyQ' && !event.repeat) { turn=(turn+1)%4; draw() }
+    if(d && !won) { event.preventDefault(); sail(...d) }
+  })
+  reset()
+})()
+</script>
+</html>

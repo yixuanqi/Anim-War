@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-30T00:37:26.680Z",
+  "release": "2.1.0",
+  "gameTree": "062a4a707d74253fb51b93366cce2a355908d274ac10ae23ad6ab70e9af274d9",
+  "v2": "2f6141cf9bd026ebf8511dddd4497301dac70c2f942b6caadf55642280d91248",
+  "samples": [
+    "D24",
+    "D24R6"
+  ],
+  "publicHash": "3b81cc34021c109a0b109669a2c4065fc485638edc4150479fea3d5032600f4d",
+  "keyHash": "3dd0e21510a39f4a866b493a6de27b0c962e52350e58f81b97df7833fc4f93ce",
+  "tree": "f6018151df55a515043da236f7c7dc952a120f8c2c3a711fcb90a1978cb5a500",
+  "files": {
+    "GameChecker/v21/cli.cjs": "ce0b614235ac6a5bbf38e1b13a431040b3da24d038daeb1ab1fe35f862518ed7",
+    "GameChecker/v21/contract.md": "504be92c86f3a9cb8fc7910c86c4c52a8104b83c2b8ef05143af66459e46e842",
+    "GameChecker/v21/core/archive.cjs": "ae11108cc4183b0628587a2363a3527a6d90a0b965c36d8f4131688220584cc7",
+    "GameChecker/v21/core/field.cjs": "249d0cb967e7eeb64fb91ef1913a131e0f78f00985eb038bbada4ad18fd2d303",
+    "GameChecker/v21/core/judge.cjs": "c9f8cc9565297ba540ea0bc7f2ee0ba0916c1e21c4fcbcd1a5f01ef014c9678c",
+    "GameChecker/v21/core/panel.cjs": "4aeed49b0138378a76db22b236eb9940ca9482911bd9c5d3ce48a2d175b264b2",
+    "GameChecker/v21/core/transfer.cjs": "324d3d5e166a7d9e2051ff4c68371d1e876af989ca48dfbfd5fdfc126b640b33",
+    "GameChecker/v21/protocol.md": "20d932d6f816f8a85d251eb66e43444a4d358dede85bbb39fc3b138b9e414bb7",
+    "GameChecker/v21/route/README.md": "f61203f051cf850e51d25fa41bc4ce5839c291a8ed39309e8a76eb71e67b04c9",
+    "GameChecker/v21/route/depth.cjs": "803fa50f143dd7a79048135dc81160d155b5dc396dd1e438ef677cd3ce773df6",
+    "GameChecker/v21/route/depth.test.cjs": "d81115126f0159326736d82a5250f0126a773677f6f9a552f111ae2e5186bc6f",
+    "GameChecker/v21/route/dev.cjs": "551ede50c2992b1b0adf195cd60fdb261e4c00bd7b91a7471005275978ef97a2",
+    "GameChecker/v21/route/index.cjs": "bf3b6fcd780b9667da55f2b15a3bc6c0c92506d8e6d293df215d21356658ec27",
+    "GameChecker/v21/route/route.test.cjs": "cbfc75bc409ddd172c657f021bcd6560eedd4b78546745a7b1b5fcbb28747698",
+    "GameChecker/v21/route/rules.cjs": "4dab4bc902bc24570ed58196eecb7d16d9d69b13c7320aa8e72b763c70465719",
+    "GameChecker/v21/support/classify.test.cjs": "4dce9632cd51b8a29b861e7cd8f04470464851f320143872ef3cfb61a268dbbf",
+    "GameChecker/v21/support/field.cjs": "be7947b3c3e552e1e0e04acab0ff01f2c3342ef92a3a036ae252b655a0ac8056",
+    "GameChecker/v21/support/index.cjs": "099748ddcb4c40000b4d42655a50f11c53741431b1449da3a06dab0e384b038f",
+    "GameChecker/v21/tempo/README.md": "0fb906150e1d4097061074022b5ad0cb7a4f54cb59549eb164cf43807dadf088",
+    "GameChecker/v21/tempo/capture.cjs": "dcb5795a4fb268a8f26867f60f3cd93cf46386088c1fe715a67beb3b0e07cf55",
+    "GameChecker/v21/tempo/index.cjs": "8724d734db0155ce7bdd7fecf6ca0781cae4c4b48e0afd91ef48a9552f3060d1",
+    "GameChecker/v21/tempo/smoke.cjs": "c1abbf604ecba981426e07a951b4fc3012e3c54d52eeea461d9e71c9adffdc46",
+    "GameChecker/v21/tempo/tempo.test.cjs": "67704dac466656b7b1737598665d8782f85afb47843123314246a6459c204847",
+    "GameChecker/v21/test/control.test.cjs": "efa5bb72abcf60415a2b6d56150c0931ed93093038a01bad3060af57773baf1e"
+  }
+}

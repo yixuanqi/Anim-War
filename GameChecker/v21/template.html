@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;media-src data:;script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>Game Checker 2.1 · 盲测和现场复核</title>
+<style>
+:root{--paper:#f6f5f0;--ink:#193432;--sub:#526b65;--green:#007762;--clay:#a14423;--line:#ced9d3;--soft:#e5efe7}
+*{box-sizing:border-box}html{scroll-padding-top:76px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,nav>div{width:min(1170px,92vw);margin:auto}nav{position:sticky;top:0;background:var(--ink);color:white;z-index:4}
+nav>div,.bar,.buttons{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav>div{height:58px;gap:25px;font-size:14px}nav b{letter-spacing:.08em;color:#b3f0d3;margin-right:auto}a{color:inherit;text-decoration:none}nav a:hover{color:#ffd0a4}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.35;text-wrap:balance}h1{font-size:clamp(30px,3.6vw,48px);letter-spacing:-.035em;margin:10px 0}h2{font-size:clamp(24px,2.5vw,34px);margin:6px 0 10px}h3{font-size:20px;margin-bottom:10px}
+.kicker,.mono,small,.small,code{font:13px/1.7 Consolas,"Microsoft YaHei",monospace;overflow-wrap:anywhere}
+.kicker{font-weight:700;letter-spacing:1.5px;color:var(--green)}p,small,.small{color:var(--sub)}p{max-width:88ch}strong{color:var(--ink)}
+header,section{padding:32px 0 36px;border-bottom:1px solid var(--line)}header{padding-top:36px}
+.gap{display:grid;gap:16px}.two{grid-template-columns:1fr 1fr}.split{grid-template-columns:1.7fr 1fr}.gap>*{min-width:0}
+.mt{margin-top:17px}.card{padding:20px;background:#fffefa;border:1px solid var(--line);border-radius:12px}.bar{justify-content:space-between}
+.head{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;background:var(--ink);border-radius:12px;color:#fff;margin-top:21px}
+.head div{padding:0 24px;border-right:1px solid #4c6360}.head div:last-child{border:0}.head b{display:block;font-size:clamp(30px,3.5vw,44px);letter-spacing:-.03em;color:#aff2d2;line-height:1.32}.head small{color:#d8e7e2}
+.note{background:var(--soft);border-left:3px solid var(--green);padding:12px 16px;margin-top:16px;font-size:15px}
+.note.orange{background:#fcebdc;border-color:#cb6538}.bad{color:var(--clay);font-weight:600}.good{color:var(--green);font-weight:600}.head .accent{color:#ffc08e}
+.buttons{gap:7px}button,select{line-height:1.25;font-family:inherit;font-size:14px;cursor:pointer;padding:8px 13px;color:var(--ink);background:#fffefa;border:1px solid #bbc9c1;border-radius:7px;max-width:100%}
+button:hover,select:hover{border-color:var(--green)}button[aria-pressed="true"],.on{background:var(--green);border-color:var(--green);color:#fff}
+:focus-visible{outline:3px solid #dc840e;outline-offset:2px}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}td,th{padding:10px;border-bottom:1px solid #dde3dd}th{background:#e8eee8;font-size:13px;white-space:nowrap}tr:last-child td{border-bottom:0}.scroll{overflow:auto}
+.rail{height:10px;min-width:120px;border-radius:4px;background:#ecc7ac;overflow:hidden}.rail div{height:100%;background:var(--green)}
+details>summary{cursor:pointer;font-weight:600;color:var(--green)}#ledger{max-height:425px}#ledger table{min-width:740px}#ledger th{position:sticky;top:0}
+img,video,canvas{display:block;width:100%;height:auto;border-radius:9px}video{background:var(--ink)}img{cursor:zoom-in}
+dialog{max-height:96vh;max-width:97vw;border:0;background:var(--ink);padding:10px;border-radius:11px}dialog::backdrop{background:#102a2ae8}dialog img{max-height:83vh;object-fit:contain;max-width:94vw;width:auto;cursor:zoom-out}dialog button{margin-bottom:8px}
+#cards button{font-family:Consolas,monospace;padding:7px 11px}.axis{font-size:13px;color:var(--sub)}
+footer{padding:25px 0 45px}code{font-size:12px}
+@media(max-width:800px){nav b{display:none}nav>div{justify-content:space-between;gap:6px;height:50px;font-size:13px}.head{grid-template-columns:1fr 1fr;gap:18px 0}.head div{padding:0 14px}.head div:nth-child(even){border:none}.gap{gap:14px}.two,.split{grid-template-columns:1fr}.card{padding:13px}.head small{display:block;font-size:12px}header,section{padding:24px 0}td{white-space:nowrap}#ledger td{white-space:normal}button{padding:8px 10px}}
+</style>
+</head>
+<body>
+<nav><div><b>GAME CHECKER　2.1</b><a href="#ab">新题盲测</a><a href="#walk">实走</a><a href="#turn">动作</a><a href="#ground">地形</a><a href="#island">迁移</a><a href="#audit">核验</a></div></nav>
+<dialog id="zoom"><button>关闭大图</button><img id="large" alt="放大画面"></dialog>
+<main>
+<header><div class="kicker">C2.8 — C2.12　/　2026.12.30　/　冻结评测</div>
+<h1>空气墙误警减少，近墙漏检仍在</h1>
+<p>新旧检测器在同一批 320 道匿名题上作答。新版多检出 71 道，提升主要来自支点、动作和敌情的连续观测。通行类少检出 1 道，现场复核也发现了漏掉的塔墙穿模。</p>
+<div class="head">
+<div>独立仿真检出率<b>90.00%</b><small>144 / 160　旧版 73 / 160</small></div>
+<div>独立仿真漏检率<b class="accent">10.00%</b><small>16 题中 12 题与通行有关</small></div>
+<div>独立仿真误报率<b>0 / 160</b><small>仅限本组正常场景</small></div>
+<div>实走异常检出<b>13 / 16</b><small>另有 1 漏检、2 未判</small></div>
+</div></header>
+<section id="ab"><div class="kicker">01　/　同题对比</div>
+<h2>新增观测带来了多少提升</h2>
+<p>冰谷驿站、山地采石场、干船坞、雨棚市集各 80 题。每对场景共享初始条件，改变一项物理或行为机制。三组预测均在揭晓前封存。</p>
+<div class="card mt">
+<div class="scroll"><table><thead><tr><th>方案</th><th>检出</th><th>绿色检出 · 橙色漏检</th><th>检出率</th><th>漏检率</th><th>误报</th><th>误报率</th></tr></thead><tbody id="overall"></tbody></table></div>
+<div class="note">仅更新规则时，检出数没有增加，误报从 4 增至 12。接入新增数据后，旧版的 80 个判断错误得到纠正，另有 5 个原本正确的判断回退。</div>
+<div class="scroll mt"><table><thead><tr><th>类别</th><th>旧版检出</th><th>新版检出</th><th>新版漏检率</th><th>误报数变化</th><th>主要漏检</th></tr></thead><tbody id="kinds"></tbody></table></div></div>
+<details class="card mt"><summary>按题查看判定依据 · 默认显示全部 16 条漏检</summary>
+<div class="buttons mt"><select id="filter" aria-label="筛选判定"><option value="miss">漏检</option><option value="loss">旧版正确、新版回退</option><option value="gain">新版纠正</option><option value="all">全部</option></select><select id="kind" aria-label="筛选类别"><option value="">所有类别</option></select><select id="family" aria-label="筛选环境"><option value="">所有环境</option></select><span class="small" id="total"></span></div>
+<div class="scroll mt" id="ledger"><table><thead><tr><th>编号前缀</th><th>类别</th><th>环境</th><th>出题原因</th><th>新版依据</th><th>旧 / 新</th></tr></thead><tbody id="cases"></tbody></table></div>
+</details>
+</section>
+<section id="walk"><div class="kicker">02　/　双人盲评</div><h2>检查现在识别了哪些停步与穿模</h2>
+<p>留出的 D24、D24R6 各抽 16 段，包含新旧意见不同的路线、两版都报警的路线和普通对照。两名独立 Agent 只看前进键实走画面和位移。各段从合法位置起步，同行进方向下左右两侧的几何深度用于自动判读。</p>
+<div class="card mt">
+<div class="scroll"><table><thead><tr><th>样本</th><th>已确认异常</th><th>旧版检出</th><th>新版检出</th><th>漏检 / 未判</th><th>旧误报</th><th>新误报</th><th>评审未定</th></tr></thead><tbody id="real"></tbody></table></div>
+<div class="note orange">留出组中，T19 穿过塔墙被漏掉，T01 和 T18 的空地停步被归为未判。按全部 16 段确认异常计算，保守检出率为 81.25%。另 5 段画面不足或评审意见不一，未入分母。R7.1 加抽组有 8 段正常路线被系统搁置，不能按 14 段全部通过计算。</div>
+<div class="buttons mt" id="groups"></div><div class="buttons mt" id="cards"></div>
+<div class="bar mt"><h3 id="rtitle"></h3><div class="buttons"><button id="prev">上一段</button><button id="next">下一段</button></div></div>
+<img class="mt" id="shot" alt="直走起点、中途与终点"><div id="note" class="mt"></div><div class="small" id="meta"></div></div>
+<h3 class="mt">R7.1 实例 · 风车岭路牌前的空隙</h3>
+<div class="gap split card">
+<div><img id="offsetpic" alt="路牌前直走和侧移对照"><div id="offsets" class="buttons mt"></div></div>
+<div><h3 id="distance"></h3><p>起点 (−49, −14)，向西按 W 1.3 秒。中间路线撞到路牌的碰撞盒，向两侧各平移 0.8 米后都能走完。两名评审都判断画面上仍有空间。</p><div class="note">另外一处停步位于岩角，评审有分歧。R7.1 的 4 条穿越告警集中在同一个梯架，按路线列出，不累计为 4 个不同缺陷。</div></div>
+</div></section>
+<section id="turn"><div class="kicker">03　/　动作和敌情</div><h2>47 帧内，两名狼兵各反向转身 12 次</h2>
+<p>两人渲染朝向的跨度都达到 30.39°，最大单帧变化 17.76°。视频左侧为斜前方视角，右侧为固定俯视。按下复看可以直接跳到异常区间。</p>
+<div class="card mt"><div class="buttons" id="actors"></div><video class="mt" id="movie" playsinline muted controls preload="metadata"></video>
+<div class="buttons mt"><button id="jump" class="on">复看异常区间</button><button id="frame">下一帧</button><button id="hold">暂停</button><span class="small" id="stamp"></span></div>
+<canvas id="axis" class="mt" width="1100" height="140"></canvas><div class="axis">绿线为渲染朝向，橙色底纹为分析窗口。原始采样 30 Hz，视频半速播放。</div>
+<div class="note">换站位后，两段对照都提前结束。在共同覆盖的 29 帧内，转向反复次数从 7 降到 0。原路线存在友军遮挡，仍无法确认唯一原因。</div></div>
+<div class="gap two mt">
+<div class="card"><h3>枪位和脚步</h3><p>R7.1 分段后仍有 3 段疑似滑移，测得支撑脚最大移动 17.5 至 26.4 厘米。另有两段原本像枪托离肩的告警，在复拍中呈现为快速转向。没有证据证明所有空手角色都应持枪。</p></div>
+<div class="card"><h3>情报、救护和换岗</h3><p>R7.1 记录到 1 次有调令的换岗。D24 有一段枪口到目标的射线被挡，但眼睛仍能看见目标，唯一一次射击发生在枪线畅通时。该段只能列为可疑瞄准，无法确认隔墙射击。</p></div></div>
+</section><section id="ground"><div class="kicker">04　/　地形与支撑</div><h2>看清底座，才能判断物体能否站稳</h2>
+<p>R7.1 的 649 个候选底座中，359 个有装配关系，190 个可能是地基或埋设物。剩下 100 个按均匀密度、无额外连接的假设检查。14 个部件触发复核，包括 11 个下陷、2 个离地、1 个重心偏出支撑范围。</p>
+<div class="card mt"><div class="buttons"><select id="support" aria-label="选择支撑部件"></select><span class="small" id="pos"></span></div>
+<img class="mt" id="surface" alt="支撑部件的双向实拍"><p class="mt" id="gaps"></p><div class="note">教堂塔楼可能和建筑主体相连。仅按独立部件估算重心，不能证明建筑会倒。实际材质摩擦系数未知，模拟中把摩擦系数设为 0.35 或 0.70 时，分别得到 3 条和 1 条滑动风险提示，均未计入实测缺陷。</div></div>
+</section>
+<section id="island"><div class="kicker">05　/　跨项目</div><h2>换成俯视航行，32 条路线新旧都判对了</h2>
+<p>独立制作的《拾潮 · 贝灯港》用两种海图朝向重走每条路线，按画面像素测船身、礁石和位移。两版都检出 16 个干预场景，另 16 个正常场景都未报警。它只覆盖平面、轴向移动和静态障碍，无法验证人形角色或复杂 3D 场景。</p>
+<div class="card mt"><div class="buttons"><select aria-label="航行样本" id="sea"></select><span id="shipResult"></span></div><div class="gap two mt" id="islandshots"></div>
+<div class="small mt">上排为原始朝向的起点和终点，下排为海图旋转 90° 后的起点和终点。</div></div>
+</section>
+<section id="audit"><div class="kicker">06　/　复核边界</div><h2>保留已发现的反例</h2>
+<div class="gap two">
+<div><h3>识别能力与探索覆盖</h3><p>320 道题已给出观测，最多说明判断能力。留出的两份同源游戏共实跑 360 组探索输入、41,580 个模拟步。D24R6 与 R6.9 的探索轨迹有重复，不能按两款独立游戏计算。实走按分歧和报警分层抽样，无法推断整个地图的误报率。</p></div>
+<div><h3>仍然漏掉什么</h3><p>身体大半入墙才停、扩大碰撞半径仍不合理的停步、收身后被旧宽度卡住，各漏掉 4 题。另有 4 题属于持枪战斗人员持续看见近敌却既不瞄准也不开火。下轮应换题验证改进。</p></div>
+</div>
+<details class="mt card"><summary>检测覆盖、散列与口径</summary>
+<div class="scroll mt"><table><thead><tr><th>实例</th><th>预扫路线</th><th>有效支撑</th><th>动作帧</th><th>正面 / 遮挡</th><th>未找到起点</th><th>值勤秒数</th></tr></thead><tbody id="cover"></tbody></table></div>
+<p class="mt">检出率 = 检出 / 阳性，漏检率 = 漏检 / 阳性，误报率 = 误报 / 阴性。仿真全部有判定。实走分列系统未判与评审未定，保守检出率用已确认的全部异常作分母。72 个旧阳性回归从 49 个检出增至 55 个，未混入新题成绩。</p>
+<p class="mt">锁定输入字段和检测实现后，写入三份预测，封存现场观测后再对答案。校验记录说明本地文件的一致性，未由外部机构托管。以下为 SHA-256。</p>
+<div id="hashes"></div></details></section>
+<footer class="small">GAME CHECKER 2.1　/　2026.12.30　　 无头浏览器 · 临时存档 · 虚拟键鼠 · 离线报告</footer></main>
+<script type="application/json" id="payload"><!--DATA--></script><script>
+'use strict';
+const $=id=>document.getElementById(id),d=JSON.parse($('payload').textContent),set=(id,v)=>$(id).textContent=v,pct=n=>(Math.round(n*10000)/100).toFixed(2)+'%';
+const node=(tag,text,cls='')=>{const n=document.createElement(tag);n.className=cls;if(text!=null)n.textContent=text;return n};
+function row(id,values){const tr=node('tr');for(const v of values){const td=node('td');td.append(v);tr.append(td)}$(id).append(tr)}
+function button(id,label,on,fn){const b=node('button',label);b.setAttribute('aria-pressed',on);b.onclick=fn;$(id).append(b)}
+function option(id,t,value){$(id).add(new Option(t,value))}
+function zoomable(img){img.tabIndex=0;img.title='放大图片';img.onclick=()=>{$('large').src=img.src;$('zoom').showModal()};img.onkeydown=e=>{if(e.key==='Enter')img.click()}}
+$('zoom').onclick=()=>$('zoom').close();document.querySelectorAll('main img').forEach(zoomable);
+const kinds={route:'通行',support:'地形支撑',motion:'连续动作',encounter:'NPC 行为'};
+for(const [k,name] of Object.entries({old:'2.0 · 原始输入',limited:'2.1 · 仅旧字段',current:'2.1 · 完整观测'})){
+ const a=d.blind[k].all,r=node('div',null,'rail'),bar=node('div');bar.style.width=pct(a.recall);r.append(bar);
+ row('overall',[name,a.tp+' / 160',r,pct(a.recall),pct(a.miss),a.fp+' / 160',pct(a.falsePositiveRate)])
+}
+for(const [k,name] of Object.entries(kinds)){
+ const a=d.blind.old.kinds[k],b=d.blind.current.kinds[k];
+ row('kinds',[name,a.tp+' / 40',node('span',b.tp+' / 40',b.tp<a.tp?'bad':'good'),pct(b.miss),a.fp+' → '+b.fp,({route:'入墙、停早、收身',support:'本组无漏检',motion:'本组无漏检',encounter:'见敌后不响应'})[k]]);
+ option('kind',name,k)
+}
+for(const f of Object.keys(d.blind.current.families))option('family',f,f);
+const answer=v=>v==null?'未判':v?'报警':'未报';
+function filter(){
+ const a=$('filter').value,k=$('kind').value,f=$('family').value;
+ const rows=d.rows.filter(r=>(!k||k===r.kind)&&(!f||f===r.family)&&({all:true,miss:r.verdict==='FN',loss:r.flag!==r.positive&&r.old===r.positive,gain:r.flag===r.positive&&r.old!==r.positive})[a]);
+ $('cases').replaceChildren();$('ledger').scrollTop=0;set('total',rows.length+' / 320 题');
+ for(const r of rows)row('cases',[node('code',r.id.slice(0,8)),kinds[r.kind],r.family,r.why,r.reason,node('span',answer(r.old)+' / '+answer(r.flag),r.positive===r.flag?'good':'bad')])
+}
+for(const id of ['kind','filter','family'])$(id).onchange=filter;filter();
+for(const [key,name] of Object.entries({panel:'留出版本 · 32 段',additional:'R7.1 加抽 · 28 段',oldSpot:'原误报回归 · 24 段',oldPanel:'历史回归 · 20 段'})){
+ const a=d[key].previous,b=d[key].current;
+ row('real',[name,b.positive,a.tp,b.tp,b.fn+' / '+b.posU,a.fp+' / '+(a.fp+a.tn),b.fp+' / '+(b.fp+b.tn),b.unrated])
+}
+const yn={N:'正常',P:'异常',U:'未定'};
+let group='panel',index=0;
+function show(g,i){
+ const rows=d[g].rows;group=g;index=(i+rows.length)%rows.length;
+ const r=rows[index];$('groups').replaceChildren();$('cards').replaceChildren();
+ for(const [k,name] of Object.entries({panel:'留出游戏 · 32 段',additional:'R7.1 加抽 · 28 段'}))button('groups',name,g===k,()=>show(k,k==='panel'?18:10));
+ rows.forEach((x,j)=>button('cards',x.id,j===index,()=>show(g,j)));
+ set('rtitle',r.id+'　'+(r.which==='regression'?'R7.1':r.which)+'　/　评审'+yn[r.truth]);
+ $('shot').src=r.image;set('note',r.note+'。');
+ set('meta','旧版 '+answer(r.previous)+'　·　新版 '+answer(r.current)+'　·　评审 A '+yn[r.a]+'　·　评审 B '+yn[r.b]+'　·　实走 '+r.progress.toFixed(2)+' m　·　'+r.sample)
+}
+$('prev').onclick=()=>show(group,index-1);$('next').onclick=()=>show(group,index+1);show('panel',18);
+function offset(i){
+ const a=d.board[i];$('offsetpic').src=a.image;set('distance','前进 '+a.distance.toFixed(2)+' 米');
+ $('offsets').replaceChildren();d.board.forEach((item,j)=>button('offsets',item.offset?'侧移 '+(item.offset>0?'+':'')+item.offset+' m':'原路线',j===i,()=>offset(j)))
+}
+offset(0);
+const mv=$('movie'),cv=$('axis'),c=cv.getContext('2d');let actor=0;
+function plot(){
+ const f=d.film[actor],y=f.yaw,i=Math.min(y.length-1,Math.floor(mv.currentTime*15+.0001));
+ const lo=Math.min(...y.slice(60)),hi=Math.max(...y.slice(60)),x=i=>40+1030*(i-60)/(y.length-61),py=v=>113-88*(v-lo)/Math.max(hi-lo,.1);
+ c.fillStyle='#eef2ed';c.fillRect(0,0,1100,140);c.fillStyle='#fae0bd';c.fillRect(x(73),0,x(119)-x(73),140);c.beginPath();
+ y.forEach((v,j)=>{if(j>=60)c.lineTo(x(j),py(v))});c.lineWidth=3;c.strokeStyle='#007762';c.stroke();
+ if(i>=60){c.beginPath();c.moveTo(x(i),0);c.lineTo(x(i),140);c.strokeStyle='#a14423';c.stroke()}
+ c.fillStyle='#193432';c.font='16px sans-serif';c.fillText(Math.round(hi)+'°',3,23);c.fillText(Math.round(lo)+'°',3,121);
+ set('stamp','游戏步 '+f.ticks[i]+'　·　朝向 '+y[i].toFixed(1)+'°')
+}
+function selectActor(k){
+ actor=k;const f=d.film[k];mv.pause();mv.poster=f.poster;mv.src=f.src;
+ $('actors').replaceChildren();d.film.forEach((a,j)=>button('actors',j?'小苇 · 侦察兵':'岩松 · 下士',j===k,()=>selectActor(j)));plot()
+}
+mv.onloadedmetadata=()=>{mv.currentTime=73.1/15;plot()};mv.ontimeupdate=plot;mv.onseeked=plot;
+$('hold').onclick=()=>mv.pause();$('jump').onclick=()=>{mv.currentTime=73.1/15;mv.play()};
+$('frame').onclick=()=>{mv.pause();mv.currentTime=((Math.floor(mv.currentTime*15)+1)%d.film[actor].yaw.length+.1)/15;plot()};
+selectActor(0);
+d.static.forEach((r,i)=>option('support',r.id+' · '+r.reason,i));
+function ground(){const r=d.static[$('support').selectedIndex];$('surface').src=r.image;set('pos','位置 ('+r.from.x+', '+r.from.z+')');
+ set('gaps','支点法向间距 '+Math.min(...r.gaps).toFixed(3)+' 至 '+Math.max(...r.gaps).toFixed(3)+' m　·　有效支点 '+r.metrics.active+' / '+r.gaps.length+'　·　估算重心 ('+r.com.map(x=>x.toFixed(2)).join(', ')+')')}
+$('support').selectedIndex=d.static.findIndex(x=>x.rule==='support.tipping');$('support').onchange=ground;ground();
+d.external.forEach((r,i)=>option('sea',String(i+1).padStart(2,'0')+'　'+r.why,i));
+function island(){const x=d.external[$('sea').selectedIndex];set('shipResult','旧版 '+answer(x.old)+'　·　新版 '+answer(x.flag));$('islandshots').replaceChildren();
+ for(const src of x.images){const img=node('img');img.alt=x.why;img.src=src;zoomable(img);$('islandshots').append(img)}
+}
+$('sea').onchange=island;island();
+for(const [n,label] of Object.entries({D24:'D24',D24R6:'D24R6',calibration:'R6.9',regression:'R7.1'})){
+ const {tempo,route,support}=d.field[n],t=tempo.coverage;
+ row('cover',[label,route.count,support.count,t.frames,t.sight+' / '+t.hidden,t.missing,Math.round(t.dutySeconds)])
+}
+for(const [k,label] of Object.entries({gameTree:'冻结文件',detector:'分析程序',prediction:'预测',fieldTree:'现场证据'}))$('hashes').append(node('div',label,'small mt'),node('code',d[k]));
+</script>
+</body></html>

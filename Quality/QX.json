@@ -1,0 +1,425 @@
+{
+  "q": "QX",
+  "digest": "79c4a7ccb99daa60bfa02251073297926270046c53a54dff4811a478574a3e28",
+  "tree": "2212567cb92858cc014d4accd245b6af6632901e3384ce6e887b01beca51a646",
+  "suites": [
+    {
+      "job": "m1",
+      "total": 252,
+      "passed": 252,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-W-m1/QX-W-m1/report.html",
+      "hash": "2395a456b4a71dc5f223320753b9ae8b6a0bb0dd88921b209d2c783220984c22",
+      "recordings": 4
+    },
+    {
+      "job": "m2",
+      "total": 421,
+      "passed": 421,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-W-motion/QX-W-motion/report.html",
+      "hash": "a21ba3c37d3b3be22d4660d0ff277db6c7e3ce2a8cd1b13e5f30ed22b6979c6c",
+      "recordings": 8
+    },
+    {
+      "job": "m3-w",
+      "total": 416,
+      "passed": 416,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-m3-w/QX-m3-w/report.html",
+      "hash": "21ac8c9e17f4be2d835afc2e967aada54e55413c3b2dd0192a0387766aa1a36e"
+    },
+    {
+      "job": "m4",
+      "total": 355,
+      "passed": 355,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-m4/QX-m4/report.html",
+      "hash": "17973e876a6fac4ba39616bb07347b4714edf0590f9650bfa518155917ef0626"
+    },
+    {
+      "job": "m4-restore",
+      "total": 51,
+      "passed": 51,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-m4-restore/QX-m4-restore/report.html",
+      "hash": "41de988e332000fd15b3c40561913f1348d7d1b6856636097942acd3c251e3cc"
+    },
+    {
+      "job": "view",
+      "total": 62,
+      "passed": 62,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-view/QX-view/report.html",
+      "hash": "87be7ae54b22db67e878b0af3452260c0b4738111784dfe7925b8fdf65db9dae"
+    },
+    {
+      "job": "m6",
+      "total": 48,
+      "passed": 48,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-m6/QX-m6/report.html",
+      "hash": "579884b18cd04b511deb1941dc20e30171f72de7fac76ebde46e777603b407a1"
+    },
+    {
+      "job": "m8",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-W-m8/QX-W-m8/report.html",
+      "hash": "faa50138e24687b29ea4337d809ad4a74b6bfa9f373244fc14d582deb7879c63",
+      "recordings": 2
+    },
+    {
+      "job": "score",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-score/checks.json",
+      "hash": "56de612867c4ec33424456621c998e20a81fd9be93c8f6e16be7af82e1b46f95"
+    }
+  ],
+  "extras": [
+    {
+      "job": "paired",
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-paired/checks.json",
+      "hash": "8179b810fa27a30603fc7cabef8be73be0a92ed54cc472dfdf2d50bd57e53a97"
+    },
+    {
+      "job": "experience",
+      "total": 5,
+      "passed": 5,
+      "failed": 0,
+      "fail": [],
+      "report": "Quality/evidence/QX-experience/checks.json",
+      "hash": "4d6c1626b76a08dd38291d1f17855cf0ae977fd7164e64b65f8f9b5dc13aac8f"
+    }
+  ],
+  "controls": [
+    {
+      "tag": "QX-m4-restore",
+      "version": "TPS",
+      "total": 51,
+      "passed": 36
+    },
+    {
+      "tag": "QX-view",
+      "version": "TPS",
+      "total": 60,
+      "passed": 56
+    },
+    {
+      "tag": "QX-m6",
+      "version": "TPS",
+      "total": 49,
+      "passed": 47
+    }
+  ],
+  "guard": {
+    "matrix": 273885,
+    "workers": 328944,
+    "rays": 615,
+    "commands": 28,
+    "assertions": 297
+  },
+  "wolf": {
+    "events": [
+      [
+        "notice",
+        2
+      ],
+      [
+        "confirm",
+        13
+      ],
+      [
+        "shot",
+        39
+      ]
+    ],
+    "metrics": [
+      {
+        "name": "idle 30",
+        "pass": true,
+        "metric": 0.01
+      },
+      {
+        "name": "travel 30",
+        "pass": true,
+        "metric": [
+          1.48,
+          1.48
+        ]
+      },
+      {
+        "name": "head jitter 30",
+        "pass": true,
+        "metric": 0.00403
+      },
+      {
+        "name": "pivot 30",
+        "pass": true,
+        "metric": 11.93662
+      },
+      {
+        "name": "stance 30",
+        "pass": true,
+        "metric": 0.96667
+      },
+      {
+        "name": "foot lift 30",
+        "pass": true,
+        "metric": 0.0305
+      },
+      {
+        "name": "redraw 30",
+        "pass": true,
+        "metric": 0
+      },
+      {
+        "name": "idle 60",
+        "pass": true,
+        "metric": 0.01
+      },
+      {
+        "name": "travel 60",
+        "pass": true,
+        "metric": [
+          1.48,
+          1.48
+        ]
+      },
+      {
+        "name": "head jitter 60",
+        "pass": true,
+        "metric": 0.00104
+      },
+      {
+        "name": "pivot 60",
+        "pass": true,
+        "metric": 5.96831
+      },
+      {
+        "name": "stance 60",
+        "pass": true,
+        "metric": 0.98889
+      },
+      {
+        "name": "foot lift 60",
+        "pass": true,
+        "metric": 0.01537
+      },
+      {
+        "name": "redraw 60",
+        "pass": true,
+        "metric": 0
+      },
+      {
+        "name": "idle 120",
+        "pass": true,
+        "metric": 0.01
+      },
+      {
+        "name": "travel 120",
+        "pass": true,
+        "metric": [
+          1.48,
+          1.48
+        ]
+      },
+      {
+        "name": "head jitter 120",
+        "pass": true,
+        "metric": 0.00026
+      },
+      {
+        "name": "pivot 120",
+        "pass": true,
+        "metric": 2.98416
+      },
+      {
+        "name": "stance 120",
+        "pass": true,
+        "metric": 1
+      },
+      {
+        "name": "foot lift 120",
+        "pass": true,
+        "metric": 0.00769
+      },
+      {
+        "name": "redraw 120",
+        "pass": true,
+        "metric": 0
+      },
+      {
+        "name": "recognition",
+        "pass": true,
+        "metric": [
+          [
+            "notice",
+            2
+          ],
+          [
+            "confirm",
+            13
+          ],
+          [
+            "shot",
+            39
+          ]
+        ]
+      },
+      {
+        "name": "look first",
+        "pass": true,
+        "metric": 12.00918
+      },
+      {
+        "name": "listen then brace",
+        "pass": true,
+        "metric": [
+          0.59139,
+          0.50794,
+          0.63411
+        ]
+      },
+      {
+        "name": "ready before contact",
+        "pass": true,
+        "metric": 0.16767
+      },
+      {
+        "name": "on target at shot",
+        "pass": true,
+        "metric": {
+          "n": 78,
+          "tick": 39,
+          "mode": "contact",
+          "head": 0.6673,
+          "root": 0,
+          "tip": 0.63411,
+          "lift": 0.22288,
+          "aim": 0.00113,
+          "flash": 0.15
+        }
+      },
+      {
+        "name": "tracer on barrel",
+        "pass": true,
+        "metric": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "name": "wolf",
+        "code": 0,
+        "seconds": 7.489
+      },
+      {
+        "name": "clearance",
+        "code": 0,
+        "seconds": 7.252
+      },
+      {
+        "name": "terrain",
+        "code": 0,
+        "seconds": 1.967
+      },
+      {
+        "name": "long",
+        "code": 0,
+        "seconds": 17.48
+      },
+      {
+        "name": "launch",
+        "code": 0,
+        "seconds": 14.559
+      },
+      {
+        "name": "crew24",
+        "code": 0,
+        "seconds": 3.542
+      },
+      {
+        "name": "d-steps",
+        "code": 0,
+        "seconds": 3.015
+      },
+      {
+        "name": "preview",
+        "code": 0,
+        "seconds": 0.535
+      },
+      {
+        "name": "d-preview",
+        "code": 0,
+        "seconds": 5.108
+      }
+    ]
+  },
+  "sweep": [
+    {
+      "kind": "fixed",
+      "count": 1151,
+      "red": 144,
+      "initial": 1151,
+      "exact": 1007,
+      "changed": 0,
+      "failed": 0
+    },
+    {
+      "kind": "auto",
+      "count": 1596,
+      "red": 12,
+      "initial": 1596,
+      "exact": 1584,
+      "changed": 0,
+      "failed": 0
+    },
+    {
+      "kind": "holdout",
+      "count": 9,
+      "red": 0,
+      "initial": 9,
+      "exact": 9,
+      "changed": 0,
+      "failed": 0
+    }
+  ],
+  "minimal": [
+    0,
+    0,
+    0
+  ],
+  "suitesTotals": {
+    "passed": 1629,
+    "total": 1629,
+    "failed": 0
+  },
+  "extrasTotals": {
+    "passed": 9,
+    "total": 9,
+    "failed": 0
+  }
+}

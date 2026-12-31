@@ -1,0 +1,65 @@
+#sx{display:none!important}
+#field{cursor:default!important;pointer-events:none}
+#campWatch,#campWatch *{box-sizing:border-box}
+#campWatch{
+ --ink:#302d21;--paper:#fff8df;--accent:#ffd282;--veil:rgba(26,39,32,.88);
+ --gap:clamp(12px,2.2vw,32px);--top:max(var(--gap),env(safe-area-inset-top));
+ --bottom:max(var(--gap),env(safe-area-inset-bottom));
+ position:fixed;inset:0;z-index:59;pointer-events:none;color:var(--paper);
+ font:600 14px/1.35 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;
+ text-shadow:none;user-select:none;
+ background:linear-gradient(#171c202d,transparent 16%,transparent 78%,#1a201b36)
+}
+#campWatch :is(header,footer,nav,.where,.transport){display:flex;align-items:center}
+#campWatch :is(.where,nav,footer){border:1px solid #fff8d738;border-radius:15px;background:var(--veil);box-shadow:0 3px 13px #35250924}
+#campWatch header{position:absolute;top:var(--top);left:var(--gap);right:var(--gap);justify-content:space-between;gap:10px}
+#campWatch .where{padding:9px 15px;gap:11px}
+#campWatch .where svg{color:var(--accent);transform:translateY(2px)}
+#campWatch h1{color:inherit;font:700 17px/1.42 "Microsoft YaHei UI",sans-serif;margin:0;letter-spacing:.06em}
+#campWatch small{font-size:10px;color:#f2e7ca;letter-spacing:.12em;display:block}
+#campWatch :is(time,output){font:650 17px/1.2 ui-monospace,"Consolas",monospace;font-variant-numeric:tabular-nums;color:var(--accent)}
+#campWatch time{border-left:1px solid #fff8d738;padding:5px 0 5px 13px;margin-left:3px}
+#campWatch nav{padding:5px;gap:2px}
+#campWatch button{pointer-events:auto;touch-action:manipulation;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;background:none;text-shadow:none;color:inherit;font:inherit;line-height:1.15;white-space:nowrap;border:0;padding:0 15px;height:36px;border-radius:10px;box-shadow:none}
+#campWatch button:focus-visible{outline:3px solid #fff6c7;outline-offset:1px}
+#campWatch button:hover{background:#fff6c71c}
+#campWatch [aria-pressed=true],#campWatch #campToggle{background:var(--accent);color:var(--ink)}
+#campWatch footer{position:absolute;bottom:var(--bottom);left:50%;transform:translateX(-50%);padding:7px;gap:2px;max-width:calc(100vw - 20px)}
+#campWatch .transport{gap:4px}
+#campWatch #campToggle{padding:0;width:36px;border-radius:50%}
+#campWatch #campToggle:hover,#campWatch [aria-pressed=true]:hover{background:var(--paper)}
+#campWatch .go,#campWatch [aria-label="继续"] .still{display:none}
+#campWatch [aria-label="继续"] .go{display:block}
+#campWatch output{color:var(--paper);font-size:15px;padding:0 9px}
+#campWatch #campSpeed{background:#ffffff17;min-width:45px;padding:0 10px;font-size:16px;color:var(--accent)}
+#campWatch #campScenes{box-shadow:none;background:none;border:none;border-radius:0;padding:0 0 0 8px;border-left:1px solid #fff8d734}
+#campWatch #campScenes button{padding:0 11px}
+#campWatch aside{position:absolute;left:var(--gap);bottom:calc(var(--bottom) + 73px);display:grid;grid-template-columns:auto 1fr;gap:5px 12px;background:#17291ed9;padding:12px 17px;border:1px solid #ffffdc33;border-radius:12px;font-size:13px;line-height:1.45}
+#campWatch aside strong{color:var(--accent);font-weight:650}
+#campWatch aside span{font-weight:500}
+@media(max-width:735px){
+ #campWatch header{align-items:flex-start;flex-direction:column}
+ #campWatch .where{padding:5px 12px;border-radius:12px}
+ #campWatch .where svg{height:24px;width:24px}
+ #campWatch .where h1{font-size:15px}
+ #campWatch small{display:none}
+ #campWatch nav{max-width:100%;justify-content:space-around}
+ #campWatch button,#campWatch #campScenes button{height:33px;padding:0 clamp(5px,1.75vw,13px);font-size:13px}
+ #campWatch footer{flex-direction:column-reverse;gap:5px}
+ #campWatch #campScenes{padding:0 0 5px;border-left:none;border-bottom:1px solid #fff8d734}
+ #campWatch aside{font-size:12px;bottom:calc(var(--bottom) + 112px);padding:8px 12px}
+ #campWatch .transport{justify-content:center;gap:9px}
+}
+@media(max-height:520px){
+ #campWatch header{flex-direction:row;align-items:center}
+ #campWatch .where{background:var(--veil);padding:4px 9px;gap:0}
+ #campWatch .where :is(svg,div){display:none}
+ #campWatch time{border:none;padding:5px 0;margin:0;font-size:14px}
+ #campWatch footer{flex-direction:row;gap:0;padding:4px}
+ #campWatch #campScenes{border-bottom:none;border-left:1px solid #fff8d734;padding:0 0 0 4px}
+ #campWatch button,#campWatch #campScenes button{padding:0 7px;font-size:12px;height:32px}
+ #campWatch #campToggle{width:32px}
+ #campWatch .transport{gap:4px}
+ #campWatch aside{bottom:calc(var(--bottom) + 51px);padding:6px 9px;font-size:11px;gap:1px 7px}
+}
+@media(max-height:520px) and (max-width:510px){#campWatch aside,#campWatch .where{display:none}#campWatch footer{flex-direction:column-reverse}}

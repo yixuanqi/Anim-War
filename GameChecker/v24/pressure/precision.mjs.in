@@ -1,0 +1,64 @@
+// Numerical sensitivity audit only. No checker imports or changes to scores.
+// All "low" placements were nominally near 15%. For fixed x the projected
+// upper silhouette of our strip has one transition across the target.
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+const [set,name]=process.argv.slice(2);
+assert([set,name].every(n=>/^[a-z0-9][a-z0-9_-]{0,29}$/.test(n||'')));
+const dir=path.dirname(fileURLToPath(import.meta.url)), out=path.join(dir,name);
+const raw=fs.readFileSync(path.join(dir,set,'inputs.json'));
+assert.equal(createHash('sha256').update(raw).digest('hex'),
+  'e4e8872dc17119c4653bb526c4d6e97cf51839bc79589993f61e09bfe4371ca5');
+const {vision}=JSON.parse(raw);
+const add=(a,b)=>a.map((v,i)=>v+b[i]), sub=(a,b)=>a.map((v,i)=>v-b[i]);
+const mul=(a,k)=>a.map(v=>v*k), dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+const cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x];
+function trace(row) {
+  const {id,view,input,truth,area}=row;
+  const angle=view?.83:.53, eye=mul([0,Math.sin(angle),Math.cos(angle)],1.25);
+  const triangles=input.occluders.map(([a,b,c])=>{
+    const e=sub(b,a),f=sub(c,a),w=sub(eye,a),q=cross(w,e);
+    return {e,f,w,q,prod:dot(f,q)};
+  });
+  function hit(dir){
+    const [x,y,z]=dir;
+    for(const {e,f,w,q,prod} of triangles){
+      const a=y*f[2]-z*f[1],b=z*f[0]-x*f[2],c=x*f[1]-y*f[0];
+      const inv=1/(e[0]*a+e[1]*b+e[2]*c),t=prod*inv;
+      if(t<=0||t>=1)continue;
+      const u=(w[0]*a+w[1]*b+w[2]*c)*inv;
+      if(u<-1e-10||u>1+1e-10)continue;
+      const v=(x*q[0]+y*q[1]+z*q[2])*inv;
+      if(v>=-1e-10 && u+v<=1+1e-10)return true;
+    }
+    return false;
+  }
+  const [a,b,c]=input.target[0], top=sub(c,a);
+  function integrate(N){
+    let sum=0;
+    for(let i=0;i<N;i++){
+      const base=add(sub(a,eye),mul(sub(b,a),(i+.5)/N));
+      let lo=0,hi=1;
+      const blocked=y=>hit(add(base,mul(top,y)));
+      if(!blocked(0))continue;
+      if(blocked(1)){sum++;continue;}
+      for(let j=0;j<26;j++){
+        const mid=(lo+hi)/2;
+        if(blocked(mid))lo=mid;else hi=mid;
+      }
+      sum+=(lo+hi)/2;
+    }
+    return sum/N;
+  }
+  const a512=integrate(512),a4096=integrate(4096);
+  return {id,area,truth,a512,a4096,change:a4096-truth,span:Math.abs(a4096-a512),
+    nearThreshold:Math.abs(a4096-.15)<1e-7};
+}
+const audits=vision.filter(r=>r.band==='low').map(trace);
+const result={note:'Sensitivity only. Frozen scores unchanged. Independent world ray tests at 512 and 4096 columns, 26 bisections per column.',audits};
+fs.mkdirSync(out);
+fs.writeFileSync(path.join(out,'audit.json'),JSON.stringify(result,null,2)+'\n',{flag:'wx'});
+console.table(audits);
