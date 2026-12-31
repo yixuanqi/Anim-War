@@ -1,5 +1,13 @@
 # 《归途》本地接续记录
 
+## 2026-12-31 · P5.5 玩法深度
+
+- 新入口 Campaign/p55/build.py。成品在 .m9-work/runs/campaign-p55-play/Homeward.html，SHA-256 为 de8086edce074211c5c60bf1d5783cfa0428557b661cbf7189b4c96944508b71。同目录保留 P5.html 和 R83.html，散列与下方历史版本一致。回退直接打开 P5.html，或走 Campaign/p5/build.py 生成新批次。三套存档互不覆盖。
+- GitHub 源码在 work/p5 接续 P5 的 e09e155，按游戏、测试与文档分组。未改 main 和 gh-pages。新检出可在仓根运行 `py -3 -I -B -X utf8 Campaign/p55/build.py --label p55-play` 重建三份单页。已有同名批次时使用新标签。历史验收归档和本机试玩记录未上传。
+- 暂停扩写剧情。新增装备二选一、洗衣房横巷、路口哨兵、听声巡灯、北坡横栈和松湾换乘。体力、受袭、湿冷和物资随行动记录重放。独立玩家反馈后修正交互范围、手记、病房、桥柱、栅门和洗衣房旁的近景。详见 [P5.5 复测](Campaign/docs/P55-Review.md) 和 .m9-work/runs/p55-live/AgentHistory.html。
+- 首败 field-9c2fae50 的测试输入让受伤角色从侧面挤上担架，field-45554b35 返程擦到接水柜，均已调整测试路线。负例 station-010aa6b8、crossing-b35872b2、crossing-76d852c3 与玩家 C 同轨迹 routecheck-b2671cbe 已在成品复核。首个精简构建 verify-depth-9c938f2b 漏了 tools/qa-run.cjs，补齐 tools 后 verify-depth-a2289324 复测成功。全链 c9a6c6b3、专项 200736ea 均退出 0。成品 10 次新档、89 次途中存读、四终幕均通过，2.4 保留 21 帧投影复查。
+- 尚未验证真人舒适度、手机实机与首玩留存。下一步在相同路程比较休息、饮水和连续赶路的速度与体验，复查树冠和窗缘遮挡。保留历史 Git 和验收输入，按当前授权继续本地工作。
+
 ## 2026-12-31 · P5 五章与 R8.4
 
 - 正式候选为 Campaign/p5/build.py 的 campaign-p5-08，单页 SHA-256 为 f00cfc532fb4343cc63e39eec825c31001afa054dd1c29b5985cc693d813e26c。详见 [P5 盲玩、时长及回归](Campaign/docs/P5-Review.md)。[新版本](https://yixuanqi.github.io/Anim-War/p5/) 和首页与本地成品 Git blob 734725a 相同，保留 [R8.3](https://yixuanqi.github.io/Anim-War/r83/) 原文件 47a02e9。gh-pages 由 dce1086 快进至 fca52ba，Pages 52974271920 的构建、状态回报和部署均成功。受控浏览器直连仍报 ERR_NETWORK_ACCESS_DENIED，未证实公网端到端加载。回退首页可从 dce1086 取回 index.html 作一次正向提交。
